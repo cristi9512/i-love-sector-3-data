@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277424</link>
+    <guid isPermaLink="false">CAS-0277424</guid>
+    <pubDate>Sat, 28 Nov 2026 18:07:49 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Lucrari neterminate de luni de zile, camil ressu 39.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277423</link>
+    <guid isPermaLink="false">CAS-0277423</guid>
+    <pubDate>Sat, 28 Nov 2026 18:06:33 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua, recent am primit autorizația de parcare cu nr 442069 pentru locul de parcare 40, cod 1401. Problema este ca pe locul meu de parcare am văzut ca a fost trasat și indicatorul B6 pentru locurile ne nominale de pe strada. Vă rog să mă ajutați și pe mine cu ștergerea indicatorului pentru locul nenominal sau să îmi arătați unde ar fi locul de parcare nominal nou, conform autorizației.
+Vă mulțumesc frumos!</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277422</link>
     <guid isPermaLink="false">CAS-0277422</guid>
@@ -234,12 +251,14 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Auto parcate neregulamentar</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277396</link>
     <guid isPermaLink="false">CAS-0277396</guid>
     <pubDate>Sat, 28 Nov 2026 15:09:09 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Parcajul a fost verificat la ora 20:00, vehiculul la care faceți referire fiind găsit parcat pe un loc de parcare nominal, respectiv locul 2, bateria 135_1; potrivit prevederilor art.37 alin.(1) din regulamentul aprobat prin HCLS3 nr.346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona cu condiția afișării la loc vizibil a unui număr de telefon pentru a putea fi contactat, iar în maxim 5 minute de la momentul contactării de către titularul locului de parcare, este obligat să elibereze locul. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -530,22 +549,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN S
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277363</link>
-    <guid isPermaLink="false">CAS-0277363</guid>
-    <pubDate>Sat, 28 Nov 2026 10:32:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuarele sunt pline de masini de la dudesti pana la caloian județul! E groaznic demers cu copii mici de mana</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277362</link>
-    <guid isPermaLink="false">CAS-0277362</guid>
-    <pubDate>Sat, 28 Nov 2026 10:32:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar B510AXG</description>
   </item>
 </channel>
 </rss>
