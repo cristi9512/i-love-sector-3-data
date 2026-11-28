@@ -8904,3 +8904,10 @@
 {"at":"2026-11-28T15:15:37.437Z","ticket":"CAS-0277369","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T15:15:37.437Z","ticket":"CAS-0277369","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-28T15:15:37.437Z","ticket":"CAS-0277369","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277402","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277402","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277402","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277403","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277403","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277403","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}
+{"at":"2026-11-28T16:15:41.793Z","ticket":"CAS-0277404","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
