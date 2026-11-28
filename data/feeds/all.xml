@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277392</link>
+    <guid isPermaLink="false">CAS-0277392</guid>
+    <pubDate>Sat, 28 Nov 2026 14:39:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 27.12.2026 18:00.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277391</link>
+    <guid isPermaLink="false">CAS-0277391</guid>
+    <pubDate>Sat, 28 Nov 2026 14:37:33 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Strada Răcari Nr 8, coșul de gunoi și banca de lângă au fost smulse de vânt. am mai depus o sesizare despre acel cos de gunoi, că nu e bine prins.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277390</link>
     <guid isPermaLink="false">CAS-0277390</guid>
@@ -540,26 +556,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 10.10,AUTO LA CA
     <pubDate>Sat, 28 Nov 2026 07:20:16 GMT</pubDate>
     <category>Altele</category>
     <description>Va rog sa imi aprobati montarea acestui afis pe stalpul acesta. Va multumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277332</link>
-    <guid isPermaLink="false">CAS-0277332</guid>
-    <pubDate>Sat, 28 Nov 2026 07:17:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 09.45,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277331</link>
-    <guid isPermaLink="false">CAS-0277331</guid>
-    <pubDate>Sat, 28 Nov 2026 07:12:09 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua, 
-
-Sunt printre putinii prosti care au contract de salubritate de pe strada? Domnul Costel de la nr 2, ap 1, are contract cu dvs? Pt ca tot depoziteaza gunoi la marginea strazii. Va multumesc</description>
   </item>
 </channel>
 </rss>

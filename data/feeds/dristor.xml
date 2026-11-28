@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277391</link>
+    <guid isPermaLink="false">CAS-0277391</guid>
+    <pubDate>Sat, 28 Nov 2026 14:37:33 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Strada Răcari Nr 8, coșul de gunoi și banca de lângă au fost smulse de vânt. am mai depus o sesizare despre acel cos de gunoi, că nu e bine prins.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277377</link>
     <guid isPermaLink="false">CAS-0277377</guid>
@@ -627,17 +635,6 @@ Răspuns: AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIA INDICATA</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE  SI AU FOST APLICATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276610</link>
-    <guid isPermaLink="false">CAS-0276610</guid>
-    <pubDate>Tue, 24 Nov 2026 20:10:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: La data si ora efectuarii verificarilor in locatia indicata aspectele sesizate se confirma, asupra autovehiculului indicat fiind dispuse masurile legale in consecinta.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
   </item>
 </channel>
 </rss>
