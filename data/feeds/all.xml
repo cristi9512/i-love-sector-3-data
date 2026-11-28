@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277433</link>
+    <guid isPermaLink="false">CAS-0277433</guid>
+    <pubDate>Sat, 28 Nov 2026 20:39:16 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua, am facut o sesizare in data de 12.10.2026 referitor la iluminatul in dreptul scarii de pe strada Voronet 16 bl A15 sc 2 care nu functioneaza de mai bine de 5 luni. S-a raspuns la sesizare favorabil insa iluminatul este tot nefunctional! Va rog sa luati masurile necesare pentru remedierea lui, intrucat este foarte intuneric la intrarea in scara!Multumesc!</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277432</link>
     <guid isPermaLink="false">CAS-0277432</guid>
@@ -53,13 +61,16 @@ Sunt un pericol acesti copaci pt ca cad constant crengi uscate peste tot</descri
 Multumesc.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277427</link>
     <guid isPermaLink="false">CAS-0277427</guid>
     <pubDate>Sat, 28 Nov 2026 18:45:20 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Iar dau tiganii cu petarde sub masini, se face ceva va rog?
-astia ar trebuie bagati efectiv la puscarie... cum ajung astia sa faca rost de petarde si sa le foloseasca daca ele sunt ilegale??</description>
+astia ar trebuie bagati efectiv la puscarie... cum ajung astia sa faca rost de petarde si sa le foloseasca daca ele sunt ilegale??
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, prin patrulare pe zona indicată, și în împrejurimi, dar nu am constatat aspecte de genul celor menționate. Pe viitor, când constatați astfel de fapte, apelați telefonic Dispeceratul Poliției Locale Sector 3 la numărul 021.9543, iar un echipaj se va deplasa și va lua măsurile ce se impun în funcție de situație.
+Cu stimă, </description>
   </item>
   <item>
     <title>Altele · În lucru · Cioplea</title>
@@ -558,16 +569,6 @@ Multumesc!</description>
     <category>Toaletare/Tăiere arbori</category>
     <description>Buna ziua,
 La blocul V75A din strada Branduselor nr. 10 sector 3 eista cativa copaci care prezinta pericol pentru trecatori si locatari. Va rog sa ne asigurati toaletarea acestora. Va multumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277372</link>
-    <guid isPermaLink="false">CAS-0277372</guid>
-    <pubDate>Sat, 28 Nov 2026 11:30:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI  FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
