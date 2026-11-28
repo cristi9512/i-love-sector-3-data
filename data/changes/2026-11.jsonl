@@ -8961,3 +8961,6 @@
 {"at":"2026-11-28T18:45:36.002Z","ticket":"CAS-0277417","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-28T18:45:36.002Z","ticket":"CAS-0277417","field":"reply","from":"","to":"Nespecificat Registratura AUTO A FOST GASIT IN LOCATIE ,A FOST SANCTIONAT CONTRAVENTIONAL CONDUCATORUL AUTO"}
 {"at":"2026-11-28T19:01:08.020Z","ticket":"CAS-0277427","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-28T19:30:48.117Z","ticket":"CAS-0277400","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T19:30:48.117Z","ticket":"CAS-0277400","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T19:30:48.117Z","ticket":"CAS-0277400","field":"reply","from":"","to":"Nespecificat Registratura In urma deplasarii echipajului (in teren) la coordonatele GPS oferite de catre dumneavostră (aferente sesizarii) nu a fost identificata in teren situatia. Acestea  (latitudine/logitudine) sunt eronate, pozitionarea sesizarii nefiind corecta in vederea efectuarii cu celeritate a masurilor legale (conform foto anexata). Vă solicitam o mai buna pozitionare a pin-ului (in mod manual) pe harta."}
