@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277436</link>
+    <guid isPermaLink="false">CAS-0277436</guid>
+    <pubDate>Sat, 28 Nov 2026 20:56:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277435</link>
+    <guid isPermaLink="false">CAS-0277435</guid>
+    <pubDate>Sat, 28 Nov 2026 20:51:54 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277434</link>
+    <guid isPermaLink="false">CAS-0277434</guid>
+    <pubDate>Sat, 28 Nov 2026 20:48:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277433</link>
     <guid isPermaLink="false">CAS-0277433</guid>
@@ -43,12 +67,14 @@ Ionuț Lorin Istrate</description>
 Sunt un pericol acesti copaci pt ca cad constant crengi uscate peste tot</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277429</link>
     <guid isPermaLink="false">CAS-0277429</guid>
     <pubDate>Sat, 28 Nov 2026 19:48:51 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5</description>
+    <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5
+
+Răspuns: conexată la sesizarea cu nr.447875, a fost întocmit un singur răspuns</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
@@ -544,31 +570,6 @@ Ninge si nu vom mai putea iesi din parcare din cauza autoturismelor parcate ileg
     <description>Buna ziua! Sezizarea aceasta este sa prevenim o problema pe cale iminenta sa se intample. Problema este intalnita des, chiar si in zona.
 Finalizarea caii de acces, v-a inclina trotuarul mult si il face greu de accesat. Mai mult, in situatiii de vreme, ploaie, zapada, gheata sau/si in situatii unde persoane sunt in varsat, au bagaj, carucioare, trotuarul inclinat este un pericol. 
 Multumesc!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277375</link>
-    <guid isPermaLink="false">CAS-0277375</guid>
-    <pubDate>Sat, 28 Nov 2026 12:16:10 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Nu sunt garduri la gradinile blocurilor in str.\aleea padurea craiului,si probabil alte zone din sector. Am rugamintea sa aduceti garduri vii(unde se poate )si desigur,metalice. Multumesc.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277374</link>
-    <guid isPermaLink="false">CAS-0277374</guid>
-    <pubDate>Sat, 28 Nov 2026 12:05:17 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Asa este pana la Titan, gropile sunt de prea mult timp, in unele zone lipseste trotuarul..mai aveam poze insa pot urca doar 3</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277373</link>
-    <guid isPermaLink="false">CAS-0277373</guid>
-    <pubDate>Sat, 28 Nov 2026 11:59:05 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-La blocul V75A din strada Branduselor nr. 10 sector 3 eista cativa copaci care prezinta pericol pentru trecatori si locatari. Va rog sa ne asigurati toaletarea acestora. Va multumesc</description>
   </item>
 </channel>
 </rss>

@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277436</link>
+    <guid isPermaLink="false">CAS-0277436</guid>
+    <pubDate>Sat, 28 Nov 2026 20:56:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277429</link>
     <guid isPermaLink="false">CAS-0277429</guid>
     <pubDate>Sat, 28 Nov 2026 19:48:51 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5</description>
+    <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5
+
+Răspuns: conexată la sesizarea cu nr.447875, a fost întocmit un singur răspuns</description>
   </item>
   <item>
     <title>Altele · În lucru · Ozana</title>
@@ -78,12 +88,14 @@ Aceasta este a 3 a sesizare pe care o trimit catre Primaria sect 3. in legatura 
 Vă mulțumesc.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277349</link>
     <guid isPermaLink="false">CAS-0277349</guid>
     <pubDate>Sat, 28 Nov 2026 09:30:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>loc moto 4 si loc moto 5 ocupat de auto mitsubishi colt negru. parcare 2016_1 la intrarea in parculetul de copii, pin harta.</description>
+    <description>loc moto 4 si loc moto 5 ocupat de auto mitsubishi colt negru. parcare 2016_1 la intrarea in parculetul de copii, pin harta.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată la ora 22:48, la momentul verificării, locurile special amenajate pentru motociclete fiind libere. Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului care ocupă locul de parcare și tipul de parcaj ocupat.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
@@ -644,16 +656,6 @@ Vă mulțumim!</description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276818</link>
-    <guid isPermaLink="false">CAS-0276818</guid>
-    <pubDate>Wed, 25 Nov 2026 19:18:58 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>muzica tare, petrecere in parcare. b-130-nut si vl-32-cng. Langa locul de parcare 24a/b.
-
-Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 22:20 . La aceasta cota aspectele reclamate nu se confirma. In locatie nu se aflau persoane care sa faca obiectul celor reclamate. Pe viitor va indrumam sa efectuate sesizare VOICEMAIL pentru astfel de situatii pentru ca echipajul sa se deplaseze cu prioritate. </description>
   </item>
 </channel>
 </rss>
