@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277412</link>
+    <guid isPermaLink="false">CAS-0277412</guid>
+    <pubDate>Sat, 28 Nov 2026 16:33:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277398</link>
     <guid isPermaLink="false">CAS-0277398</guid>
@@ -620,16 +628,6 @@ Constantin Gheorghe			Popa Laurentiu</description>
     <pubDate>Thu, 26 Nov 2026 11:39:42 GMT</pubDate>
     <category>Străzi</category>
     <description>Creati sens unic dinspre strada rasinari spre strada Ion Agarbiceanu pentru a fluidiza traficul auto si a crea locuri de parcare noi la borduri.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276957</link>
-    <guid isPermaLink="false">CAS-0276957</guid>
-    <pubDate>Thu, 26 Nov 2026 11:35:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 30
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
 </channel>
 </rss>
