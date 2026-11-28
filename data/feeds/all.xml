@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277384</link>
+    <guid isPermaLink="false">CAS-0277384</guid>
+    <pubDate>Sat, 28 Nov 2026 13:45:02 GMT</pubDate>
+    <category>Străzi</category>
+    <description>inundarea străzii și surparea asfaltului, solicit analizarea situației, și semnalizarea pericolului (sunt conștient că e greu de reparat pe iarnă un drum)</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277383</link>
+    <guid isPermaLink="false">CAS-0277383</guid>
+    <pubDate>Sat, 28 Nov 2026 13:41:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. Mașini parcate ilegal îmi blochează ieșirea din parcare. Rog ridicați maisiniel. Este semn staționare interzisă. Mulțumesc</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277382</link>
     <guid isPermaLink="false">CAS-0277382</guid>
@@ -549,28 +565,6 @@ Va multumesc si astept raspunsul dumneavoastra.</description>
     <pubDate>Sat, 28 Nov 2026 05:50:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai puțin de 25m de intersecțiile cu Zizin si Foisoreanu. Solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277324</link>
-    <guid isPermaLink="false">CAS-0277324</guid>
-    <pubDate>Sat, 28 Nov 2026 05:27:01 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună ziua. 
-
-Este o gură de canal în care când dăm cu roata, riscăm să tăiem anvelopa, mai ales când plouă și e plină de apă sau sunt mașini parcate și nu e spațiu de manevră, vă rog să schimbați capacul respectiv cu alt model, este foarte adânc, de când s a modificat spațiul de rulare al mașinii cu noile parcări stânga dreapta, suntem obligați să dăm în el.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277323</link>
-    <guid isPermaLink="false">CAS-0277323</guid>
-    <pubDate>Sat, 28 Nov 2026 05:14:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>stationeaza parcheaza in mod constant pe dalele unde nu sunt locuri de parcare amenajate.
-chiar trebuie sa fac sesizare iar la domnul primar, ca sa va urniti din somnul de prin parcari si sa rezolvati cu nesimtitii care dupa ce ca nu plateac taxa de parcare mai si pun masina pe locuri neamenajate distugandu le?
-am mai facut o sesizarw vizavi de masina asta si nu s a intamplat nimic.
-voi alegeti, rezolvati voi sau domn&apos; primar
-bafta!</description>
   </item>
 </channel>
 </rss>
