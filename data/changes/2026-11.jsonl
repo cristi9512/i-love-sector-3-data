@@ -8979,3 +8979,9 @@
 {"at":"2026-11-28T21:15:38.385Z","ticket":"CAS-0277354","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T21:15:38.385Z","ticket":"CAS-0277354","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-28T21:15:38.385Z","ticket":"CAS-0277354","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277390","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277390","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277390","field":"reply","from":"","to":"Nespecificat Registratura auto nu a fost depistat in locatie"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277368","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277368","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T21:45:45.995Z","ticket":"CAS-0277368","field":"reply","from":"","to":"Nespecificat Registratura fiind vorba despre un loc de parcare nominal, nu au putut fi luate masuri deoarece nu ati raspuns apelurilor noastre telefonice."}
