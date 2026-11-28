@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277399</link>
+    <guid isPermaLink="false">CAS-0277399</guid>
+    <pubDate>Sat, 28 Nov 2026 15:17:04 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pe strada Vlad Dracu nu mai functioneaza iluminatul stradal</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277366</link>
     <guid isPermaLink="false">CAS-0277366</guid>
@@ -742,22 +750,6 @@ Răspuns: Luat la cunostinta Luat la cunostinta </description>
     <pubDate>Mon, 23 Nov 2026 17:10:09 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Chiar nu se poate face nimic în privința acestui autoturism? Parchează asa de luni bune si nu pare sa fi fost penalizat vreodată</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276362</link>
-    <guid isPermaLink="false">CAS-0276362</guid>
-    <pubDate>Mon, 23 Nov 2026 16:22:19 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Salvati acest copac!
-
-Va scriu cu rugamintea de a salva platanul care a fost partial inclinat de una din vijeliile din aceasta vara.
-
-Acest copac are nevoie de sustinere si fixare, astfel incat sa isi revigoreze radacinile si sa stea din nou drept.
-
-Cu o fixare adecvata, acest copac poate fi salvat.
-
-Va mulțumesc!</description>
   </item>
 </channel>
 </rss>
