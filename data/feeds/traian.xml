@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277379</link>
+    <guid isPermaLink="false">CAS-0277379</guid>
+    <pubDate>Sat, 28 Nov 2026 13:06:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277376</link>
     <guid isPermaLink="false">CAS-0277376</guid>
@@ -636,16 +644,6 @@ Vă aducem la cunoştinţă faptul că aspectele prezentate au fost transmise ec
 Cu deosebită consideratie,
 Direcţia Generală de Salubritate Sector 3
  </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276163</link>
-    <guid isPermaLink="false">CAS-0276163</guid>
-    <pubDate>Sun, 22 Nov 2026 17:24:08 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: NU SE POT LUA MASURI DIN CAUZA MARCAJULUI  ILIZIBI</description>
   </item>
 </channel>
 </rss>
