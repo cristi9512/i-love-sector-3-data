@@ -8927,3 +8927,9 @@
 {"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE A PARASIT LOCATIA PANA LA SOSIREA NOASTR[."}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277419","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277419","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277419","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nCONFORM CODULUI PIN TRANSMIS DE DUMNEAVOASTRĂ,AUTOTURISMUL NU SE AFLĂ IN LOCATIE,ORA 19:28."}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277406","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277406","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:45:36.426Z","ticket":"CAS-0277406","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE NU SE MAI AFLA PARCAT IN ZONĂ."}
