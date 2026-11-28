@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-11-28T13:15:47.412Z",
-  "lastChange": "2026-11-28T13:15:47.412Z",
+  "lastRun": "2026-11-28T13:30:56.472Z",
+  "lastChange": "2026-11-28T13:30:56.472Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2694,
-    "added": 1,
-    "updated": 0,
+    "fetched": 2612,
+    "added": 3,
+    "updated": 2,
     "removed": 0,
-    "changes": 0
+    "changes": 6
   },
   "totals": {
-    "incidents": 47982,
-    "open": 1999,
+    "incidents": 47985,
+    "open": 2000,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,19 +25,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-28T13:15:47.412Z",
+    "asOf": "2026-11-28T13:30:56.472Z",
     "days": 30,
-    "open": 1999,
+    "open": 2000,
     "total": 188,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 38,
+        "open": 36,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 46,
+        "open": 47,
         "n": 7
       },
       "4": {
@@ -52,7 +52,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 84,
+        "open": 85,
         "n": 3
       },
       "7": {
@@ -87,7 +87,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 166,
+        "open": 167,
         "n": 1
       },
       "15": {
