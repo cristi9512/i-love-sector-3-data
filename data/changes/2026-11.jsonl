@@ -8920,3 +8920,10 @@
 {"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE NU SE MAI AFLA PARCAT IN ZONĂ."}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277418","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277360","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277360","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277360","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nLA MOMENTUL VERIFICĂRII,ORA 19:23,\nAUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ NU SE AFLA IN LOCAȚIA INDICATĂ"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:30:52.132Z","ticket":"CAS-0277404","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE A PARASIT LOCATIA PANA LA SOSIREA NOASTR[."}

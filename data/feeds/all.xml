@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277420</link>
+    <guid isPermaLink="false">CAS-0277420</guid>
+    <pubDate>Sat, 28 Nov 2026 17:20:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277419</link>
+    <guid isPermaLink="false">CAS-0277419</guid>
+    <pubDate>Sat, 28 Nov 2026 17:16:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277418</link>
     <guid isPermaLink="false">CAS-0277418</guid>
     <pubDate>Sat, 28 Nov 2026 17:15:25 GMT</pubDate>
@@ -119,12 +135,14 @@ Nici aseară și nici în seara asta nu funcționează iluminatul public cel pu�
     <description>Strada Calugareni a devenit foarte greu de parcurs pe ambele sensuri. De când au fost trasate locuri de parcare pe Strada Foișorului, mașinile s-au mutat pe Strada Calugareni pentru a nu plăti parcare. In consecință, traficul este îngreunat și există riscul de coliziuni între mașini, deoarece strada este mult prea îngustă pentru a suporta 3 rânduri de mașini (1 rând parcat și două pentru circulație). Va rog să luați măsuri cu privire la asta.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277404</link>
     <guid isPermaLink="false">CAS-0277404</guid>
     <pubDate>Sat, 28 Nov 2026 15:59:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE A PARASIT LOCATIA PANA LA SOSIREA NOASTR[.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -508,22 +526,6 @@ Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE.</description>
     <category>Toaletare/Tăiere arbori</category>
     <description>Bună ziua. Vă rog să ne ajutați cu toaletarea unui copac care a distrus deja fațada laterală a blocului U6, str Rășinari nr 1. Am atașat captură din Google Maps cu copacul și locul în care se află, in dreptul parcării laterale dintre blocurile U6 și U2.
 Vă mulțumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277360</link>
-    <guid isPermaLink="false">CAS-0277360</guid>
-    <pubDate>Sat, 28 Nov 2026 10:16:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 2</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277359</link>
-    <guid isPermaLink="false">CAS-0277359</guid>
-    <pubDate>Sat, 28 Nov 2026 10:08:30 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Ocupa loc nominal. Chiar daca are numar de telefon in geam, aseara nu a raspuns la telefon. Raspunsul la sesizarea de aseara nu ma multumeste, masina a fost toata noaptea parcata aici. Rog ridicare auto.</description>
   </item>
 </channel>
 </rss>
