@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Pallady</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277411</link>
+    <guid isPermaLink="false">CAS-0277411</guid>
+    <pubDate>Sat, 28 Nov 2026 16:26:07 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Lipsa iluminat public</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277410</link>
+    <guid isPermaLink="false">CAS-0277410</guid>
+    <pubDate>Sat, 28 Nov 2026 16:24:37 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Lipsa iluminat stradal</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Pallady</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277298</link>
     <guid isPermaLink="false">CAS-0277298</guid>
@@ -683,26 +699,6 @@ Răspuns: Trimis raspuns Ca urmare a petiției dumneavoastră, înregistrată î
 Locatia va ramane in atentia serviciului nostru.
 Cu stimă,
  Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0266698</link>
-    <guid isPermaLink="false">CAS-0266698</guid>
-    <pubDate>Wed, 14 Oct 2026 11:12:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua.autoturismul cu nr de inmatriculare IF 30 LVA este parcat neregulamentar la intrarea in benzinaria Mol Theodor Pallady nr 66 ,nu se poate traversa pe trecere de pietoni deoarece alte masini se pun in spatele lui si face imposibila intrarea in siguranţă pe banda 1 din benzinarie a autocamioanelor si a cisternelor de combustibil necesare pentru o buna desfasurare a activitatii Rog de urgenta rezolvare
-
-Răspuns: autoturismul se afla stationat dupa trecerea pentru pietoni in Benzinarie pe o proprietate privata. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0266439</link>
-    <guid isPermaLink="false">CAS-0266439</guid>
-    <pubDate>Tue, 13 Oct 2026 14:10:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua.autoturismul cu nr de inmatriculare B 06 KMI este parcat neregulamentar la intrarea in benzinaria Mol Theodor Pallady nr 66 ,nu se poate traversa pe trecere de pietoni deoarece alte masini se pun in spatele lui si face imposibila iesirea in siguranţă pe banda 1 din benzinarie a autocamioanelor si a cisternelor de combustibil necesare pentru o buna desfasurare a activitatii Rog de urgenta rezolvare
-
-Răspuns: In urma sesizarii dumneavoastra se efectueaza verificari in vederea identificarii si sanctionarii conducatorilor auto stationate neregulamentar.</description>
   </item>
 </channel>
 </rss>
