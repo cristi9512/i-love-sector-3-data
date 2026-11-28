@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277414</link>
+    <guid isPermaLink="false">CAS-0277414</guid>
+    <pubDate>Sat, 28 Nov 2026 16:54:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna, joi 25 noiembrie,ora 13.00 venind de la Lidl pe  toata lungimea str Foisorului luminile stradele erau aprise.. Am mai scris acum vreo 2 luni ca seara,pe acelasi traseu nici o lumina nu era aprinsa.. Nu mi-a raspuns nimeni nici atunci si probabil nici acum... Cine raspunde pentru aceste sincope ale iluinatului public???? Multumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277392</link>
     <guid isPermaLink="false">CAS-0277392</guid>
     <pubDate>Sat, 28 Nov 2026 14:39:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 27.12.2026 18:00.</description>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 27.12.2026 18:00.
+
+Răspuns: După cum scrie în sesizarea dvs, autoturismul reclamat deține  plata efectuată pentru loc nenominal.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -597,16 +607,6 @@ Răspuns: NU SE POT LUA MASURI, MARCAJ ILIZIBIL</description>
     <description>Vă rugăm să ne redați trotuarul pe care trebuie să circulăm noi pietonii,tot trotuarul pe care trebuie să circul cu fetița în drum spre școală este blocat de mașinii,vă rugăm să luați măsuri conform legii.
 
 Răspuns: Sesizarea se confirma, au fost luate masuri legale.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · Rezolvată Parţial · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276603</link>
-    <guid isPermaLink="false">CAS-0276603</guid>
-    <pubDate>Tue, 24 Nov 2026 19:53:33 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>In spatele strazii sold iosif ion spre aleea moreni nu mai este vizibil pe asfalt indicatorul B7. Va rog trasati locurile.
-
-Răspuns: In curs de rezolvare vă comunicăm că am luat la cunoștință propunerile menționate. În funcție de graficul de lucru al echipei de trasări, precum și de condițiile meteorologice, echipa se va deplasa și în zona respectivă, în vederea verificării situației și a dispunerii măsurilor care se impun, după caz.           </description>
   </item>
 </channel>
 </rss>

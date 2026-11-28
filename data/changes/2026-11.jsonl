@@ -8914,3 +8914,9 @@
 {"at":"2026-11-28T16:30:52.052Z","ticket":"CAS-0277364","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T16:30:52.052Z","ticket":"CAS-0277364","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-28T16:30:52.052Z","ticket":"CAS-0277364","field":"reply","from":"","to":"Nespecificat Registratura LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE."}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277392","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277392","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277392","field":"reply","from":"","to":"Nespecificat Registratura După cum scrie în sesizarea dvs, autoturismul reclamat deține  plata efectuată pentru loc nenominal."}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T17:01:03.318Z","ticket":"CAS-0277365","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE NU SE MAI AFLA PARCAT IN ZONĂ."}
