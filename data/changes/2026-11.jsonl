@@ -8894,3 +8894,7 @@
 {"at":"2026-11-28T13:30:56.472Z","ticket":"CAS-0277371","field":"status","from":"O","to":"C"}
 {"at":"2026-11-28T13:30:56.472Z","ticket":"CAS-0277371","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-11-28T13:30:56.472Z","ticket":"CAS-0277371","field":"reply","from":"","to":"Nespecificat Registratura IN CORELATIE CU SESIZAREA INFOCET NR. 447916 LA CARE S-A RASPUNS PETENTULUI."}
+{"at":"2026-11-28T14:00:58.792Z","ticket":"CAS-0277384","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-28T14:00:58.792Z","ticket":"CAS-0277379","field":"status","from":"O","to":"C"}
+{"at":"2026-11-28T14:00:58.792Z","ticket":"CAS-0277379","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-28T14:00:58.792Z","ticket":"CAS-0277379","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . "}

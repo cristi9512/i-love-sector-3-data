@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277387</link>
+    <guid isPermaLink="false">CAS-0277387</guid>
+    <pubDate>Sat, 28 Nov 2026 13:51:27 GMT</pubDate>
+    <category>Altele</category>
+    <description>buna ziua, in dreptul locului de parcare nr 3 se surpa asfaltul.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277385</link>
+    <guid isPermaLink="false">CAS-0277385</guid>
+    <pubDate>Sat, 28 Nov 2026 13:48:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277381</link>
     <guid isPermaLink="false">CAS-0277381</guid>
@@ -640,30 +656,6 @@ Răspuns: In locatie  au  fost  dispuse  masurile  legale  conform OUG 195/2002 
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost identificat conducătorul auto, au fost luate măsurile ce se impun în astfel de cazuri, iar locul de parcare  fost eliberat.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276736</link>
-    <guid isPermaLink="false">CAS-0276736</guid>
-    <pubDate>Wed, 25 Nov 2026 15:48:31 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Aleea pietonala de langa Sara Residence 4 este tranzitata deseori de livratori cu scutere, exista pericol de accidente.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276713</link>
-    <guid isPermaLink="false">CAS-0276713</guid>
-    <pubDate>Wed, 25 Nov 2026 12:34:38 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună ziua, 
-
-Va mulțumesc pentru răspunsul transmis cu privire la solicitarea mea înregistrată sub nr.408281/ 29.10.2026.
-Doresc să vă aduc la cunoștință faptul ca,în urma verificării la fata locului,  lucrările de toaletarea nu au fost efectuate la adresa din Strada Jean Steriadi Nr.40 Bl.M11 Loc de parcare 40.Arborele se afla în aceeași stare.
-Va rog dispuneți reverificarea situație pe teren și efectuarea efectivă a lucrări de toaletarea solicitate.
-
-Va rog finalizarea reală a lucrării.
-
-Mulțumesc anticipat!</description>
   </item>
 </channel>
 </rss>
