@@ -9030,3 +9030,6 @@
 {"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"reply","from":"","to":"Nespecificat Registratura auto a fost ridicat"}
+{"at":"2026-11-29T01:30:57.379Z","ticket":"CAS-0277383","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T01:30:57.379Z","ticket":"CAS-0277383","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T01:30:57.379Z","ticket":"CAS-0277383","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului, nu au fost depistate auto stationate nerrgulamentar conform RAOUG195/2002"}
