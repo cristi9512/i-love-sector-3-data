@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-11-29T08:48:31.694Z",
-  "lastChange": "2026-11-29T08:48:31.694Z",
+  "lastRun": "2026-11-29T09:00:58.459Z",
+  "lastChange": "2026-11-29T09:00:58.459Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2287,
+    "fetched": 2450,
     "added": 1,
-    "updated": 0,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 1
   },
   "totals": {
-    "incidents": 48086,
-    "open": 2053,
+    "incidents": 48087,
+    "open": 2054,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,14 +25,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-29T08:48:31.694Z",
+    "asOf": "2026-11-29T09:00:58.459Z",
     "days": 30,
-    "open": 2053,
+    "open": 2054,
     "total": 193,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 40,
         "n": 7
       },
       "3": {
