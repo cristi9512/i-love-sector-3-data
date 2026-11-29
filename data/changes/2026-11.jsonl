@@ -9021,3 +9021,6 @@
 {"at":"2026-11-29T00:15:39.552Z","ticket":"CAS-0277435","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T00:15:39.552Z","ticket":"CAS-0277435","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-29T00:15:39.552Z","ticket":"CAS-0277435","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 02.00 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022"}
+{"at":"2026-11-29T00:30:49.358Z","ticket":"CAS-0272891","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T00:30:49.358Z","ticket":"CAS-0272891","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-11-29T00:30:49.358Z","ticket":"CAS-0272891","field":"reply","from":"","to":"Trimis raspuns CONEX"}

@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-11-29T00:15:39.552Z",
-  "lastChange": "2026-11-29T00:15:39.552Z",
+  "lastRun": "2026-11-29T00:30:49.358Z",
+  "lastChange": "2026-11-29T00:30:49.358Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2647,
+    "fetched": 2697,
     "added": 0,
     "updated": 1,
     "removed": 0,
@@ -12,7 +12,7 @@
   },
   "totals": {
     "incidents": 48047,
-    "open": 2021,
+    "open": 2020,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,9 +25,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-29T00:15:39.552Z",
+    "asOf": "2026-11-29T00:30:49.358Z",
     "days": 30,
-    "open": 2021,
+    "open": 2020,
     "total": 191,
     "byCategory": {
       "2": {
@@ -37,7 +37,7 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 48,
+        "open": 47,
         "n": 8
       },
       "4": {
