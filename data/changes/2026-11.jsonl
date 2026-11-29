@@ -9233,3 +9233,6 @@
 {"at":"2026-11-29T19:15:37.651Z","ticket":"CAS-0277591","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-29T19:15:37.651Z","ticket":"CAS-0277591","field":"reply","from":"","to":"Nespecificat Registratura Autoturismului reclamat i s-a aplicat înștiințare. În viitor vă rugăm atașați poză/e cu locul de parcare, auto. număr de înmatriculare."}
 {"at":"2026-11-29T19:45:38.815Z","ticket":"CAS-0277596","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-29T20:45:39.014Z","ticket":"CAS-0277598","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T20:45:39.014Z","ticket":"CAS-0277598","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T20:45:39.014Z","ticket":"CAS-0277598","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație."}

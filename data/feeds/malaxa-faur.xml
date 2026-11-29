@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277603</link>
+    <guid isPermaLink="false">CAS-0277603</guid>
+    <pubDate>Sun, 29 Nov 2026 20:31:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara, va rog sa luat  măsurile care se impun pentru auto VW Passat alb cu Nr PH13VBP deoarece staționează pe trotuarul destinat pietonilor.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277582</link>
     <guid isPermaLink="false">CAS-0277582</guid>
@@ -579,17 +587,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
 Răspuns: Luat la cunostinta panoul de semnalizare aferent locurilor de parcare destinate persoanelor cu dizabilități a fost montat în data de 23.11.2026.
 
 Marcarea corespunzătoare a locului de parcare prin aplicarea simbolului internațional pentru persoane cu dizabilități urmează să fie efectuată în funcție de condițiile meteorologice, care să permită desfășurarea lucrărilor în condiții optime. </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276246</link>
-    <guid isPermaLink="false">CAS-0276246</guid>
-    <pubDate>Mon, 23 Nov 2026 06:15:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 09:05, însă, autoturismul în cauză nu a mai fost identificat în locație.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>
