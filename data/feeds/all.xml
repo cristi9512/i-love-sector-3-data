@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277494</link>
+    <guid isPermaLink="false">CAS-0277494</guid>
+    <pubDate>Sun, 29 Nov 2026 09:36:40 GMT</pubDate>
+    <category>Străzi</category>
+    <description>gard căzut</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277493</link>
+    <guid isPermaLink="false">CAS-0277493</guid>
+    <pubDate>Sun, 29 Nov 2026 09:36:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277492</link>
+    <guid isPermaLink="false">CAS-0277492</guid>
+    <pubDate>Sun, 29 Nov 2026 09:35:28 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>gard căzut pe drum blochează circulația</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277491</link>
     <guid isPermaLink="false">CAS-0277491</guid>
@@ -504,34 +528,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 02.00
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: auto nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277433</link>
-    <guid isPermaLink="false">CAS-0277433</guid>
-    <pubDate>Sat, 28 Nov 2026 20:39:16 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua, am facut o sesizare in data de 12.10.2026 referitor la iluminatul in dreptul scarii de pe strada Voronet 16 bl A15 sc 2 care nu functioneaza de mai bine de 5 luni. S-a raspuns la sesizare favorabil insa iluminatul este tot nefunctional! Va rog sa luati masurile necesare pentru remedierea lui, intrucat este foarte intuneric la intrarea in scara!Multumesc!</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277432</link>
-    <guid isPermaLink="false">CAS-0277432</guid>
-    <pubDate>Sat, 28 Nov 2026 20:04:38 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Este un plop amplasat fix pe coltul blocului 20, intr-un gang unde se formeaza curentii puternici de aer,stiind foarte bine ca plopul nu rezista foarte bine la curenti puternici de aer si respectivul pom este destul de batran,rog taierea lui deoarece pune in pericol viata oamenilor, dar si posibilitatea  de distrugere a autovehiculelor parcate in bateria de langa pom.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277431</link>
-    <guid isPermaLink="false">CAS-0277431</guid>
-    <pubDate>Sat, 28 Nov 2026 20:02:55 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună seara,
-Rog de urgență tăiere copac care este mai mult de 50% uscat, care este fructifer și în perioada de vegetație cad fructe (corcodușe roșii) atât pe trotuar cat și pe mașină, care se clatină la fiecare vânt, dar mai ales și pentru care am primit aviz favorabil pentru altă sesizare prin primăvară (puteți verifica).
-
-Mulțumesc anticipat,
-Ionuț Lorin Istrate</description>
   </item>
 </channel>
 </rss>
