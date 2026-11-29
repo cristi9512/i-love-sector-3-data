@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-11-29T07:15:45.107Z",
-  "lastChange": "2026-11-29T07:15:45.107Z",
+  "lastRun": "2026-11-29T07:30:49.997Z",
+  "lastChange": "2026-11-29T07:30:49.997Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2515,
-    "added": 6,
-    "updated": 0,
+    "fetched": 2406,
+    "added": 3,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 1
   },
   "totals": {
-    "incidents": 48074,
-    "open": 2043,
+    "incidents": 48077,
+    "open": 2046,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,10 +25,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-29T07:15:45.107Z",
+    "asOf": "2026-11-29T07:30:49.997Z",
     "days": 30,
-    "open": 2043,
-    "total": 191,
+    "open": 2046,
+    "total": 192,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,7 +43,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 165,
-        "n": 10
+        "n": 11
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -87,7 +87,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 184,
+        "open": 187,
         "n": 1
       },
       "15": {
