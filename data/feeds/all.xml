@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277592</link>
+    <guid isPermaLink="false">CAS-0277592</guid>
+    <pubDate>Sun, 29 Nov 2026 18:47:19 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Vă sesizez cu privire la nivelul deranjant al sonorizării utilizate în cadrul Târgului de Crăciun din Parcul IOR.
+
+Locuiesc în blocul G13, Bd. Baba Novac nr. 17, la etajul 10, la aproximativ 500 m de târg. Muzica și, în special, pulsațiile puternice de bass sunt audibile în apartament chiar și cu ferestrele închise. Intensitatea bassului variază, devenind uneori deosebit de deranjantă, în special seara.
+
+Având în vedere că evenimentul se desfășoară pe parcursul întregii luni decembrie și afectează confortul locuitorilor dintr-o zonă rezidențială extinsă, vă solicit:
+
+1. Să verificați dacă organizatorul deține autorizațiile necesare pentru nivelul de sonorizare utilizat și care sunt limitele impuse prin acestea.
+2. Să verificați respectarea condițiilor de autorizare.
+3. Să solicitați organizatorului reducerea nivelului sonorizării, în special a bassului, pe parcursul serii, astfel încât locuitorii din cartierele învecinate să nu mai fie deranjați în propriile locuințe.
+
+Organizarea unui eveniment public nu trebuie să se facă în detrimentul dreptului la liniște al miilor de locuitori din zonă.
+
+Vă rog să interveniți și să îmi comunicați măsurile dispuse.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277591</link>
     <guid isPermaLink="false">CAS-0277591</guid>
@@ -41,12 +61,14 @@ zonele in care se dau cele mai multe sunt la colina(vis-a-vis de insula cainilor
     <description>OUG 195/2002 ! Sunt nevoit sa intru pe interzis deoarece nu se poate respecta sensul unic, fiind locul îngust la viraj!!!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277587</link>
     <guid isPermaLink="false">CAS-0277587</guid>
     <pubDate>Sun, 29 Nov 2026 18:04:43 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 82</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 82
+
+Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
@@ -582,25 +604,6 @@ Răspuns: AM PRELUAT  SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.20,AUTO LA C
     <pubDate>Sun, 29 Nov 2026 12:05:14 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>un arbore deteriorează fațada blocului. vă rog toaletarea acestui arbore.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277514</link>
-    <guid isPermaLink="false">CAS-0277514</guid>
-    <pubDate>Sun, 29 Nov 2026 12:05:09 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Va solicit interventia unui echipaj de ordine publica din urmatoarele motive:
-
-​Incalcarea normelor de convietuire sociala (Legea nr. 61/1991): Persoana in cauza (vizualizati pozele atasate) apeleaza in mod repetat la mila trecatorilor (solicita bani locatarilor si clientilor din zona) si ocupa in mod abuziv mobilierul stradal / spatiile adiacente imobilelor, generand disconfort si insecuritate locatarilor.
-
-​Risc medical iminent (hipotermie) si tulburari de comportament: Persoana prezinta un comportament incoerent, manifesta idei delirante (sustine ca este urmarita si sabotata de diverse companii) si refuza sa se adaposteasca/munceasca desi temperaturile nocturne au scazut sub pragul de inghet.
-Exista un risc real ca aceasta sa intre in hipotermie sau sa fie gasita decedata pe domeniul public.
-
-Mai multi locatari din zona i-au oferit sprijin real si i-au propus locuri de munca accesibile (inclusiv posturi care ofera cazare asigurata sau activitati fara calificare, unde ar fi avut un venit stabil si un acoperis deasupra capului), cu toate acestea, refuza orice ajutor constructiv.
-
-​Avand in vedere atributiile Politiei Locale privind mentinerea ordinii publice si colaborarea cu Directia Generala de Asistenta Sociala (DGASPC Sector 3 / DGASMB) pentru preluarea persoanelor fara adapost in sezonul rece, va rog sa evaluati starea acesteia impreuna cu un echipaj de asistenta sociala sau medical, in vederea preluarii catre un centru de gazduire pe timp de noapte.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PERSOANA LA CARE FACETI REFERIRE A FOST IDENTIFICATA IN ZONA INDICATA INSA ,  CEL IN CAUZA, A REFUZAT INSTITUTIONALIZAREA PE TIMPUL NOPTII  INTR-UN CENTRU SOCIAL , DECLARAND VERBAL CA SE AFLA INTR-O STARE DE SANATATE BUNA . AVAND IN VEDERE CONDITIILE METEO EXTREME , PERSOANA RAMANE IN ATENTIA POLITISTILORLOCALI DIN CADRUL DIRECTIEI DE ORDINE PUBLICA SI CONTROL PENTRU VERIFICARI ULTERIOARE. </description>
   </item>
 </channel>
 </rss>

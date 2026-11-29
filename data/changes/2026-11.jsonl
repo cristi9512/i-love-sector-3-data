@@ -9226,3 +9226,6 @@
 {"at":"2026-11-29T18:45:39.113Z","ticket":"CAS-0277578","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T18:45:39.113Z","ticket":"CAS-0277578","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-29T18:45:39.113Z","ticket":"CAS-0277578","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 20.30,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTICAT IN LOCATIE."}
+{"at":"2026-11-29T19:01:01.241Z","ticket":"CAS-0277587","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T19:01:01.241Z","ticket":"CAS-0277587","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T19:01:01.241Z","ticket":"CAS-0277587","field":"reply","from":"","to":"Nespecificat Registratura Lipsă fotografie necesară verificării și soluționării sesizării."}
