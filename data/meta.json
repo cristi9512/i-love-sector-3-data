@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-11-29T11:45:37.462Z",
-  "lastChange": "2026-11-29T11:45:37.462Z",
+  "lastRun": "2026-11-29T12:00:57.665Z",
+  "lastChange": "2026-11-29T12:00:57.665Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2758,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2473,
+    "added": 3,
+    "updated": 0,
     "removed": 0,
-    "changes": 2
+    "changes": 0
   },
   "totals": {
-    "incidents": 48109,
-    "open": 2071,
+    "incidents": 48112,
+    "open": 2074,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,9 +25,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-29T11:45:37.462Z",
+    "asOf": "2026-11-29T12:00:57.665Z",
     "days": 30,
-    "open": 2071,
+    "open": 2074,
     "total": 193,
     "byCategory": {
       "2": {
@@ -87,7 +87,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 194,
+        "open": 196,
         "n": 1
       },
       "15": {
@@ -112,7 +112,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 11,
+        "open": 12,
         "n": 4
       },
       "20": {
