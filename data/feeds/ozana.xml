@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277465</link>
+    <guid isPermaLink="false">CAS-0277465</guid>
+    <pubDate>Sun, 29 Nov 2026 06:48:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe locurile de parcare destinate motocicletelor, incalcand marcajul si totodata regulamentul de parcare sector3. Locurile moto 4  și 5 din bateria 2016_1 sunt ocupate frecvent de masini!</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277442</link>
     <guid isPermaLink="false">CAS-0277442</guid>
@@ -653,17 +661,6 @@ Răspuns: Sesizarea se confirma. Autoturismul in cauza ocupa doua locuri de parc
     <description>Audi A3 negru, nr. Inmatriculare IF 17 ZSD parcat in fata scarii, pe strada, ziua si noaptea, ingreunand livrarea de marfa dimineata si circulatia pe strada.
 
 Răspuns: La  fata  locului   au  fost  dispuse  masurile  legale  conform  OUG 195/2002 r, zona  ramane  in atentia  echipajelor  SCDP </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276835</link>
-    <guid isPermaLink="false">CAS-0276835</guid>
-    <pubDate>Wed, 25 Nov 2026 20:03:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 2
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>
