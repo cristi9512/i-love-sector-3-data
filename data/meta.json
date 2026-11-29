@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-11-29T07:30:49.997Z",
-  "lastChange": "2026-11-29T07:30:49.997Z",
+  "lastRun": "2026-11-29T07:45:38.581Z",
+  "lastChange": "2026-11-29T07:45:38.581Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2406,
-    "added": 3,
+    "fetched": 2503,
+    "added": 2,
     "updated": 1,
     "removed": 0,
     "changes": 1
   },
   "totals": {
-    "incidents": 48077,
-    "open": 2046,
+    "incidents": 48079,
+    "open": 2048,
     "months": [
       "2026-05",
       "2026-06",
@@ -25,10 +25,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-29T07:30:49.997Z",
+    "asOf": "2026-11-29T07:45:38.581Z",
     "days": 30,
-    "open": 2046,
-    "total": 192,
+    "open": 2048,
+    "total": 193,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,7 +43,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 165,
-        "n": 11
+        "n": 12
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -87,7 +87,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 187,
+        "open": 188,
         "n": 1
       },
       "15": {
@@ -112,7 +112,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 11,
+        "open": 12,
         "n": 4
       },
       "20": {

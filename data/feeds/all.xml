@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Balta Albă - Titan</title>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277477</link>
+    <guid isPermaLink="false">CAS-0277477</guid>
+    <pubDate>Sun, 29 Nov 2026 07:39:44 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>copac căzut pe terenul fostului sediu de poliție din containere</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277476</link>
+    <guid isPermaLink="false">CAS-0277476</guid>
+    <pubDate>Sun, 29 Nov 2026 07:33:44 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>În fața blocului M10 sc. 6 este un pom ce stă să cadă în urma furtunii de aseară. Acesta se mai reazămă de un alt copac riscând să cadă pe bloc sau trotuar într-un moment sau altul având în vedere condițiile meteo.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277475</link>
     <guid isPermaLink="false">CAS-0277475</guid>
     <pubDate>Sun, 29 Nov 2026 07:30:19 GMT</pubDate>
@@ -559,22 +575,6 @@ CONFORM CODULUI PIN TRANSMIS DE DUMNEAVOASTRĂ,AUTOTURISMUL NU SE AFLĂ IN LOCAT
     <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO A FOST GASIT IN LOCATIE ,A FOST SANCTIONAT CONTRAVENTIONAL CONDUCATORUL AUTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277416</link>
-    <guid isPermaLink="false">CAS-0277416</guid>
-    <pubDate>Sat, 28 Nov 2026 17:06:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277415</link>
-    <guid isPermaLink="false">CAS-0277415</guid>
-    <pubDate>Sat, 28 Nov 2026 16:55:24 GMT</pubDate>
-    <category>Altele</category>
-    <description>Arbore căzut pericol de cadere in carosabil</description>
   </item>
 </channel>
 </rss>
