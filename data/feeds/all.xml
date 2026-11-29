@@ -6,7 +6,35 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Lucrari edilitare alei/trotuare · Noua · Dristor</title>
+    <title>Stationare neregulamentara · Noua · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277577</link>
+    <guid isPermaLink="false">CAS-0277577</guid>
+    <pubDate>Sun, 29 Nov 2026 16:45:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B 103 RJA continua sa fie parcat neregulamentar pe trotuar la adresa din Str. Nicolae Rosu , nr. 28</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277576</link>
+    <guid isPermaLink="false">CAS-0277576</guid>
+    <pubDate>Sun, 29 Nov 2026 16:39:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277575</link>
+    <guid isPermaLink="false">CAS-0277575</guid>
+    <pubDate>Sun, 29 Nov 2026 16:36:29 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună seara, 
+
+În legătură cu tomberonul de reciclare - fracție uscată. In 23.11.2026 în jurul orelor 10:30 cei de la salubritate au venit să ridice gunoiul de la locul de consum de pe Strada Miletin, Nr. 50, sector 3. Totul a fost în regulă, au lăsat tomberonul gol aproape de poarta. La orele 12:49 un om îmbrăcat în negru a venit și a luat tomberonul. L-am căutat pe toată strada dar nu l-am găsit. Atașat va trimit dovada in imagini, dar am și video de pe camerele de supraveghere - se poate vedea fața, îmbrăcămintea, statura omului. Va rog sa mă ajutați cu recuperarea acestui tomberon sau eventual cu asigurarea altuia. 
+
+Vă mulțumesc.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277574</link>
     <guid isPermaLink="false">CAS-0277574</guid>
     <pubDate>Sun, 29 Nov 2026 16:30:08 GMT</pubDate>
@@ -177,28 +205,37 @@ ps nu a functionat serverul si acesta este motivul transmiterii mesajului de mai
     <description>parcare pe trotuar. B124GYH</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277555</link>
     <guid isPermaLink="false">CAS-0277555</guid>
     <pubDate>Sun, 29 Nov 2026 14:19:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277554</link>
     <guid isPermaLink="false">CAS-0277554</guid>
     <pubDate>Sun, 29 Nov 2026 14:12:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA!
+DACĂ FACEȚI SESIZARE ,VĂ ROG SĂ RĂSPUNDETI SI LA TELEFON.
+MULTUMESC!
+</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277551</link>
     <guid isPermaLink="false">CAS-0277551</guid>
     <pubDate>Sun, 29 Nov 2026 14:05:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
   </item>
   <item>
     <title>Spații verzi · În lucru · Balta Albă - Titan</title>
@@ -536,32 +573,6 @@ LA MOMENTUL VERIFICĂRII,ORA 17:12,NU SE AFLA IN LOCAȚIE.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO CU NR. B 221 CVS NU A FOST IDENTIFICAT IN ZONA INDICATA . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277499</link>
-    <guid isPermaLink="false">CAS-0277499</guid>
-    <pubDate>Sun, 29 Nov 2026 10:29:27 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>MAȘINA care a intrat în parcul IOR pentru a lăsa oameni la ParkLake
-
-Răspuns: AM VERIFICAT ZONA INDICATA IAR AUTO IN CAUZA NU A FOST GASIT </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277498</link>
-    <guid isPermaLink="false">CAS-0277498</guid>
-    <pubDate>Sun, 29 Nov 2026 10:25:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentară pe tot parcursul anului. Să și bage mașinile în curte , sau vis a vis pe terenul viran. Tuturor ne-ar conveni să parcăm gratis</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277497</link>
-    <guid isPermaLink="false">CAS-0277497</guid>
-    <pubDate>Sun, 29 Nov 2026 10:17:15 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Nu mai avem unde sa aruncam gunoiul, s-au umplut recipientele</description>
   </item>
 </channel>
 </rss>
