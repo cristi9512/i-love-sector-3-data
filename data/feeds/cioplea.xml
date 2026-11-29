@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277621</link>
+    <guid isPermaLink="false">CAS-0277621</guid>
+    <pubDate>Sun, 29 Nov 2026 23:36:14 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua. 
+Pe strada Schitului nu exista deloc iluminat stradal. Mentionez ca pe aceasta strada se afla si o gradinita, iar lipsa iluminatului reprezinta un real pericol pentru copii si parintii care vin sa ii preia, fiind nevoiti sa circule in bezna totala.
+
+Va rog sa luati masurile necesare pentru remedierea acestei situatii si asigurarea iluminatului public pe intreaga strada, in cel mai scurt timp posibil, pentru siguranta tuturor locuitorilor si, in special, a copiilor.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277618</link>
     <guid isPermaLink="false">CAS-0277618</guid>
@@ -643,16 +654,6 @@ Răspuns: In urma  verificarilor  efecuate in locatie  au  fost  aplicate  masur
 În fiecare zi, mai ales seara și noaptea, pe Aleea Fizicienilor, la locul marcat pe harta, sunt parcate mașini care îngreunează considerabil accesul pe acea străduță cât și manevrele de parcare pe locurile amenajate de primărie.
 
 Răspuns: In urma  verificarilor  efecuate in locatie  au  fost  aplicate  masurile  legale  conform  OUG 195/2002 r </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276849</link>
-    <guid isPermaLink="false">CAS-0276849</guid>
-    <pubDate>Wed, 25 Nov 2026 21:01:20 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Bună ziua,
-
-La intersecția străzii Aleea Fizicienilor cu Strada Fizicienilor, în dreptul trecerii de pietoni este un capac de canal (de dimensiune mai mica decât cele de canalizare) instabil. Când trec mașinile peste el își schimba poziția, ajungând inclusiv în poziție verticala sau este împins pe sosea, ceea ce reprezintă un risc de accident. Pietonii sau conducătorii auto îl tot așează pe poziție dar, la următoarea mașină care trece peste el, isi schimba din nou pozitia.</description>
   </item>
 </channel>
 </rss>
