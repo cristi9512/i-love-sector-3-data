@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277593</link>
+    <guid isPermaLink="false">CAS-0277593</guid>
+    <pubDate>Sun, 29 Nov 2026 19:12:17 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua.
+Va rugam instalare stâlp iluminat în curtea blocului T3 (str. Intr Horbotei Nr. 8).</description>
+  </item>
+  <item>
     <title>Mediu/Calitatea Aerului · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277592</link>
     <guid isPermaLink="false">CAS-0277592</guid>
@@ -26,12 +35,14 @@ Organizarea unui eveniment public nu trebuie să se facă în detrimentul dreptu
 Vă rog să interveniți și să îmi comunicați măsurile dispuse.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277591</link>
     <guid isPermaLink="false">CAS-0277591</guid>
     <pubDate>Sun, 29 Nov 2026 18:42:01 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismului reclamat i s-a aplicat înștiințare. În viitor vă rugăm atașați poză/e cu locul de parcare, auto. număr de înmatriculare.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
@@ -596,14 +607,6 @@ Răspuns: AM PRELUAT  SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.20,AUTO LA C
     <pubDate>Sun, 29 Nov 2026 12:05:54 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Buna ziua. A cazut un capac peste gardul complexului nostru. Va rog sa faceti o verificare si a celorlalti capaci care sunt in afara perimetrului asociatiei noastre. daca se poate sa strangeti si resturile copacului cazut. Exista pericol, pe acolo am mai vazut oameni care plimba caini si copacii nu par a fi inspectati de mult timp. Am atasat poze cu copacul cazut. Mulțumesc frumos pentru ajutor. Zi frumoasa</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277515</link>
-    <guid isPermaLink="false">CAS-0277515</guid>
-    <pubDate>Sun, 29 Nov 2026 12:05:14 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>un arbore deteriorează fațada blocului. vă rog toaletarea acestui arbore.</description>
   </item>
 </channel>
 </rss>
