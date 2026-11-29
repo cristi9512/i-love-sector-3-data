@@ -9027,3 +9027,6 @@
 {"at":"2026-11-29T01:00:58.658Z","ticket":"CAS-0277440","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T01:00:58.658Z","ticket":"CAS-0277440","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-29T01:00:58.658Z","ticket":"CAS-0277440","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 02.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022."}
+{"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-29T01:15:06.910Z","ticket":"CAS-0277362","field":"reply","from":"","to":"Nespecificat Registratura auto a fost ridicat"}
