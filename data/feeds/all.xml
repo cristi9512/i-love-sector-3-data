@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277446</link>
+    <guid isPermaLink="false">CAS-0277446</guid>
+    <pubDate>Sun, 29 Nov 2026 00:55:03 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>În Foisorului 1 am făcut sesizarea 274937 / 13.07.2026, care a rămas în pom. Azi, stau la 02:30 dimineața să mut mașina pentru un copac al primăriei, uscat, stă să cadă pe mașini … 3 oameni și-au mutat mașinile din cauza neglijenței .. 
+
+Este necesară tăierea acestuia, DE URGENȚĂ.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277445</link>
     <guid isPermaLink="false">CAS-0277445</guid>
@@ -60,12 +70,14 @@ Locație: București, Sector 3, Bloc L16, Scara 3 – grădina blocului și zona
     <description>este necesara verificarea starii copacilor, cade cate unul la fiecare vant mai puternic</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277440</link>
     <guid isPermaLink="false">CAS-0277440</guid>
     <pubDate>Sat, 28 Nov 2026 21:38:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,</description>
+    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 02.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
@@ -583,16 +595,6 @@ Vă mulțumesc!</description>
     <pubDate>Sat, 28 Nov 2026 13:49:20 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Un copac crăpat sta sa cada pe locul meu de parcare. Loc  platit.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277385</link>
-    <guid isPermaLink="false">CAS-0277385</guid>
-    <pubDate>Sat, 28 Nov 2026 13:48:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
