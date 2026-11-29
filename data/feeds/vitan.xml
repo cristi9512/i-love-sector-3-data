@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277454</link>
+    <guid isPermaLink="false">CAS-0277454</guid>
+    <pubDate>Sun, 29 Nov 2026 05:40:57 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pubele cu gunoaie pline,langa ele saci cu gunoaie umblate,gunoi aruncat langa împrăștiat.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277452</link>
     <guid isPermaLink="false">CAS-0277452</guid>
@@ -655,16 +663,6 @@ Răspuns: Ajunsi la fata locului, nu s au putut lua masurile legale , intrucat l
     <pubDate>Mon, 23 Nov 2026 12:56:35 GMT</pubDate>
     <category>Altele</category>
     <description>Pe trada Foisorului intre intersectia cu strada Calugareni si Strada Zizin nu functioneaza iluminatul public de ami multa vreme .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276311</link>
-    <guid isPermaLink="false">CAS-0276311</guid>
-    <pubDate>Mon, 23 Nov 2026 12:22:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Ajunsi la fata locului, nu s au putut lua masurile legale , intrucat locul nominal de parcare de resedinta nu este marcat corespunzator, in sensul ca inscriptia de culoare galbena nu este lizibila, fiind stearsa. Situatia s a transmis la ,,Serviciul Parcari&quot; pentru remediere.</description>
   </item>
 </channel>
 </rss>

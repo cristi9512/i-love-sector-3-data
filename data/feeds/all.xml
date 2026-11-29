@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277455</link>
+    <guid isPermaLink="false">CAS-0277455</guid>
+    <pubDate>Sun, 29 Nov 2026 05:41:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua ! La intrarea în parcare se parchează neregulamentar îngreunând accesul în parcare ! Situația se repetă zilnic !</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277454</link>
+    <guid isPermaLink="false">CAS-0277454</guid>
+    <pubDate>Sun, 29 Nov 2026 05:40:57 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pubele cu gunoaie pline,langa ele saci cu gunoaie umblate,gunoi aruncat langa împrăștiat.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277453</link>
+    <guid isPermaLink="false">CAS-0277453</guid>
+    <pubDate>Sun, 29 Nov 2026 05:35:07 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Bună ziua! În urma vântului puternic , copacul care este la parcarea mea ( parcare cu nr 47 ) din strada prevederii nr 10 bl D5  , cred ca a iesit din rădăcină sau nu știu dar cert este ca s- a aplecat destul de mult peste mașina , îmi este teama ca la condițiile meteo cu vânt puternic , paote cădea peste mașina , și nu doresc acest lucru , va multumesc!</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277452</link>
     <guid isPermaLink="false">CAS-0277452</guid>
@@ -561,34 +585,6 @@ Răspuns: Parcajul a fost verificat la ora 20:00, vehiculul la care faceți refe
     <description>Auto blocheaza drumul
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277394</link>
-    <guid isPermaLink="false">CAS-0277394</guid>
-    <pubDate>Sat, 28 Nov 2026 15:06:49 GMT</pubDate>
-    <category>Străzi</category>
-    <description>pe  L. rebreanu ,aproape de pod ,sensul spre piata ramnic,langa locuri parcare parc, este de ceva timp o gaura mare .Am rugamintea s-o astupati .Multumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277393</link>
-    <guid isPermaLink="false">CAS-0277393</guid>
-    <pubDate>Sat, 28 Nov 2026 14:58:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>...asa ceva
-
-Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277392</link>
-    <guid isPermaLink="false">CAS-0277392</guid>
-    <pubDate>Sat, 28 Nov 2026 14:39:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 27.12.2026 18:00.
-
-Răspuns: După cum scrie în sesizarea dvs, autoturismul reclamat deține  plata efectuată pentru loc nenominal.</description>
   </item>
 </channel>
 </rss>
