@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277614</link>
+    <guid isPermaLink="false">CAS-0277614</guid>
+    <pubDate>Sun, 29 Nov 2026 21:04:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Nu a achitat pentru parcare și nu deține nici autorizație pentru parcare. Este parcată a 3 a seară consecutivă</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277605</link>
     <guid isPermaLink="false">CAS-0277605</guid>
@@ -569,16 +577,6 @@ Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r
     <description>Bună ziua, pe aleea Zăvideni este blocat trotuarul mulțumesc
 
 Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277130</link>
-    <guid isPermaLink="false">CAS-0277130</guid>
-    <pubDate>Fri, 27 Nov 2026 06:25:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>blocheaza rampa de access trotuar langa gradinita
-
-Răspuns: Au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
