@@ -9099,3 +9099,12 @@
 {"at":"2026-11-29T15:00:57.128Z","ticket":"CAS-0277523","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T15:00:57.128Z","ticket":"CAS-0277523","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-29T15:00:57.128Z","ticket":"CAS-0277523","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 16.45,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE."}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277524","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277524","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277524","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nAM PRELUAT ȘI VERIFICAT SESIZAREA DUMNEAVOASTRĂ,\nAM TRANSMIS IN VEDEREA REPARĂRII."}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277501","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277501","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277501","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nAUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ,\nLA MOMENTUL VERIFICĂRII,ORA 17:12,NU SE AFLA IN LOCAȚIE."}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277500","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277500","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T15:30:49.084Z","ticket":"CAS-0277500","field":"reply","from":"","to":"Nespecificat Registratura AUTO CU NR. B 221 CVS NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
