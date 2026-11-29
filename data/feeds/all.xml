@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277600</link>
+    <guid isPermaLink="false">CAS-0277600</guid>
+    <pubDate>Sun, 29 Nov 2026 19:45:57 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>In parcul din Vlaivu Voda 25 este o persoana intinsa pe banca sub o patura. Nu stiu daca doarme sau se simte rau.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277599</link>
     <guid isPermaLink="false">CAS-0277599</guid>
@@ -610,14 +618,6 @@ AM TRANSMIS IN VEDEREA REPARĂRII.</description>
     <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 16.45,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277522</link>
-    <guid isPermaLink="false">CAS-0277522</guid>
-    <pubDate>Sun, 29 Nov 2026 12:55:52 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>gunoi verificat de peste o săptămână. vă rugăm a se igieniza cât mai urgent pentru a nu fi nevoiți să chemăm alte organe competente pentru a se lua masuri</description>
   </item>
 </channel>
 </rss>
