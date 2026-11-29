@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277562</link>
+    <guid isPermaLink="false">CAS-0277562</guid>
+    <pubDate>Sun, 29 Nov 2026 14:47:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277526</link>
     <guid isPermaLink="false">CAS-0277526</guid>
@@ -609,19 +617,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FAC
     <description>BlocheaA accesul la locul 11
 
 Răspuns: IN LIMITA RESURSEI UMANE SE V A DISPUNE MASURILE LEGALE IN LOCATIA SESIZATA. </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0273710</link>
-    <guid isPermaLink="false">CAS-0273710</guid>
-    <pubDate>Thu, 12 Nov 2026 15:18:44 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Nu mai avem unde sa aruncam gunoiul. Pubelele pline
-
-Răspuns: Trimis raspuns Bună ziua,
-Aspectele sesizate au fost transmise echipelor operaționale din teren, in vederea solutionarii, prin golirea recipientelor destinate colectării selective a deşeurilor şi salubrizarea zonei.
-Menţionăm faptul că, acumularea deșeurilor în zona specificată este favorizată de depunerea necorespunzătoare a acestora în afara recipientelor special destinate.
- Cu stima, </description>
   </item>
 </channel>
 </rss>
