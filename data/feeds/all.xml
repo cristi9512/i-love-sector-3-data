@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277502</link>
+    <guid isPermaLink="false">CAS-0277502</guid>
+    <pubDate>Sun, 29 Nov 2026 10:56:16 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Strada C-tin Brâncuși 7 langa scara 2 bloc D14 Un copac scos din radacină stă sprijinit de altul să cadă. Putem evita o tragedie</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277501</link>
+    <guid isPermaLink="false">CAS-0277501</guid>
+    <pubDate>Sun, 29 Nov 2026 10:50:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277500</link>
+    <guid isPermaLink="false">CAS-0277500</guid>
+    <pubDate>Sun, 29 Nov 2026 10:50:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277499</link>
     <guid isPermaLink="false">CAS-0277499</guid>
@@ -251,12 +275,14 @@ Multumesc!</description>
     <description>crengi si ramuri de copac uscate cazute pe masini, care au provocat si daune</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277469</link>
     <guid isPermaLink="false">CAS-0277469</guid>
     <pubDate>Sun, 29 Nov 2026 07:11:30 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma analizarii sesizarii am constatat lipsa unei fotografii din care sa reiasa tipul parcajului de resedinta</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -499,32 +525,6 @@ Având în vedere riscul de accidente și posibilitatea producerii unor pagube m
 Vă rugăm să tratați această sesizare cu prioritate, întrucât situația persistă de mai mulți ani, iar căderea ramurilor uscate reprezintă un pericol real.
 Solicităm, totodată, comunicarea măsurilor dispuse și a termenului estimat pentru intervenție.
 Locație: București, Sector 3, Bloc L16, Scara 3 – grădina blocului și zona din fața scării.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277441</link>
-    <guid isPermaLink="false">CAS-0277441</guid>
-    <pubDate>Sat, 28 Nov 2026 21:51:23 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>este necesara verificarea starii copacilor, cade cate unul la fiecare vant mai puternic</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277440</link>
-    <guid isPermaLink="false">CAS-0277440</guid>
-    <pubDate>Sat, 28 Nov 2026 21:38:33 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 02.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277439</link>
-    <guid isPermaLink="false">CAS-0277439</guid>
-    <pubDate>Sat, 28 Nov 2026 21:26:08 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Pe strada Vasile Lucaciu in zona nr.88,se fac renovari la etajul 1 stradal si tot de acolo ,pe trotuar s-a depus nisip si nu s-a mai curățat dupa utilizare iar acum este plin de gunoi.</description>
   </item>
 </channel>
 </rss>
