@@ -6,7 +6,27 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277508</link>
+    <guid isPermaLink="false">CAS-0277508</guid>
+    <pubDate>Sun, 29 Nov 2026 11:39:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>tot timpul in zona asta se parcheaza pe zona hasurata , poate incepeti si dati si voi amenzi ....</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277507</link>
+    <guid isPermaLink="false">CAS-0277507</guid>
+    <pubDate>Sun, 29 Nov 2026 11:33:55 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,
+
+Pe strada Liviu Rebreanu nr. 32B, sens de mers spre auchan titan, înainte de trecerea de pietoni de lângă autosoft s-a format o groapa foarte mare.
+
+Va rog sa interveniți pentru remediere.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277506</link>
     <guid isPermaLink="false">CAS-0277506</guid>
     <pubDate>Sun, 29 Nov 2026 11:29:21 GMT</pubDate>
@@ -14,7 +34,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Gurilor</title>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277505</link>
     <guid isPermaLink="false">CAS-0277505</guid>
     <pubDate>Sun, 29 Nov 2026 11:29:18 GMT</pubDate>
@@ -493,26 +513,6 @@ Multumesc</description>
     <pubDate>Sun, 29 Nov 2026 01:18:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>cj14dke dacia alba</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277447</link>
-    <guid isPermaLink="false">CAS-0277447</guid>
-    <pubDate>Sun, 29 Nov 2026 01:04:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat contravențional proprietarul/conducătorul auto.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277446</link>
-    <guid isPermaLink="false">CAS-0277446</guid>
-    <pubDate>Sun, 29 Nov 2026 00:55:03 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>În Foisorului 1 am făcut sesizarea 274937 / 13.07.2026, care a rămas în pom. Azi, stau la 02:30 dimineața să mut mașina pentru un copac al primăriei, uscat, stă să cadă pe mașini … 3 oameni și-au mutat mașinile din cauza neglijenței .. 
-
-Este necesară tăierea acestuia, DE URGENȚĂ.</description>
   </item>
 </channel>
 </rss>

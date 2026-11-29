@@ -9064,3 +9064,5 @@
 {"at":"2026-11-29T11:31:01.283Z","ticket":"CAS-0277499","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T11:31:01.283Z","ticket":"CAS-0277499","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-29T11:31:01.283Z","ticket":"CAS-0277499","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT ZONA INDICATA IAR AUTO IN CAUZA NU A FOST GASIT "}
+{"at":"2026-11-29T11:45:37.462Z","ticket":"CAS-0277505","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-29T11:45:37.462Z","ticket":"CAS-0277506","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
