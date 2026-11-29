@@ -6,7 +6,24 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Sălăjan</title>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277599</link>
+    <guid isPermaLink="false">CAS-0277599</guid>
+    <pubDate>Sun, 29 Nov 2026 19:42:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 51</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277597</link>
+    <guid isPermaLink="false">CAS-0277597</guid>
+    <pubDate>Sun, 29 Nov 2026 19:32:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Prevederii nr. 2 in fata blocului M29F, locul de parcare nr 21 este utilizat de luni bune de auto B167MAN.
+Titularului locului de parcare a decedat, locul era alocat pentru Ap 40 din Bloc M29F scara b, parter</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277596</link>
     <guid isPermaLink="false">CAS-0277596</guid>
     <pubDate>Sun, 29 Nov 2026 19:29:33 GMT</pubDate>
@@ -611,24 +628,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire nu se mai află în locație.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276942</link>
-    <guid isPermaLink="false">CAS-0276942</guid>
-    <pubDate>Thu, 26 Nov 2026 10:11:25 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>B43PSA abandonata de 2 luni la scara noastra, dupa ce a stat o luna parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276940</link>
-    <guid isPermaLink="false">CAS-0276940</guid>
-    <pubDate>Thu, 26 Nov 2026 10:08:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 13.00 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Sălăjan</title>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277599</link>
+    <guid isPermaLink="false">CAS-0277599</guid>
+    <pubDate>Sun, 29 Nov 2026 19:42:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 51</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277598</link>
+    <guid isPermaLink="false">CAS-0277598</guid>
+    <pubDate>Sun, 29 Nov 2026 19:42:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 72</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277597</link>
+    <guid isPermaLink="false">CAS-0277597</guid>
+    <pubDate>Sun, 29 Nov 2026 19:32:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Prevederii nr. 2 in fata blocului M29F, locul de parcare nr 21 este utilizat de luni bune de auto B167MAN.
+Titularului locului de parcare a decedat, locul era alocat pentru Ap 40 din Bloc M29F scara b, parter</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277596</link>
     <guid isPermaLink="false">CAS-0277596</guid>
     <pubDate>Sun, 29 Nov 2026 19:29:33 GMT</pubDate>
@@ -593,32 +618,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 16.45,AUTO LA C
     <pubDate>Sun, 29 Nov 2026 12:55:52 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>gunoi verificat de peste o săptămână. vă rugăm a se igieniza cât mai urgent pentru a nu fi nevoiți să chemăm alte organe competente pentru a se lua masuri</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277521</link>
-    <guid isPermaLink="false">CAS-0277521</guid>
-    <pubDate>Sun, 29 Nov 2026 12:54:58 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>copac doborat de vant in spatiul verde de la intersectia Matei Basarab cu Valeriu Braniste.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277520</link>
-    <guid isPermaLink="false">CAS-0277520</guid>
-    <pubDate>Sun, 29 Nov 2026 12:54:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT  SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.20,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277519</link>
-    <guid isPermaLink="false">CAS-0277519</guid>
-    <pubDate>Sun, 29 Nov 2026 12:37:08 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>A cazut un copac in parcul din fata blocului</description>
   </item>
 </channel>
 </rss>
