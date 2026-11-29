@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277526</link>
+    <guid isPermaLink="false">CAS-0277526</guid>
+    <pubDate>Sun, 29 Nov 2026 13:12:14 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>gunoi neridicat de peste 1 saptamana</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277525</link>
     <guid isPermaLink="false">CAS-0277525</guid>
     <pubDate>Sun, 29 Nov 2026 13:00:42 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · Noua · Cioplea</title>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277524</link>
     <guid isPermaLink="false">CAS-0277524</guid>
     <pubDate>Sun, 29 Nov 2026 12:59:39 GMT</pubDate>
@@ -22,7 +30,7 @@
     <description>Cineva a dărâmat stâlpul galben ce conținea cabluri și acuma stâlpul de metal zace căzut în mijlocul drumului.....</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277523</link>
     <guid isPermaLink="false">CAS-0277523</guid>
     <pubDate>Sun, 29 Nov 2026 12:59:25 GMT</pubDate>
@@ -511,14 +519,6 @@ Răspuns: In urma analizarii sesizarii am constatat lipsa unei fotografii din ca
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul nu a fost gasit in locatie.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277465</link>
-    <guid isPermaLink="false">CAS-0277465</guid>
-    <pubDate>Sun, 29 Nov 2026 06:48:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe locurile de parcare destinate motocicletelor, incalcand marcajul si totodata regulamentul de parcare sector3. Locurile moto 4  și 5 din bateria 2016_1 sunt ocupate frecvent de masini!</description>
   </item>
 </channel>
 </rss>
