@@ -9275,3 +9275,9 @@
 {"at":"2026-11-29T22:15:38.782Z","ticket":"CAS-0277610","field":"status","from":"O","to":"C"}
 {"at":"2026-11-29T22:15:38.782Z","ticket":"CAS-0277610","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-29T22:15:38.782Z","ticket":"CAS-0277610","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277478","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277478","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277478","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului, auto nu a fost depistat in locatie"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277595","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277595","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T22:30:49.574Z","ticket":"CAS-0277595","field":"reply","from":"","to":"Nespecificat Registratura Buna seara. Am preluat si verificat sesizarea dumneavoastra. In urma verificarii locatiei indicate, la momentul verificarii nu s-au constatat fapte de tulburarea a linistii publice."}
