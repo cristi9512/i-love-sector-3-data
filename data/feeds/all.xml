@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277459</link>
+    <guid isPermaLink="false">CAS-0277459</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:31 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Obiect urban deteriorat in parc</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277458</link>
+    <guid isPermaLink="false">CAS-0277458</guid>
+    <pubDate>Sun, 29 Nov 2026 05:58:02 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Semn circulatie deteriorat la intersectia Mihai Bravu cu Mc Donalds Dristor</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277457</link>
+    <guid isPermaLink="false">CAS-0277457</guid>
+    <pubDate>Sun, 29 Nov 2026 05:55:05 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Cineva a rupt portita de intrare in gradina de langa bloc. Va rog sa o reparati si sa puneti niste prundis in gradina ca e noroi mereu. De asemenea va rog montati o bancuta sa putem sta cand batem covor</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277456</link>
+    <guid isPermaLink="false">CAS-0277456</guid>
+    <pubDate>Sun, 29 Nov 2026 05:53:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277455</link>
     <guid isPermaLink="false">CAS-0277455</guid>
@@ -547,44 +579,6 @@ Răspuns: In urma deplasarii echipajului (in teren) la coordonatele GPS oferite 
     <pubDate>Sat, 28 Nov 2026 15:17:04 GMT</pubDate>
     <category>Altele</category>
     <description>Pe strada Vlad Dracu nu mai functioneaza iluminatul stradal</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277398</link>
-    <guid isPermaLink="false">CAS-0277398</guid>
-    <pubDate>Sat, 28 Nov 2026 15:09:46 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Blochează alee pentru cei cu dezabilitate și o blochează în mod constant</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277397</link>
-    <guid isPermaLink="false">CAS-0277397</guid>
-    <pubDate>Sat, 28 Nov 2026 15:09:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcate neregulamentar
-
-Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277396</link>
-    <guid isPermaLink="false">CAS-0277396</guid>
-    <pubDate>Sat, 28 Nov 2026 15:09:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Parcajul a fost verificat la ora 20:00, vehiculul la care faceți referire fiind găsit parcat pe un loc de parcare nominal, respectiv locul 2, bateria 135_1; potrivit prevederilor art.37 alin.(1) din regulamentul aprobat prin HCLS3 nr.346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona cu condiția afișării la loc vizibil a unui număr de telefon pentru a putea fi contactat, iar în maxim 5 minute de la momentul contactării de către titularul locului de parcare, este obligat să elibereze locul. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277395</link>
-    <guid isPermaLink="false">CAS-0277395</guid>
-    <pubDate>Sat, 28 Nov 2026 15:08:25 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza drumul
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>
