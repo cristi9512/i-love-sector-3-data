@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277479</link>
+    <guid isPermaLink="false">CAS-0277479</guid>
+    <pubDate>Sun, 29 Nov 2026 08:06:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277478</link>
     <guid isPermaLink="false">CAS-0277478</guid>
@@ -231,12 +239,14 @@ Multumim</description>
     <description>Rog sa rezolvati cu iluminatul stradal pe strada Foisorului, 108-150, efectiv nu se vede pe unde calci pw trotuar, multumim!</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277451</link>
     <guid isPermaLink="false">CAS-0277451</guid>
     <pubDate>Sun, 29 Nov 2026 05:17:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Locul de parcare 21 este ocupat abuziv fara nr de telefon in geam</description>
+    <description>Locul de parcare 21 este ocupat abuziv fara nr de telefon in geam
+
+Răspuns: AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU SE AFLA IN LOCATIE </description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Malaxa - Faur</title>
@@ -565,14 +575,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
 
 Răspuns: BUNĂ SEARA!
 CONFORM CODULUI PIN TRANSMIS DE DUMNEAVOASTRĂ,AUTOTURISMUL NU SE AFLĂ IN LOCATIE,ORA 19:28.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277418</link>
-    <guid isPermaLink="false">CAS-0277418</guid>
-    <pubDate>Sat, 28 Nov 2026 17:15:25 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>A cazut un copac pe o masina pe Intrarea Odobesti 1, cum mergi dinspre intrarea in parc catre Park Lake. Masina e skoda octavia gri cu nr B127LGE</description>
   </item>
 </channel>
 </rss>

@@ -9040,3 +9040,6 @@
 {"at":"2026-11-29T06:45:35.385Z","ticket":"CAS-0277462","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-11-29T07:30:49.997Z","ticket":"CAS-0277472","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-11-29T07:45:38.581Z","ticket":"CAS-0277475","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-11-29T08:15:38.590Z","ticket":"CAS-0277451","field":"status","from":"O","to":"C"}
+{"at":"2026-11-29T08:15:38.590Z","ticket":"CAS-0277451","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-29T08:15:38.590Z","ticket":"CAS-0277451","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU SE AFLA IN LOCATIE "}
