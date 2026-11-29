@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277527</link>
+    <guid isPermaLink="false">CAS-0277527</guid>
+    <pubDate>Sun, 29 Nov 2026 13:20:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277519</link>
     <guid isPermaLink="false">CAS-0277519</guid>
@@ -617,19 +625,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 13.10
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 11.40 autovehiculul la care faceți referire nefiind depistat în locația indicată de dumneavoastră prin poziționarea pinului pe hartă - bd. Th. Pallady nr.7 - ci în fața blocului M29A din str. Zemeș nr.3 parcat pe un loc nesistematizat și care nu necesită autorizație sau plata tarifului orar. </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276898</link>
-    <guid isPermaLink="false">CAS-0276898</guid>
-    <pubDate>Thu, 26 Nov 2026 06:32:37 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-
-Va rugam sa maturati trotuarele.
-Atasat, poze cu situatia curenta.
-
-Va multumim.</description>
   </item>
 </channel>
 </rss>
