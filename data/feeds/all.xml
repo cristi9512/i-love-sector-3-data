@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Spații verzi · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277554</link>
+    <guid isPermaLink="false">CAS-0277554</guid>
+    <pubDate>Sun, 29 Nov 2026 14:12:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277551</link>
+    <guid isPermaLink="false">CAS-0277551</guid>
+    <pubDate>Sun, 29 Nov 2026 14:05:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277548</link>
     <guid isPermaLink="false">CAS-0277548</guid>
     <pubDate>Sun, 29 Nov 2026 13:59:23 GMT</pubDate>
@@ -14,7 +30,7 @@
     <description>Pe trotuarul din fața blocului 39,Strada Răcari 8,vântul a smuls din șuruburi o bancă si un cos de gunoi metalic .</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277547</link>
     <guid isPermaLink="false">CAS-0277547</guid>
     <pubDate>Sun, 29 Nov 2026 13:59:15 GMT</pubDate>
@@ -499,24 +515,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE F
     <pubDate>Sun, 29 Nov 2026 07:39:44 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>copac căzut pe terenul fostului sediu de poliție din containere</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277476</link>
-    <guid isPermaLink="false">CAS-0277476</guid>
-    <pubDate>Sun, 29 Nov 2026 07:33:44 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>În fața blocului M10 sc. 6 este un pom ce stă să cadă în urma furtunii de aseară. Acesta se mai reazămă de un alt copac riscând să cadă pe bloc sau trotuar într-un moment sau altul având în vedere condițiile meteo.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA  A FOST VERIFICATA LA ORA 10 20 ,, AU FOST EFECTUATE FOTOGRAFII SI TRANSMISE CATRE SERVICIUL ABILITAT  IN VEDEREA   TOALETARII  COPACULUI .</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277475</link>
-    <guid isPermaLink="false">CAS-0277475</guid>
-    <pubDate>Sun, 29 Nov 2026 07:30:19 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Pom căzut în cursul nopții trecute pe partea carosabilă și trotuar. Calea carosabilă a fost eliberată însă a rămas partea de trotuar și curte Bl. M10 sc. 6.</description>
   </item>
 </channel>
 </rss>
