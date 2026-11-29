@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277482</link>
+    <guid isPermaLink="false">CAS-0277482</guid>
+    <pubDate>Sun, 29 Nov 2026 08:30:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocare acces Trapezului 2A</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277480</link>
+    <guid isPermaLink="false">CAS-0277480</guid>
+    <pubDate>Sun, 29 Nov 2026 08:26:03 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Vă solicit să inițiați demersurile necesare pentru inventarierea și plombarea gropilor din intersecția Mihai Bravu/Baba Novac/Dristorului/Traian Popovici, mai ales pe segmentul de drum cuprins între Dristorului și Popovici.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277479</link>
     <guid isPermaLink="false">CAS-0277479</guid>
@@ -30,12 +46,14 @@
     <description>copac căzut pe terenul fostului sediu de poliție din containere</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277476</link>
     <guid isPermaLink="false">CAS-0277476</guid>
     <pubDate>Sun, 29 Nov 2026 07:33:44 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>În fața blocului M10 sc. 6 este un pom ce stă să cadă în urma furtunii de aseară. Acesta se mai reazămă de un alt copac riscând să cadă pe bloc sau trotuar într-un moment sau altul având în vedere condițiile meteo.</description>
+    <description>În fața blocului M10 sc. 6 este un pom ce stă să cadă în urma furtunii de aseară. Acesta se mai reazămă de un alt copac riscând să cadă pe bloc sau trotuar într-un moment sau altul având în vedere condițiile meteo.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA  A FOST VERIFICATA LA ORA 10 20 ,, AU FOST EFECTUATE FOTOGRAFII SI TRANSMISE CATRE SERVICIUL ABILITAT  IN VEDEREA   TOALETARII  COPACULUI .</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
@@ -554,27 +572,6 @@ Având în vedere riscul desprinderii altor ramuri și faptul că arborele se af
 Atașez fotografii relevante ale incidentului.
 
 Vă rog să tratați prezenta sesizare cu maximă urgență, având în vedere pericolul pentru integritatea fizică a persoanelor.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277420</link>
-    <guid isPermaLink="false">CAS-0277420</guid>
-    <pubDate>Sat, 28 Nov 2026 17:20:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277419</link>
-    <guid isPermaLink="false">CAS-0277419</guid>
-    <pubDate>Sat, 28 Nov 2026 17:16:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-CONFORM CODULUI PIN TRANSMIS DE DUMNEAVOASTRĂ,AUTOTURISMUL NU SE AFLĂ IN LOCATIE,ORA 19:28.</description>
   </item>
 </channel>
 </rss>
