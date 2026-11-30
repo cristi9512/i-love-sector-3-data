@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277638</link>
+    <guid isPermaLink="false">CAS-0277638</guid>
+    <pubDate>Mon, 30 Nov 2026 09:04:33 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>De cateva zile acest auto este abandonat pe calea de rulare. Traficul nu se poate desfășura simultan pe ambele sensuri .</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277633</link>
     <guid isPermaLink="false">CAS-0277633</guid>
@@ -652,14 +660,6 @@ Strada Grădinarilor 10</description>
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat nu se mai afla in locatia indicata.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276377</link>
-    <guid isPermaLink="false">CAS-0276377</guid>
-    <pubDate>Mon, 23 Nov 2026 17:36:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina din imagine blochează trotuarul, care oricum este îngust. Nu e prima oară când parchează aici. PH 03 KEH</description>
   </item>
 </channel>
 </rss>
