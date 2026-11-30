@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Reabilitare blocuri · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277648</link>
+    <guid isPermaLink="false">CAS-0277648</guid>
+    <pubDate>Mon, 30 Nov 2026 10:08:26 GMT</pubDate>
+    <category>Reabilitare blocuri</category>
+    <description>Bună ziua,
+Sunt proprietara unui apartament în blocul D4, situat pe strada Voroneț nr. 3, și aș dori să aflu care este situația reabilitării acestui imobil.
+Am identificat faptul că în 2023 a fost emis un certificat de urbanism pentru renovarea energetică aprofundată a blocului, însă, din câte cunosc, până în prezent nu au fost realizate lucrări.
+Situația este cu atât mai îngrijorătoare cu cât există probleme grave de infiltrații de apă în mai multe apartamente din bloc, care provoacă degradări și pagube locuințelor, precum  și potențiale probleme de sănătate din cauza mucegaiului. Din păcate, deși aceste probleme sunt cunoscute, administrația și președintele asociației de proprietari nu au întreprins măsuri concrete pentru remedierea lor.
+Consider că este necesară o intervenție cât mai curând, atât pentru rezolvarea problemelor existente, cât și pentru prevenirea degradării în continuare a clădirii.
+Aș dori să știu dacă blocul este în continuare luat în calcul pentru reabilitare, dacă există intenția de a începe lucrările și, mai ales, ce putem face noi, proprietarii, pentru ca imobilul să fie inclus într-un program concret de reabilitare.
+Vă rog să-mi comunicați și cui mă pot adresa pentru a susține acest demers și pentru a obține sprijinul Primăriei în vederea remedierii situației.
+
+Vă mulțumesc și aștept răspunsul dumneavoastră.
+O zi bună!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277644</link>
     <guid isPermaLink="false">CAS-0277644</guid>
@@ -178,12 +195,14 @@ Multumesc</description>
 Răspuns: In urma verificarilor autoturismul a fost identificat in locatie, fiind intocmita documentatia in vedera luarii masurilor legale.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277503</link>
     <guid isPermaLink="false">CAS-0277503</guid>
     <pubDate>Sun, 29 Nov 2026 11:01:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor in locatie, autoturismul la care se face referire in sesizare nu a fost identificat.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -579,15 +598,6 @@ Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r
     <description>au parcat mașina si pubelele de gunoi la coborârea de odihna trotuar
 
 Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277195</link>
-    <guid isPermaLink="false">CAS-0277195</guid>
-    <pubDate>Fri, 27 Nov 2026 12:08:52 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Ziua buna. miercuri nu a ajuns gunoiul pe strada Chiparosului nr. 1. Rog colectare. 2 pubele in fata casei.
-Multumim.</description>
   </item>
 </channel>
 </rss>
