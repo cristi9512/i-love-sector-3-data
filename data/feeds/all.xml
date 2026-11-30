@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277666</link>
+    <guid isPermaLink="false">CAS-0277666</guid>
+    <pubDate>Mon, 30 Nov 2026 12:25:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 25</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277665</link>
     <guid isPermaLink="false">CAS-0277665</guid>
@@ -644,16 +652,6 @@ Răspuns: A FOST APLICATA INSTIINTARE</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: A FOST APLICATA INSTIINTARE</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277606</link>
-    <guid isPermaLink="false">CAS-0277606</guid>
-    <pubDate>Sun, 29 Nov 2026 20:40:07 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara! Doresc sa semnalez prezenta unei persoane care doarme pe o banca, in parcul din spatele blocului meu, Vlaicu Voda 25. Persoana este complet acoperita cu o patura si nu cunosc starea acesteia, neputand sa imi dau seama daca este constienta. Avand in vedere temperaturile scazute din timpul noptii, ma tem ca exista riscul de hipotermie. Va rog sa dispuneti verificarea de urgenta a situatiei. Multumesc!
-
-Răspuns: LA MOMENTUL VERIFICARII,PERSOANA FARA ADAPOST NU SE AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>
