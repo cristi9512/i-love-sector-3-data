@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277693</link>
+    <guid isPermaLink="false">CAS-0277693</guid>
+    <pubDate>Mon, 30 Nov 2026 15:15:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277692</link>
     <guid isPermaLink="false">CAS-0277692</guid>
     <pubDate>Mon, 30 Nov 2026 15:15:12 GMT</pubDate>
@@ -584,16 +592,6 @@ formulez prezenta sesizare prin care solicit intervenția de urgență a echipel
 ​Perforarea planșeului (tavanului): În timpul lucrărilor, muncitorii au găurit planșeul de beton, perforând tavanul de la parterul blocului (situat direct sub apartamentul nr. 50). Ulterior constatării, proprietarul a astupat gaura pentru a ascunde intervenția și a nega fapta.
 ​Decopertarea integrală a șapei: A fost scoasă șapa din întregul apartament în vederea instalării unui sistem de încălzire prin pardoseală, modificând astfel încărcările asupra planșeului fără aviz tehnic de specialitate.
 ​Refuzul cooperării și fuga muncitorilor: Deși proprietarul neagă efectuarea demolărilor, faptele au fost constatate direct de subsemnata, de administratorul tehnic al blocului și de alți vecini.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277232</link>
-    <guid isPermaLink="false">CAS-0277232</guid>
-    <pubDate>Fri, 27 Nov 2026 14:05:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE MAI AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>
