@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277692</link>
+    <guid isPermaLink="false">CAS-0277692</guid>
+    <pubDate>Mon, 30 Nov 2026 15:15:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul M........ a achitat tarif orar de parcare până la 30.11.2026 17:44.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277691</link>
+    <guid isPermaLink="false">CAS-0277691</guid>
+    <pubDate>Mon, 30 Nov 2026 15:06:45 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună ziua, pt. ce plătim serviciile de salubrizare dacă tomberoanele nu sunt eliberate???</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277690</link>
     <guid isPermaLink="false">CAS-0277690</guid>
@@ -43,7 +59,7 @@ Vă rog să tratați această sesizare cu seriozitate, să verificați situația
 Vă mulțumesc!</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Timpuri Noi</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277688</link>
     <guid isPermaLink="false">CAS-0277688</guid>
     <pubDate>Mon, 30 Nov 2026 14:50:19 GMT</pubDate>
@@ -52,7 +68,11 @@ Vă mulțumesc!</description>
 Vă semnalez faptul că patinoarul care funcționează în curtea Teatrului Național de Operetă și Musical „Ion Dacian” (zona Bd. Octavian Goga / Biblioteca Națională) generează un disconfort fonic major.
 Astăzi a fost prima zi în care sistemul de sonorizare a fost pornit, iar muzica din boxe a funcționat continuu, la un volum excesiv, încă de la ora 08:30 dimineața. Zgomotul afectează locatarii din blocul situat vizavi, în special familiile cu copii mici care au nevoie de liniște și pe parcursul zilei pentru odihnă.
 Vă rugăm să interveniți pe lângă administratorii patinoarului pentru a reduce volumul muzicii la un nivel rezonabil, care să respecte liniștea locuitorilor din vecinătate.
-Vă mulțumesc pentru înțelegere și sprijin!</description>
+Vă mulțumesc pentru înțelegere și sprijin!
+
+Răspuns: BUNĂ SEARA!
+LA MOMENTUL VERIFICĂRII SISTEMUL DE SONORIZARE NU FUNCȚIONA,
+VĂ ROG SĂ REVENITI LA ORELE DE LINIȘTE PREVĂZUTE DE LEGEA 61/1991.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Malaxa - Faur</title>
@@ -201,12 +221,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . SOLICITAREA PRIVIND INLOCUI
 Răspuns: auto a parasit locatia </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277671</link>
     <guid isPermaLink="false">CAS-0277671</guid>
     <pubDate>Mon, 30 Nov 2026 13:00:09 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
     <title>Altele · În lucru · Malaxa - Faur</title>
@@ -597,27 +619,6 @@ Se află la Barcelona Residence, strada Prisaca Dornei nr 8A.</description>
     <description>parcare repetata pe trotuar, blocare acces  pietonal
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277632</link>
-    <guid isPermaLink="false">CAS-0277632</guid>
-    <pubDate>Mon, 30 Nov 2026 07:07:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>blocheaza acces trotuar
-
-Răspuns: Au fost aplicate masurile legale.
-</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277631</link>
-    <guid isPermaLink="false">CAS-0277631</guid>
-    <pubDate>Mon, 30 Nov 2026 06:56:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: -s-au luat masurile legale in speta .</description>
   </item>
 </channel>
 </rss>

@@ -9445,3 +9445,9 @@
 {"at":"2026-11-30T15:01:09.916Z","ticket":"CAS-0277675","field":"status","from":"O","to":"C"}
 {"at":"2026-11-30T15:01:09.916Z","ticket":"CAS-0277675","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-30T15:01:09.916Z","ticket":"CAS-0277675","field":"reply","from":"","to":"Nespecificat Registratura SE CONFIRMA , AM APLICAT TREI SOMATII"}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277688","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277688","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277688","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nLA MOMENTUL VERIFICĂRII SISTEMUL DE SONORIZARE NU FUNCȚIONA,\nVĂ ROG SĂ REVENITI LA ORELE DE LINIȘTE PREVĂZUTE DE LEGEA 61/1991."}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277671","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277671","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-30T15:15:42.674Z","ticket":"CAS-0277671","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}
