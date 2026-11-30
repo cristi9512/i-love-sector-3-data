@@ -9464,3 +9464,6 @@
 {"at":"2026-11-30T16:45:41.185Z","ticket":"CAS-0277693","field":"status","from":"O","to":"C"}
 {"at":"2026-11-30T16:45:41.185Z","ticket":"CAS-0277693","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-30T16:45:41.185Z","ticket":"CAS-0277693","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
+{"at":"2026-11-30T17:01:14.523Z","ticket":"CAS-0277694","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T17:01:14.523Z","ticket":"CAS-0277694","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-30T17:01:14.523Z","ticket":"CAS-0277694","field":"reply","from":"","to":"Nespecificat Registratura bună seara!\nam luat măsurile legale cu privire la autoturismul reclamat."}

@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277707</link>
+    <guid isPermaLink="false">CAS-0277707</guid>
+    <pubDate>Mon, 30 Nov 2026 16:51:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Singurul auto care blocheaza efectiv trotuarul.
+Este a doua sesizare in decursul unei singure saptamani. 
+Luăm măsurile legale care se impun sau dormim ? 
+p.s. Repet, atenție la GDPR si pe unde ajung datele cu caracter personal.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277703</link>
     <guid isPermaLink="false">CAS-0277703</guid>
@@ -634,19 +645,6 @@ Răspuns: IN LOCATIE  S AU   APLICAT   MASURILE  LEGALE  CONFORM  CONFORM OUG 19
     <description>Autovehiculul cu numarul V........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST APLICATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276555</link>
-    <guid isPermaLink="false">CAS-0276555</guid>
-    <pubDate>Tue, 24 Nov 2026 15:49:18 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna seara,
-Pe strada Piscul Rachitei este imposibila trecerea a doua masini (Stiubei &gt; Piscul Rachitei si Splai &gt; Piscul Rachitei) nefiind sens unic, din cauza masinilor parcate. 
-Ar trebui sa fie sens unic dinspre str Piscul Rachitei spre Splaiul Unirii.
-O alta problema ar fi vizibilitatea redusa la iesirea spre Splai (dinspre Piscul Rachitei) din cauza masinilor parcate neregulamentar pe Splai, langa statia de autobuz.
-Rog verificare!
-Multumesc.</description>
   </item>
 </channel>
 </rss>
