@@ -9333,3 +9333,12 @@
 {"at":"2026-11-30T02:01:00.425Z","ticket":"CAS-0277484","field":"status","from":"O","to":"C"}
 {"at":"2026-11-30T02:01:00.425Z","ticket":"CAS-0277484","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-11-30T02:01:00.425Z","ticket":"CAS-0277484","field":"reply","from":"","to":"Nespecificat Registratura a fost aplicata o somatie conform RAOUG195/2002"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277563","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277563","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277563","field":"reply","from":"","to":"Nespecificat Registratura conexată la sesizarea cu nr.448173/2026 - SE VA FORMULA UN SINGUR RASPUNS"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277623","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277623","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277623","field":"reply","from":"","to":"Nespecificat Registratura OCUPANTUL LOCULUI DE PARCARE DETINE LOCUL DE PARCARE NR. 55, DAR  NU A PRIMIT AUTORIZATIA REACTUALIZATA IN URMA RETRASARII BATERIEI DE PARCARE, ACESTA DETINAND ANTERIOR LOCUL NR. 58. . A FOST CONTACTAT TELEFONIC, LOCUL DE PARCARE VA FI ELIBERAT."}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277626","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277626","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-11-30T07:00:58.670Z","ticket":"CAS-0277626","field":"reply","from":"","to":"Nespecificat Registratura FARA MASURI"}
