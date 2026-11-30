@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Timpuri Noi</title>
+    <title>Străzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277664</link>
+    <guid isPermaLink="false">CAS-0277664</guid>
+    <pubDate>Mon, 30 Nov 2026 11:36:47 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu merge iluminatul stradal în zona.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277663</link>
+    <guid isPermaLink="false">CAS-0277663</guid>
+    <pubDate>Mon, 30 Nov 2026 11:34:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, multiple masini sunt parcate zilnic in zona care este marcata ca fiind centrul vechi, in afara intervalelor permise 6-10 dimineata. as dori sa aflu daca exista reguli privind accesul in afara acestui interval orar, care sunt acestea, si cum se pun in aplicare, intrucat si eu as avea nevoie de acces cu masina in apropierea blocului pe parcursul zilei. pozele sunt de la bratianu 44, scara A. multumesc</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277662</link>
+    <guid isPermaLink="false">CAS-0277662</guid>
+    <pubDate>Mon, 30 Nov 2026 11:32:16 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Arbore căzut</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277661</link>
     <guid isPermaLink="false">CAS-0277661</guid>
     <pubDate>Mon, 30 Nov 2026 11:30:28 GMT</pubDate>
@@ -18,7 +42,7 @@ Intersecția strada Minulescu cu strada Octavian.
 O zi buna, multumesc.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277660</link>
     <guid isPermaLink="false">CAS-0277660</guid>
     <pubDate>Mon, 30 Nov 2026 11:29:43 GMT</pubDate>
@@ -619,39 +643,6 @@ Răspuns: LA MOMENTUL VERIFICARII,PERSOANA FARA ADAPOST NU SE AFLA IN LOCATIE</d
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara.Am preluat si verificat sesizarea dumneavoastra. Mentionam faptul ca auto reclamat este parcat pe un loc nominal avad afisat la vedere nr de telefon., iar potrivit regulamentului de parcari ,se poate parca pe un loc de parcare nominal cu conditia de a afisa un nr de telefon la vedere, iar la solicitarea beneficialui locului de parcare sa elibereze locul de pacare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277604</link>
-    <guid isPermaLink="false">CAS-0277604</guid>
-    <pubDate>Sun, 29 Nov 2026 20:36:48 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara.Am preluat si verificat sesizarea dumneavoastra. Mentionam faptul ca auto reclamat este parcat pe un loc nominal avad afisat la vedere nr de telefon., iar potrivit regulamentului de parcari ,se poate parca pe un loc de parcare nominal cu conditia de a afisa un nr de telefon la vedere, iar la solicitarea beneficialui locului de parcare sa elibere locul de pacare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277603</link>
-    <guid isPermaLink="false">CAS-0277603</guid>
-    <pubDate>Sun, 29 Nov 2026 20:31:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, va rog sa luat  măsurile care se impun pentru auto VW Passat alb cu Nr PH13VBP deoarece staționează pe trotuarul destinat pietonilor.
-
-Răspuns: In urma verificarilor efectuate la fata locului, auto nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277602</link>
-    <guid isPermaLink="false">CAS-0277602</guid>
-    <pubDate>Sun, 29 Nov 2026 20:30:52 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună seara, 
-Pe str. Patrioților, nr. 2, bl. PM15 nu funcționează becul la un stâlp de iluminat public. Pe acel stâlp este montată și o cameră de supraveghere a zonei pentru gunoiul menajer. 
-Vă rog să luați urgent măsuri pentru rezolvarea acestei probleme. 
-
-Cu stimă, 
-Cristian Mărguțoiu</description>
   </item>
 </channel>
 </rss>
