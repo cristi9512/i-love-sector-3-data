@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277644</link>
+    <guid isPermaLink="false">CAS-0277644</guid>
+    <pubDate>Mon, 30 Nov 2026 09:51:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277635</link>
     <guid isPermaLink="false">CAS-0277635</guid>
@@ -160,12 +168,14 @@ Multumesc</description>
     <description>tot timpul in zona asta se parcheaza pe zona hasurata , poate incepeti si dati si voi amenzi ....</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277504</link>
     <guid isPermaLink="false">CAS-0277504</guid>
     <pubDate>Sun, 29 Nov 2026 11:01:53 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor autoturismul a fost identificat in locatie, fiind intocmita documentatia in vedera luarii masurilor legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -578,24 +588,6 @@ Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fos
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Ziua buna. miercuri nu a ajuns gunoiul pe strada Chiparosului nr. 1. Rog colectare. 2 pubele in fata casei.
 Multumim.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277189</link>
-    <guid isPermaLink="false">CAS-0277189</guid>
-    <pubDate>Fri, 27 Nov 2026 11:09:03 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Subsemnatul, Comșa Marius-Andrei, domiciliat în București, Șoseaua Mihai Bravu nr. 295, bloc 15, scara B, etajul 1, apartamentul 42, Sector 3, vă adresez prezenta solicitare prin care vă rog să verificați înregistrările camerelor de supraveghere din zona situată în spatele blocului de pe Șoseaua Mihai Bravu nr. 297, Sector 3, București 
-
-În data de 25 august 2026, în jurul orei 12:00, am parcat autoturismul în zona respectivă, iar în dimineața zilei de 26 august 2026, în jurul orei 06:30, când am revenit pentru a pleca la serviciu, am constatat că autoturismul meu fusese avariat de o persoană necunoscută.
-
-Vă rog să dispuneți verificarea înregistrărilor video pentru intervalul 25 august 2026, ora 12:00 – 26 august 2026, ora 06:30, în vederea identificării persoanei responsabile de producerea avariei, precum și păstrarea imaginilor relevante, în măsura în care acestea sunt disponibile.
-V-am trimis și o poză cu autovehiculul meu personal să aveți idee unde este parcat 
-Vă solicit respectuos să analizați și să soluționați prezenta sesizare și să mă informați cu privire la demersurile efectuate.
-
-Mulțumesc 
-
-Comsa Andrei</description>
   </item>
 </channel>
 </rss>

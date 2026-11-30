@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277645</link>
+    <guid isPermaLink="false">CAS-0277645</guid>
+    <pubDate>Mon, 30 Nov 2026 09:57:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277300</link>
     <guid isPermaLink="false">CAS-0277300</guid>
@@ -610,14 +618,6 @@ Răspuns: S-A LUAT LEGATURA CU PERSOANA APARTAMENTULUI CU NR. 39,AU FOST APLICAT
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: La fața locului a fost întocmită documentația specifică HCGMB nr.346/2022 (M12) în vederea sancționării proprietarului auto.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0273049</link>
-    <guid isPermaLink="false">CAS-0273049</guid>
-    <pubDate>Tue, 10 Nov 2026 10:56:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 128 YLJ în dreptul indicatorului de Oprire interzisă pe bd.Unirii nr.35-bloc A3-Tribunalul București.  Au mai fost sesizări în acest sens.</description>
   </item>
 </channel>
 </rss>
