@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277685</link>
+    <guid isPermaLink="false">CAS-0277685</guid>
+    <pubDate>Mon, 30 Nov 2026 14:43:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Rog eliberarea spatiului. Masina in cauza parcheaza in mod repetitiv si abuziv blocand iesirea din bloc si iesirea regulamentara si sigura a masinii B310 ALN. Astfel poate provoca un accident din cauza ca nu se poate iesi din parcare intr-un mod sigur avand vizibilitate redusa si fiind impiedicat de trecerea de pietoni alaturata. Am atentionat sa nu mai parcheze acolo, dar nu doreste acest lucru persoana in cauza. Sunt nevoit sa parchez pe diagonala numai ca sa am spatiu sa ies cum trebuie. Atunci cand trebuie sa ies, trebuie sa traversez trecerea de pietoni pentru a efectua iesirea. Nu este loc de parcare acesta.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277684</link>
+    <guid isPermaLink="false">CAS-0277684</guid>
+    <pubDate>Mon, 30 Nov 2026 14:40:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Rog eliberarea spatiului de iesire din bloc cat si iesirea din parcare intr-un mod sigur, deoarece acest autovehicul a parcat de mai multe ori, intr-un mod abuziv. Sunt nevoit sa ies din parcare printr-o manevra de evitare a masinii parcate neregulamentar si astfel nu am vizibilitate cand dau cu spatele si risc sa provoc un accident, mai ales existenta trecerii de pietoni in apropiere.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277683</link>
+    <guid isPermaLink="false">CAS-0277683</guid>
+    <pubDate>Mon, 30 Nov 2026 14:39:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277682</link>
     <guid isPermaLink="false">CAS-0277682</guid>
@@ -568,37 +592,6 @@ Răspuns: Sesizarea a fost verificată la data de 30.11.2026, ambele locuri de p
     <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 30.12.2026 18:00.
 
 Răspuns: FARA MASURI</description>
-  </item>
-  <item>
-    <title>Comerț stradal neautorizat · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277625</link>
-    <guid isPermaLink="false">CAS-0277625</guid>
-    <pubDate>Mon, 30 Nov 2026 06:12:20 GMT</pubDate>
-    <category>Comerț stradal neautorizat</category>
-    <description>Revenire la sesizarea nr. 339268 / 06.09.2026 – Funcționare fără autorizație și ocupare abuzivă a domeniului public.
-​În urma răspunsului primit la sesizarea menționată anterior, doresc să vă aduc la cunoștință faptul că situația din teren a rămas neschimbată. La o nouă trecere prin zona indicată, am constatat că respectivul agent comercial (restaurant/bistro) își desfășoară în continuare activitatea în mod nestingherit. Mai mult, umbrelele montate ilegal direct în pavajul de pe domeniul public nu au fost demontate și eliberate.
-​Având în vedere că operatorul economic nu deține autorizație/aviz de funcționare eliberat de Primăria Sectorului 3 și continuă să încalce prevederile legale privind ocuparea domeniului public, vă solicit să dispuneți de urgență un nou control la fața locului și să aplicați măsurile legale care se impun în astfel de cazuri, inclusiv suspendarea activității și sigilarea unității, conform legislației în vigoare.
-Mentionez ca localul se deschide dupa orele 16 probabil pentru a evita  eventualele controale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277624</link>
-    <guid isPermaLink="false">CAS-0277624</guid>
-    <pubDate>Mon, 30 Nov 2026 05:38:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>DJ14DRM stationat neregulamentar in intersectie. Blocheaza manevrele in intersectie. LOCURI DE PARCARE LIBERE IN BATERIE!!!
-
-Răspuns: Au fost aplicate masurile legale care se impun.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277623</link>
-    <guid isPermaLink="false">CAS-0277623</guid>
-    <pubDate>Mon, 30 Nov 2026 05:12:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 55
-
-Răspuns: OCUPANTUL LOCULUI DE PARCARE DETINE LOCUL DE PARCARE NR. 55, DAR  NU A PRIMIT AUTORIZATIA REACTUALIZATA IN URMA RETRASARII BATERIEI DE PARCARE, ACESTA DETINAND ANTERIOR LOCUL NR. 58. . A FOST CONTACTAT TELEFONIC, LOCUL DE PARCARE VA FI ELIBERAT.</description>
   </item>
 </channel>
 </rss>
