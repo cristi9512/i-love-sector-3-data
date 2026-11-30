@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277699</link>
+    <guid isPermaLink="false">CAS-0277699</guid>
+    <pubDate>Mon, 30 Nov 2026 15:55:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceste 2 autoturisme sunt parcate pe mijlocul drumului, cu precădere Mercedesul. 
+Sunt deja vreo 4 zile de cand sunt abandonate acolo. 
+Puteți să luati masuri cu privire la aspectele pe care vi le-am semnalat ?
+Mulțumesc!</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277674</link>
     <guid isPermaLink="false">CAS-0277674</guid>
@@ -624,16 +635,6 @@ VA MULTUMIM!</description>
     <category>Străzi</category>
     <description>Buna ziua,
 Pe Calea Calarasilor intre numerele 154 si 156, s-a desprins un planseu/dala mare de beton din strada, intre liniile de tramvai peste care trec masinile si se face un zgomot foarte puternic, efectiv te trezeste din somn si nici ziua nu este de stat in zgomotul facut de acest planseu desprins.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276452</link>
-    <guid isPermaLink="false">CAS-0276452</guid>
-    <pubDate>Tue, 24 Nov 2026 07:08:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna dimineata
-Autoturismele parcheaza zilnic in zona marcata oprire interzisa si pe trotuar.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
