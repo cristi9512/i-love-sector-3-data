@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277632</link>
+    <guid isPermaLink="false">CAS-0277632</guid>
+    <pubDate>Mon, 30 Nov 2026 07:07:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocheaza acces trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277631</link>
     <guid isPermaLink="false">CAS-0277631</guid>
@@ -67,12 +75,14 @@ Răspuns: FARA MASURI</description>
 Mentionez ca localul se deschide dupa orele 16 probabil pentru a evita  eventualele controale.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277624</link>
     <guid isPermaLink="false">CAS-0277624</guid>
     <pubDate>Mon, 30 Nov 2026 05:38:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>DJ14DRM stationat neregulamentar in intersectie. Blocheaza manevrele in intersectie. LOCURI DE PARCARE LIBERE IN BATERIE!!!</description>
+    <description>DJ14DRM stationat neregulamentar in intersectie. Blocheaza manevrele in intersectie. LOCURI DE PARCARE LIBERE IN BATERIE!!!
+
+Răspuns: Au fost aplicate masurile legale care se impun.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -85,12 +95,14 @@ Mentionez ca localul se deschide dupa orele 16 probabil pentru a evita  eventual
 Răspuns: OCUPANTUL LOCULUI DE PARCARE DETINE LOCUL DE PARCARE NR. 55, DAR  NU A PRIMIT AUTORIZATIA REACTUALIZATA IN URMA RETRASARII BATERIEI DE PARCARE, ACESTA DETINAND ANTERIOR LOCUL NR. 58. . A FOST CONTACTAT TELEFONIC, LOCUL DE PARCARE VA FI ELIBERAT.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277622</link>
     <guid isPermaLink="false">CAS-0277622</guid>
     <pubDate>Mon, 30 Nov 2026 05:10:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>DJ-14-DRM parcat neregulamentar în intersecție, direct pe marcajul hașurat care interzice staționarea vehiculelor pe suprafața sa in coditiile in care sunt locuri de parcare nenominale libere in baterie. Prin această poziționare, blochează vizibilitatea în intersecție și reduce spațiul de manevră al celorlalte vehicule.Incalca prevederile O.U.G 195/2002 privind circulatia pe drumurile publice si hotararea Consiliului local sector 3 nr.9/19.01.2021</description>
+    <description>DJ-14-DRM parcat neregulamentar în intersecție, direct pe marcajul hașurat care interzice staționarea vehiculelor pe suprafața sa in coditiile in care sunt locuri de parcare nenominale libere in baterie. Prin această poziționare, blochează vizibilitatea în intersecție și reduce spațiul de manevră al celorlalte vehicule.Incalca prevederile O.U.G 195/2002 privind circulatia pe drumurile publice si hotararea Consiliului local sector 3 nr.9/19.01.2021
+
+Răspuns: Au fost aplicate masurile legale care se impun.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Cioplea</title>
@@ -649,16 +661,6 @@ Vă mulțumesc.</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismul reclamat are achitat tariful orar.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277572</link>
-    <guid isPermaLink="false">CAS-0277572</guid>
-    <pubDate>Sun, 29 Nov 2026 16:14:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 19.10.AUTO LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE NENOMINAL,IAR CONF.346/2022 ARE NR.DE TELEFON IN PARBRIZ LA LOC VIZIBIL ,PT.OCUPAREA UNUI LOC D PARCARE NOMINAL.VA MULTUMIM.</description>
   </item>
 </channel>
 </rss>
