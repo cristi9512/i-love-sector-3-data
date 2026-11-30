@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277623</link>
+    <guid isPermaLink="false">CAS-0277623</guid>
+    <pubDate>Mon, 30 Nov 2026 05:12:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 55</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277622</link>
+    <guid isPermaLink="false">CAS-0277622</guid>
+    <pubDate>Mon, 30 Nov 2026 05:10:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>DJ-14-DRM parcat neregulamentar în intersecție, direct pe marcajul hașurat care interzice staționarea vehiculelor pe suprafața sa in coditiile in care sunt locuri de parcare nenominale libere in baterie. Prin această poziționare, blochează vizibilitatea în intersecție și reduce spațiul de manevră al celorlalte vehicule.Incalca prevederile O.U.G 195/2002 privind circulatia pe drumurile publice si hotararea Consiliului local sector 3 nr.9/19.01.2021</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277621</link>
     <guid isPermaLink="false">CAS-0277621</guid>
@@ -652,24 +668,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ORELE 18.05.MENTIONAM FAPTUL CA NU AVETI ATASATA POZA LA RECLAMATIE ,DIN CARE SA REIASA CELE RECLAMATE.,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277563</link>
-    <guid isPermaLink="false">CAS-0277563</guid>
-    <pubDate>Sun, 29 Nov 2026 15:31:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe locurile de parcare destinate motocicletelor, incalcand marcajul si totodata regulamentul de parcare sector3. Locurile moto 4 si 5 din bateria 2016_1 sunt ocupate frecvent de masini!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277562</link>
-    <guid isPermaLink="false">CAS-0277562</guid>
-    <pubDate>Sun, 29 Nov 2026 14:47:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
