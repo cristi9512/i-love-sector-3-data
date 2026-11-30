@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Brățării</title>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277743</link>
+    <guid isPermaLink="false">CAS-0277743</guid>
+    <pubDate>Mon, 30 Nov 2026 20:42:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277742</link>
+    <guid isPermaLink="false">CAS-0277742</guid>
+    <pubDate>Mon, 30 Nov 2026 20:40:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277741</link>
+    <guid isPermaLink="false">CAS-0277741</guid>
+    <pubDate>Mon, 30 Nov 2026 20:32:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277740</link>
     <guid isPermaLink="false">CAS-0277740</guid>
     <pubDate>Mon, 30 Nov 2026 20:29:52 GMT</pubDate>
@@ -567,36 +591,6 @@ Vă mulțumesc.</description>
     <pubDate>Mon, 30 Nov 2026 14:40:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Rog eliberarea spatiului de iesire din bloc cat si iesirea din parcare intr-un mod sigur, deoarece acest autovehicul a parcat de mai multe ori, intr-un mod abuziv. Sunt nevoit sa ies din parcare printr-o manevra de evitare a masinii parcate neregulamentar si astfel nu am vizibilitate cand dau cu spatele si risc sa provoc un accident, mai ales existenta trecerii de pietoni in apropiere.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277683</link>
-    <guid isPermaLink="false">CAS-0277683</guid>
-    <pubDate>Mon, 30 Nov 2026 14:39:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-PENTRU A PRELUA SESIZAREA DUMNEAVOASTRĂ
-ESTE NECESAR CA FOTOGRAFIA TRIMISĂ SĂ FIE CONCLUDENTĂ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277682</link>
-    <guid isPermaLink="false">CAS-0277682</guid>
-    <pubDate>Mon, 30 Nov 2026 14:07:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcat pe trecere de pietoni</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277681</link>
-    <guid isPermaLink="false">CAS-0277681</guid>
-    <pubDate>Mon, 30 Nov 2026 13:56:18 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>buna ziua 
-sa nu veniți ca data trecută să-mi închizi solicitarea fara sa iei gunoiul ăsta 
-mulțumesc</description>
   </item>
 </channel>
 </rss>
