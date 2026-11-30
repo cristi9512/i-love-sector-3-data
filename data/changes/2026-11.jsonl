@@ -9357,3 +9357,12 @@
 {"at":"2026-11-30T07:45:45.615Z","ticket":"CAS-0277630","field":"status","from":"O","to":"C"}
 {"at":"2026-11-30T07:45:45.615Z","ticket":"CAS-0277630","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-11-30T07:45:45.615Z","ticket":"CAS-0277630","field":"reply","from":"","to":"Nespecificat Registratura Auto in cauza nu se mai afla in locatie la momentul verificarii . "}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277627","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277627","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277627","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea a fost verificată la data de 30.11.2026, ambele locuri de parcare fiind găsite libere. Vehiculul despre care faceți referire nu se afla parcat pe loc de parcare sistematizat. Acesta se afla intre locurile de parcare 5M pe partea stanga si 49 pe partea dreapta."}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277465","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277465","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277465","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea a fost verificată în data de 29.11.2026 și data de 30.11.2026, ambele locuri de parcare fiind găsite libere."}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277632","field":"status","from":"O","to":"C"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277632","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-11-30T08:30:49.864Z","ticket":"CAS-0277632","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale.\n"}
