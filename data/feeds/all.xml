@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277716</link>
+    <guid isPermaLink="false">CAS-0277716</guid>
+    <pubDate>Mon, 30 Nov 2026 18:06:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B 103 RJA este si in ziua de astazi parcat neregulamentar pe trotuar.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277715</link>
+    <guid isPermaLink="false">CAS-0277715</guid>
+    <pubDate>Mon, 30 Nov 2026 18:02:25 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>iar arunca astia cu petarde sub masini si in parcare
+o sa continui sa fac sesizari pana sunt prinsi si li se fac dosare penale</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277714</link>
     <guid isPermaLink="false">CAS-0277714</guid>
@@ -30,12 +47,14 @@ Sunteți a.i</description>
     <description>Dristorului cu eufrosina Popescu</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277712</link>
     <guid isPermaLink="false">CAS-0277712</guid>
     <pubDate>Mon, 30 Nov 2026 17:27:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 20  10 ,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE .</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Gurilor</title>
@@ -62,12 +81,14 @@ Sunteți a.i</description>
     <description>Salutare...pe strada Râmnicul Vâlcea la punctul semnalat pe hartă, s-au montat beculețe tematice de sărbători ca și pe Camil Ressu...problema este că noaptea, instalațile de beculețe de pe Râmnicul Vâlcea..nu se aprind deloc ca și cele de pe Camil Ressu. Rog repararea celor de pe Râmnicul Vâlcea care nu funcționează.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277708</link>
     <guid isPermaLink="false">CAS-0277708</guid>
     <pubDate>Mon, 30 Nov 2026 17:02:24 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. LA LOCUL DE PARCARE S-A PREZENTAT CONDUCATORUL FIIND SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -594,24 +615,6 @@ Vă mulțumim!</description>
 
 Răspuns: bună ziua!
 autoturismul reclamat de dumneavoastră nu se află parcat pe un loc nenominal.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277656</link>
-    <guid isPermaLink="false">CAS-0277656</guid>
-    <pubDate>Mon, 30 Nov 2026 10:54:34 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Copac dărâmat de vânt și căzut peste blocul O7, str Ion Țuculescu Nr 37. A fost sesizat, prin apel la 112, Serviciul Pompieri, dar intervenția nu s-a putut face. A fost sesizat Serviciul ADP, dar până acum nu a intervenit nimeni.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277655</link>
-    <guid isPermaLink="false">CAS-0277655</guid>
-    <pubDate>Mon, 30 Nov 2026 10:32:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor efectuate in locatie, am constatat ca locul de parcare nu este sistematizat la sol cu culoarea galben, sesizarea fiind transmisa catre seviciul competent in vederea remedierii situatiei.</description>
   </item>
 </channel>
 </rss>

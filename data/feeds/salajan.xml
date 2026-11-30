@@ -6,12 +6,23 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277715</link>
+    <guid isPermaLink="false">CAS-0277715</guid>
+    <pubDate>Mon, 30 Nov 2026 18:02:25 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>iar arunca astia cu petarde sub masini si in parcare
+o sa continui sa fac sesizari pana sunt prinsi si li se fac dosare penale</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277708</link>
     <guid isPermaLink="false">CAS-0277708</guid>
     <pubDate>Mon, 30 Nov 2026 17:02:24 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. LA LOCUL DE PARCARE S-A PREZENTAT CONDUCATORUL FIIND SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
@@ -617,16 +628,6 @@ Răspuns: In urma verificarilor efectuate la fata locului, betoniera sesizata nu
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului și tipul de parcaj ocupat</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277234</link>
-    <guid isPermaLink="false">CAS-0277234</guid>
-    <pubDate>Fri, 27 Nov 2026 14:15:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aut IF10UAM parcat fara sa achite tarif. Rog luati masuri asupra tuturor locurilor din zona intrucat se parcheaza permanent fara sa se achite. Str zemes nr 4 la pubele
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. În urma verificării, reiese că, pentru autoturismul în cauză a fost achitat tarif orar.</description>
   </item>
 </channel>
 </rss>
