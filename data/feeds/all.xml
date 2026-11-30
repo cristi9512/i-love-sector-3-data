@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277624</link>
+    <guid isPermaLink="false">CAS-0277624</guid>
+    <pubDate>Mon, 30 Nov 2026 05:38:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>DJ14DRM stationat neregulamentar in intersectie. Blocheaza manevrele in intersectie. LOCURI DE PARCARE LIBERE IN BATERIE!!!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277623</link>
     <guid isPermaLink="false">CAS-0277623</guid>
@@ -658,16 +666,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Buna seara , de o săptămână este foarte greu sa treci pe strada , sunt foarte multe mașini parcate neregulamentar
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277564</link>
-    <guid isPermaLink="false">CAS-0277564</guid>
-    <pubDate>Sun, 29 Nov 2026 15:32:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ORELE 18.05.MENTIONAM FAPTUL CA NU AVETI ATASATA POZA LA RECLAMATIE ,DIN CARE SA REIASA CELE RECLAMATE.,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.</description>
   </item>
 </channel>
 </rss>
