@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277818</link>
+    <guid isPermaLink="false">CAS-0277818</guid>
+    <pubDate>Tue, 01 Dec 2026 13:05:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Prin aceasta sesizare va aduc la cunostinta un fenomen des intalnit in aceasta zona si anume parcarea masinilor complet pe trotuar. Aceste masini sunt parcate de-a lungul bulevardului pana la intersectia cu strada Marului.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277810</link>
     <guid isPermaLink="false">CAS-0277810</guid>
@@ -620,16 +630,6 @@ Răspuns: Neconcordanță de numere, în urma verificării, reiese că, pentru a
 Pe strada Sold. Stalian N. Mihale, in fata imobilului nr 1, sunt cateva autovehicule care NICIODATA nu sunt mutate pentru efectuarea acestei operatiuni! 
 Ceilalti proprietari sunt stanjeniti de situatie pt ca ei chiar fac eforturi in mutarea masinilor, in plus, nici curatenia nu poate fi efectuata corespunzator din cauza celor care nu elibereaza spatiul! 
 Nu intelegem de ce nu sunt macar avertizati pentru inceput, apoi amanedati sau retragerea autorizatiilor de parcare dupa mai multe abateri de acest gen !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277269</link>
-    <guid isPermaLink="false">CAS-0277269</guid>
-    <pubDate>Fri, 27 Nov 2026 17:37:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pe viitor, atașați o fotografie din care să reiasă clar numărul autoturismului care ocupă și tipul de parcaj ocupat.</description>
   </item>
 </channel>
 </rss>
