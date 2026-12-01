@@ -6,12 +6,23 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277848</link>
+    <guid isPermaLink="false">CAS-0277848</guid>
+    <pubDate>Tue, 01 Dec 2026 16:31:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Este nevoie de 5-6 sesizari sa se miște cineva din aceasta directie a politiei locale ? 
+Parcate pe mijlocul drumui.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277839</link>
     <guid isPermaLink="false">CAS-0277839</guid>
     <pubDate>Tue, 01 Dec 2026 15:12:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 18:00.</description>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 18:00.
+
+Răspuns: LOCATIA A FOST VERIFICATA, AUTOTURISMUL NU A FOST IDENTIFICAT</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -620,18 +631,6 @@ Trebuie</description>
     <category>Altele</category>
     <description>Primăria nu respectă programul de făcut curățenie, respectiv între orele 11 si 13. Așa cum se observă în fotografie utilajul stă pe avarie mizeria nu este strânsă la ora 13:40. Este un singur utilaj care sigur că nici n are cum să facă fata. 
 Vă somez să opriți acest program strict populist până o să fiți în stare să respectați programul. dacă îmi spuneți să scot mașina între 11 și 13:00 de ce la ora 13:50 se face încă curat ? Cat va mai bateti joc de cetateni ? Abia astept alegerile.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276496</link>
-    <guid isPermaLink="false">CAS-0276496</guid>
-    <pubDate>Tue, 24 Nov 2026 10:49:44 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Masina de spalat strada a trecut degeaba astazi pentru ca aproape nicio masina nu a eliberat strada.
-
-Tot acest praf o sa vina in apartamentele noastre.
-
-Va rog sa eliberati complet strada in cursul orelor de spalare, asa cum este de un minim bun simt de civilizare.</description>
   </item>
 </channel>
 </rss>

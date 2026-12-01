@@ -139,3 +139,9 @@
 {"at":"2026-12-01T16:31:06.603Z","ticket":"CAS-0277836","field":"status","from":"O","to":"C"}
 {"at":"2026-12-01T16:31:06.603Z","ticket":"CAS-0277836","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-01T16:31:06.603Z","ticket":"CAS-0277836","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații."}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277839","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277839","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277839","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA, AUTOTURISMUL NU A FOST IDENTIFICAT"}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277843","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277843","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T16:45:41.191Z","ticket":"CAS-0277843","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE"}
