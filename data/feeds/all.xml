@@ -6,12 +6,43 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Ozana</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277892</link>
+    <guid isPermaLink="false">CAS-0277892</guid>
+    <pubDate>Tue, 01 Dec 2026 19:08:43 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună seara.
+Am văzut ca în această seară mașina de gunoi a intrat în complex deși accesul este privat și gunoaiele sunt în exteriorul complexului. De asemenea au dărâmat și o cameră de luat vederi amplasată pe stâlp. 
+
+De ce a intrat în complex mașina de gunoi?</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277891</link>
+    <guid isPermaLink="false">CAS-0277891</guid>
+    <pubDate>Tue, 01 Dec 2026 19:06:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277890</link>
+    <guid isPermaLink="false">CAS-0277890</guid>
+    <pubDate>Tue, 01 Dec 2026 19:06:36 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pe strada Anastasie Panu 19 nu functioneaza iluminatul public intre strada Vlaicu Voda si Str Morilor din 26.11.2026. La fel si pe strada Mihail Foisoreanu. 
+Rog verificare si remedierea problemei.
+Multumesc!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277889</link>
     <guid isPermaLink="false">CAS-0277889</guid>
     <pubDate>Tue, 01 Dec 2026 19:01:03 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,
+
+Răspuns: Lipsă fotografie necesară verificării si solutionării sesizării; reveniti cu sesizarea atasând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât si tipul de parcaj de resedintă.</description>
   </item>
   <item>
     <title>Altele · În lucru · Sălăjan</title>
@@ -718,35 +749,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
 
 Răspuns: bună seara!
 pentru a prelua și verifica sesizarea dumneavoastră este necesar cel putin o fotografie elocventă.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277832</link>
-    <guid isPermaLink="false">CAS-0277832</guid>
-    <pubDate>Tue, 01 Dec 2026 14:37:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiințare. O seară bună.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277831</link>
-    <guid isPermaLink="false">CAS-0277831</guid>
-    <pubDate>Tue, 01 Dec 2026 14:37:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277830</link>
-    <guid isPermaLink="false">CAS-0277830</guid>
-    <pubDate>Tue, 01 Dec 2026 14:35:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza de luni de zile si nu avem ce face. Trec echipaje de politie, vad si pleaca mai departe… oribila atitudine. Am discutat cu soferul, l-am rugat sa nu mai parcheze aici, nici nu l-a interesat!!!</description>
   </item>
 </channel>
 </rss>
