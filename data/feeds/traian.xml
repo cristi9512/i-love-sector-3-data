@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277786</link>
+    <guid isPermaLink="false">CAS-0277786</guid>
+    <pubDate>Tue, 01 Dec 2026 09:55:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277729</link>
     <guid isPermaLink="false">CAS-0277729</guid>
@@ -626,14 +634,6 @@ Va rog sa eliberati complet strada in cursul orelor de spalare, asa cum este de 
 Răspuns: BUNA ZIUA,
 SESIZAREA DUMNEAVOASTRA SE CONFIRMA, PERSOANELE IN CAUZA AU FOST LEGITIMATE SI AU FOST LUATE MASURILE LEGALE CE SE IMPUN. PERSOANELE IN CAUZA AU PARASIT LOCATIA IN PREZENTA NOASTRA.
 VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276460</link>
-    <guid isPermaLink="false">CAS-0276460</guid>
-    <pubDate>Tue, 24 Nov 2026 07:44:29 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua, Va rog sa retrasati cele 2 treceri pentru pietoni ce se gasesc la inceputul si finalul acestei bucati de strada Popa Soare. S-au sters si, de multe ori, se parcheaza fix pe treceri. Multumesc!</description>
   </item>
 </channel>
 </rss>
