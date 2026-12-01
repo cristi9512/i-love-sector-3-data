@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Brățării</title>
+    <title>Ordine și liniște publică · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277910</link>
+    <guid isPermaLink="false">CAS-0277910</guid>
+    <pubDate>Tue, 01 Dec 2026 20:36:28 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Barul din spatele patiseriei Luca Liviu Rebreanu are muzică la maxim de două ore</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277907</link>
     <guid isPermaLink="false">CAS-0277907</guid>
     <pubDate>Tue, 01 Dec 2026 20:30:26 GMT</pubDate>
@@ -613,14 +621,6 @@ Având în vedere beneficiile atât pentru comunitatea locală, cât și pentru 
 Vă mulțumesc,
 Hatingher Bogdan
 14.11.2026</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274232</link>
-    <guid isPermaLink="false">CAS-0274232</guid>
-    <pubDate>Sat, 14 Nov 2026 17:03:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Nu se poate intra la loc 13 si 12 rq</description>
   </item>
 </channel>
 </rss>
