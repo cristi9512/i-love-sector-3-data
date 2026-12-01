@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277857</link>
+    <guid isPermaLink="false">CAS-0277857</guid>
+    <pubDate>Tue, 01 Dec 2026 17:00:48 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Vă adresez rugămintea de a dispune măsurile necesare în vederea trasării unor locuri special amenajate în vederea parcării regulamentare a acestor autoturisme. În cazul în care această activitate nu este posibilă, vă adresez rugămintea de a dispune măsurile necesare în vederea montării stâlpilor cu parcare interzisă deoarece, pe această stradă sunt parcate mașini haotic și pe partea stângă și pe partea dreaptă iar accesul este îngreunat dacă persoana care intră pe această stradă are o mașină mai mare. Totodată, menționez faptul ca, urmare a acestor parcări haotice pe această stradă, în cazul unui eveniment nefericit, o mașină de pompieri nu poate pătrunde la timp în locațiile de interes. Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277811</link>
     <guid isPermaLink="false">CAS-0277811</guid>
@@ -635,17 +643,6 @@ Răspuns: In locatie  au  fost  dispuse  masurile  legale  conform OUG 195/2002 
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Buna ziua, 
 Va rog sa ma ajutati cu rificarea sacilor de moloz si a cauciucurilor depozitate in incinta condominiului din Intrarea Monolitului nr.16. Va aduc la cunostinta ca am facut initial sesizare la politia locala garda de mediu pentru identificarea cetatenilor care au aruncat efectiv acei saci la noi in curte si mi-a fost dat raspunsul cum ca nu ii pot identifica ca nu au nr de inmatriculare la atelajul acela electric. Va rog sa ma ajutati cu ridicarea acelor saci, sunt acolo de mai bine de 3 luni de zile. Rog raspuns. Multumesc, Presedinte asociatie Vitan Reside</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276634</link>
-    <guid isPermaLink="false">CAS-0276634</guid>
-    <pubDate>Wed, 25 Nov 2026 05:12:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: BUNA DIMINEATA
-IN URMA VERIFICARILOR EFECTUATE LA FATA LOCULUI.S-A CONSTATAT FAPTUL CA,VEHICULUL LA CARE FACETI REFERIRE,DETINE ABONAMENT PE PARCARE,PENTRU NENOMINALE</description>
   </item>
 </channel>
 </rss>
