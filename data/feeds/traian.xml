@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277839</link>
+    <guid isPermaLink="false">CAS-0277839</guid>
+    <pubDate>Tue, 01 Dec 2026 15:12:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 18:00.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277830</link>
     <guid isPermaLink="false">CAS-0277830</guid>
@@ -624,14 +632,6 @@ Vă somez să opriți acest program strict populist până o să fiți în stare
 Tot acest praf o sa vina in apartamentele noastre.
 
 Va rog sa eliberati complet strada in cursul orelor de spalare, asa cum este de un minim bun simt de civilizare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276494</link>
-    <guid isPermaLink="false">CAS-0276494</guid>
-    <pubDate>Tue, 24 Nov 2026 10:38:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua, azi este zi de curățenie, proprietarii de locuri de parcare nominale și-au mutat mașinile în vederea curățeniei, dar sunt o grămadă de mașini parcate, din diverse județe care au profitat de locurile libere si au parcat. Mai mult că sigur că mașinile de curățat vor trece în viteză pe stradă, de fapt pe mijlocul străzii, iar curățenia nu se va observa. Acest lucru se întâmplă de fiecare dată când este programată curățenia, cei care parchează nu țin cont de atenționările de pe stâlpi. Rog analiză si măsuri în consecință. Consider că mașinile de curățenie să fie însoțite de o mașină a poliției locale</description>
   </item>
 </channel>
 </rss>

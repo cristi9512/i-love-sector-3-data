@@ -112,3 +112,8 @@
 {"at":"2026-12-01T15:01:16.308Z","ticket":"CAS-0277804","field":"status","from":"O","to":"C"}
 {"at":"2026-12-01T15:01:16.308Z","ticket":"CAS-0277804","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-01T15:01:16.308Z","ticket":"CAS-0277804","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-01T15:15:38.115Z","ticket":"CAS-0277802","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T15:15:38.115Z","ticket":"CAS-0277802","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-01T15:15:38.115Z","ticket":"CAS-0277802","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-01T15:15:38.115Z","ticket":"CAS-0277836","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-01T15:15:38.115Z","ticket":"CAS-0277835","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
