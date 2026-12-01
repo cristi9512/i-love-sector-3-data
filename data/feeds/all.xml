@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277785</link>
+    <guid isPermaLink="false">CAS-0277785</guid>
+    <pubDate>Tue, 01 Dec 2026 09:44:03 GMT</pubDate>
+    <category>Altele</category>
+    <description>Revenire la CAS-0276698, sper ca de aceasta data aplicatia sa va arate locatia corecta, langa Spring Time din Piata Alba Iulia. Mai adaug ca, pe langa locul 2 care a adaugat un panou ce rezerva locul de parcare,  si locul cu namarul 4 a montat un asemenea panou.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277784</link>
+    <guid isPermaLink="false">CAS-0277784</guid>
+    <pubDate>Tue, 01 Dec 2026 09:37:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277783</link>
     <guid isPermaLink="false">CAS-0277783</guid>
@@ -659,25 +675,6 @@ Răspuns: AUTO IN CAUZA SE AFLA PE RAZA SECTORULUI 2</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277725</link>
-    <guid isPermaLink="false">CAS-0277725</guid>
-    <pubDate>Mon, 30 Nov 2026 19:03:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AU FOST LUATE MĂSURILE LEGALE IN VIGOARE
-O SEARĂ PLĂCUTĂ!</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277724</link>
-    <guid isPermaLink="false">CAS-0277724</guid>
-    <pubDate>Mon, 30 Nov 2026 19:02:37 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>in continuare se arunca lucruri murdare cearceafuri plapumi haine murdare  langa pubele. va rog verificati cine arunca pe camera montata langa si luat masuri. Multumesc. Va atasez poze</description>
   </item>
 </channel>
 </rss>
