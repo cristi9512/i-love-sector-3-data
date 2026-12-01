@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277901</link>
+    <guid isPermaLink="false">CAS-0277901</guid>
+    <pubDate>Tue, 01 Dec 2026 19:54:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277900</link>
     <guid isPermaLink="false">CAS-0277900</guid>
@@ -697,14 +705,6 @@ Răspuns: IN URMA VERIFICARILOR AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</d
     <pubDate>Tue, 01 Dec 2026 15:50:08 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Masina puternic zgariata in parcare nenominala in intre 13.00 30.11.2026- 11.00 01.12.2026</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277841</link>
-    <guid isPermaLink="false">CAS-0277841</guid>
-    <pubDate>Tue, 01 Dec 2026 15:40:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina avariată pusă fix pe colt, blochează și trotuarul și nu reprezintă siguranta</description>
   </item>
 </channel>
 </rss>
