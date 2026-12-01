@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277832</link>
+    <guid isPermaLink="false">CAS-0277832</guid>
+    <pubDate>Tue, 01 Dec 2026 14:37:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277831</link>
+    <guid isPermaLink="false">CAS-0277831</guid>
+    <pubDate>Tue, 01 Dec 2026 14:37:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277804</link>
     <guid isPermaLink="false">CAS-0277804</guid>
@@ -605,26 +621,6 @@ Răspuns: AUTO IN CAUZA ESTE PARCAT PE CAROSABIL DAR,NU ESTE PARCAT PE UN LOC DE
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18
 
 Răspuns: AUTO IN CAUZA NU SE MAI AFLA IN LOCATIE LA MOMENTUL VERIFICARII</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276913</link>
-    <guid isPermaLink="false">CAS-0276913</guid>
-    <pubDate>Thu, 26 Nov 2026 07:38:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276900</link>
-    <guid isPermaLink="false">CAS-0276900</guid>
-    <pubDate>Thu, 26 Nov 2026 06:47:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA ZIUA,PENTRU A PUTEA DA CURS SESIZARII DUMNEAVOASTRA IN MOD EFICIENT,VA RUGAM CA,PE VIITOR,SA NE COMUNICATI ADRESA EXACTA A LOCULUI LA CARE FACETI REFERIRE,IN VEDEREA EFECTUARII VERIFICARILOR IN TIMP UTIL SI CU RESPECTAREA ATRIBUTIILOR LEGALE</description>
   </item>
 </channel>
 </rss>
