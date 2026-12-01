@@ -6,7 +6,33 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Trapezului</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277811</link>
+    <guid isPermaLink="false">CAS-0277811</guid>
+    <pubDate>Tue, 01 Dec 2026 11:56:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277810</link>
+    <guid isPermaLink="false">CAS-0277810</guid>
+    <pubDate>Tue, 01 Dec 2026 11:49:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277809</link>
+    <guid isPermaLink="false">CAS-0277809</guid>
+    <pubDate>Tue, 01 Dec 2026 11:48:25 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>buna ziua!
+muzica foarte tare in punctul vanzare brazi de pe liviu rebreanu intersectie cu strada odobesti. se aude muzica prin geamurile termopan inchise. rog sa rezolvati.
+multumesc!</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277808</link>
     <guid isPermaLink="false">CAS-0277808</guid>
     <pubDate>Tue, 01 Dec 2026 11:45:34 GMT</pubDate>
@@ -629,30 +655,6 @@ Răspuns: PETENTA A FOST CONSILIATA SI INDRUMATA CATRE RELATII CU ASOCIATIILE DE
     <pubDate>Mon, 30 Nov 2026 21:57:46 GMT</pubDate>
     <category>Altele</category>
     <description>Stâlpul acesta nu mai funcționează de câteva luni bune și noaptea este întuneric pe aleea care duce spre scara blocului</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277751</link>
-    <guid isPermaLink="false">CAS-0277751</guid>
-    <pubDate>Mon, 30 Nov 2026 21:54:49 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Gunoi, deseuri necuratate de peste 2 ani, in gradina Punctului termic Radet din spatele blocului 10 scara 3, din strada Postasului nr 4. Rog interventie prioritara. Multumesc!</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277750</link>
-    <guid isPermaLink="false">CAS-0277750</guid>
-    <pubDate>Mon, 30 Nov 2026 21:51:25 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Arbori care necesita toaletare plus taiere completa in gradina Punctului Termic Radet din spatele blocului 10 scara 3, din strada Postasului nr 4. Rog interventie urgenta intrucat exista un arbore complet uscat de 2 ani, inalt pana la etajul 3. Pericol mare de prăbușire. Multumesc!</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277749</link>
-    <guid isPermaLink="false">CAS-0277749</guid>
-    <pubDate>Mon, 30 Nov 2026 21:47:09 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Arbori care necesita toaletare in gradina din spatele blocului 10 scara 3, din strada Postasului nr 4. Multumesc</description>
   </item>
 </channel>
 </rss>
