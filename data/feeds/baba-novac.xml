@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277866</link>
+    <guid isPermaLink="false">CAS-0277866</guid>
+    <pubDate>Tue, 01 Dec 2026 17:16:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277863</link>
     <guid isPermaLink="false">CAS-0277863</guid>
     <pubDate>Tue, 01 Dec 2026 17:15:48 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>Auto blocheaza strada</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277862</link>
     <guid isPermaLink="false">CAS-0277862</guid>
     <pubDate>Tue, 01 Dec 2026 17:15:04 GMT</pubDate>
@@ -630,14 +638,6 @@ Vă rog să interveniți și să îmi comunicați măsurile dispuse.</descriptio
     <category>Toaletare/Tăiere arbori</category>
     <description>Buna ziua! Dupa furtuna din data de 28.11-29.11. exista mai multi copaci care s-au aplecat si care stau sa cada in incinta gradinei situata pe Strada Gheorghe Petrascu, Nr. 8, Bloc O6, Scara A. De asemenea, copacul situat deasupra parcarii de resedinta Cod parcare 606_3, nr. 4-5 incepe sa se rupa de la mijloc. Exista un risc major pentru pietoni, imobile si masini. Va rugam sa ne ajutati cu aceasta situatie.
 Multumesc</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277510</link>
-    <guid isPermaLink="false">CAS-0277510</guid>
-    <pubDate>Sun, 29 Nov 2026 11:47:51 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>acest copac necesita taiere urgenta, este putred in interior, risca sa cada pe trotuar / masini / pietoni etc</description>
   </item>
 </channel>
 </rss>
