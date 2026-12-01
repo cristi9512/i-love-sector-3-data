@@ -242,3 +242,15 @@
 {"at":"2026-12-01T20:45:40.039Z","ticket":"CAS-0277906","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-01T20:45:40.039Z","ticket":"CAS-0277907","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-01T21:01:07.422Z","ticket":"CAS-0277912","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277910","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277910","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277910","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUMNEAVOASTRA,INSA ASPECTELE RECLAMATE  LA MOMENTUL VERIFICARII NU SE CONFIRMA. MENTIONAM FAPTUL CA AM PATRULAT IN LOCATIE APROXIMATIV ZECE MINUTE SI DUPA CUM V-AM TRANSMIS SI TELEFONIC ,IN CAZUL IN  CARE SE  MAI TULBURA LINISTEA PUBLICA , VA ROG SA REVENITI CU O NOUA SESIZARE.VA MULTUMIM!"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277891","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277891","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277891","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, am constatat ca locul de parcare nu este sistematizat la sol cu culoarea galben."}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277898","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277898","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277898","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarii sesizarii conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat."}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277902","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277902","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T21:15:37.541Z","ticket":"CAS-0277902","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarii sesizarii conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat."}
