@@ -6,12 +6,23 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Brățării</title>
+    <title>Străzi · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277907</link>
+    <guid isPermaLink="false">CAS-0277907</guid>
+    <pubDate>Tue, 01 Dec 2026 20:30:26 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua, va rog răspuns punctual:
+1.in locația marcata pe harta exista o groapă destul de adâncă, se poate repara? 2. În aceeași locație, există o evidenta a reparatiilor (asfaltare /reparat groapă) din ultimii 3-4 ani? Cine a efectuat reparațiile precedente, ce garanție a oferit, cine a plătit? Care este problema acelui loc, motiv pt care se fac gropi mereu, reparațiile efectuate nu rezista? Mulțumesc anticipat.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277895</link>
     <guid isPermaLink="false">CAS-0277895</guid>
     <pubDate>Tue, 01 Dec 2026 19:18:10 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. Va rugam reveniti cu o noua sesizarea ,unde sa atasati fotografii cu autovehiculul reclamat care sa contina in mod vizibil nr de inmatriculare.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
@@ -610,16 +621,6 @@ Hatingher Bogdan
     <pubDate>Sat, 14 Nov 2026 17:03:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Nu se poate intra la loc 13 si 12 rq</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274218</link>
-    <guid isPermaLink="false">CAS-0274218</guid>
-    <pubDate>Sat, 14 Nov 2026 16:08:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
