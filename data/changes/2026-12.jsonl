@@ -49,3 +49,7 @@
 {"at":"2026-12-01T10:30:56.135Z","ticket":"CAS-0277784","field":"status","from":"O","to":"C"}
 {"at":"2026-12-01T10:30:56.135Z","ticket":"CAS-0277784","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-01T10:30:56.135Z","ticket":"CAS-0277784","field":"reply","from":"","to":"Nespecificat Registratura Am preluat si verificat sesizarea dumneavoastra. Sesizarea se confirma. La fata locului s-a prezentat conducatorul auto. Acesta a fost legitimat urmad a fi aplicate masurile legale ce se impun. Locul de parcare a fost eliberat."}
+{"at":"2026-12-01T10:45:57.729Z","ticket":"CAS-0277790","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-01T10:45:57.729Z","ticket":"CAS-0277786","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T10:45:57.729Z","ticket":"CAS-0277786","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-01T10:45:57.729Z","ticket":"CAS-0277786","field":"reply","from":"","to":"Nespecificat Registratura La fața locului aspectele sesizate nu se confirmă întrucât locul de parcare nu este marcat corespunzător ca loc de parcare nenominal, în zonă fiind locuri de parcare de reședință."}
