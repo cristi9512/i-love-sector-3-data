@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-01T10:15:36.921Z",
-  "lastChange": "2026-12-01T10:15:36.921Z",
+  "lastRun": "2026-12-01T10:30:56.135Z",
+  "lastChange": "2026-12-01T10:30:56.135Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2336,
-    "added": 0,
-    "updated": 2,
+    "fetched": 2490,
+    "added": 4,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 48369,
-    "open": 2129,
+    "incidents": 48373,
+    "open": 2132,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-01T10:15:36.921Z",
+    "asOf": "2026-12-01T10:30:56.135Z",
     "days": 30,
-    "open": 2129,
+    "open": 2132,
     "total": 202,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 36,
+        "open": 35,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 169,
+        "open": 170,
         "n": 13
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 101,
+        "open": 102,
         "n": 5
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 225,
+        "open": 226,
         "n": 9
       },
       "10": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 569,
+        "open": 570,
         "n": 2
       },
       "32": {
