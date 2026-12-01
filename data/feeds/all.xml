@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Ordine și liniște publică · Noua · Dristor</title>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277778</link>
+    <guid isPermaLink="false">CAS-0277778</guid>
+    <pubDate>Tue, 01 Dec 2026 08:02:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277777</link>
     <guid isPermaLink="false">CAS-0277777</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:39 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>grupuri de “colindatori” cu boxe la maximum. nu vom scapa iar de ei toata luna pana nu vor fi amendati</description>
   </item>
   <item>
-    <title>Mașini ridicate · Noua · Dristor</title>
+    <title>Mașini ridicate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277776</link>
     <guid isPermaLink="false">CAS-0277776</guid>
     <pubDate>Tue, 01 Dec 2026 07:59:43 GMT</pubDate>
@@ -663,14 +671,6 @@ Răspuns: 21.13 am preluat si verificat sesizare infocet nr 448828/ 2026 - locul
     <description>Auto cu nr B729SMA a parcat pe locul meu nominal si nu a lasat un nr de tel la care sa poata fi contactat.
 
 Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ORELE 21.00 A FOST CONTACTAT TELEFONIC PROPRIETARUL ,ACESTA ELIBERAND LOCUL DE PARCARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277718</link>
-    <guid isPermaLink="false">CAS-0277718</guid>
-    <pubDate>Mon, 30 Nov 2026 18:27:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>2 autoturisme unul marca Mazda CX 5 cu Nr B 75 JZF și celălalt Skoda Octavia cu Nr B 983 XMX sunt parcate neregulamentar pe Aleea Rotundă în spatele scări 3 al blocului Y1C îngreunând circulația</description>
   </item>
 </channel>
 </rss>
