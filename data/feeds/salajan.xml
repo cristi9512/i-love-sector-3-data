@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277888</link>
+    <guid isPermaLink="false">CAS-0277888</guid>
+    <pubDate>Tue, 01 Dec 2026 18:54:52 GMT</pubDate>
+    <category>Altele</category>
+    <description>Nu am loc să trec cu mașina pe stradă de o altă mașină parcată ilegal</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277867</link>
     <guid isPermaLink="false">CAS-0277867</guid>
@@ -619,17 +627,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA C
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 00:32. Autovehiculul B 33 CEC detine autorizatie de parcare pentru zona pe care o ocupa, respectiv zona B-11. Autovehiculul B 22 CEC nu face obiectul sesizarii dvs. 
 Va multumim.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277304</link>
-    <guid isPermaLink="false">CAS-0277304</guid>
-    <pubDate>Fri, 27 Nov 2026 20:56:45 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Muzica tare
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 23:20. La momentul verificarii sesizarea nu se confirma. 
-Va multumim. </description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277886</link>
+    <guid isPermaLink="false">CAS-0277886</guid>
+    <pubDate>Tue, 01 Dec 2026 18:51:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara
+Autoturismul parcheaza sistematic pe trotuar.
+Va mulumesc.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277877</link>
     <guid isPermaLink="false">CAS-0277877</guid>
@@ -623,15 +633,6 @@ Răspuns: In urma verificarilor, autoturismul a fost identificat fiind intocmita
     <pubDate>Tue, 24 Nov 2026 12:41:22 GMT</pubDate>
     <category>Altele</category>
     <description>Buna ziua, trimiteti pe cineva urgent sa stranga mizeria asta, este bataie de joc, tocmai ce s-a facut curat, daca asta se poate numi curatenie</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276509</link>
-    <guid isPermaLink="false">CAS-0276509</guid>
-    <pubDate>Tue, 24 Nov 2026 12:36:27 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua, pentru mizeria asta  am eliberat locul de parcare, va rog sa trimiteti pe cineva sa faca curatenie cum
-Trebuie</description>
   </item>
 </channel>
 </rss>

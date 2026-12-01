@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277889</link>
+    <guid isPermaLink="false">CAS-0277889</guid>
+    <pubDate>Tue, 01 Dec 2026 19:01:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277838</link>
     <guid isPermaLink="false">CAS-0277838</guid>
@@ -644,15 +652,6 @@ Vă mulțumesc!</description>
     <pubDate>Sat, 28 Nov 2026 09:00:42 GMT</pubDate>
     <category>Verificări construcții/Lucrări neautorizate</category>
     <description>Tabla asta de pe bloc o să zboare în curând și o să omoare pe cineva. Vă rog interveniți măcar pt o verificare cu administratorul. Blocul V1- V5, scara 4, a doua de la parc</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277338</link>
-    <guid isPermaLink="false">CAS-0277338</guid>
-    <pubDate>Sat, 28 Nov 2026 07:35:19 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Solicitare URGENTA de taiere completa a unui copac foarte inalt care risca sa cade dupa furtuna de azi noapte - se clatina puternic si au cazut crengi mari.
-Locatia este Aleea Ciucea, intre locurile de parcare nr. 18-19, Cod Parcare 96_2, Zona C7. Copacul este pe trotuar.</description>
   </item>
 </channel>
 </rss>
