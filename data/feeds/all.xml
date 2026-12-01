@@ -6,7 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Verificări construcții/Lucrări neautorizate · Noua · Cioplea</title>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277914</link>
+    <guid isPermaLink="false">CAS-0277914</guid>
+    <pubDate>Tue, 01 Dec 2026 20:48:05 GMT</pubDate>
+    <category>Străzi</category>
+    <description>pe strada Mihai Foişoreanu si pe multe alte străzi nu mai este nici o lumină aprinsă și era să cad pe gheață de mai multe ori pentru că nu văd pe ce calc pe jos</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277913</link>
+    <guid isPermaLink="false">CAS-0277913</guid>
+    <pubDate>Tue, 01 Dec 2026 20:46:38 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Subiect: Revenire sesizări CAS-0234664 și CAS-0253930 – solicitare toaletare/tăiere arbori deasupra locurilor de parcare
+
+Bună ziua,
+
+Revin pentru a treia oară cu privire la arborii situați deasupra locurilor de parcare din zona [adresa], Sector 3 (locația indicată pe hartă), semnalați prin sesizările CAS-0234664 și CAS-0253930 din 19.08.2026.
+
+În răspunsurile primite mi s-a comunicat că:
+- intervenția se poate realiza doar după eliberarea avizului de specialitate de către Direcția de Mediu a PMB, conform HCGMB nr. 304/2009, în perioada de repaus vegetativ;
+- sesizarea a fost transmisă echipelor operaționale, urmând a fi soluționată în funcție de graficele de lucru.
+
+Ne aflăm acum în perioada de repaus vegetativ, iar până în prezent nu s-a intervenit asupra arborilor semnalați. Situația rămâne aceeași: crengile atârnă deasupra autoturismelor parcate și, la vânt puternic, există riscul ruperii lor, cu pericol pentru persoane și autoturisme.
+
+Vă informez că am transmis o solicitare și către Direcția de Mediu a PMB. Întrucât, potrivit informațiilor publice, avizul se emite de regulă la cererea administratorului spațiului verde, vă rog să îmi comunicați:
+1. dacă instituția dumneavoastră a solicitat Direcției de Mediu a PMB avizul pentru acești arbori și, dacă da, numărul și data cererii;
+2. dacă nu a fost solicitat, să depuneți cererea de aviz pentru toaletare sau, după caz, tăiere;
+3. termenul estimat în care este programată intervenția, după obținerea avizului.</description>
+  </item>
+  <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277912</link>
     <guid isPermaLink="false">CAS-0277912</guid>
     <pubDate>Tue, 01 Dec 2026 20:45:34 GMT</pubDate>
@@ -539,22 +570,6 @@ marcajul la sol ,de culoare galben ,nu este vizibil.</description>
 
 Răspuns: BUNĂ SEARA!
 LIPSEȘTE FOTOGRAFIA PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277854</link>
-    <guid isPermaLink="false">CAS-0277854</guid>
-    <pubDate>Tue, 01 Dec 2026 16:56:00 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate neregulamentar, îngreunând accesul persoanelor cu dizabilitati pe trotuar și reducând  cu mult vizibilitatea în timpul virajului la dreapta.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277853</link>
-    <guid isPermaLink="false">CAS-0277853</guid>
-    <pubDate>Tue, 01 Dec 2026 16:49:27 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua, in vara acestuian s-au amenajat trotuarele din spateleblocului C1 din Str.Mamulari nr. 2, sc. 1. Cuaceasta ocazie s-a micșorat trotuarul si s-a marit strada pentru a face locuri de parcare, dupa aceasta lucrare, gura de canal cnu mai este pe trotuar, ea fiind acum pe strada care s-a asfaltat si a astupat-o. Va rugam sa verificati si sa trimiteti o eschipa pentru destuparea gurii de canal care desarveste blocul nostru. Va multumesc, Ioana Ghitescu, administrator, 0726237575</description>
   </item>
 </channel>
 </rss>
