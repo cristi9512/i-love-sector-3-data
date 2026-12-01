@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277863</link>
+    <guid isPermaLink="false">CAS-0277863</guid>
+    <pubDate>Tue, 01 Dec 2026 17:15:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277862</link>
+    <guid isPermaLink="false">CAS-0277862</guid>
+    <pubDate>Tue, 01 Dec 2026 17:15:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277852</link>
     <guid isPermaLink="false">CAS-0277852</guid>
     <pubDate>Tue, 01 Dec 2026 16:46:03 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN URMA VERIFICARILOR AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST APLICATE MASURILE LEGALE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -620,24 +638,6 @@ Multumesc</description>
     <pubDate>Sun, 29 Nov 2026 11:47:51 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>acest copac necesita taiere urgenta, este putred in interior, risca sa cada pe trotuar / masini / pietoni etc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277508</link>
-    <guid isPermaLink="false">CAS-0277508</guid>
-    <pubDate>Sun, 29 Nov 2026 11:39:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>tot timpul in zona asta se parcheaza pe zona hasurata , poate incepeti si dati si voi amenzi ....</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277504</link>
-    <guid isPermaLink="false">CAS-0277504</guid>
-    <pubDate>Sun, 29 Nov 2026 11:01:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul a fost identificat in locatie, fiind intocmita documentatia in vedera luarii masurilor legale.</description>
   </item>
 </channel>
 </rss>
