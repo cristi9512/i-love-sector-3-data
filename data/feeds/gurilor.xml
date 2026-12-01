@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277916</link>
+    <guid isPermaLink="false">CAS-0277916</guid>
+    <pubDate>Tue, 01 Dec 2026 21:36:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto IF 58 ADY, stationat neregulamentar pe trotuar, str. Victor Brauner - Clinica Medicala Pallady pe google maps</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277892</link>
     <guid isPermaLink="false">CAS-0277892</guid>
@@ -722,14 +730,6 @@ Răspuns: LA MOMENTUL VERIFCARILOR IN LOCATIE,AU FOST CONSTATATE URMATOARELE:IN 
     <pubDate>Thu, 19 Nov 2026 14:38:46 GMT</pubDate>
     <category>Mediu/Calitatea Aerului</category>
     <description>Miros puternic de gunoi in jur de ora 17:00, se resimte pe toata strada si intra in casa, trebuie inchise geamurile.</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275419</link>
-    <guid isPermaLink="false">CAS-0275419</guid>
-    <pubDate>Thu, 19 Nov 2026 14:37:37 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Miros puternic de gunoi in jur de ora 17:00, se resimte in toata zona si intra chiar si in casa, trebuie sa inchidem geamurile</description>
   </item>
 </channel>
 </rss>
