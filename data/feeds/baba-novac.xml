@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277813</link>
+    <guid isPermaLink="false">CAS-0277813</guid>
+    <pubDate>Tue, 01 Dec 2026 12:12:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentară pe trotuar cu blocarea accesului pietonal</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277812</link>
+    <guid isPermaLink="false">CAS-0277812</guid>
+    <pubDate>Tue, 01 Dec 2026 12:09:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277807</link>
     <guid isPermaLink="false">CAS-0277807</guid>
@@ -610,25 +626,6 @@ Răspuns: a fost aplicata o somatie conform RAOUG195/2002</description>
     <pubDate>Sun, 29 Nov 2026 08:26:03 GMT</pubDate>
     <category>Străzi</category>
     <description>Vă solicit să inițiați demersurile necesare pentru inventarierea și plombarea gropilor din intersecția Mihai Bravu/Baba Novac/Dristorului/Traian Popovici, mai ales pe segmentul de drum cuprins între Dristorului și Popovici.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277477</link>
-    <guid isPermaLink="false">CAS-0277477</guid>
-    <pubDate>Sun, 29 Nov 2026 07:39:44 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>copac căzut pe terenul fostului sediu de poliție din containere</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277473</link>
-    <guid isPermaLink="false">CAS-0277473</guid>
-    <pubDate>Sun, 29 Nov 2026 07:18:58 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună ziua,
-​Vă semnalez prezența unor crengi uscate/instabile aflate la mare înălțime în arborii de pe str. GheorghePetrascu nr 14 bloc B9, care prezintă risc iminent de cădere peste autovehicule și trecători.
-​Menționez că autoturismul meu, cu numărul de înmatriculare B33MAJ, a fost deja avariat în locul de parcare 36, situat în zonă.
-​Vă rog să dispuneți de urgență toaletarea/tăierea crengilor periculoase și să îmi comunicați pașii următori privind constatarea/soluționarea situației. Atașez fotografii relevante.</description>
   </item>
 </channel>
 </rss>
