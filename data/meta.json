@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-01T08:15:42.356Z",
-  "lastChange": "2026-12-01T08:15:42.356Z",
+  "lastRun": "2026-12-01T08:30:59.603Z",
+  "lastChange": "2026-12-01T08:30:59.603Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2382,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2276,
+    "added": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 2
+    "changes": 0
   },
   "totals": {
-    "incidents": 48361,
-    "open": 2129,
+    "incidents": 48363,
+    "open": 2131,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-01T08:15:42.356Z",
+    "asOf": "2026-12-01T08:30:59.603Z",
     "days": 30,
-    "open": 2129,
+    "open": 2131,
     "total": 201,
     "byCategory": {
       "2": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 213,
+        "open": 214,
         "n": 1
       },
       "15": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 569,
+        "open": 570,
         "n": 2
       },
       "32": {
