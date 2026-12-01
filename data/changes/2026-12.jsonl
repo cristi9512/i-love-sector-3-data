@@ -57,3 +57,7 @@
 {"at":"2026-12-01T11:15:41.237Z","ticket":"CAS-0277793","field":"status","from":"O","to":"C"}
 {"at":"2026-12-01T11:15:41.237Z","ticket":"CAS-0277793","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-01T11:15:41.237Z","ticket":"CAS-0277793","field":"reply","from":"","to":"Nespecificat Registratura Aspectele sesizate nu se confirmă, numărul de înmatriculare fiind introdus greșit. Auto în cauză deține autorizație pentru loc de parcare nenominal."}
+{"at":"2026-12-01T11:45:37.322Z","ticket":"CAS-0277806","field":"status","from":"O","to":"C"}
+{"at":"2026-12-01T11:45:37.322Z","ticket":"CAS-0277806","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-01T11:45:37.322Z","ticket":"CAS-0277806","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații. Numarul de inmatriculare din sesizare nu coincide cu cel al autoturismului. \nVă mulțumim!"}
+{"at":"2026-12-01T11:45:37.322Z","ticket":"CAS-0277807","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

@@ -6,12 +6,23 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Trasare parcare · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277808</link>
+    <guid isPermaLink="false">CAS-0277808</guid>
+    <pubDate>Tue, 01 Dec 2026 11:45:34 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>loc nenominal in gis, marcat cu galben pe jos. cineva a turnat vopsea peste pentru a nu se mai vedea marcajul c-3</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277806</link>
     <guid isPermaLink="false">CAS-0277806</guid>
     <pubDate>Tue, 01 Dec 2026 11:24:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații. Numarul de inmatriculare din sesizare nu coincide cu cel al autoturismului. 
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
@@ -687,16 +698,6 @@ aceleași autotursime parcate în același loc. Și-au luat înștiințarile de 
     <pubDate>Fri, 20 Nov 2026 16:55:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>acces blocat la trotuar, iar la sinele de tren se poate circula pe un singur sens.</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275709</link>
-    <guid isPermaLink="false">CAS-0275709</guid>
-    <pubDate>Fri, 20 Nov 2026 14:56:05 GMT</pubDate>
-    <category>Altele</category>
-    <description>Va rog sa luati masuri cu privire la cainii care s au inmultit pe Lunca Bisericii si Aleea Mizil.
-
-Răspuns: Declinat competenta redirectionare ASPA Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>
