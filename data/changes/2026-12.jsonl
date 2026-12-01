@@ -235,3 +235,4 @@
 {"at":"2026-12-01T19:30:50.900Z","ticket":"CAS-0277881","field":"status","from":"O","to":"C"}
 {"at":"2026-12-01T19:30:50.900Z","ticket":"CAS-0277881","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-01T19:30:50.900Z","ticket":"CAS-0277881","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nNU ESTE VIZIBIL MARCAJUL GALBEN ,LA SOL."}
+{"at":"2026-12-01T19:45:37.986Z","ticket":"CAS-0277899","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
