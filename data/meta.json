@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-11-30T23:15:41.122Z",
-  "lastChange": "2026-11-30T23:15:41.122Z",
+  "lastRun": "2026-12-01T00:01:05.629Z",
+  "lastChange": "2026-12-01T00:01:05.629Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2129,
-    "added": 0,
+    "fetched": 2180,
+    "added": 2,
     "updated": 2,
     "removed": 0,
     "changes": 6
   },
   "totals": {
-    "incidents": 48335,
+    "incidents": 48337,
     "open": 2110,
     "months": [
       "2026-05",
@@ -20,19 +20,20 @@
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ]
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-11-30T23:15:41.122Z",
+    "asOf": "2026-12-01T00:01:05.629Z",
     "days": 30,
     "open": 2110,
     "total": 201,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 35,
+        "open": 34,
         "n": 7
       },
       "3": {
@@ -57,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 31,
+        "open": 32,
         "n": 4
       },
       "9": {
@@ -107,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 16,
+        "open": 17,
         "n": 1
       },
       "19": {
@@ -142,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 568,
+        "open": 567,
         "n": 2
       },
       "32": {
@@ -153,6 +154,7 @@
     }
   },
   "changeMonths": [
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ]
 }
