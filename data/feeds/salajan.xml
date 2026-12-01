@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277828</link>
+    <guid isPermaLink="false">CAS-0277828</guid>
+    <pubDate>Tue, 01 Dec 2026 14:13:13 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>În parcarea situată în fața blocului 1G de pe Aleea Fizicienilor nr. 14,  este parcată de aproximativ o lună o motocicletă din care curge ulei.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277824</link>
     <guid isPermaLink="false">CAS-0277824</guid>
@@ -620,17 +628,6 @@ Va multumim. </description>
     <pubDate>Fri, 27 Nov 2026 19:12:58 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Arbore inclinat, foarte mare, plop, jumate uscat, periculos lasat spre carosabil...rog toaletati sau taiat cu totul</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277287</link>
-    <guid isPermaLink="false">CAS-0277287</guid>
-    <pubDate>Fri, 27 Nov 2026 19:10:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 22:55. Autovehiculul la care faceti referire ocupa locul de parcare indicat, motiv pentru care au fost aplicate masurile legale care se impun, conform HCGMB nr 124/2008. 
-Va multumim.</description>
   </item>
 </channel>
 </rss>
