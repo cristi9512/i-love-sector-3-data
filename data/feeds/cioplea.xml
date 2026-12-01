@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277896</link>
+    <guid isPermaLink="false">CAS-0277896</guid>
+    <pubDate>Tue, 01 Dec 2026 19:19:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașini parcate neregulamentar. Blochează accesul pe trotuar al persoanelor cu dizabilități locomotorii.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277859</link>
     <guid isPermaLink="false">CAS-0277859</guid>
@@ -636,16 +644,6 @@ La momentul efectuarii verificarilor, asectele sesizate nu se confirma, autoturi
     <description>Pe Str. Odobești nr. 11, Bl. T1 (în spatele blocului, lângă parc), autoturismul cu nr. B 106 TPI este staționat neregulamentar pe marcajul hașurat de interzicere și pe banda de circulație (peste săgeata de direcție), îngreunând traficul pe alee și blocând accesul (intrarea și ieșirea) la locurile de parcare din zonă.
 
 Răspuns: In locatie  au fost aplicate masurile legale conform OUG 195/2002 r </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277070</link>
-    <guid isPermaLink="false">CAS-0277070</guid>
-    <pubDate>Thu, 26 Nov 2026 19:16:57 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe Str. Odobești nr. 11, Bl. T1 (în spatele blocului, lângă parc), autoturismul cu nr. B 106 TPI este staționat neregulamentar pe marcajul hașurat de interzicere și pe banda de circulație (peste săgeata de direcție), îngreunând traficul pe alee și blocând accesul (intrarea și ieșirea) la locurile de parcare din zonă.
-
-Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,75 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277899</link>
+    <guid isPermaLink="false">CAS-0277899</guid>
+    <pubDate>Tue, 01 Dec 2026 19:29:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>dacis alba cj14dke</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277898</link>
+    <guid isPermaLink="false">CAS-0277898</guid>
+    <pubDate>Tue, 01 Dec 2026 19:25:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277897</link>
+    <guid isPermaLink="false">CAS-0277897</guid>
+    <pubDate>Tue, 01 Dec 2026 19:24:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277896</link>
+    <guid isPermaLink="false">CAS-0277896</guid>
+    <pubDate>Tue, 01 Dec 2026 19:19:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașini parcate neregulamentar. Blochează accesul pe trotuar al persoanelor cu dizabilități locomotorii.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277895</link>
+    <guid isPermaLink="false">CAS-0277895</guid>
+    <pubDate>Tue, 01 Dec 2026 19:18:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277894</link>
+    <guid isPermaLink="false">CAS-0277894</guid>
+    <pubDate>Tue, 01 Dec 2026 19:17:38 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>copacul nou plantat trebuie adus la starea inițială. 
+Adresa: Pictor Nicolae Grigorescu Nr.65</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277893</link>
+    <guid isPermaLink="false">CAS-0277893</guid>
+    <pubDate>Tue, 01 Dec 2026 19:16:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+va rog sa veriicati daca urmatoarele masini au abonament pentru parcare nenominala. Sunt stationate pe strada Voronet in zona numerelor 3-7-10.
+VS14BXC
+CV15LAU
+B333XBT
+B624TIO
+CT33AAN
+B101TFS
+B104JXA
+DB13XRZ
+B12PTK
+B48RZV
+Multumesc</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277892</link>
     <guid isPermaLink="false">CAS-0277892</guid>
@@ -105,12 +174,15 @@ Va mulumesc.</description>
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 20.40.MENTIONAM FAPTUL CA LOCUL DE PARCARE NU ESTE MARCAT CA SI NENOMINAL,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE CONF.346/2022.VOM ANUNTA SERVICIUL TRASARI IN VEDEREA REMEDIERII SITUATIEI ,RESPECTIV MARCAREA LOCULUI.VA MULTUMIM.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277881</link>
     <guid isPermaLink="false">CAS-0277881</guid>
     <pubDate>Tue, 01 Dec 2026 18:05:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA!
+NU ESTE VIZIBIL MARCAJUL GALBEN ,LA SOL.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -635,120 +707,6 @@ Răspuns: IN URMA VERIFICARILOR AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</d
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:12 însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277839</link>
-    <guid isPermaLink="false">CAS-0277839</guid>
-    <pubDate>Tue, 01 Dec 2026 15:12:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 18:00.
-
-Răspuns: LOCATIA A FOST VERIFICATA, AUTOTURISMUL NU A FOST IDENTIFICAT</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277838</link>
-    <guid isPermaLink="false">CAS-0277838</guid>
-    <pubDate>Tue, 01 Dec 2026 15:11:56 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 504 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!.....................</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277837</link>
-    <guid isPermaLink="false">CAS-0277837</guid>
-    <pubDate>Tue, 01 Dec 2026 15:03:33 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>**CĂTRE: Direcția Generală de Poliție Locală Sector 3**
-
-**Subiect: Sesizare privind depozitarea repetată a deșeurilor în spațiile comune ale imobilului și punerea în pericol a siguranței locatarilor**
-
-Stimați reprezentanți ai Poliției Locale Sector 3,
-
-Prin prezenta, vă aduc la cunoștință o situație repetitivă privind depozitarea unor cantități considerabile de deșeuri și obiecte în spațiile comune ale imobilului situat la adresa [adresa imobilului], sector 3, București.
-
-Această situație a fost semnalată anterior Poliției Locale a Municipiului București, în data de 25.11.2026, fiind comunicat telefonic numărul de sesizare 6769. În urma sesizării, doi agenți ai Poliției Locale s-au deplasat la fața locului pentru constatarea situației.
-
-Cu toate acestea, în data de 01.12.2026, fapta s-a repetat, fiind depozitate din nou cantități considerabile de deșeuri în spațiile comune ale imobilului.
-
-Conform fotografiilor anexate, realizate în data de 01.12.2026, la ora 11:48, se poate observa acumularea unui număr mare de saci cu deșeuri, ambalaje, materiale metalice, textile și alte obiecte, inclusiv în imediata apropiere a scării de acces.
-
-Totodată, solicit verificarea situației referitoare la apartamentul nr. 10, situat la etajul 3, precum și la dependința aferentă acestuia, situată la etajul 4, cu acces prin scara de serviciu, unde am semnalat anterior existența unor cantități considerabile de deșeuri.
-
-Depozitarea repetată a acestor materiale în spațiile comune ale imobilului generează:
-
-- afectarea dreptului locatarilor de a utiliza în mod normal proprietatea comună;
-- îngreunarea circulației și a accesului în imobil;
-- riscuri de insalubritate și apariție a dăunătorilor;
-- riscuri de accidentare cauzate de materialele metalice depozitate necorespunzător;
-- creșterea riscului de incendiu prin acumularea materialelor combustibile;
-- posibilitatea îngreunării evacuării locatarilor și a intervenției echipajelor de urgență.
-
-Având în vedere cele prezentate, vă solicit:
-
-1. Deplasarea în regim de urgență a unui echipaj al Poliției Locale Sector 3 pentru constatarea situației.
-2. Identificarea persoanelor responsabile și aplicarea sancțiunilor contravenționale prevăzute de legislația în vigoare.
-3. Dispunerea, în limitele competențelor legale, a măsurilor necesare pentru evacuarea integrală a deșeurilor și igienizarea spațiilor comune afectate.
-4. Verificarea situației apartamentului nr. 10 și a dependinței aferente acestuia, în limitele atribuțiilor legale ale instituției.
-5. Colaborarea cu Poliția Locală a Municipiului București în vederea verificării constatărilor și măsurilor dispuse anterior.
-6. Adoptarea unor măsuri concrete pentru prevenirea repetării acestor fapte.
-7. Sesizarea instituțiilor competente în domeniul securității la incendiu și al sănătății publice, dacă situația constatată impune acest lucru.
-
-Precizez că nu este vorba despre un incident izolat, ci despre o situație repetitivă, care persistă în pofida sesizărilor și intervenției anterioare a Poliției Locale.
-
-Solicit ca intervenția instituției dumneavoastră să nu se limiteze la simpla constatare a situației, ci să conducă la luarea unor măsuri efective pentru remedierea acesteia și prevenirea repetării faptelor.
-
-Vă solicit comunicarea numărului de înregistrare al prezentei petiții, precum și transmiterea unui răspuns scris, în termenul legal, cu privire la rezultatul verificărilor, măsurile dispuse și eventualele sancțiuni aplicate, în limitele permise de lege.
-
-**Anexe:** 3 fotografii realizate în data de 01.12.2026, ora 11:48.
-
-Cu stimă,
-
-Dobrescu Petrică-Cornel
-
-Data: 01.12.2026</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277836</link>
-    <guid isPermaLink="false">CAS-0277836</guid>
-    <pubDate>Tue, 01 Dec 2026 15:00:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277835</link>
-    <guid isPermaLink="false">CAS-0277835</guid>
-    <pubDate>Tue, 01 Dec 2026 14:59:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277834</link>
-    <guid isPermaLink="false">CAS-0277834</guid>
-    <pubDate>Tue, 01 Dec 2026 14:58:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza strada
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277833</link>
-    <guid isPermaLink="false">CAS-0277833</guid>
-    <pubDate>Tue, 01 Dec 2026 14:38:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună seara!
-pentru a prelua și verifica sesizarea dumneavoastră este necesar cel putin o fotografie elocventă.</description>
   </item>
 </channel>
 </rss>
