@@ -7,6 +7,22 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277882</link>
+    <guid isPermaLink="false">CAS-0277882</guid>
+    <pubDate>Tue, 01 Dec 2026 18:09:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277880</link>
+    <guid isPermaLink="false">CAS-0277880</guid>
+    <pubDate>Tue, 01 Dec 2026 18:01:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277878</link>
     <guid isPermaLink="false">CAS-0277878</guid>
     <pubDate>Tue, 01 Dec 2026 17:53:21 GMT</pubDate>
@@ -14,20 +30,24 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277875</link>
     <guid isPermaLink="false">CAS-0277875</guid>
     <pubDate>Tue, 01 Dec 2026 17:40:57 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277846</link>
     <guid isPermaLink="false">CAS-0277846</guid>
     <pubDate>Tue, 01 Dec 2026 16:23:24 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>parcata lipit de trecerea de pietoni in afara locurilor de parcare. B157EFA .</description>
+    <description>parcata lipit de trecerea de pietoni in afara locurilor de parcare. B157EFA .
+
+Răspuns: Auto este parcat pe un loc de parcare</description>
   </item>
   <item>
     <title>Taxe şi impozite · În lucru · Balta Albă - Titan</title>
@@ -559,26 +579,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 18.00,AUTO LA CA
     <description>Bună ziua , 
 În grădina blocului w1 din strada Nicolae Grigorescu nr 2 este un arbore care în urma rafalelor de vânt s-a rupt . Menționez ca în grădină aceasta sunt mai mulți arbori uscați și am făcut sesizare și în 2025 și în 2026 fără nici un rezultat . 
 Vă rog să interveniți!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277525</link>
-    <guid isPermaLink="false">CAS-0277525</guid>
-    <pubDate>Sun, 29 Nov 2026 13:00:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE,TARIF ORAR PLATIT.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277523</link>
-    <guid isPermaLink="false">CAS-0277523</guid>
-    <pubDate>Sun, 29 Nov 2026 12:59:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 16.45,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
