@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277794</link>
+    <guid isPermaLink="false">CAS-0277794</guid>
+    <pubDate>Tue, 01 Dec 2026 10:52:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277793</link>
     <guid isPermaLink="false">CAS-0277793</guid>
@@ -620,14 +628,6 @@ Răspuns: In urma verificarilor autoturismul nu a fost gasit in locatie.</descri
     <description>Ati putea inlocui, va rugam, pubela de gunoi deteriorata ,tabla de sah invechita si sa montati banci si pentru acea masa?
 
 Multumim</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277459</link>
-    <guid isPermaLink="false">CAS-0277459</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:31 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Obiect urban deteriorat in parc</description>
   </item>
 </channel>
 </rss>
