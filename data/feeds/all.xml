@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277847</link>
+    <guid isPermaLink="false">CAS-0277847</guid>
+    <pubDate>Tue, 01 Dec 2026 16:29:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277846</link>
+    <guid isPermaLink="false">CAS-0277846</guid>
+    <pubDate>Tue, 01 Dec 2026 16:23:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcata lipit de trecerea de pietoni in afara locurilor de parcare. B157EFA .</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Lipscani</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277845</link>
     <guid isPermaLink="false">CAS-0277845</guid>
@@ -254,12 +270,14 @@ Dobrescu Petrică-Cornel
 Data: 01.12.2026</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277836</link>
     <guid isPermaLink="false">CAS-0277836</guid>
     <pubDate>Tue, 01 Dec 2026 15:00:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
@@ -740,31 +758,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Buna ziua,
 Pe starda Sapte Drumuri iluminatul trotuarelor este insufiecient, fapt pentru care va rugam sa imbunatati iluminatul acestora.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277787</link>
-    <guid isPermaLink="false">CAS-0277787</guid>
-    <pubDate>Tue, 01 Dec 2026 10:20:35 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-Marti, 01.12.2026, ziua din saptamana pentru ridicarea gunoiului menajer umed, am primit email ca am depus gunoi neconform, desi ca intotdeauna, am depus doar deseu umed in tomberonul marcat pentru gunoiul umed.
-Mentionez ca langa tomberolnul meu mai erau si alte tomberoane cu gunoi neridicate de angajatii de la salubritate, apartinand scarii 1, eu avand contract separat, la scara 2.
-Contractul meu este inregistrat cu nr. 20846 din 27.01.2023, pentru 3 persoane, fiind achitat la zi.
-Astfel, am rugamintea sa dispuneti revenirea masinii de gunoi pentru a ridica gunoiul meu menajer umed.
-Pentru a nu mai fi confuzie, am mutat tomberonul mai indreptul imobilului, pentru a nu mai fi confundat cu cele ale scarii 1.
-Atasez poza cu pozitia tomberoanelor aflate dimineata si mesajul email primit.
-Va multumesc si va stau la dispozitie pentru completari.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277786</link>
-    <guid isPermaLink="false">CAS-0277786</guid>
-    <pubDate>Tue, 01 Dec 2026 09:55:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La fața locului aspectele sesizate nu se confirmă întrucât locul de parcare nu este marcat corespunzător ca loc de parcare nenominal, în zonă fiind locuri de parcare de reședință.</description>
   </item>
 </channel>
 </rss>
