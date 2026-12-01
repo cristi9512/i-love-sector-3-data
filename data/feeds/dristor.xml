@@ -6,6 +6,33 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277777</link>
+    <guid isPermaLink="false">CAS-0277777</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:39 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>grupuri de “colindatori” cu boxe la maximum. nu vom scapa iar de ei toata luna pana nu vor fi amendati</description>
+  </item>
+  <item>
+    <title>Mașini ridicate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277776</link>
+    <guid isPermaLink="false">CAS-0277776</guid>
+    <pubDate>Tue, 01 Dec 2026 07:59:43 GMT</pubDate>
+    <category>Mașini ridicate</category>
+    <description>- parcat pe zona hașurată  
+- blocat intrare în parc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277773</link>
+    <guid isPermaLink="false">CAS-0277773</guid>
+    <pubDate>Tue, 01 Dec 2026 07:49:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+Din cauza masinilor parcate in dreptul gardului,locurile de parcare devin greu accesibile.In plus,circulatia pe alee se ingreuneaza.Va rog sa luati masuri.
+Multumesc</description>
+  </item>
+  <item>
     <title>Reabilitare blocuri · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277757</link>
     <guid isPermaLink="false">CAS-0277757</guid>
@@ -605,40 +632,6 @@ Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r
     <description>B33TKN masina parcata pe trotuar
 
 Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276865</link>
-    <guid isPermaLink="false">CAS-0276865</guid>
-    <pubDate>Thu, 26 Nov 2026 02:52:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina parcată pe trotuar de 4 zile . și în fiecare noapte aceași poveste. in spatele ei altă mașină parcată asemănător. strada Râmnicu Vâlcea 4-6 în spatele blocului pe lângă centrala termica.
-
-Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276856</link>
-    <guid isPermaLink="false">CAS-0276856</guid>
-    <pubDate>Wed, 25 Nov 2026 21:49:44 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Aleea școlarilor colț cu Mihai Bravu.
-Lucrările de asfaltare nu se fac la miezul nopții
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, aspectele sesizate nu se confirma, la momentul efectuarii verificarilor in locatie, nu se executau lucrari de asfaltare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276843</link>
-    <guid isPermaLink="false">CAS-0276843</guid>
-    <pubDate>Wed, 25 Nov 2026 20:36:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite (fotografia atasata sesizarii) detine autorizatie de parcare nenominala pentru zona B-8.
-Va recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmatriculare al autovehiculelor asupra carora doriti sa intervenim, in caz contrar vor fi dispuse masuri sanctionare cf.Lg.61/1991, pentru alarmarea nejustificata a organelor de ordine publica.</description>
   </item>
 </channel>
 </rss>
