@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277918</link>
+    <guid isPermaLink="false">CAS-0277918</guid>
+    <pubDate>Tue, 01 Dec 2026 21:57:37 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Doresc sa sesizez depozitarea unei cantitati mari de deseuri pe spatiu privat si domeniu public in sector2, pe Bd 1Decembrie 1918 nr 7C</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277917</link>
+    <guid isPermaLink="false">CAS-0277917</guid>
+    <pubDate>Tue, 01 Dec 2026 21:51:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcheaza frecvent pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277916</link>
     <guid isPermaLink="false">CAS-0277916</guid>
@@ -188,12 +204,14 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL A FOST ID
 Răspuns: In urma verificarii sesizarii conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277897</link>
     <guid isPermaLink="false">CAS-0277897</guid>
     <pubDate>Tue, 01 Dec 2026 19:24:20 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC DE PARCARE NENOMINAL, FIIND INTOCMITA DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -560,22 +578,6 @@ Răspuns: Autoturismului reclamat i s-a aplicat înștiițare.</description>
     <pubDate>Tue, 01 Dec 2026 17:02:11 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-3, precum și pentru zonele B-19,B-2,</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277858</link>
-    <guid isPermaLink="false">CAS-0277858</guid>
-    <pubDate>Tue, 01 Dec 2026 17:01:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă adresez rugămintea de a dispune măsurile necesare în vederea trasării unor locuri special amenajate în vederea parcării regulamentare a acestor autoturisme. În cazul în care această activitate nu este posibilă, vă adresez rugămintea de a dispune măsurile necesare în vederea montării stâlpilor cu parcare interzisă deoarece, pe această stradă sunt parcate mașini haotic și pe partea stângă și pe partea dreaptă iar accesul este îngreunat dacă persoana care intră pe această stradă are o mașină mai mare. Totodată, menționez faptul ca, urmare a acestor parcări haotice pe această stradă, în cazul unui eveniment nefericit, o mașină de pompieri nu poate pătrunde la timp în locațiile de interes. Vă mulțumesc</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277857</link>
-    <guid isPermaLink="false">CAS-0277857</guid>
-    <pubDate>Tue, 01 Dec 2026 17:00:48 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Vă adresez rugămintea de a dispune măsurile necesare în vederea trasării unor locuri special amenajate în vederea parcării regulamentare a acestor autoturisme. În cazul în care această activitate nu este posibilă, vă adresez rugămintea de a dispune măsurile necesare în vederea montării stâlpilor cu parcare interzisă deoarece, pe această stradă sunt parcate mașini haotic și pe partea stângă și pe partea dreaptă iar accesul este îngreunat dacă persoana care intră pe această stradă are o mașină mai mare. Totodată, menționez faptul ca, urmare a acestor parcări haotice pe această stradă, în cazul unui eveniment nefericit, o mașină de pompieri nu poate pătrunde la timp în locațiile de interes. Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>
