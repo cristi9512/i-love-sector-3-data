@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-01T05:15:37.970Z",
-  "lastChange": "2026-12-01T05:15:37.970Z",
+  "lastRun": "2026-12-01T05:45:40.950Z",
+  "lastChange": "2026-12-01T05:45:40.950Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2133,
+    "fetched": 2534,
     "added": 1,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 48339,
-    "open": 2112,
+    "incidents": 48340,
+    "open": 2113,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-01T05:15:37.970Z",
+    "asOf": "2026-12-01T05:45:40.950Z",
     "days": 30,
-    "open": 2112,
+    "open": 2113,
     "total": 201,
     "byCategory": {
       "2": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 13,
+        "open": 14,
         "n": 0
       },
       "22": {
