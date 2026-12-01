@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277879</link>
+    <guid isPermaLink="false">CAS-0277879</guid>
+    <pubDate>Tue, 01 Dec 2026 17:59:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism parcat pe loc destinat persoanelor cu dizabilitati. Fara achitare tarif si fara autorizatie.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277841</link>
     <guid isPermaLink="false">CAS-0277841</guid>
@@ -685,18 +693,6 @@ Menționez că poarta respectivă reprezintă calea de acces auto către proprie
 Mulțumesc!
 
 Răspuns: Trimis raspuns trimis raspuns email Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275897</link>
-    <guid isPermaLink="false">CAS-0275897</guid>
-    <pubDate>Sat, 21 Nov 2026 10:04:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua
-Doresc sa sesizez parcare neregulamentara pe trotuar. Nu am putut folosi trotuarul sa merg cu carutul copilului.
-Multumesc
-
-Răspuns: Auto a parasit locatia.</description>
   </item>
 </channel>
 </rss>

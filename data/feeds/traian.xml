@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277877</link>
+    <guid isPermaLink="false">CAS-0277877</guid>
+    <pubDate>Tue, 01 Dec 2026 17:49:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277848</link>
     <guid isPermaLink="false">CAS-0277848</guid>
@@ -622,15 +630,6 @@ Răspuns: In urma verificarilor, autoturismul a fost identificat fiind intocmita
     <category>Altele</category>
     <description>Buna ziua, pentru mizeria asta  am eliberat locul de parcare, va rog sa trimiteti pe cineva sa faca curatenie cum
 Trebuie</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276504</link>
-    <guid isPermaLink="false">CAS-0276504</guid>
-    <pubDate>Tue, 24 Nov 2026 11:50:49 GMT</pubDate>
-    <category>Altele</category>
-    <description>Primăria nu respectă programul de făcut curățenie, respectiv între orele 11 si 13. Așa cum se observă în fotografie utilajul stă pe avarie mizeria nu este strânsă la ora 13:40. Este un singur utilaj care sigur că nici n are cum să facă fata. 
-Vă somez să opriți acest program strict populist până o să fiți în stare să respectați programul. dacă îmi spuneți să scot mașina între 11 și 13:00 de ce la ora 13:50 se face încă curat ? Cat va mai bateti joc de cetateni ? Abia astept alegerile.</description>
   </item>
 </channel>
 </rss>

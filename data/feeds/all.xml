@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277879</link>
+    <guid isPermaLink="false">CAS-0277879</guid>
+    <pubDate>Tue, 01 Dec 2026 17:59:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism parcat pe loc destinat persoanelor cu dizabilitati. Fara achitare tarif si fara autorizatie.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277878</link>
+    <guid isPermaLink="false">CAS-0277878</guid>
+    <pubDate>Tue, 01 Dec 2026 17:53:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277877</link>
+    <guid isPermaLink="false">CAS-0277877</guid>
+    <pubDate>Tue, 01 Dec 2026 17:49:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277876</link>
     <guid isPermaLink="false">CAS-0277876</guid>
@@ -46,12 +70,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277871</link>
     <guid isPermaLink="false">CAS-0277871</guid>
     <pubDate>Tue, 01 Dec 2026 17:35:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: NU SE POT LUA MASURI, MARCAJ ILIZIBIL</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -70,12 +96,14 @@
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277868</link>
     <guid isPermaLink="false">CAS-0277868</guid>
     <pubDate>Tue, 01 Dec 2026 17:30:48 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: REVENITI CU O ALTA SESIZARE UNDE SA ATASATI O FOTOGRAFIE IN CARE SA FIE EVIDENTIAT TIPUL LOCULUI DE PARCARE</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -102,12 +130,15 @@
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277864</link>
     <guid isPermaLink="false">CAS-0277864</guid>
     <pubDate>Tue, 01 Dec 2026 17:16:21 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul A........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: BUNĂ SEARA!
+AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -710,35 +741,6 @@ Avand in vedere vremea din weekend, au cazut din nou crengi pe parcare si alee;
 Va rog sa luati masuri pentru toaletarea copacilor uscati si as dori o solutie pentru relocarea locului de parcare; 
 Multumesc 
 Loredana Tuinea</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277819</link>
-    <guid isPermaLink="false">CAS-0277819</guid>
-    <pubDate>Tue, 01 Dec 2026 13:22:00 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-Pe Str Minis, nr.8, bl.PM91, sc 1, în grădină din față blocului se află un copac uscat care riscă să cadă peste mașinile parcate sau peste trecători de pe trotuar.
-
-Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277818</link>
-    <guid isPermaLink="false">CAS-0277818</guid>
-    <pubDate>Tue, 01 Dec 2026 13:05:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-
-Prin aceasta sesizare va aduc la cunostinta un fenomen des intalnit in aceasta zona si anume parcarea masinilor complet pe trotuar. Aceste masini sunt parcate de-a lungul bulevardului pana la intersectia cu strada Marului.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277817</link>
-    <guid isPermaLink="false">CAS-0277817</guid>
-    <pubDate>Tue, 01 Dec 2026 12:57:16 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>stâlp iluminat  in mijlocul trotuarului</description>
   </item>
 </channel>
 </rss>
