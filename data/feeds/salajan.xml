@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277983</link>
+    <guid isPermaLink="false">CAS-0277983</guid>
+    <pubDate>Wed, 02 Dec 2026 11:03:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua, semnalez faptul că sunt autoturisme parcate  pe locurile B6 care stationează atât  pe timp de zi, cât și de noapte, împiedicând accesul celor care au dreptul să folosească aceste locuri la liber. Vă rog să verificați dacă mașinile parcate pe loturile 15, 21, 22 au dreptul să stea în parcare, deoarece sunt discuții pe tema aceasta între noi proprietarii. Eu m-am ales cu mașina zgâriată și cu ștergătoarele rupte din cauza asta. Mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277979</link>
     <guid isPermaLink="false">CAS-0277979</guid>
@@ -609,14 +617,6 @@ Răspuns: Echipajul a ajuns in locatia sesizata de dvs, dar nu s-a putut lua leg
     <pubDate>Sun, 29 Nov 2026 05:41:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna ziua ! La intrarea în parcare se parchează neregulamentar îngreunând accesul în parcare ! Situația se repetă zilnic !</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277453</link>
-    <guid isPermaLink="false">CAS-0277453</guid>
-    <pubDate>Sun, 29 Nov 2026 05:35:07 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună ziua! În urma vântului puternic , copacul care este la parcarea mea ( parcare cu nr 47 ) din strada prevederii nr 10 bl D5  , cred ca a iesit din rădăcină sau nu știu dar cert este ca s- a aplecat destul de mult peste mașina , îmi este teama ca la condițiile meteo cu vânt puternic , paote cădea peste mașina , și nu doresc acest lucru , va multumesc!</description>
   </item>
 </channel>
 </rss>

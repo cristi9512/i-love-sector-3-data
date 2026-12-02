@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277983</link>
+    <guid isPermaLink="false">CAS-0277983</guid>
+    <pubDate>Wed, 02 Dec 2026 11:03:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua, semnalez faptul că sunt autoturisme parcate  pe locurile B6 care stationează atât  pe timp de zi, cât și de noapte, împiedicând accesul celor care au dreptul să folosească aceste locuri la liber. Vă rog să verificați dacă mașinile parcate pe loturile 15, 21, 22 au dreptul să stea în parcare, deoarece sunt discuții pe tema aceasta între noi proprietarii. Eu m-am ales cu mașina zgâriată și cu ștergătoarele rupte din cauza asta. Mulțumesc!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277982</link>
     <guid isPermaLink="false">CAS-0277982</guid>
     <pubDate>Wed, 02 Dec 2026 11:00:45 GMT</pubDate>
@@ -550,16 +558,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita 
     <pubDate>Tue, 01 Dec 2026 23:45:37 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277923</link>
-    <guid isPermaLink="false">CAS-0277923</guid>
-    <pubDate>Tue, 01 Dec 2026 23:44:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>
