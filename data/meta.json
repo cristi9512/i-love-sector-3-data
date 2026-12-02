@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-02T08:59:38.719Z",
-  "lastChange": "2026-12-02T08:59:38.719Z",
+  "lastRun": "2026-12-02T09:15:41.689Z",
+  "lastChange": "2026-12-02T09:15:41.689Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2213,
+    "fetched": 2160,
     "added": 2,
-    "updated": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 6
+    "changes": 0
   },
   "totals": {
-    "incidents": 48551,
-    "open": 2172,
+    "incidents": 48553,
+    "open": 2174,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-02T08:59:38.719Z",
+    "asOf": "2026-12-02T09:15:41.689Z",
     "days": 30,
-    "open": 2172,
+    "open": 2174,
     "total": 210,
     "byCategory": {
       "2": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 28,
+        "open": 29,
         "n": 0
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 222,
+        "open": 223,
         "n": 2
       },
       "15": {

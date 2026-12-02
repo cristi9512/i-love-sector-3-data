@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277969</link>
+    <guid isPermaLink="false">CAS-0277969</guid>
+    <pubDate>Wed, 02 Dec 2026 09:11:44 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Rugăm trasarea parcării cu c5!  Parcarea 27</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277958</link>
     <guid isPermaLink="false">CAS-0277958</guid>
@@ -646,16 +654,6 @@ Aceasta este a 3 a sesizare pe care o trimit catre Primaria sect 3. in legatura 
     <category>Toaletare/Tăiere arbori</category>
     <description>Bună ziua. Vă rog să ne ajutați cu toaletarea unui copac care a distrus deja fațada laterală a blocului U6, str Rășinari nr 1. Am atașat captură din Google Maps cu copacul și locul în care se află, in dreptul parcării laterale dintre blocurile U6 și U2.
 Vă mulțumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277349</link>
-    <guid isPermaLink="false">CAS-0277349</guid>
-    <pubDate>Sat, 28 Nov 2026 09:30:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>loc moto 4 si loc moto 5 ocupat de auto mitsubishi colt negru. parcare 2016_1 la intrarea in parculetul de copii, pin harta.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată la ora 22:48, la momentul verificării, locurile special amenajate pentru motociclete fiind libere. Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului care ocupă locul de parcare și tipul de parcaj ocupat.</description>
   </item>
 </channel>
 </rss>
