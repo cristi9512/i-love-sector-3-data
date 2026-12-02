@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277997</link>
+    <guid isPermaLink="false">CAS-0277997</guid>
+    <pubDate>Wed, 02 Dec 2026 12:38:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277996</link>
     <guid isPermaLink="false">CAS-0277996</guid>
@@ -46,12 +54,14 @@
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277991</link>
     <guid isPermaLink="false">CAS-0277991</guid>
     <pubDate>Wed, 02 Dec 2026 11:56:57 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 03.12.2026 18:00.</description>
+    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 03.12.2026 18:00.
+
+Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
@@ -155,12 +165,14 @@ Subliniez faptul că scopul instalării unui sistem de semaforizare ar trebui s�
     <description>Bună ziua, semnalez faptul că sunt autoturisme parcate  pe locurile B6 care stationează atât  pe timp de zi, cât și de noapte, împiedicând accesul celor care au dreptul să folosească aceste locuri la liber. Vă rog să verificați dacă mașinile parcate pe loturile 15, 21, 22 au dreptul să stea în parcare, deoarece sunt discuții pe tema aceasta între noi proprietarii. Eu m-am ales cu mașina zgâriată și cu ștergătoarele rupte din cauza asta. Mulțumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277982</link>
     <guid isPermaLink="false">CAS-0277982</guid>
     <pubDate>Wed, 02 Dec 2026 11:00:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării.</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
@@ -572,14 +584,6 @@ A cazut un cablu pe strada si este fix pe mijlocul strazii. Multumesc</descripti
     <pubDate>Wed, 02 Dec 2026 06:01:10 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>teren neimprejmuit, cu vegetatie si gunoi, folosit ca parcare de anumiti conducatori auto care trec peste trotuar, il distrug si aduc noroi pe sosea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277937</link>
-    <guid isPermaLink="false">CAS-0277937</guid>
-    <pubDate>Wed, 02 Dec 2026 05:59:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>auto stationate pe trotuar, blocheaza complet troturarul din fata salii de sport Neighbourhood gym (Gura fagetului 107)</description>
   </item>
 </channel>
 </rss>
