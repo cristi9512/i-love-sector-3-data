@@ -1204,3 +1204,12 @@
 {"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0277939","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0277939","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
 {"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0278134","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278124","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278124","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278124","field":"reply","from":"","to":"Nespecificat Registratura Ajunsi la fata locului auto reclamat nu a mai fost depistat in locatie."}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278125","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278125","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0278125","field":"reply","from":"","to":"Nespecificat Registratura Ajunsi la fata locului am constatat ca auto indicat in sesizare se afla parcat la un loc de parcare de resedinta nominal."}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0277931","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0277931","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T22:30:58.773Z","ticket":"CAS-0277931","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
