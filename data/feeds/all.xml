@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277958</link>
+    <guid isPermaLink="false">CAS-0277958</guid>
+    <pubDate>Wed, 02 Dec 2026 08:11:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277957</link>
     <guid isPermaLink="false">CAS-0277957</guid>
@@ -555,16 +563,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL A FOST ID
     <pubDate>Tue, 01 Dec 2026 19:29:35 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>dacis alba cj14dke</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277898</link>
-    <guid isPermaLink="false">CAS-0277898</guid>
-    <pubDate>Tue, 01 Dec 2026 19:25:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarii sesizarii conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat.</description>
   </item>
 </channel>
 </rss>
