@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277955</link>
+    <guid isPermaLink="false">CAS-0277955</guid>
+    <pubDate>Wed, 02 Dec 2026 07:40:39 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Locurile au ramas netrasate de 3 saptamani de la incheierea lucrarilor</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277954</link>
     <guid isPermaLink="false">CAS-0277954</guid>
@@ -554,16 +562,6 @@ Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC
     <pubDate>Tue, 01 Dec 2026 19:19:19 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Mașini parcate neregulamentar. Blochează accesul pe trotuar al persoanelor cu dizabilități locomotorii.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277895</link>
-    <guid isPermaLink="false">CAS-0277895</guid>
-    <pubDate>Tue, 01 Dec 2026 19:18:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. Va rugam reveniti cu o noua sesizarea ,unde sa atasati fotografii cu autovehiculul reclamat care sa contina in mod vizibil nr de inmatriculare.</description>
   </item>
 </channel>
 </rss>

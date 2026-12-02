@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-02T07:30:50.094Z",
-  "lastChange": "2026-12-02T07:30:50.094Z",
+  "lastRun": "2026-12-02T07:45:37.184Z",
+  "lastChange": "2026-12-02T07:45:37.184Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2402,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2195,
+    "added": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 4
+    "changes": 0
   },
   "totals": {
-    "incidents": 48537,
-    "open": 2164,
+    "incidents": 48538,
+    "open": 2165,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-02T07:30:50.094Z",
+    "asOf": "2026-12-02T07:45:37.184Z",
     "days": 30,
-    "open": 2164,
+    "open": 2165,
     "total": 208,
     "byCategory": {
       "2": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 27,
+        "open": 28,
         "n": 0
       },
       "13": {
