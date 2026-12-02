@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278122</link>
+    <guid isPermaLink="false">CAS-0278122</guid>
+    <pubDate>Wed, 02 Dec 2026 20:41:09 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna seara. De cateva zile nu exista lumina stradala in zona strazii Anastasie Panu. Este foarte periculos si neplacut , mai ales ca acum se face noapte devreme. Va rog sa luati masuri pentru remediere.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278121</link>
+    <guid isPermaLink="false">CAS-0278121</guid>
+    <pubDate>Wed, 02 Dec 2026 20:35:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașină parcată pe trotuar. de 3 luni de zile nu ați mai venit la nicio sesizare. cât va mai bateți joc de cetățenii acestui sector?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278120</link>
     <guid isPermaLink="false">CAS-0278120</guid>
@@ -48,12 +64,14 @@ Intrarea Barsei 2, în lateralul blocului M12</description>
     <description>Autovehiculul cu numarul O........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278115</link>
     <guid isPermaLink="false">CAS-0278115</guid>
     <pubDate>Wed, 02 Dec 2026 20:02:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Ajunsi la fata locului am constatat ca auto B 34 XAY ocupa fara drept un loc de parcare nenominal in Aleea Florin Ciungan nr.7, motiv pentru care a fost intocmita documentatia in vederea sanctionarii ulterioare.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -547,23 +565,6 @@ NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOC
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO LA CARE SE FACE REFERIRE A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278062</link>
-    <guid isPermaLink="false">CAS-0278062</guid>
-    <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-Având in vedere faptul ca am mai facut o sesizare si nu s a întâmplat nimic, revin cu rugămintea de a ne sprijini in toaletare copacilor care afecteaza masinile stationate pe lovule de parcare de pe Strada Dimitrie Stelaru * parcarea br 1) in dreptul bisericii. Menționez ca sunt foarte uscați si vor avaria mașinile. Pentru o identificare mai ușoară va rog sa ma contactați. 0728889967- Jean Comanescu</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278061</link>
-    <guid isPermaLink="false">CAS-0278061</guid>
-    <pubDate>Wed, 02 Dec 2026 16:47:17 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna seara, fac si aici solicitare deoarece pe numarul salubritati numai raspunde nimeni de ceva timp. In Aleea Apostol Margarit nr 2 si 3 in gradina blocului si pe aleile de acces sunt foarte multe frunze si crengi rupte. Va rog sa luati masuri urgente. Multumesc</description>
   </item>
 </channel>
 </rss>
