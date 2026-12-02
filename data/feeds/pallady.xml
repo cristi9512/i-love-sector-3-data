@@ -6,6 +6,19 @@
   <description>Cele mai noi sesizări din zona Pallady</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278043</link>
+    <guid isPermaLink="false">CAS-0278043</guid>
+    <pubDate>Wed, 02 Dec 2026 16:01:07 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,
+Apreciem cu totii efortul continuu depus de dumneavoastra pentru imbunatatirea infrastructurii in sectorul 3.
+Din pacate semafoarele instalate in rondul de la iesirea din complexul Auchan/Ikea cu strada Nicolae Teclu si bretelele aferente de sub pasaj incurca foarte mult traficul.
+Va rog sa analizati trecerea semafoarelor in intermitent si lasarea circulatiei ca si sens giratoriu. Cat timp nu au functionat semafoarele traficul era fluid si fara cozi. Cand au fost pornite s-a instalat haosul, se formeaza cozi uriase pe toate caile de acces iar in weekend zona devine efectiv nefrecventabila.
+Cu stima,
+Dan Negru</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Pallady</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277642</link>
     <guid isPermaLink="false">CAS-0277642</guid>
@@ -688,16 +701,6 @@ Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serv
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.
 </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0267390</link>
-    <guid isPermaLink="false">CAS-0267390</guid>
-    <pubDate>Sat, 17 Oct 2026 10:48:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate pe locurile destinate persoanelor cu dizabilități, femeilor însărcinate sau persoanelor însoțite de copii sub 5 ani fără să aibă acest drept
-
-Răspuns: In urma sesizarii dumneavoastra se efectueaza verificari in vederea identificarii si sanctionarii conducatorilor auto stationate neregulamentar.</description>
   </item>
 </channel>
 </rss>
