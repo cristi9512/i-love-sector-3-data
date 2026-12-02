@@ -6,6 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277952</link>
+    <guid isPermaLink="false">CAS-0277952</guid>
+    <pubDate>Wed, 02 Dec 2026 07:15:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina stationata pe trecerea de pietoni pe strada Penes Curcanul</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277951</link>
+    <guid isPermaLink="false">CAS-0277951</guid>
+    <pubDate>Wed, 02 Dec 2026 07:04:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuarul este blocat cu mașini și o ghena de gunoi, pietonii nu au pe unde trece. se descarcă marfa in stradă și se blochează traficul pe o banda complet. dimineața este haos.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277950</link>
+    <guid isPermaLink="false">CAS-0277950</guid>
+    <pubDate>Wed, 02 Dec 2026 07:02:12 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua. In acest moment 02.12.2026 se executa lucrări de reabilitare trotuar pe Str. Rosu Nicolae , sector 3. La.nr. 15a domnii nu au observat ca este un garaj si au uitat sa pună bordura corespunzătoare. Rog remediere. Pe șantier nu am cu cine discuta.
+Adrian Toporan- 0756195129</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277949</link>
     <guid isPermaLink="false">CAS-0277949</guid>
@@ -549,37 +574,6 @@ DB13XRZ
 B12PTK
 B48RZV
 Multumesc</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277892</link>
-    <guid isPermaLink="false">CAS-0277892</guid>
-    <pubDate>Tue, 01 Dec 2026 19:08:43 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Bună seara.
-Am văzut ca în această seară mașina de gunoi a intrat în complex deși accesul este privat și gunoaiele sunt în exteriorul complexului. De asemenea au dărâmat și o cameră de luat vederi amplasată pe stâlp. 
-
-De ce a intrat în complex mașina de gunoi?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277891</link>
-    <guid isPermaLink="false">CAS-0277891</guid>
-    <pubDate>Tue, 01 Dec 2026 19:06:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor in locatie, am constatat ca locul de parcare nu este sistematizat la sol cu culoarea galben.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277890</link>
-    <guid isPermaLink="false">CAS-0277890</guid>
-    <pubDate>Tue, 01 Dec 2026 19:06:36 GMT</pubDate>
-    <category>Altele</category>
-    <description>Pe strada Anastasie Panu 19 nu functioneaza iluminatul public intre strada Vlaicu Voda si Str Morilor din 26.11.2026. La fel si pe strada Mihail Foisoreanu. 
-Rog verificare si remedierea problemei.
-Multumesc!</description>
   </item>
 </channel>
 </rss>
