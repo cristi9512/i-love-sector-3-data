@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277982</link>
+    <guid isPermaLink="false">CAS-0277982</guid>
+    <pubDate>Wed, 02 Dec 2026 11:00:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277981</link>
+    <guid isPermaLink="false">CAS-0277981</guid>
+    <pubDate>Wed, 02 Dec 2026 10:58:35 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua, va rog sa verificati zona din spatele sălii Gloria care a tot fost ocolita. Parcarile nu sunt trasate in totalitate, inca sunt zone netrasate motiv ca ar fi proprietate privata, adica cineva detine o strada. Salubrizarea nu este prioritara in acea zona, in permanenta este mizerie. Este o zona aglomerata dar si cumva ascunsa, deobicei se face frumos la bulevardele mari. Va multumesc!</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277980</link>
     <guid isPermaLink="false">CAS-0277980</guid>
@@ -152,12 +168,14 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277966</link>
     <guid isPermaLink="false">CAS-0277966</guid>
     <pubDate>Wed, 02 Dec 2026 08:38:07 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Auto reclamat are tariful orar achitat. Va aducem la cunostinta faptul ca sunteti pasibila de sanctine cf legii 61/1991, daca veti mai alerta in mod nejustificat echipajele Politiei Locale Sector 3.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
@@ -544,26 +562,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita 
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277922</link>
-    <guid isPermaLink="false">CAS-0277922</guid>
-    <pubDate>Tue, 01 Dec 2026 23:43:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277921</link>
-    <guid isPermaLink="false">CAS-0277921</guid>
-    <pubDate>Tue, 01 Dec 2026 23:06:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 23
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIA INDICATA.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
