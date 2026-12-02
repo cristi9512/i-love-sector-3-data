@@ -1225,3 +1225,9 @@
 {"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278129","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278129","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278129","field":"reply","from":"","to":"Nespecificat Registratura Ajunsi la fata locului am constatat ca auto indicat in sesizare se afla parcat pe un loc de parcare de resedinta nominal, drept pentru care nu se pot lua masurile legale in absenta detinatorului locului de parcare."}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278134","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278134","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T23:15:42.156Z","ticket":"CAS-0278134","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, am constatat ca locul de parcare nu este sistematizat vizibil la sol cu culoarea galben, fapt pentru care sesizarea va fii transmisa serviciului competent."}
