@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277927</link>
+    <guid isPermaLink="false">CAS-0277927</guid>
+    <pubDate>Wed, 02 Dec 2026 04:17:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mi-ați închis sesizarea anterioară pe motiv ca nu exista indicator de oprire/stationare interzisa. Păi ar trebui să faceți ceva în acest sens pentru ca nici eu nu ar trebui să fiu obligat să opresc de fiecare dată când vin mașini din sens opus , doar pentru simplul motiv ca unii au ales să îngusteze strada parcându-și mașinile neregulamentar acolo.
+Dacă vreți s-o luăm legal , nici strada nu este marcata cu dublu sens de circulație + locuri de parcare</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277916</link>
     <guid isPermaLink="false">CAS-0277916</guid>
@@ -724,14 +733,6 @@ recent s-au facut lucrari la trotuarele de pe strada drumul gura putnei pe parte
     <description>Langa complexul Astorium Life,care are parcare proprie,stationeaza in permanenta masini care ingreuneaza traficul pe o strada oricum ingusta si aglomerata.
 
 Răspuns: LA MOMENTUL VERIFCARILOR IN LOCATIE,AU FOST CONSTATATE URMATOARELE:IN ZONA INDICATA NU EXISTA MONTAT INDICATOR RUTIER OPRIREA INTERZISA.SE RECOMANDA MONTAREA ACESTORA IN VEDEREA LUARII MASURILOR LEGALE CE SE IMPUN.</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275420</link>
-    <guid isPermaLink="false">CAS-0275420</guid>
-    <pubDate>Thu, 19 Nov 2026 14:38:46 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Miros puternic de gunoi in jur de ora 17:00, se resimte pe toata strada si intra in casa, trebuie inchise geamurile.</description>
   </item>
 </channel>
 </rss>
