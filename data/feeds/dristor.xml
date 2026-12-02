@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278068</link>
+    <guid isPermaLink="false">CAS-0278068</guid>
+    <pubDate>Wed, 02 Dec 2026 17:00:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278054</link>
     <guid isPermaLink="false">CAS-0278054</guid>
@@ -619,14 +627,6 @@ Răspuns: BUNĂ SEARA!
 CONFORM ADRESEI TRIMISE ,
 AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ,
 NU A FOST IDENTIFICAT IN LOCAȚIE LA ORA 16:33.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277187</link>
-    <guid isPermaLink="false">CAS-0277187</guid>
-    <pubDate>Fri, 27 Nov 2026 10:56:31 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Rog marcare spatiu minim de trotuar/ acces gradina. In urma retrasarii acest loc de parcare este impracticabil 11 fost 13. Spatiul ramas intre gard si masina de langa este foarte mic,  daca parchează in margine nu se mai poate coborî din masina de gard sau auto de langa, mai ales daca auto e lata si persoana supraponderala si are nevoie de spațiu.  solicitatrea o fac la rugămintea persoanei care detine locul 13, B68NVR.</description>
   </item>
 </channel>
 </rss>

@@ -901,3 +901,15 @@
 {"at":"2026-12-02T16:30:55.589Z","ticket":"CAS-0278050","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-02T16:45:42.504Z","ticket":"CAS-0278056","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-02T16:45:42.504Z","ticket":"CAS-0278055","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278058","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278058","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278058","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 18:53, însă, autoturismul în cauză nu a mai fost identificat în locație."}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278052","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278052","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278052","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278011","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278011","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278011","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278030","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278030","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T17:01:09.370Z","ticket":"CAS-0278030","field":"reply","from":"","to":"Nespecificat Registratura in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}

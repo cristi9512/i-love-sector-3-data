@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Spații verzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278061</link>
+    <guid isPermaLink="false">CAS-0278061</guid>
+    <pubDate>Wed, 02 Dec 2026 16:47:17 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Buna seara, fac si aici solicitare deoarece pe numarul salubritati numai raspunde nimeni de ceva timp. In Aleea Apostol Margarit nr 2 si 3 in gradina blocului si pe aleile de acces sunt foarte multe frunze si crengi rupte. Va rog sa luati masuri urgente. Multumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278060</link>
+    <guid isPermaLink="false">CAS-0278060</guid>
+    <pubDate>Wed, 02 Dec 2026 16:45:56 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278059</link>
     <guid isPermaLink="false">CAS-0278059</guid>
@@ -54,12 +70,14 @@
     <description>In continuare trotuarul de pe strada Agricultori nr 150 -nr 136 este ocupat de masini. va rugam sa eliberati trotuarul pentru pietoni. va multuim.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278030</link>
     <guid isPermaLink="false">CAS-0278030</guid>
     <pubDate>Wed, 02 Dec 2026 15:27:14 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata/blocheaza vizibilitatea</description>
+    <description>Auto parcat pe zona hasurata/blocheaza vizibilitatea
+
+Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Altele · În lucru · Baba Novac</title>
@@ -71,12 +89,14 @@
 Multumesc</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278011</link>
     <guid isPermaLink="false">CAS-0278011</guid>
     <pubDate>Wed, 02 Dec 2026 14:08:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni
+
+Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -573,24 +593,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <description>Auto blocheaza trotuarul
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277739</link>
-    <guid isPermaLink="false">CAS-0277739</guid>
-    <pubDate>Mon, 30 Nov 2026 20:17:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina stationata ilegal si incurca circulatia.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277737</link>
-    <guid isPermaLink="false">CAS-0277737</guid>
-    <pubDate>Mon, 30 Nov 2026 20:06:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO</description>
   </item>
 </channel>
 </rss>
