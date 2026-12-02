@@ -6,6 +6,40 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277933</link>
+    <guid isPermaLink="false">CAS-0277933</guid>
+    <pubDate>Wed, 02 Dec 2026 05:45:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 24 AHV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277932</link>
+    <guid isPermaLink="false">CAS-0277932</guid>
+    <pubDate>Wed, 02 Dec 2026 05:38:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277931</link>
+    <guid isPermaLink="false">CAS-0277931</guid>
+    <pubDate>Wed, 02 Dec 2026 05:34:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua! 
+Pe strada Plesesti se afla o mașină Dacia care parcată de 2 zile in dreptul coșurilor de gunoi și blochează și circulația . 
+mai jos aveți poze .</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277930</link>
+    <guid isPermaLink="false">CAS-0277930</guid>
+    <pubDate>Wed, 02 Dec 2026 05:33:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277929</link>
     <guid isPermaLink="false">CAS-0277929</guid>
@@ -558,42 +592,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: REVENITI CU ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDENTIT TIPUL LOCULUI DE PARCARE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277873</link>
-    <guid isPermaLink="false">CAS-0277873</guid>
-    <pubDate>Tue, 01 Dec 2026 17:37:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>9 masini parcate pe trotuar in fata oficului postal</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277872</link>
-    <guid isPermaLink="false">CAS-0277872</guid>
-    <pubDate>Tue, 01 Dec 2026 17:36:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR NU SE POT LUA MASURILE LEGALE, MARCAJ ILIZIBIL!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277871</link>
-    <guid isPermaLink="false">CAS-0277871</guid>
-    <pubDate>Tue, 01 Dec 2026 17:35:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: NU SE POT LUA MASURI, MARCAJ ILIZIBIL</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277870</link>
-    <guid isPermaLink="false">CAS-0277870</guid>
-    <pubDate>Tue, 01 Dec 2026 17:32:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
   </item>
 </channel>
 </rss>
