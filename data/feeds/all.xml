@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277988</link>
+    <guid isPermaLink="false">CAS-0277988</guid>
+    <pubDate>Wed, 02 Dec 2026 11:43:28 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>La șantierul de la adăpostul de câini de pe Luncă Jaristei nu se respectă deloc orele de liniște, chiar și după ce le-am semnalizat asta. La ora asta se taie cu flexul și muncitorii urlă unii la ceilalți</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277987</link>
+    <guid isPermaLink="false">CAS-0277987</guid>
+    <pubDate>Wed, 02 Dec 2026 11:40:31 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Bună ziua in data de 24 noiembrie am gasit semnul de circulație indoit si de atunci si până acum nu s-a sesizat nimeni (Poliția locală etc) si se  parcheaza neregulamentar pe colt între cele doua semne de circulație .Va rog Repoziționarea semnului de circulatie pentru a putea urca /coborî din masina (daca parchez cu fața nu pot deschide usa dreapta spate de semnul de circulație) dar si intrarea si ieșire din parcare fără alte manevre .cod parcare 621.
+Mulțumesc.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277986</link>
     <guid isPermaLink="false">CAS-0277986</guid>
@@ -570,26 +587,6 @@ Răspuns: au fost luate masurile legae</description>
     <pubDate>Wed, 02 Dec 2026 05:19:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277928</link>
-    <guid isPermaLink="false">CAS-0277928</guid>
-    <pubDate>Wed, 02 Dec 2026 05:06:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277927</link>
-    <guid isPermaLink="false">CAS-0277927</guid>
-    <pubDate>Wed, 02 Dec 2026 04:17:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mi-ați închis sesizarea anterioară pe motiv ca nu exista indicator de oprire/stationare interzisa. Păi ar trebui să faceți ceva în acest sens pentru ca nici eu nu ar trebui să fiu obligat să opresc de fiecare dată când vin mașini din sens opus , doar pentru simplul motiv ca unii au ales să îngusteze strada parcându-și mașinile neregulamentar acolo.
-Dacă vreți s-o luăm legal , nici strada nu este marcata cu dublu sens de circulație + locuri de parcare</description>
   </item>
 </channel>
 </rss>
