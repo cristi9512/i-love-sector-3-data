@@ -877,3 +877,7 @@
 {"at":"2026-12-02T14:45:48.065Z","ticket":"CAS-0278014","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T14:45:48.065Z","ticket":"CAS-0278014","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-02T14:45:48.065Z","ticket":"CAS-0278014","field":"reply","from":"","to":"Nespecificat Registratura La fata locului auto reclamat nu a fost identificat in locatie . "}
+{"at":"2026-12-02T15:30:50.928Z","ticket":"CAS-0278024","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-02T15:30:50.928Z","ticket":"CAS-0278023","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T15:30:50.928Z","ticket":"CAS-0278023","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T15:30:50.928Z","ticket":"CAS-0278023","field":"reply","from":"","to":"Nespecificat Registratura Autovehiculul atasat in plasna foto nu ocupa un loc de parcare sistematizat pe raza sectorului 3."}
