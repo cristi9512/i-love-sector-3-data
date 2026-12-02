@@ -491,3 +491,12 @@
 {"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"reply","from":"","to":"Nespecificat Registratura Autoturismul la care faceți referire nu face obiectul sesizării întrucât ocupă un loc de parcare nominal, nu nenominal. Pentru soluționarea sesizării trebuie să fiți deținătorul autorizației de parcare pentru locul respectiv."}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277968","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277968","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277968","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dvs. la ora 11:30 însă, la momentul verificării nu au fost constatate aspectele reclamate; locația va rămâne în atenția polițiștilor locali, din cadrul Direcției Ordine Publică și Control.\nVă mulțumim!"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277907","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277907","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Declinat competenţa"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277907","field":"reply","from":"","to":"Declinat competenta trimis email Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277961","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277961","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T10:15:38.639Z","ticket":"CAS-0277961","field":"reply","from":"","to":"Nespecificat Registratura Autototurismul la care faceți referire nu se mai afla în locație la momentul sosirii echipajului."}
