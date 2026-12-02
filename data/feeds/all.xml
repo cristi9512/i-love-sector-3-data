@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278107</link>
+    <guid isPermaLink="false">CAS-0278107</guid>
+    <pubDate>Wed, 02 Dec 2026 19:39:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278106</link>
+    <guid isPermaLink="false">CAS-0278106</guid>
+    <pubDate>Wed, 02 Dec 2026 19:33:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278105</link>
     <guid isPermaLink="false">CAS-0278105</guid>
@@ -557,30 +573,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Wed, 02 Dec 2026 16:13:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina blocheaza calea de acces in curete ( garaj) in repetate randuri; am sunat sa mute masina, mi s-a spus ca vin in 5 minute. Dupa 30 de minute am sunat iar insa au tel inchis. E aceeasi masina de la sesizarea trecuta.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278047</link>
-    <guid isPermaLink="false">CAS-0278047</guid>
-    <pubDate>Wed, 02 Dec 2026 16:07:42 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna seara
-Am rugămintea să toaletați/tăiați (daca este cazul) acest arbore din spatele blocului V31 sc C, deoarece poate să cadă oricând pe mașinile parcate, trotuar sau
- carosabil. 
-Menționez faptul că sâmbătă, 28 nov 2026, când a fost cod galben de vânt pomul s-a aplecat mai mult decât era înainte. 
-În momentul în care se va prezenta o echipă să constate și să evalueze situația acestui arbore, o puteți contacta pe Dna președinte a acestei asociații, Ecaterina Brâncoveanu, tel 0766.475871.
-Aștept confirmarea, inregistrarea și rezolvarea acestei sesizări.
-Va mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278045</link>
-    <guid isPermaLink="false">CAS-0278045</guid>
-    <pubDate>Wed, 02 Dec 2026 16:04:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare nu se afla in locatie la momentul verificarilor. O seara buna va doresc!</description>
   </item>
 </channel>
 </rss>

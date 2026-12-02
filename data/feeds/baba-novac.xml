@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278107</link>
+    <guid isPermaLink="false">CAS-0278107</guid>
+    <pubDate>Wed, 02 Dec 2026 19:39:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278106</link>
+    <guid isPermaLink="false">CAS-0278106</guid>
+    <pubDate>Wed, 02 Dec 2026 19:33:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278102</link>
     <guid isPermaLink="false">CAS-0278102</guid>
@@ -567,30 +583,6 @@ posibil sa fie o teava sparta sub acest pământ. apa nu se scurge deloc in păm
 va rog sa verificați.
 
 multumesc</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277788</link>
-    <guid isPermaLink="false">CAS-0277788</guid>
-    <pubDate>Tue, 01 Dec 2026 10:22:39 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua,
-Pe starda Sapte Drumuri iluminatul trotuarelor este insufiecient, fapt pentru care va rugam sa imbunatati iluminatul acestora.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277787</link>
-    <guid isPermaLink="false">CAS-0277787</guid>
-    <pubDate>Tue, 01 Dec 2026 10:20:35 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-Marti, 01.12.2026, ziua din saptamana pentru ridicarea gunoiului menajer umed, am primit email ca am depus gunoi neconform, desi ca intotdeauna, am depus doar deseu umed in tomberonul marcat pentru gunoiul umed.
-Mentionez ca langa tomberolnul meu mai erau si alte tomberoane cu gunoi neridicate de angajatii de la salubritate, apartinand scarii 1, eu avand contract separat, la scara 2.
-Contractul meu este inregistrat cu nr. 20846 din 27.01.2023, pentru 3 persoane, fiind achitat la zi.
-Astfel, am rugamintea sa dispuneti revenirea masinii de gunoi pentru a ridica gunoiul meu menajer umed.
-Pentru a nu mai fi confuzie, am mutat tomberonul mai indreptul imobilului, pentru a nu mai fi confundat cu cele ale scarii 1.
-Atasez poza cu pozitia tomberoanelor aflate dimineata si mesajul email primit.
-Va multumesc si va stau la dispozitie pentru completari.</description>
   </item>
 </channel>
 </rss>
