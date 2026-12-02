@@ -813,3 +813,13 @@
 {"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
 {"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0278001","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277990","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277990","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277990","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.\n"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277929","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277929","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277929","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277986","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277986","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T13:15:38.365Z","ticket":"CAS-0277986","field":"reply","from":"","to":"Nespecificat Registratura Persoanele aflate in imobil au fost invederate cu privire la respectarea normelor ce tin de convietuirea sociala conform LG.61/1991 si avertizate verbal . "}

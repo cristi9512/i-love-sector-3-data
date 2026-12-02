@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278002</link>
+    <guid isPermaLink="false">CAS-0278002</guid>
+    <pubDate>Wed, 02 Dec 2026 13:15:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278001</link>
     <guid isPermaLink="false">CAS-0278001</guid>
     <pubDate>Wed, 02 Dec 2026 13:00:42 GMT</pubDate>
@@ -96,12 +104,15 @@
 Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277990</link>
     <guid isPermaLink="false">CAS-0277990</guid>
     <pubDate>Wed, 02 Dec 2026 11:49:19 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
+</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -129,7 +140,7 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
 Mulțumesc.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277986</link>
     <guid isPermaLink="false">CAS-0277986</guid>
     <pubDate>Wed, 02 Dec 2026 11:23:04 GMT</pubDate>
@@ -146,7 +157,9 @@ Vă mulțumesc și aștept soluționarea cu celeritate a acestei sesizări.
 
 Pentru acces in scara va rog sa contactati administratorul scarii: +40722541169.
 
-Alexandra Mușat</description>
+Alexandra Mușat
+
+Răspuns: Persoanele aflate in imobil au fost invederate cu privire la respectarea normelor ce tin de convietuirea sociala conform LG.61/1991 si avertizate verbal . </description>
   </item>
   <item>
     <title>Străzi · În lucru · Industriilor</title>
@@ -576,14 +589,6 @@ A cazut un cablu pe strada si este fix pe mijlocul strazii. Multumesc</descripti
     <pubDate>Wed, 02 Dec 2026 06:17:55 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcare in intersectie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277942</link>
-    <guid isPermaLink="false">CAS-0277942</guid>
-    <pubDate>Wed, 02 Dec 2026 06:12:03 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto obstrucționează traficul și nu permite circulația în siguranță!</description>
   </item>
 </channel>
 </rss>
