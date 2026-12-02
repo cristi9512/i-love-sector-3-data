@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-02T09:30:56.855Z",
-  "lastChange": "2026-12-02T09:30:56.855Z",
+  "lastRun": "2026-12-02T09:45:40.097Z",
+  "lastChange": "2026-12-02T09:45:40.097Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2070,
+    "fetched": 2254,
     "added": 1,
-    "updated": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 48554,
-    "open": 2174,
+    "incidents": 48555,
+    "open": 2175,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-02T09:30:56.855Z",
+    "asOf": "2026-12-02T09:45:40.097Z",
     "days": 30,
-    "open": 2174,
+    "open": 2175,
     "total": 210,
     "byCategory": {
       "2": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 224,
+        "open": 225,
         "n": 2
       },
       "15": {
