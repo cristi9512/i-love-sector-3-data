@@ -917,3 +917,6 @@
 {"at":"2026-12-02T17:15:38.392Z","ticket":"CAS-0278026","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T17:15:38.392Z","ticket":"CAS-0278026","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-02T17:15:38.392Z","ticket":"CAS-0278026","field":"reply","from":"","to":"Nespecificat Registratura in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-02T17:30:52.982Z","ticket":"CAS-0278027","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T17:30:52.982Z","ticket":"CAS-0278027","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T17:30:52.982Z","ticket":"CAS-0278027","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului auto nu a foat depistat in locatie"}
