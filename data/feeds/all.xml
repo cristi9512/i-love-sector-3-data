@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277925</link>
+    <guid isPermaLink="false">CAS-0277925</guid>
+    <pubDate>Tue, 01 Dec 2026 23:47:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277924</link>
     <guid isPermaLink="false">CAS-0277924</guid>
     <pubDate>Tue, 01 Dec 2026 23:45:37 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277923</link>
     <guid isPermaLink="false">CAS-0277923</guid>
     <pubDate>Tue, 01 Dec 2026 23:44:16 GMT</pubDate>
@@ -46,12 +54,14 @@
     <description>Stationare pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277919</link>
     <guid isPermaLink="false">CAS-0277919</guid>
     <pubDate>Tue, 01 Dec 2026 22:17:40 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe spatiul verde</description>
+    <description>masina parcata pe spatiul verde
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Terenuri insalubre · În lucru · Malaxa - Faur</title>
@@ -131,12 +141,14 @@ Vă informez că am transmis o solicitare și către Direcția de Mediu a PMB. �
     <description>Această bordură este  o construcție autorizată de primărie ? Această  construcție este intre blocul 15 si parcul de copii.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277911</link>
     <guid isPermaLink="false">CAS-0277911</guid>
     <pubDate>Tue, 01 Dec 2026 20:37:59 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: AJUNSI  LA FATA LOCULUI AM CONSTATAT CA AUTO B 07 LTZ OCUPA ILEGAL UN LOC DE PARCARE NENOMINAL, DREPT PENTRU CARE AM INTOCMIT DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Brățării</title>
@@ -571,16 +583,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Tue, 01 Dec 2026 17:16:57 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277865</link>
-    <guid isPermaLink="false">CAS-0277865</guid>
-    <pubDate>Tue, 01 Dec 2026 17:16:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>
