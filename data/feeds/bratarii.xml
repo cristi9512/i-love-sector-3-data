@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278119</link>
+    <guid isPermaLink="false">CAS-0278119</guid>
+    <pubDate>Wed, 02 Dec 2026 20:25:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata care obstructioneaza accesul in parcare. Repetitiv acest auto parcheaza aici. Acum este si gheata pe jos si din neatentie se poate derapa si accidenta atat acest autoturism cat si cel personal.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278055</link>
     <guid isPermaLink="false">CAS-0278055</guid>
@@ -604,15 +612,6 @@ Răspuns: Vă comunicăm faptul că interfața celor de la PlatiOnline conține 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 19:56, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274355</link>
-    <guid isPermaLink="false">CAS-0274355</guid>
-    <pubDate>Sun, 15 Nov 2026 12:53:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>zeci de masini lasate langa drum in timp ce parcarea cu plata este goala cu zeci de locuri libere.
-nu vrea primaria sa faca bani?</description>
   </item>
 </channel>
 </rss>
