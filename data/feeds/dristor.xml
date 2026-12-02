@@ -6,7 +6,16 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Altele · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278073</link>
+    <guid isPermaLink="false">CAS-0278073</guid>
+    <pubDate>Wed, 02 Dec 2026 17:10:59 GMT</pubDate>
+    <category>Altele</category>
+    <description>A fost rupt si aruncat semnul de circulatie “Oprirea interzisa”.
+Rog remediere!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278068</link>
     <guid isPermaLink="false">CAS-0278068</guid>
     <pubDate>Wed, 02 Dec 2026 17:00:59 GMT</pubDate>
@@ -43,12 +52,14 @@ Ana-Maria David
     <description>Auto parcat pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278026</link>
     <guid isPermaLink="false">CAS-0278026</guid>
     <pubDate>Wed, 02 Dec 2026 15:20:10 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza coborarea de pe trotuar</description>
+    <description>Auto blocheaza coborarea de pe trotuar
+
+Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Altele · În lucru · Dristor</title>
@@ -614,19 +625,6 @@ Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA NU SE AFLA IN LOCATIE</descripti
 
 Răspuns: BUNĂ SEARA!
 AUTOTURISMUL RECLAMAT NU A FOST IDENTIFICAT IN LOCAȚIE LA ORA 16:38.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277211</link>
-    <guid isPermaLink="false">CAS-0277211</guid>
-    <pubDate>Fri, 27 Nov 2026 12:54:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,
-
-Răspuns: BUNĂ SEARA!
-CONFORM ADRESEI TRIMISE ,
-AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ,
-NU A FOST IDENTIFICAT IN LOCAȚIE LA ORA 16:33.</description>
   </item>
 </channel>
 </rss>
