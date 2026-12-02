@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277954</link>
+    <guid isPermaLink="false">CAS-0277954</guid>
+    <pubDate>Wed, 02 Dec 2026 07:24:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277953</link>
+    <guid isPermaLink="false">CAS-0277953</guid>
+    <pubDate>Wed, 02 Dec 2026 07:19:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277952</link>
     <guid isPermaLink="false">CAS-0277952</guid>
     <pubDate>Wed, 02 Dec 2026 07:15:32 GMT</pubDate>
@@ -49,12 +65,15 @@ Va rog sa trimiteti de urgenta o echipa pentru taierea arborelui din dreptul loc
 Mentionez ca nu mai pot parca pe locul atribuit si platit pentru ca riscul de prabusire este ridicat.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277947</link>
     <guid isPermaLink="false">CAS-0277947</guid>
     <pubDate>Wed, 02 Dec 2026 06:35:23 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
@@ -545,35 +564,6 @@ Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. Va rugam reveniti cu o noua sesizarea ,unde sa atasati fotografii cu autovehiculul reclamat care sa contina in mod vizibil nr de inmatriculare.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277894</link>
-    <guid isPermaLink="false">CAS-0277894</guid>
-    <pubDate>Tue, 01 Dec 2026 19:17:38 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>copacul nou plantat trebuie adus la starea inițială. 
-Adresa: Pictor Nicolae Grigorescu Nr.65</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277893</link>
-    <guid isPermaLink="false">CAS-0277893</guid>
-    <pubDate>Tue, 01 Dec 2026 19:16:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-va rog sa veriicati daca urmatoarele masini au abonament pentru parcare nenominala. Sunt stationate pe strada Voronet in zona numerelor 3-7-10.
-VS14BXC
-CV15LAU
-B333XBT
-B624TIO
-CT33AAN
-B101TFS
-B104JXA
-DB13XRZ
-B12PTK
-B48RZV
-Multumesc</description>
   </item>
 </channel>
 </rss>
