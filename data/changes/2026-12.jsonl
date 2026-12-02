@@ -1222,3 +1222,6 @@
 {"at":"2026-12-02T22:45:38.763Z","ticket":"CAS-0278131","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T22:45:38.763Z","ticket":"CAS-0278131","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-02T22:45:38.763Z","ticket":"CAS-0278131","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate, autoturismul a fost identificat in locatie, fiind dispusa masura ridicarii."}
+{"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T23:01:03.256Z","ticket":"CAS-0278001","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
