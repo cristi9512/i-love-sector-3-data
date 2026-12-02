@@ -1200,3 +1200,7 @@
 {"at":"2026-12-02T22:01:00.183Z","ticket":"CAS-0278128","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T22:01:00.183Z","ticket":"CAS-0278128","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-02T22:01:00.183Z","ticket":"CAS-0278128","field":"reply","from":"","to":"Nespecificat Registratura In urma analizarii si verificarii sesizarii in locatie, am constatat ca autoturismul in cauza detine autorizatie valabila pentru locurile nenominale."}
+{"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0277939","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0277939","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0277939","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
+{"at":"2026-12-02T22:15:40.961Z","ticket":"CAS-0278134","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
