@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278051</link>
+    <guid isPermaLink="false">CAS-0278051</guid>
+    <pubDate>Wed, 02 Dec 2026 16:14:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentara</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278049</link>
+    <guid isPermaLink="false">CAS-0278049</guid>
+    <pubDate>Wed, 02 Dec 2026 16:13:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278046</link>
+    <guid isPermaLink="false">CAS-0278046</guid>
+    <pubDate>Wed, 02 Dec 2026 16:04:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturisme parcate pe trotuar. În trecut s-au mai ridicat mașini din această locație, dar în continuare se parchează pe acest trotuar.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278035</link>
     <guid isPermaLink="false">CAS-0278035</guid>
@@ -626,32 +650,6 @@ Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autotu
     <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5
 
 Răspuns: conexată la sesizarea cu nr.447875, a fost întocmit un singur răspuns</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277415</link>
-    <guid isPermaLink="false">CAS-0277415</guid>
-    <pubDate>Sat, 28 Nov 2026 16:55:24 GMT</pubDate>
-    <category>Altele</category>
-    <description>Arbore căzut pericol de cadere in carosabil</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277396</link>
-    <guid isPermaLink="false">CAS-0277396</guid>
-    <pubDate>Sat, 28 Nov 2026 15:09:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Parcajul a fost verificat la ora 20:00, vehiculul la care faceți referire fiind găsit parcat pe un loc de parcare nominal, respectiv locul 2, bateria 135_1; potrivit prevederilor art.37 alin.(1) din regulamentul aprobat prin HCLS3 nr.346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona cu condiția afișării la loc vizibil a unui număr de telefon pentru a putea fi contactat, iar în maxim 5 minute de la momentul contactării de către titularul locului de parcare, este obligat să elibereze locul. </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277387</link>
-    <guid isPermaLink="false">CAS-0277387</guid>
-    <pubDate>Sat, 28 Nov 2026 13:51:27 GMT</pubDate>
-    <category>Altele</category>
-    <description>buna ziua, in dreptul locului de parcare nr 3 se surpa asfaltul.</description>
   </item>
 </channel>
 </rss>
