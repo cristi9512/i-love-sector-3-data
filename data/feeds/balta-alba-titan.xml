@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277959</link>
+    <guid isPermaLink="false">CAS-0277959</guid>
+    <pubDate>Wed, 02 Dec 2026 08:16:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Motocicleta parcată pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277947</link>
     <guid isPermaLink="false">CAS-0277947</guid>
@@ -577,16 +585,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 19.20,AUTO LA C
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: AM PRELUAT SI V ERIFICAT SESIZAREA DUMNEAVOASTRA ,ORELE 19.20,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ.</description>
-  </item>
-  <item>
-    <title>Animale de companie · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277569</link>
-    <guid isPermaLink="false">CAS-0277569</guid>
-    <pubDate>Sun, 29 Nov 2026 16:03:04 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>spatiul verde interzis animalelor de companie
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 18.20.IN LOCATIE AU FOST IDENTIFICATE 2 PERSOANE CU CAINI DE COMPANIE,ACESTEA FIIND AVERTIZATE VERBAL CONF.120/2010.AY PARASIT LOCATIA.VA MULTUMIM.</description>
   </item>
 </channel>
 </rss>
