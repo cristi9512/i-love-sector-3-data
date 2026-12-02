@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278001</link>
+    <guid isPermaLink="false">CAS-0278001</guid>
+    <pubDate>Wed, 02 Dec 2026 13:00:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina B507GMA, parcata neregulamentar pe strada, in fata scarii F a blocului G19.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278000</link>
+    <guid isPermaLink="false">CAS-0278000</guid>
+    <pubDate>Wed, 02 Dec 2026 12:53:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masinile blocheaza strada</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277999</link>
+    <guid isPermaLink="false">CAS-0277999</guid>
+    <pubDate>Wed, 02 Dec 2026 12:48:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașina parcată chiar pe aleea de intrare în bloc, fără exagerare mai avea puțin să fie chiar în scara blocului și nu este prima oară care o parchează așa</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277998</link>
+    <guid isPermaLink="false">CAS-0277998</guid>
+    <pubDate>Wed, 02 Dec 2026 12:47:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto ford bleu cu nr B 147 ERI parcat pe trotuar, pe Aleea Postavarul nr 1, in fata Bloc C3 Scara 5, langa ghene. auto forteaza pietonii pe strada si este si mai aproape de 25m de trecere de pietoni, obturand vederea participantilor la trafic care intra de pe Str Postavarul sau care ies din parcarea de bloc.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277997</link>
     <guid isPermaLink="false">CAS-0277997</guid>
@@ -552,38 +584,6 @@ A cazut un cablu pe strada si este fix pe mijlocul strazii. Multumesc</descripti
     <pubDate>Wed, 02 Dec 2026 06:12:03 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto obstrucționează traficul și nu permite circulația în siguranță!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277941</link>
-    <guid isPermaLink="false">CAS-0277941</guid>
-    <pubDate>Wed, 02 Dec 2026 06:07:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blochează parcarea și obstrucționează traficul!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277940</link>
-    <guid isPermaLink="false">CAS-0277940</guid>
-    <pubDate>Wed, 02 Dec 2026 06:07:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Blocurile din Aleea Solidaritatii 5 nu primesc caldura si apa calda. Caloriferele sunt cel mult caldute iar apa calda vine calaie, 5-7 minute apoi complet rece.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277939</link>
-    <guid isPermaLink="false">CAS-0277939</guid>
-    <pubDate>Wed, 02 Dec 2026 06:02:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina parcată pe trotuar</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277938</link>
-    <guid isPermaLink="false">CAS-0277938</guid>
-    <pubDate>Wed, 02 Dec 2026 06:01:10 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>teren neimprejmuit, cu vegetatie si gunoi, folosit ca parcare de anumiti conducatori auto care trec peste trotuar, il distrug si aduc noroi pe sosea</description>
   </item>
 </channel>
 </rss>

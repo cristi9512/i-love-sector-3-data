@@ -798,3 +798,18 @@
 {"at":"2026-12-02T12:45:44.519Z","ticket":"CAS-0270925","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T12:45:44.519Z","ticket":"CAS-0270925","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-02T12:45:44.519Z","ticket":"CAS-0270925","field":"reply","from":"","to":"Declinat competenta Transmis catre CMIPB prin adresa nr. 450215 "}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269338","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269338","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269338","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269349","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269349","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269349","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269354","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269354","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269354","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269358","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269358","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269358","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-02T13:01:03.278Z","ticket":"CAS-0269163","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
