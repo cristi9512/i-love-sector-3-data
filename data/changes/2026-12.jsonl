@@ -488,3 +488,6 @@
 {"at":"2026-12-02T08:59:38.719Z","ticket":"CAS-0277953","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T08:59:38.719Z","ticket":"CAS-0277953","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-02T08:59:38.719Z","ticket":"CAS-0277953","field":"reply","from":"","to":"Nespecificat Registratura ÎN URMA DISCUȚIEI TELEFONICE, VĂ RUGAM CA PE VIITOR SA VĂ ADRESAȚI POLIȚIEI LOCALE A MUNICIPIULUI BUCUREȘTI PENTRU OCUPAREA LOCURILOR DE PARCARE DE MARCATE CU CULOARE ALBASTRĂ. POLIȚIA LOCALĂ SECTOR 3 ARE COMPETENȚĂ PE LOCURILE DE PARCARE NOMINALE(MARCATE CU ALB) ȘI NENOMINALE(CELE MARCATE CU GALBEN)."}
+{"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T09:30:56.855Z","ticket":"CAS-0277963","field":"reply","from":"","to":"Nespecificat Registratura Autoturismul la care faceți referire nu face obiectul sesizării întrucât ocupă un loc de parcare nominal, nu nenominal. Pentru soluționarea sesizării trebuie să fiți deținătorul autorizației de parcare pentru locul respectiv."}
