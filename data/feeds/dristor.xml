@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278134</link>
+    <guid isPermaLink="false">CAS-0278134</guid>
+    <pubDate>Wed, 02 Dec 2026 21:59:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278133</link>
+    <guid isPermaLink="false">CAS-0278133</guid>
+    <pubDate>Wed, 02 Dec 2026 21:58:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278116</link>
     <guid isPermaLink="false">CAS-0278116</guid>
@@ -612,26 +628,6 @@ Astfel, pe timpul nopții, iluminatul respectiv produce o lumină artificială e
 Consider că iluminarea corespunzătoare a căilor de acces și a spațiilor comune reprezintă o necesitate și o măsură de siguranță, însă aceasta trebuie realizată în mod responsabil, fără a genera efecte negative asupra proprietăților învecinate și fără a afecta confortul celorlalți locatari.
 
 În acest sens, vă solicit să dispuneți verificarea corpului de iluminat și adoptarea unor măsuri concrete pentru remedierea situație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277297</link>
-    <guid isPermaLink="false">CAS-0277297</guid>
-    <pubDate>Fri, 27 Nov 2026 19:38:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: auto nu a fosgt depistat in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277275</link>
-    <guid isPermaLink="false">CAS-0277275</guid>
-    <pubDate>Fri, 27 Nov 2026 18:07:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara pe trotuar. In fiecare seara sunt parcate masini pe trotuar
-
-Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
   </item>
 </channel>
 </rss>
