@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278055</link>
+    <guid isPermaLink="false">CAS-0278055</guid>
+    <pubDate>Wed, 02 Dec 2026 16:29:43 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Groapa imensa aparuta dupa ploi.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278053</link>
+    <guid isPermaLink="false">CAS-0278053</guid>
+    <pubDate>Wed, 02 Dec 2026 16:22:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Urgent. E gheata. Nu se poate intra la locurile 12 13 14</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278015</link>
     <guid isPermaLink="false">CAS-0278015</guid>
@@ -597,25 +613,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 19:56, însă
     <category>Stationare neregulamentara</category>
     <description>zeci de masini lasate langa drum in timp ce parcarea cu plata este goala cu zeci de locuri libere.
 nu vrea primaria sa faca bani?</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274329</link>
-    <guid isPermaLink="false">CAS-0274329</guid>
-    <pubDate>Sun, 15 Nov 2026 10:43:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274318</link>
-    <guid isPermaLink="false">CAS-0274318</guid>
-    <pubDate>Sun, 15 Nov 2026 10:03:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: din fotografia trimisa in sesizare nu reiese clar ce numar de inmatriculare are autoturismul reclamat.
-Va rugam sa reveniti cu fotografii clare, de detaliu si ansambu ,din care sa reiasa ca autoturismul este parcat pe un loc sistematizat corespunzator.</description>
   </item>
 </channel>
 </rss>

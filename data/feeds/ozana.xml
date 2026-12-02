@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278052</link>
+    <guid isPermaLink="false">CAS-0278052</guid>
+    <pubDate>Wed, 02 Dec 2026 16:20:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278051</link>
     <guid isPermaLink="false">CAS-0278051</guid>
     <pubDate>Wed, 02 Dec 2026 16:14:28 GMT</pubDate>
@@ -640,16 +648,6 @@ Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autotu
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului și tipul de parcaj ocupat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277429</link>
-    <guid isPermaLink="false">CAS-0277429</guid>
-    <pubDate>Sat, 28 Nov 2026 19:48:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto mitsubishi colt culoare neagra, parcat pe locuri destinate moto fara plata taxei de parcare. bateria 2016_1 loc moto 5
-
-Răspuns: conexată la sesizarea cu nr.447875, a fost întocmit un singur răspuns</description>
   </item>
 </channel>
 </rss>
