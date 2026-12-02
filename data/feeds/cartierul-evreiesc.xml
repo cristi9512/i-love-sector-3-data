@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277943</link>
+    <guid isPermaLink="false">CAS-0277943</guid>
+    <pubDate>Wed, 02 Dec 2026 06:17:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare in intersectie</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277853</link>
     <guid isPermaLink="false">CAS-0277853</guid>
@@ -608,16 +616,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  MAI CONFIRMA , AUTO CE FACEA 
     <description>Vă sesizez o parcare neregulamentară B 99 HGX blocând accesul pietonilor pe trotuar în special cei cu cărucioare str.Negru Vodă nr.3.
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN TEREN SESIZAREA NU SE MAI CONFIRMA. ZONA RAMANE IN ATENTIE </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0273531</link>
-    <guid isPermaLink="false">CAS-0273531</guid>
-    <pubDate>Thu, 12 Nov 2026 00:40:21 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Petrecere in timpul saptamanii, se aude de la etajul 4 la etajul 6.Apartamentul cu problema este nr.40 la etajul 4
-
-Răspuns: S-A LUAT LEGATURA CU PERSOANA APARTAMENTULUI CU NR. 39,AU FOST APLICATE MASURILE LEGALE SI PERSOANEI IN CAUZA I S-AU ADUS LA CUNOSTINTA PREVEDERILE LG. 61/1991.</description>
   </item>
 </channel>
 </rss>

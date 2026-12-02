@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-02T06:15:43.039Z",
-  "lastChange": "2026-12-02T06:15:43.039Z",
+  "lastRun": "2026-12-02T06:30:49.729Z",
+  "lastChange": "2026-12-02T06:30:49.729Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2454,
-    "added": 5,
+    "fetched": 2604,
+    "added": 3,
     "updated": 1,
     "removed": 0,
-    "changes": 1
+    "changes": 3
   },
   "totals": {
-    "incidents": 48525,
-    "open": 2159,
+    "incidents": 48528,
+    "open": 2161,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-02T06:15:43.039Z",
+    "asOf": "2026-12-02T06:30:49.729Z",
     "days": 30,
-    "open": 2159,
+    "open": 2161,
     "total": 208,
     "byCategory": {
       "2": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 228,
+        "open": 229,
         "n": 9
       },
       "10": {
         "name": "Străzi",
-        "open": 404,
+        "open": 405,
         "n": 42
       },
       "11": {
