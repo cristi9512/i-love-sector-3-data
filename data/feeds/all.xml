@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277996</link>
+    <guid isPermaLink="false">CAS-0277996</guid>
+    <pubDate>Wed, 02 Dec 2026 12:28:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>a parcat pe trotuar deși sunt locuri cu plata disponibile</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277995</link>
+    <guid isPermaLink="false">CAS-0277995</guid>
+    <pubDate>Wed, 02 Dec 2026 12:21:26 GMT</pubDate>
+    <category>Altele</category>
+    <description>Bună ziua! Oare unde aș putea face o cerere pentru a se ține adunare generala în complexul în care locuiesc? Nu s a mai ținut de doi ani, iar administrația ne ignoră. Mulțumesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277994</link>
+    <guid isPermaLink="false">CAS-0277994</guid>
+    <pubDate>Wed, 02 Dec 2026 12:19:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua! Aceasta masina este plantata si incurca circulatia masinilor de ridicare deseuri sau de curierat...Nu are numar in geam in plus este lasata cu saptamanile. I-ati mai dat avertismente pana acum degeaba...chiar nu poate fi amendata? Locuri nenominale sunt foarte multe, dar prefera sa o planteze pe colturi...este si cu numar de Prahova...</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277993</link>
     <guid isPermaLink="false">CAS-0277993</guid>
@@ -556,33 +580,6 @@ A cazut un cablu pe strada si este fix pe mijlocul strazii. Multumesc</descripti
     <pubDate>Wed, 02 Dec 2026 05:59:11 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>auto stationate pe trotuar, blocheaza complet troturarul din fata salii de sport Neighbourhood gym (Gura fagetului 107)</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277936</link>
-    <guid isPermaLink="false">CAS-0277936</guid>
-    <pubDate>Wed, 02 Dec 2026 05:58:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră, însă, autoturismul în cauză nu a mai fost identificat în locație.
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277935</link>
-    <guid isPermaLink="false">CAS-0277935</guid>
-    <pubDate>Wed, 02 Dec 2026 05:50:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277934</link>
-    <guid isPermaLink="false">CAS-0277934</guid>
-    <pubDate>Wed, 02 Dec 2026 05:47:03 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 122 ARF blocând accesul pietonilor pe trotuar în special cei cu cărucioare aleea Blăjel vis-a-vis de bloc V21B.</description>
   </item>
 </channel>
 </rss>
