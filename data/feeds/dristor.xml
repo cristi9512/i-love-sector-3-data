@@ -31,12 +31,14 @@ Rog remediere!</description>
     <description>Autovehiculul cu numarul T........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278054</link>
     <guid isPermaLink="false">CAS-0278054</guid>
     <pubDate>Wed, 02 Dec 2026 16:24:37 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 33</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 33
+
+Răspuns: CONFORM ADRESEI INDICATE,AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE.</description>
   </item>
   <item>
     <title>Altele · În lucru · Dristor</title>
