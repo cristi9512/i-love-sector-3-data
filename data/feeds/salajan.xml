@@ -6,7 +6,24 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278012</link>
+    <guid isPermaLink="false">CAS-0278012</guid>
+    <pubDate>Wed, 02 Dec 2026 14:10:32 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Buna seara.Pe strada Postavarul nr 1, intre scarile 3 si 4 , Bloc C3, este amplasat un tomberon stradal.Din pacate, acesta este folosit de locatari pentru a arunca gunoiul din casa! Acesta se umple zilnic si este transportat de personalul curatenie printre masini, producand daune acestora, deoarece este greu si efectiv este tarat pe jos! Se poate ridica  acest tomberon de pe strada, care nu este deloc util, mai ales ca nu este folosit pentru scopul pentru care a fost amplasat?
+Multumesc.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278010</link>
+    <guid isPermaLink="false">CAS-0278010</guid>
+    <pubDate>Wed, 02 Dec 2026 14:03:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278008</link>
     <guid isPermaLink="false">CAS-0278008</guid>
     <pubDate>Wed, 02 Dec 2026 14:00:14 GMT</pubDate>
@@ -613,22 +630,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 20.30,AUTO LA CA
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 20.20,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL  DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277519</link>
-    <guid isPermaLink="false">CAS-0277519</guid>
-    <pubDate>Sun, 29 Nov 2026 12:37:08 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>A cazut un copac in parcul din fata blocului</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277491</link>
-    <guid isPermaLink="false">CAS-0277491</guid>
-    <pubDate>Sun, 29 Nov 2026 09:24:54 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Unul dintre copacii din fața blocului s-a rupt din cauza vântului puternic și a căzut peste gard și peste băncile din părculeț</description>
   </item>
 </channel>
 </rss>

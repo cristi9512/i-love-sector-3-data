@@ -6,7 +6,48 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278013</link>
+    <guid isPermaLink="false">CAS-0278013</guid>
+    <pubDate>Wed, 02 Dec 2026 14:11:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua! La locația menționată in fiecare zi trotuarul este blocat de mașinile care încarcă și descarca colete din depozit ceea ce ne obliga sa mergem pe carcasa îl cu copii. Neapărat trebuie găsită o soluție, nu este in regulă sa facem slalom printre mașini cu cărucioarele de copii.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278012</link>
+    <guid isPermaLink="false">CAS-0278012</guid>
+    <pubDate>Wed, 02 Dec 2026 14:10:32 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Buna seara.Pe strada Postavarul nr 1, intre scarile 3 si 4 , Bloc C3, este amplasat un tomberon stradal.Din pacate, acesta este folosit de locatari pentru a arunca gunoiul din casa! Acesta se umple zilnic si este transportat de personalul curatenie printre masini, producand daune acestora, deoarece este greu si efectiv este tarat pe jos! Se poate ridica  acest tomberon de pe strada, care nu este deloc util, mai ales ca nu este folosit pentru scopul pentru care a fost amplasat?
+Multumesc.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278011</link>
+    <guid isPermaLink="false">CAS-0278011</guid>
+    <pubDate>Wed, 02 Dec 2026 14:08:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278010</link>
+    <guid isPermaLink="false">CAS-0278010</guid>
+    <pubDate>Wed, 02 Dec 2026 14:03:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278009</link>
+    <guid isPermaLink="false">CAS-0278009</guid>
+    <pubDate>Wed, 02 Dec 2026 14:03:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar langa oficul postal</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278008</link>
     <guid isPermaLink="false">CAS-0278008</guid>
     <pubDate>Wed, 02 Dec 2026 14:00:14 GMT</pubDate>
@@ -14,7 +55,7 @@
     <description>Ocup loc nenominal de 1 saptamana</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Traian</title>
+    <title>Parcari ocupate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278007</link>
     <guid isPermaLink="false">CAS-0278007</guid>
     <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
@@ -363,12 +404,14 @@ Răspuns: Autovehiculul reclamat a fost identificat in locatie , insa acesta nu 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 15:58, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277975</link>
     <guid isPermaLink="false">CAS-0277975</guid>
     <pubDate>Wed, 02 Dec 2026 10:10:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua, am verificat aspectele sesizate de catre dvs, auto la care faceti referire se afla in locatie la momentul verificarilor, nu s-au putut lua masurile legale deoarece locul de parcare nu este marcat corespuzantor la sol ca fiind loc nenominal.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -584,51 +627,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: IN URMA APELULUI TELEFONIC, SESIZAREA A FOST FACUTA IN MOD ERONAT IN URMA VERIFICARII NUMARULUI DE INMATRICULARE PE APLICATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277953</link>
-    <guid isPermaLink="false">CAS-0277953</guid>
-    <pubDate>Wed, 02 Dec 2026 07:19:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: ÎN URMA DISCUȚIEI TELEFONICE, VĂ RUGAM CA PE VIITOR SA VĂ ADRESAȚI POLIȚIEI LOCALE A MUNICIPIULUI BUCUREȘTI PENTRU OCUPAREA LOCURILOR DE PARCARE DE MARCATE CU CULOARE ALBASTRĂ. POLIȚIA LOCALĂ SECTOR 3 ARE COMPETENȚĂ PE LOCURILE DE PARCARE NOMINALE(MARCATE CU ALB) ȘI NENOMINALE(CELE MARCATE CU GALBEN).</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277952</link>
-    <guid isPermaLink="false">CAS-0277952</guid>
-    <pubDate>Wed, 02 Dec 2026 07:15:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina stationata pe trecerea de pietoni pe strada Penes Curcanul</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277951</link>
-    <guid isPermaLink="false">CAS-0277951</guid>
-    <pubDate>Wed, 02 Dec 2026 07:04:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuarul este blocat cu mașini și o ghena de gunoi, pietonii nu au pe unde trece. se descarcă marfa in stradă și se blochează traficul pe o banda complet. dimineața este haos.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277950</link>
-    <guid isPermaLink="false">CAS-0277950</guid>
-    <pubDate>Wed, 02 Dec 2026 07:02:12 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua. In acest moment 02.12.2026 se executa lucrări de reabilitare trotuar pe Str. Rosu Nicolae , sector 3. La.nr. 15a domnii nu au observat ca este un garaj si au uitat sa pună bordura corespunzătoare. Rog remediere. Pe șantier nu am cu cine discuta.
-Adrian Toporan- 0756195129</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277949</link>
-    <guid isPermaLink="false">CAS-0277949</guid>
-    <pubDate>Wed, 02 Dec 2026 06:40:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul H........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat si verificat sesizarea dumenavoastra . La fata locului se afla utilizatorul autoturismului. Acesta a fost legitimat urmand a fi aplicate masurile legale ce se impun. Locl de parcare a fost eliberat. Va multumim !</description>
   </item>
 </channel>
 </rss>
