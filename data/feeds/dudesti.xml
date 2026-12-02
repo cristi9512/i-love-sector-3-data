@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277934</link>
+    <guid isPermaLink="false">CAS-0277934</guid>
+    <pubDate>Wed, 02 Dec 2026 05:47:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 122 ARF blocând accesul pietonilor pe trotuar în special cei cu cărucioare aleea Blăjel vis-a-vis de bloc V21B.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277933</link>
     <guid isPermaLink="false">CAS-0277933</guid>
     <pubDate>Wed, 02 Dec 2026 05:45:32 GMT</pubDate>
@@ -616,16 +624,6 @@ VA MULTUMIM!</description>
 Răspuns: BUNA ZIUA, 
 AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORELE 16:47, SESIZAREA SE CONFIRMA, S-A INTOCMIT DOCUMENTATIA CONFORM LEGISLATIEI IN VIGOARE.
 VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276936</link>
-    <guid isPermaLink="false">CAS-0276936</guid>
-    <pubDate>Thu, 26 Nov 2026 09:54:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina stationata de 2 zile pe strada in intersectie
-
-Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
   </item>
 </channel>
 </rss>
