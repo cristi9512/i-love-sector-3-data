@@ -1191,3 +1191,9 @@
 {"at":"2026-12-02T21:30:51.607Z","ticket":"CAS-0278110","field":"status","from":"O","to":"C"}
 {"at":"2026-12-02T21:30:51.607Z","ticket":"CAS-0278110","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-02T21:30:51.607Z","ticket":"CAS-0278110","field":"reply","from":"","to":"Nespecificat Registratura Ajunsi la fata locului , am constatat ca auto indicat in sesizare ocupa in mod ilegal un loc de parcare de resedinta nenominal, drept pentru care a fost intocmita documentatia in vederea sanctionarii ulterioare."}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278013","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278013","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278013","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea nu se mai confirma."}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278120","field":"status","from":"O","to":"C"}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278120","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-02T21:45:52.182Z","ticket":"CAS-0278120","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul nu a fost identificat"}
