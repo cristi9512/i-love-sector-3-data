@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277942</link>
+    <guid isPermaLink="false">CAS-0277942</guid>
+    <pubDate>Wed, 02 Dec 2026 06:12:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto obstrucționează traficul și nu permite circulația în siguranță!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277941</link>
+    <guid isPermaLink="false">CAS-0277941</guid>
+    <pubDate>Wed, 02 Dec 2026 06:07:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blochează parcarea și obstrucționează traficul!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277936</link>
     <guid isPermaLink="false">CAS-0277936</guid>
@@ -609,40 +625,6 @@ Cu stimă, </description>
     <category>Trasare parcare</category>
     <description>Bună ziua, recent am primit autorizația de parcare cu nr 442069 pentru locul de parcare 40, cod 1401. Problema este ca pe locul meu de parcare am văzut ca a fost trasat și indicatorul B6 pentru locurile ne nominale de pe strada. Vă rog să mă ajutați și pe mine cu ștergerea indicatorului pentru locul nenominal sau să îmi arătați unde ar fi locul de parcare nominal nou, conform autorizației.
 Vă mulțumesc frumos!</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277422</link>
-    <guid isPermaLink="false">CAS-0277422</guid>
-    <pubDate>Sat, 28 Nov 2026 17:58:49 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>URGENT – Arbore periculos. Risc de accidentare a pietonilor și de producere a altor pagube materiale
-
-Vă sesizez faptul că, în data de 28.11.2026, mai multe crengi de dimensiuni considerabile s-au desprins dintr-un arbore situat în Sectorul 3, la adresa str Minis nr 8 bl PM91 sc A, provocând avarierea gravă a autoturismului proprietate personală staționat oe locul de parcare nominal nr 12
-
-Evenimentul a fost sesizat Poliției Locale Sector 3 și constatat ulterior de Brigada Rutieră, care a emis autorizația de reparații.
-
-Având în vedere riscul desprinderii altor ramuri și faptul că arborele se află în imediata vecinătate a unui trotuar circulat de pietoni, solicit:
-
-- Deplasarea de urgență a unei echipe de specialitate;
-- Evaluarea stării arborelui și a riscului de cădere a altor ramuri;
-- Securizarea perimetrului pentru prevenirea accidentării persoanelor;
-- Îndepărtarea ramurilor periculoase și luarea tuturor măsurilor necesare eliminării riscului;
-- Comunicarea numărului de înregistrare a sesizării și a măsurilor dispuse.
-
-Atașez fotografii relevante ale incidentului.
-
-Vă rog să tratați prezenta sesizare cu maximă urgență, având în vedere pericolul pentru integritatea fizică a persoanelor.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277400</link>
-    <guid isPermaLink="false">CAS-0277400</guid>
-    <pubDate>Sat, 28 Nov 2026 15:21:06 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma deplasarii echipajului (in teren) la coordonatele GPS oferite de catre dumneavostră (aferente sesizarii) nu a fost identificata in teren situatia. Acestea  (latitudine/logitudine) sunt eronate, pozitionarea sesizarii nefiind corecta in vederea efectuarii cu celeritate a masurilor legale (conform foto anexata). Vă solicitam o mai buna pozitionare a pin-ului (in mod manual) pe harta.</description>
   </item>
 </channel>
 </rss>

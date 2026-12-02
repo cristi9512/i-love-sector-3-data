@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-02T06:00:57.014Z",
-  "lastChange": "2026-12-02T06:00:57.014Z",
+  "lastRun": "2026-12-02T06:15:43.039Z",
+  "lastChange": "2026-12-02T06:15:43.039Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2072,
-    "added": 4,
-    "updated": 2,
+    "fetched": 2454,
+    "added": 5,
+    "updated": 1,
     "removed": 0,
-    "changes": 4
+    "changes": 1
   },
   "totals": {
-    "incidents": 48520,
-    "open": 2154,
+    "incidents": 48525,
+    "open": 2159,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-02T06:00:57.014Z",
+    "asOf": "2026-12-02T06:15:43.039Z",
     "days": 30,
-    "open": 2154,
+    "open": 2159,
     "total": 208,
     "byCategory": {
       "2": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 227,
+        "open": 228,
         "n": 9
       },
       "10": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 28,
+        "open": 29,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 556,
+        "open": 559,
         "n": 2
       },
       "32": {
