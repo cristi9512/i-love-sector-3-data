@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277949</link>
+    <guid isPermaLink="false">CAS-0277949</guid>
+    <pubDate>Wed, 02 Dec 2026 06:40:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul H........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277939</link>
     <guid isPermaLink="false">CAS-0277939</guid>
@@ -648,14 +656,6 @@ Există riscul ca ramurile să se rupă și să cadă peste bloc, în special î
 Solicit deplasarea unei echipe de specialitate pentru evaluarea situației și luarea măsurilor necesare, respectiv toaletarea severă sau tăierea arborelui, dacă se constată că acesta prezintă un pericol.
 Vă rog să tratați sesizarea cu prioritate și să dispuneți o verificare la fața locului.
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277344</link>
-    <guid isPermaLink="false">CAS-0277344</guid>
-    <pubDate>Sat, 28 Nov 2026 09:18:02 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua. Vă rugăm să suplimentați numărul de stâlpi de iluminat public în acest parc. Exista doar doi stalpi de iluminat, care lumineaza foarte slab si sunt amplasati la marginea parcului. In aceasta perioada, dupa ora 17:00, abia se vad aleele  din parc si este un loc foarte frecventat de persoanele care merg la metrou. Multumim!</description>
   </item>
 </channel>
 </rss>
