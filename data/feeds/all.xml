@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277957</link>
+    <guid isPermaLink="false">CAS-0277957</guid>
+    <pubDate>Wed, 02 Dec 2026 07:55:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar pe Blvd burebista langa gradinita little princess</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277956</link>
+    <guid isPermaLink="false">CAS-0277956</guid>
+    <pubDate>Wed, 02 Dec 2026 07:50:24 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Copac care sta sa cada peste trotuar.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277955</link>
     <guid isPermaLink="false">CAS-0277955</guid>
@@ -14,12 +30,14 @@
     <description>Locurile au ramas netrasate de 3 saptamani de la incheierea lucrarilor</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277954</link>
     <guid isPermaLink="false">CAS-0277954</guid>
     <pubDate>Wed, 02 Dec 2026 07:24:14 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: IN URMA APELULUI TELEFONIC, SESIZAREA A FOST FACUTA IN MOD ERONAT IN URMA VERIFICARII NUMARULUI DE INMATRICULARE PE APLICATIE.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
@@ -166,12 +184,15 @@ A cazut un cablu pe strada si este fix pe mijlocul strazii. Multumesc</descripti
     <description>auto stationate pe trotuar, blocheaza complet troturarul din fata salii de sport Neighbourhood gym (Gura fagetului 107)</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277936</link>
     <guid isPermaLink="false">CAS-0277936</guid>
     <pubDate>Wed, 02 Dec 2026 05:58:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, însă, autoturismul în cauză nu a mai fost identificat în locație.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -544,24 +565,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL A FOST ID
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarii sesizarii conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277897</link>
-    <guid isPermaLink="false">CAS-0277897</guid>
-    <pubDate>Tue, 01 Dec 2026 19:24:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC DE PARCARE NENOMINAL, FIIND INTOCMITA DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277896</link>
-    <guid isPermaLink="false">CAS-0277896</guid>
-    <pubDate>Tue, 01 Dec 2026 19:19:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate neregulamentar. Blochează accesul pe trotuar al persoanelor cu dizabilități locomotorii.</description>
   </item>
 </channel>
 </rss>
