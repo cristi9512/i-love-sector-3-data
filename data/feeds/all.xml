@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278130</link>
+    <guid isPermaLink="false">CAS-0278130</guid>
+    <pubDate>Wed, 02 Dec 2026 21:28:55 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pe strada banul udrea 8 sunt niste crengi de copaci neridicate. Va rog sa le ridicati</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278129</link>
     <guid isPermaLink="false">CAS-0278129</guid>
@@ -170,12 +178,14 @@ Răspuns: In urma verificarilor in locatie, am identificat autoturismul fiind in
     <description>Pe strada Vlad Dracul nr.11, si in spatele blocului, si pe unele strazi adiacente nu functioneaza lumina stradala de aproape o saptamana. Au mai fost cazuri de-a lungul anului cand pe anumite strazi din cartier erau aprinse felinarele in timpul zilei si stinse seara/noaptea.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278110</link>
     <guid isPermaLink="false">CAS-0278110</guid>
     <pubDate>Wed, 02 Dec 2026 19:47:13 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Ajunsi la fata locului , am constatat ca auto indicat in sesizare ocupa in mod ilegal un loc de parcare de resedinta nenominal, drept pentru care a fost intocmita documentatia in vederea sanctionarii ulterioare.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
@@ -561,14 +571,6 @@ Rog remediere!</description>
     <pubDate>Wed, 02 Dec 2026 17:05:34 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcat pe hasura</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278070</link>
-    <guid isPermaLink="false">CAS-0278070</guid>
-    <pubDate>Wed, 02 Dec 2026 17:05:31 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna seara, revin la dumneavoastra dupa cateva luni in care nu sa intamplat nimic din sesizarea mea care a fost facuta tot aici pentru a se veni si taia pomi uscati si pericol de cadere pe masini si pe oameni care merg pe aleile din fata si spatele blocului. In Aleea Apostol Margarit nr 2 si 3 unde sunt cativa pomi urcati de 1 an de zile si nu sa intervenit asupra lor. Va rog sa luati masuri urgente pentru a se evita o nenorocire. Multumesc.</description>
   </item>
 </channel>
 </rss>
