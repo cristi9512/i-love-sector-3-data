@@ -6,6 +6,54 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278314</link>
+    <guid isPermaLink="false">CAS-0278314</guid>
+    <pubDate>Thu, 03 Dec 2026 19:30:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>E a nu știu câtă oară ! Chiar sunteți indolenți…</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278313</link>
+    <guid isPermaLink="false">CAS-0278313</guid>
+    <pubDate>Thu, 03 Dec 2026 19:27:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe zona hasurata exact in fata trecerii de pietoni de la intersectia str soldat tanase polosca cu str istriei</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278312</link>
+    <guid isPermaLink="false">CAS-0278312</guid>
+    <pubDate>Thu, 03 Dec 2026 19:24:45 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Bună ziu! De câteva zile pe Aleea Brăilița (la Clinica Veterinară) staționează o autoutilitară (dubă) marca Mercedes de culoare albă, cu nr. B410MXM, de regulă seara, după ora 18:00, al cărei conducător consumă alcool și lasă sticlele (bere) pe lângă mașinile din parcarea în cauză, sticle pe care le duce vântul de colo-colo, se sparg și apoi sunt luate de mașini pe anvelope sau de pietoni, animale de companie pe picioare, în contextul în care la câțiva metri sunt coșuri de gunoi.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278311</link>
+    <guid isPermaLink="false">CAS-0278311</guid>
+    <pubDate>Thu, 03 Dec 2026 19:24:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278310</link>
+    <guid isPermaLink="false">CAS-0278310</guid>
+    <pubDate>Thu, 03 Dec 2026 19:22:34 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Urmare solicitării dvs. vă trimit fotografii doveditoare de la locul de parcare, menționez că nu am mutat autoturismul. Autoturismul cu nr. înmatriculare B777JBB este parcat în str. Fetești nr.4, bl.F5, sc. H. loc parcare 73. Mulțumesc. puteți să mă contactați la nr. telefon 0722296181</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278309</link>
+    <guid isPermaLink="false">CAS-0278309</guid>
+    <pubDate>Thu, 03 Dec 2026 19:16:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto cu nr B 184 NDA a parcat pe coltul strazii si nu vezi sa iesi din parcare din cauza lui. Parcheaza constant in felul asta, mereu a primit doar avertismente de la voi, recomand sa-i dati amenda sau ridicati masina.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278308</link>
     <guid isPermaLink="false">CAS-0278308</guid>
@@ -92,12 +140,14 @@ Haideti sa fim oameni, si sa reactionam ca niste oameni.</description>
     <description>Arbore doborat de vijeliile din zilele trecute. Arborele se afla in gradina blocului 2 din strada Soldat Stelian Mihale nr 3 ,sc 1. Catre fatada blocului este un alt pom uscat ( in poza 3 ,arborele gros din partea stanga)</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278299</link>
     <guid isPermaLink="false">CAS-0278299</guid>
     <pubDate>Thu, 03 Dec 2026 18:45:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizare se confirma. La fata locului s-a prezentat conducatorul . Acesta a fost legitimat , urmand a fi aplicate masurile legale ce se impun. Locul de parcare a fost eliberat.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -507,65 +557,6 @@ Răspuns: Neconcordanță între numărul de înmatriculare din conținutul sesi
     <category>Stationare neregulamentara</category>
     <description>Această motocicleta blocheaza accesul in parcarea auto, nu se poateparca cu fața. Pentru a putea fi folosit locul de parcare sunt necesare multiple manevre si există riscul de a lovi celelalte auto + motocicleta. 
 strada Dristorului nr 104, bl 15B, sc b.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278254</link>
-    <guid isPermaLink="false">CAS-0278254</guid>
-    <pubDate>Thu, 03 Dec 2026 15:42:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278253</link>
-    <guid isPermaLink="false">CAS-0278253</guid>
-    <pubDate>Thu, 03 Dec 2026 15:41:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare ilegala pe trotuar str. Firidei 1, bl.H15, sc.4
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278252</link>
-    <guid isPermaLink="false">CAS-0278252</guid>
-    <pubDate>Thu, 03 Dec 2026 15:40:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC DE PARCARE RESEDINTA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278251</link>
-    <guid isPermaLink="false">CAS-0278251</guid>
-    <pubDate>Thu, 03 Dec 2026 15:34:14 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM APLICAT MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278250</link>
-    <guid isPermaLink="false">CAS-0278250</guid>
-    <pubDate>Thu, 03 Dec 2026 15:33:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora, însă, autoturismul în cauză detine numar de telefon afisat la loc vizibil. Acesta se afla parcat pe loc de parcare nominal cu numar de telefon afisat la loc vizibil conform HCGMB 124/2008.
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278249</link>
-    <guid isPermaLink="false">CAS-0278249</guid>
-    <pubDate>Thu, 03 Dec 2026 15:31:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>

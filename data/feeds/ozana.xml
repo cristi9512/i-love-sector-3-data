@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278310</link>
+    <guid isPermaLink="false">CAS-0278310</guid>
+    <pubDate>Thu, 03 Dec 2026 19:22:34 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Urmare solicitării dvs. vă trimit fotografii doveditoare de la locul de parcare, menționez că nu am mutat autoturismul. Autoturismul cu nr. înmatriculare B777JBB este parcat în str. Fetești nr.4, bl.F5, sc. H. loc parcare 73. Mulțumesc. puteți să mă contactați la nr. telefon 0722296181</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278302</link>
     <guid isPermaLink="false">CAS-0278302</guid>
@@ -14,12 +22,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278299</link>
     <guid isPermaLink="false">CAS-0278299</guid>
     <pubDate>Thu, 03 Dec 2026 18:45:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizare se confirma. La fata locului s-a prezentat conducatorul . Acesta a fost legitimat , urmand a fi aplicate masurile legale ce se impun. Locul de parcare a fost eliberat.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -633,17 +643,6 @@ Vă mulțumesc!</description>
     <pubDate>Mon, 30 Nov 2026 08:39:04 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina cu remorca parcata pe trotuar</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277629</link>
-    <guid isPermaLink="false">CAS-0277629</guid>
-    <pubDate>Mon, 30 Nov 2026 06:33:43 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 502 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!....................
-
-Răspuns: In curs de rezolvare Am luat act de aspectele semnalate urmand sa dispunem verificari si masuri legale in consecinta , in limita resurselor umane de care dispumnem .
-Va multumim si va asiguram de intreaga noastra disponibilitate . </description>
   </item>
 </channel>
 </rss>
