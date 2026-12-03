@@ -1334,3 +1334,4 @@
 {"at":"2026-12-03T06:30:56.666Z","ticket":"CAS-0273651","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T06:30:56.666Z","ticket":"CAS-0273651","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-03T06:30:56.666Z","ticket":"CAS-0273651","field":"reply","from":"","to":"Nespecificat Registratura NU SE CONFIRMA "}
+{"at":"2026-12-03T06:45:47.864Z","ticket":"CAS-0278152","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

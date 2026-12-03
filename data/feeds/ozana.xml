@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278154</link>
+    <guid isPermaLink="false">CAS-0278154</guid>
+    <pubDate>Thu, 03 Dec 2026 06:41:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278132</link>
     <guid isPermaLink="false">CAS-0278132</guid>
@@ -632,16 +640,6 @@ Răspuns: A fost aplicata o somatie conform RAOUG195/2002. Platforma pt a ridica
     <description>nemiscata din loc.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. LA LOCUL DE PARCARE S-A PREZENTAT CONDUCATORUL FIIND SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277465</link>
-    <guid isPermaLink="false">CAS-0277465</guid>
-    <pubDate>Sun, 29 Nov 2026 06:48:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe locurile de parcare destinate motocicletelor, incalcand marcajul si totodata regulamentul de parcare sector3. Locurile moto 4  și 5 din bateria 2016_1 sunt ocupate frecvent de masini!
-
-Răspuns: Sesizarea a fost verificată în data de 29.11.2026 și data de 30.11.2026, ambele locuri de parcare fiind găsite libere.</description>
   </item>
 </channel>
 </rss>
