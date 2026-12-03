@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278292</link>
+    <guid isPermaLink="false">CAS-0278292</guid>
+    <pubDate>Thu, 03 Dec 2026 18:29:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278291</link>
+    <guid isPermaLink="false">CAS-0278291</guid>
+    <pubDate>Thu, 03 Dec 2026 18:24:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara, masina din poza aproape mereu lasa masina in afara locului marcat si ingreuneaza accesul. Va rog, atentionati-l sa o parcheze cum trebuie ca sa putem intra si prin capatul acela al aleii.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278290</link>
+    <guid isPermaLink="false">CAS-0278290</guid>
+    <pubDate>Thu, 03 Dec 2026 18:21:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278289</link>
+    <guid isPermaLink="false">CAS-0278289</guid>
+    <pubDate>Thu, 03 Dec 2026 18:20:52 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>buna seara, am rugamintea sa imi spuneti si mie situatia locului meu de parcare din sos Mihai Bravu 295 bl15, sc b et ap 47, am avut locul 26, dupa retrasare am nr 19, ce se intampla ca nu am primit nici o hartie la mana ?</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278288</link>
     <guid isPermaLink="false">CAS-0278288</guid>
@@ -56,12 +88,14 @@ Va aduc la cunostina o problema care se repeta in fiecare seara pe Bulevardul Ni
     <description>Nu s-au curățat aleile, stradutele, parcarile din zona str Postasului nr 4 bl 10, asa cum este mentionat in semnele informative la inceput de luna, in prima joi, din luna octombrie! Mai mult nici maturatorii de strada nu vin zilnic, subt mormane de frunze nematurate si ridicate de saptamani intregi, care deja intra in putrefactie. De ce nu s-a intervenit cu masinile de curatenie conform programului???</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278282</link>
     <guid isPermaLink="false">CAS-0278282</guid>
     <pubDate>Thu, 03 Dec 2026 17:49:52 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-9, precum și pentru zonele A-10,A-8,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-9, precum și pentru zonele A-10,A-8,
+
+Răspuns: Buna seara, reveniti cu o alta sesizare in care sa atasati cel putin o fotografie din care sa reiasa tipul locului de parcare nenominal. O seara buna va doresc!</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
@@ -176,12 +210,14 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278269</link>
     <guid isPermaLink="false">CAS-0278269</guid>
     <pubDate>Thu, 03 Dec 2026 16:55:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona B-14, precum și pentru zonele B-12,B-13,B-17,B-5,</description>
+    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona B-14, precum și pentru zonele B-12,B-13,B-17,B-5,
+
+Răspuns: ÎN URMA VERIFICĂRILOR EFECTUATE, AUTOTURISMUL LA CARE FACEȚI REFERIRE NU SE MAI AFLA ÎN LOCAȚIA INDICATĂ.</description>
   </item>
   <item>
     <title>Altele · În lucru · Cioplea</title>
@@ -510,45 +546,6 @@ Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278232</link>
-    <guid isPermaLink="false">CAS-0278232</guid>
-    <pubDate>Thu, 03 Dec 2026 14:32:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua, 
-
-
-Parcare și acces blocat de către nesimțiți ! 
-
-Când se iau măsuri !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278231</link>
-    <guid isPermaLink="false">CAS-0278231</guid>
-    <pubDate>Thu, 03 Dec 2026 14:29:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18
-
-Răspuns: AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278230</link>
-    <guid isPermaLink="false">CAS-0278230</guid>
-    <pubDate>Thu, 03 Dec 2026 14:22:32 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Copac cazut în gradina blocului , de weekend ul  acesta . strada Soldat Stelian N Mihale Nr 3,bl 2, sc 1</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278229</link>
-    <guid isPermaLink="false">CAS-0278229</guid>
-    <pubDate>Thu, 03 Dec 2026 14:14:39 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Bună ziua! Vă rog să îmi explicați ce se întâmplă cu locul meu de parcare care înainte avea nr 31 și acum are 24. Al cui este acel loc, al meu sau al celui care a avut înainte nr. 24? Este vorba de parcarea din spatele blocului 15 sc.B din Mihai Bravu 295 bloc lipit de blocul 15A scările A și B din Mihai Bravu 297 unde este parculețul de lângă punctul termic Dristor Insula.</description>
   </item>
 </channel>
 </rss>

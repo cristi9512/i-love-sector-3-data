@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-03T18:15:44.519Z",
-  "lastChange": "2026-12-03T18:15:44.519Z",
+  "lastRun": "2026-12-03T18:31:04.326Z",
+  "lastChange": "2026-12-03T18:31:04.326Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2564,
-    "added": 5,
-    "updated": 4,
+    "fetched": 2772,
+    "added": 4,
+    "updated": 7,
     "removed": 0,
-    "changes": 12
+    "changes": 21
   },
   "totals": {
-    "incidents": 48871,
-    "open": 2057,
+    "incidents": 48875,
+    "open": 2054,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T18:15:44.519Z",
+    "asOf": "2026-12-03T18:31:04.326Z",
     "days": 30,
-    "open": 2057,
+    "open": 2054,
     "total": 215,
     "byCategory": {
       "2": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 30,
+        "open": 28,
         "n": 4
       },
       "9": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 22,
+        "open": 23,
         "n": 0
       },
       "13": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 510,
+        "open": 508,
         "n": 2
       },
       "32": {
