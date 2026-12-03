@@ -6,6 +6,48 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278288</link>
+    <guid isPermaLink="false">CAS-0278288</guid>
+    <pubDate>Thu, 03 Dec 2026 18:11:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Va aduc la cunostina o problema care se repeta in fiecare seara pe Bulevardul Nicolae Grigorescu intre strazile Marului si Malva, sunt autoturisme parcate complet pe trotuar ingreunand accesul pietonal.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278287</link>
+    <guid isPermaLink="false">CAS-0278287</guid>
+    <pubDate>Thu, 03 Dec 2026 18:08:46 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Am văzut un om cu geacă neagra, căciulă neagra, umbla pe lângă ghena cu o lanterna și un mini arzător gen brichetă și striga ceva de pirații Ghenei :sus / lucruri ciudate</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278286</link>
+    <guid isPermaLink="false">CAS-0278286</guid>
+    <pubDate>Thu, 03 Dec 2026 18:07:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>cale de acces blocată Bl L17 sc 3</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278285</link>
+    <guid isPermaLink="false">CAS-0278285</guid>
+    <pubDate>Thu, 03 Dec 2026 18:04:32 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Am văzut omul cu căciulă neagra ce căra lucruri dubioase in mâini, a dărâmat semnul galben de circulație lângă linia apoi a fugit, acum semnul zace la marginea drumului lângă linia de tramvai.....</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278284</link>
+    <guid isPermaLink="false">CAS-0278284</guid>
+    <pubDate>Thu, 03 Dec 2026 18:03:36 GMT</pubDate>
+    <category>Străzi</category>
+    <description>iluminat public nefuncțional pentru minim 7 stâlpi</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278283</link>
     <guid isPermaLink="false">CAS-0278283</guid>
@@ -115,12 +157,15 @@ Răspuns: SESIZARE NECONFORMA. LIPSA FOTO</description>
     <description>Acest autovehicul este parcat pe trotuar. Blochează accesul pietonal.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278271</link>
     <guid isPermaLink="false">CAS-0278271</guid>
     <pubDate>Thu, 03 Dec 2026 17:01:22 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:00, însă, autoturismul în cauză nu a mai fost identificat în locație.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Traian</title>
@@ -295,12 +340,14 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC DE PARCARE RESEDINTA.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278251</link>
     <guid isPermaLink="false">CAS-0278251</guid>
     <pubDate>Thu, 03 Dec 2026 15:34:14 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM APLICAT MASURILE LEGALE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
@@ -502,56 +549,6 @@ Răspuns: AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
     <pubDate>Thu, 03 Dec 2026 14:14:39 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Bună ziua! Vă rog să îmi explicați ce se întâmplă cu locul meu de parcare care înainte avea nr 31 și acum are 24. Al cui este acel loc, al meu sau al celui care a avut înainte nr. 24? Este vorba de parcarea din spatele blocului 15 sc.B din Mihai Bravu 295 bloc lipit de blocul 15A scările A și B din Mihai Bravu 297 unde este parculețul de lângă punctul termic Dristor Insula.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278228</link>
-    <guid isPermaLink="false">CAS-0278228</guid>
-    <pubDate>Thu, 03 Dec 2026 14:10:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata stramb de ieri seara.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278227</link>
-    <guid isPermaLink="false">CAS-0278227</guid>
-    <pubDate>Thu, 03 Dec 2026 14:00:10 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua, aceasta masina sta parcata de cateva ore si blocheaza accesul in scara blocului. Nu are numar de telefon lasat la vedere.
-Va rog rezolvati situatia, multumesc!
-Adresa: str. Valeriu Braniste, nr.56, bloc B, sc. B</description>
-  </item>
-  <item>
-    <title>Reabilitare blocuri · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278226</link>
-    <guid isPermaLink="false">CAS-0278226</guid>
-    <pubDate>Thu, 03 Dec 2026 13:53:12 GMT</pubDate>
-    <category>Reabilitare blocuri</category>
-    <description>Buna ziua.
-Dorim o copie dupa contractul de mandat din data 18.05.2024
-Noi avem doar semnat de vechiul presedinte</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278225</link>
-    <guid isPermaLink="false">CAS-0278225</guid>
-    <pubDate>Thu, 03 Dec 2026 13:33:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA MOMENTUL VERIFICARII, AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278224</link>
-    <guid isPermaLink="false">CAS-0278224</guid>
-    <pubDate>Thu, 03 Dec 2026 13:24:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua! 
-În parcarea de la intersecția străzii Zizin cu strada Brândușelor, cod parcare 458_1, sunt parcare 3 autoturisme complet neregulamentar. Una dintre ele este parcare pe drumul de ieșire din parcare, una este parcare pe jumătate de trotuar și cealaltă fix în intersecție. Mașinile acestea stau parcare și cu zilele pe locuri pentru care nu plătesc taxa de parcare și în plus încurcă și circulația mașinilor plătitoare de taxe de parcare și a pietonilor. 
-Se pot lua măsuri? 
-Mulțumesc! 
-Atașez fotografii cu mașinile.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278288</link>
+    <guid isPermaLink="false">CAS-0278288</guid>
+    <pubDate>Thu, 03 Dec 2026 18:11:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Va aduc la cunostina o problema care se repeta in fiecare seara pe Bulevardul Nicolae Grigorescu intre strazile Marului si Malva, sunt autoturisme parcate complet pe trotuar ingreunand accesul pietonal.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278277</link>
     <guid isPermaLink="false">CAS-0278277</guid>
@@ -44,12 +54,14 @@ Răspuns: Vehiculul reclamat nu este parcat pe un loc de parcare de reședință
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278251</link>
     <guid isPermaLink="false">CAS-0278251</guid>
     <pubDate>Thu, 03 Dec 2026 15:34:14 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM APLICAT MASURILE LEGALE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -585,14 +597,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
 Auto blochează parcarea și încurcă traficul în zona!
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277828</link>
-    <guid isPermaLink="false">CAS-0277828</guid>
-    <pubDate>Tue, 01 Dec 2026 14:13:13 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>În parcarea situată în fața blocului 1G de pe Aleea Fizicienilor nr. 14,  este parcată de aproximativ o lună o motocicletă din care curge ulei.</description>
   </item>
 </channel>
 </rss>
