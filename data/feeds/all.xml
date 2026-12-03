@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Străzi · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278142</link>
+    <guid isPermaLink="false">CAS-0278142</guid>
+    <pubDate>Thu, 03 Dec 2026 05:32:38 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe drumul Gura Caliței/Crivatului/giratoriu calea ferată/Victor Brauner, pe marginea carosabilului, fix lângă trotuar, e vărsat pietriș foarte probabil de pe șantierul de pe Gura  Caliței 6. Se poate ca mașina de curățare să intre mai aproape de trotuar să curețe? Pentru bicicliști e foarte periculos, plus ca mașinile aruncă pietricele și pe trotuar.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278141</link>
+    <guid isPermaLink="false">CAS-0278141</guid>
+    <pubDate>Thu, 03 Dec 2026 05:31:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278140</link>
     <guid isPermaLink="false">CAS-0278140</guid>
     <pubDate>Thu, 03 Dec 2026 05:29:46 GMT</pubDate>
@@ -565,22 +581,6 @@ Răspuns: Sesizarea a fost transmisa catre compania municipala iluminat public .
     <description>Buna seara
 Autoturisme sunt parcate sistematic in zona oprire interzisa si pe trotuar.
 Multumesc</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278082</link>
-    <guid isPermaLink="false">CAS-0278082</guid>
-    <pubDate>Wed, 02 Dec 2026 17:53:50 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Asa se parcheaza?</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278081</link>
-    <guid isPermaLink="false">CAS-0278081</guid>
-    <pubDate>Wed, 02 Dec 2026 17:50:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare zilnica in buza trecerii, luati masuri pana nu se intampla vreo tragedie</description>
   </item>
 </channel>
 </rss>
