@@ -1399,3 +1399,4 @@
 {"at":"2026-12-03T11:30:54.056Z","ticket":"CAS-0277940","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T11:30:54.056Z","ticket":"CAS-0277940","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Declinat competenţa"}
 {"at":"2026-12-03T11:30:54.056Z","ticket":"CAS-0277940","field":"reply","from":"","to":"Trimis spre executare Petitia dumneavoastra a fost transmisa spre competenta solutionare catre Primariei Municipiului Bucuresti.\n Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-03T11:45:37.138Z","ticket":"CAS-0278204","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
