@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278164</link>
+    <guid isPermaLink="false">CAS-0278164</guid>
+    <pubDate>Thu, 03 Dec 2026 07:36:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278163</link>
+    <guid isPermaLink="false">CAS-0278163</guid>
+    <pubDate>Thu, 03 Dec 2026 07:36:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278140</link>
     <guid isPermaLink="false">CAS-0278140</guid>
@@ -553,28 +569,6 @@ Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in t
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: FOTOGRAFIE NECONCLUDENTA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277807</link>
-    <guid isPermaLink="false">CAS-0277807</guid>
-    <pubDate>Tue, 01 Dec 2026 11:29:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277803</link>
-    <guid isPermaLink="false">CAS-0277803</guid>
-    <pubDate>Tue, 01 Dec 2026 11:17:45 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Bună ziua,
-
-Vă sesizez faptul că o țeavă s-a spart, provocând inundarea spațiului verde din fața blocului. Vă rog să dispuneți verificarea și remedierea urgentă a defecțiunii, pentru a opri scurgerea de apă.
-
-Vă Multumesc!</description>
   </item>
 </channel>
 </rss>
