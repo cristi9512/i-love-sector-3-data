@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278144</link>
+    <guid isPermaLink="false">CAS-0278144</guid>
+    <pubDate>Thu, 03 Dec 2026 05:55:07 GMT</pubDate>
+    <category>Străzi</category>
+    <description>indicator cazut de pe stalp partea opusa foto.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278143</link>
+    <guid isPermaLink="false">CAS-0278143</guid>
+    <pubDate>Thu, 03 Dec 2026 05:45:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278142</link>
     <guid isPermaLink="false">CAS-0278142</guid>
@@ -560,26 +576,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:35, însă
     <category>Stationare neregulamentara</category>
     <description>Buna seara
 Autoturismul este parcat langa semn de oprire interzisa si pe trotuar.
-Multumesc</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278084</link>
-    <guid isPermaLink="false">CAS-0278084</guid>
-    <pubDate>Wed, 02 Dec 2026 17:56:25 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Iluminat defect in intreg parcul Vlaicu Voda - langa Str Lt Col Dumitru Papazoglu - este intuneric bezna si sunt zeci de locuri de parcare de resedinta, este mediul ideal pentru hoti
-
-Răspuns: Sesizarea a fost transmisa catre compania municipala iluminat public . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278083</link>
-    <guid isPermaLink="false">CAS-0278083</guid>
-    <pubDate>Wed, 02 Dec 2026 17:55:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara
-Autoturisme sunt parcate sistematic in zona oprire interzisa si pe trotuar.
 Multumesc</description>
   </item>
 </channel>
