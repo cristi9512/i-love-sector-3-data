@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-03T10:15:39.477Z",
-  "lastChange": "2026-12-03T10:15:39.477Z",
+  "lastRun": "2026-12-03T10:30:59.689Z",
+  "lastChange": "2026-12-03T10:30:59.689Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2450,
-    "added": 2,
-    "updated": 0,
+    "fetched": 2700,
+    "added": 1,
+    "updated": 2,
     "removed": 0,
-    "changes": 0
+    "changes": 4
   },
   "totals": {
-    "incidents": 48775,
+    "incidents": 48776,
     "open": 2104,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T10:15:39.477Z",
+    "asOf": "2026-12-03T10:30:59.689Z",
     "days": 30,
     "open": 2104,
     "total": 217,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 34,
+        "open": 33,
         "n": 7
       },
       "3": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 35,
+        "open": 36,
         "n": 4
       },
       "9": {
