@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-03T18:31:04.326Z",
-  "lastChange": "2026-12-03T18:31:04.326Z",
+  "lastRun": "2026-12-03T18:45:44.527Z",
+  "lastChange": "2026-12-03T18:45:44.527Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2772,
-    "added": 4,
-    "updated": 7,
+    "fetched": 2634,
+    "added": 6,
+    "updated": 5,
     "removed": 0,
-    "changes": 21
+    "changes": 13
   },
   "totals": {
-    "incidents": 48875,
-    "open": 2054,
+    "incidents": 48881,
+    "open": 2056,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T18:31:04.326Z",
+    "asOf": "2026-12-03T18:45:44.527Z",
     "days": 30,
-    "open": 2054,
-    "total": 215,
+    "open": 2056,
+    "total": 214,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 37,
+        "open": 40,
         "n": 7
       },
       "3": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 225,
+        "open": 226,
         "n": 8
       },
       "10": {
         "name": "Străzi",
-        "open": 394,
+        "open": 392,
         "n": 49
       },
       "11": {
@@ -123,8 +123,8 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 18,
-        "n": 1
+        "open": 17,
+        "n": 0
       },
       "22": {
         "name": "Spații Comerciale",
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 508,
+        "open": 509,
         "n": 2
       },
       "32": {

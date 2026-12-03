@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278298</link>
+    <guid isPermaLink="false">CAS-0278298</guid>
+    <pubDate>Thu, 03 Dec 2026 18:36:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278294</link>
+    <guid isPermaLink="false">CAS-0278294</guid>
+    <pubDate>Thu, 03 Dec 2026 18:31:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism stationat neregulamentar incurca circulatia in pararea din fata blocului M31 de pe Aleea Ilioara 8. Nu are numar de telefon in parbriz.Nu putem scoate masinile din parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278288</link>
     <guid isPermaLink="false">CAS-0278288</guid>
@@ -580,27 +596,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277861</link>
-    <guid isPermaLink="false">CAS-0277861</guid>
-    <pubDate>Tue, 01 Dec 2026 17:14:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277829</link>
-    <guid isPermaLink="false">CAS-0277829</guid>
-    <pubDate>Tue, 01 Dec 2026 14:26:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-Auto blochează parcarea și încurcă traficul în zona!
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>
