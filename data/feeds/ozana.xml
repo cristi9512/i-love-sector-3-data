@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278332</link>
+    <guid isPermaLink="false">CAS-0278332</guid>
+    <pubDate>Thu, 03 Dec 2026 20:59:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278316</link>
     <guid isPermaLink="false">CAS-0278316</guid>
@@ -632,24 +640,6 @@ Răspuns: Am preluat si verificat sesizarea dumneavoastra . Am monitorizat locat
 
 Răspuns: Am preluat și verificat sesizarea dvs. la ora 12:15 însă, la momentul verificării nu au fost constatate aspectele reclamate; locația va rămâne în atenția polițiștilor locali, din cadrul Direcției Ordine Publică și Control.
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277640</link>
-    <guid isPermaLink="false">CAS-0277640</guid>
-    <pubDate>Mon, 30 Nov 2026 09:27:12 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Bună ziua!
-
-Vă aduc la cunoștință o situație neplăcută întâlnită pe strada Poștașului, în dreptul imobilului cu numărul 15, unde se află mai multe tomberoane cu deșeuri care nu au fost colectate de 2-3 zile.
-
-Din cauza acumulării gunoiului și a vântului, deșeurile sunt împrăștiate pe întreaga stradă, afectând atât aspectul zonei, cât și igiena și sănătatea publică.
-
-Situația este de-a dreptul revoltătoare și creează un disconfort major pentru locuitorii din zonă.
-
-Vă rog să dispuneți verificarea situației și luarea măsurilor necesare pentru ridicarea deșeurilor și igienizarea zonei în cel mai scurt timp.
-
-Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>
