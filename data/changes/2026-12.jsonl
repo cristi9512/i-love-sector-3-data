@@ -1784,3 +1784,9 @@
 {"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată sesizării."}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278275","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278275","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278275","field":"reply","from":"","to":"Nespecificat Registratura SESIZARE NECONFORMA. LIPSA FOTO"}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278266","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278266","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:45:41.195Z","ticket":"CAS-0278266","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE."}
