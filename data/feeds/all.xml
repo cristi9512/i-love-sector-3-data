@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278277</link>
+    <guid isPermaLink="false">CAS-0278277</guid>
+    <pubDate>Thu, 03 Dec 2026 17:28:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278276</link>
+    <guid isPermaLink="false">CAS-0278276</guid>
+    <pubDate>Thu, 03 Dec 2026 17:28:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B 103 RJA este si astazi parcat neregulamentar pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278275</link>
+    <guid isPermaLink="false">CAS-0278275</guid>
+    <pubDate>Thu, 03 Dec 2026 17:26:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278274</link>
+    <guid isPermaLink="false">CAS-0278274</guid>
+    <pubDate>Thu, 03 Dec 2026 17:18:27 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu funcționează iluminatul public pe strada Miniș nr.6, blocul PM 90, în fața și în spatele blocului. Defecțiunea sistemului de iluminat persistă de peste 20 zile.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278273</link>
     <guid isPermaLink="false">CAS-0278273</guid>
@@ -78,12 +110,14 @@
     <description>Masina ilegal parcata</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278264</link>
     <guid isPermaLink="false">CAS-0278264</guid>
     <pubDate>Thu, 03 Dec 2026 16:40:24 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -123,12 +157,14 @@ Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
 Aleea fizicienilor 6-11</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278259</link>
     <guid isPermaLink="false">CAS-0278259</guid>
     <pubDate>Thu, 03 Dec 2026 16:17:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
+
+Răspuns: Vehiculul reclamat nu este parcat pe un loc de parcare de reședință marcat la sol și sistematizat în Sistemul Informatic de Gestionare a parcărilor ca atare.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -149,12 +185,14 @@ Aleea fizicienilor 6-11</description>
 Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278256</link>
     <guid isPermaLink="false">CAS-0278256</guid>
     <pubDate>Thu, 03 Dec 2026 16:07:32 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată sesizării.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -523,46 +561,6 @@ Cu respect,
 Ciutacu Virginia
 Aleea Banul Udrea nr. 8, bloc 1, scara 1, etaj 4, apartament 18
 București, Sector 3</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278217</link>
-    <guid isPermaLink="false">CAS-0278217</guid>
-    <pubDate>Thu, 03 Dec 2026 12:53:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: PENTRU REMEDIEREA SITUATIEI ASUPRA LOCULUI DE PARCARE, ASA CUM AM DISCUTAT TELEFONIC, ADRESATI-VA SERVICIULUI PARCARI PENTRU REMARCAREA LOCULUI DE PARCARE.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278216</link>
-    <guid isPermaLink="false">CAS-0278216</guid>
-    <pubDate>Thu, 03 Dec 2026 12:51:44 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Nu exista continuitate pentru trotuarul existent (ce nu poate fi oricum utilizat cu căruciorul de copii din cauza pomilor) deşi maşinile au suficient loc sa fie parcate vis a vis ilegal . Jumătate de strada nu exista iluminat public. Aleea Calistrat Hogas. .
-
-Sesizarea trecuta a fost închisă cu un răspuns ce nu poate fi descarcat nici de pe app nici de pe web nici de pe mail. Mulţumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278215</link>
-    <guid isPermaLink="false">CAS-0278215</guid>
-    <pubDate>Thu, 03 Dec 2026 12:51:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-Se blochează strada și nu se mai poate trece din cauza mașinilor parcate ilegal pe o stradă îngustă!
-Nu mai pot trece ambulanța sau popieri pe stradă din cauza acestor autoturisme parcate!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278214</link>
-    <guid isPermaLink="false">CAS-0278214</guid>
-    <pubDate>Thu, 03 Dec 2026 12:51:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>

@@ -7,11 +7,29 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278277</link>
+    <guid isPermaLink="false">CAS-0278277</guid>
+    <pubDate>Thu, 03 Dec 2026 17:28:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278274</link>
+    <guid isPermaLink="false">CAS-0278274</guid>
+    <pubDate>Thu, 03 Dec 2026 17:18:27 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu funcționează iluminatul public pe strada Miniș nr.6, blocul PM 90, în fața și în spatele blocului. Defecțiunea sistemului de iluminat persistă de peste 20 zile.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278259</link>
     <guid isPermaLink="false">CAS-0278259</guid>
     <pubDate>Thu, 03 Dec 2026 16:17:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
+
+Răspuns: Vehiculul reclamat nu este parcat pe un loc de parcare de reședință marcat la sol și sistematizat în Sistemul Informatic de Gestionare a parcărilor ca atare.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -570,28 +588,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <pubDate>Tue, 01 Dec 2026 14:13:13 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>În parcarea situată în fața blocului 1G de pe Aleea Fizicienilor nr. 14,  este parcată de aproximativ o lună o motocicletă din care curge ulei.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277824</link>
-    <guid isPermaLink="false">CAS-0277824</guid>
-    <pubDate>Tue, 01 Dec 2026 13:41:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277819</link>
-    <guid isPermaLink="false">CAS-0277819</guid>
-    <pubDate>Tue, 01 Dec 2026 13:22:00 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-Pe Str Minis, nr.8, bl.PM91, sc 1, în grădină din față blocului se află un copac uscat care riscă să cadă peste mașinile parcate sau peste trecători de pe trotuar.
-
-Mulțumesc.</description>
   </item>
 </channel>
 </rss>

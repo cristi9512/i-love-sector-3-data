@@ -1775,3 +1775,12 @@
 {"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE."}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278259","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278259","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278259","field":"reply","from":"","to":"Nespecificat Registratura Vehiculul reclamat nu este parcat pe un loc de parcare de reședință marcat la sol și sistematizat în Sistemul Informatic de Gestionare a parcărilor ca atare."}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278264","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278264","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278264","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE."}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:30:51.364Z","ticket":"CAS-0278256","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată sesizării."}
