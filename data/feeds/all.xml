@@ -6,6 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Spații Comerciale · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278192</link>
+    <guid isPermaLink="false">CAS-0278192</guid>
+    <pubDate>Thu, 03 Dec 2026 10:14:52 GMT</pubDate>
+    <category>Spații Comerciale</category>
+    <description>Buna ziua,
+
+in luna 30.03.2026 am transmis o sesizare cu privire la functionarea ilegala a teraselor cafenelelor de la parterul blocului M20BIS,
+Bulevardul Mircea Voda nr. 52.
+
+Sesizarea a fost rezolvata favorabil si ati promis retragerea avizelor si implicit inchiderea teraselor.
+
+In practica nu s-a intamplat absolut nimic. Terasele functioneaza in continuare nestingherite.
+
+Ce putem face? Ne temem ca ne veti ignora in continuare si le veti da noi avize, desi cele anterioare au fost obtinute cu incalcarea prevederilor legale.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278191</link>
+    <guid isPermaLink="false">CAS-0278191</guid>
+    <pubDate>Thu, 03 Dec 2026 10:01:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278190</link>
     <guid isPermaLink="false">CAS-0278190</guid>
@@ -532,24 +557,6 @@ Răspuns: In urma verificarilor in locatie, am constatat ca locul de parcare nu 
     <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: In urma verificarilor in locatie, am identificat autoturismul fiind intocmite documentele in vederea luarii masurilor legale</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278132</link>
-    <guid isPermaLink="false">CAS-0278132</guid>
-    <pubDate>Wed, 02 Dec 2026 21:51:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Alta seara aceeasi parcare neregulamentara,si daca stau bine sa ma gandesc masina sta si ziua in n acelasi loc fara nicinum stres si langa ea cam tot timpul mai parcheaza inca o masina si aia a fost cu vizibilitatea.Rog sa luati masurile legale pt a inlatura masinile de pe coltul intersectiei fiindca nu ne putem asigura ca nu avem vizibilitate.Daca mai va uitati in celelalte reclamatii masina sta de cateva zile pe acelas loc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278131</link>
-    <guid isPermaLink="false">CAS-0278131</guid>
-    <pubDate>Wed, 02 Dec 2026 21:35:08 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor efectuate, autoturismul a fost identificat in locatie, fiind dispusa masura ridicarii.</description>
   </item>
 </channel>
 </rss>
