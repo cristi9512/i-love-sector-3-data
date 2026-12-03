@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278347</link>
+    <guid isPermaLink="false">CAS-0278347</guid>
+    <pubDate>Thu, 03 Dec 2026 23:01:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278346</link>
     <guid isPermaLink="false">CAS-0278346</guid>
@@ -624,16 +632,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <description>Buna seara,
 
 Va aduc la cunostina o problema care se repeta in fiecare seara pe Bulevardul Nicolae Grigorescu intre strazile Marului si Malva, sunt autoturisme parcate complet pe trotuar ingreunand accesul pietonal.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278287</link>
-    <guid isPermaLink="false">CAS-0278287</guid>
-    <pubDate>Thu, 03 Dec 2026 18:08:46 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Am văzut un om cu geacă neagra, căciulă neagra, umbla pe lângă ghena cu o lanterna și un mini arzător gen brichetă și striga ceva de pirații Ghenei :sus / lucruri ciudate
-
-Răspuns: PERSOANA IN CAUZA NU A FOST DEPISTATA IN LOCATIE SAU IMPREJURIMI. LOCATIA VA RAMANE IN ATENTIE.</description>
   </item>
 </channel>
 </rss>

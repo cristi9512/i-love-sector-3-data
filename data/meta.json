@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-03T22:45:41.594Z",
-  "lastChange": "2026-12-03T22:45:41.594Z",
+  "lastRun": "2026-12-03T23:15:38.357Z",
+  "lastChange": "2026-12-03T23:15:38.357Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2306,
-    "added": 6,
-    "updated": 3,
+    "fetched": 2346,
+    "added": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 5
+    "changes": 0
   },
   "totals": {
-    "incidents": 48929,
-    "open": 2075,
+    "incidents": 48930,
+    "open": 2076,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T22:45:41.594Z",
+    "asOf": "2026-12-03T23:15:38.357Z",
     "days": 30,
-    "open": 2075,
-    "total": 214,
+    "open": 2076,
+    "total": 215,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -49,7 +49,7 @@
       "5": {
         "name": "Taxe şi impozite",
         "open": 124,
-        "n": 103
+        "n": 104
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 512,
+        "open": 513,
         "n": 2
       },
       "32": {
