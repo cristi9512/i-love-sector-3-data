@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278263</link>
+    <guid isPermaLink="false">CAS-0278263</guid>
+    <pubDate>Thu, 03 Dec 2026 16:33:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278245</link>
     <guid isPermaLink="false">CAS-0278245</guid>
@@ -14,12 +22,14 @@
     <description>Auto blocheaza coborarea de pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278242</link>
     <guid isPermaLink="false">CAS-0278242</guid>
     <pubDate>Thu, 03 Dec 2026 15:01:54 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar</description>
+    <description>Auto parcat neregulamentar
+
+Răspuns: auto a părăsit locatia</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -555,14 +565,6 @@ Răspuns: In urma verificarilor in locatie, am constatat ca locul de parcare nu 
     <pubDate>Tue, 01 Dec 2026 17:15:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277862</link>
-    <guid isPermaLink="false">CAS-0277862</guid>
-    <pubDate>Tue, 01 Dec 2026 17:15:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar</description>
   </item>
 </channel>
 </rss>
