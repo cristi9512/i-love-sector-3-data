@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278324</link>
+    <guid isPermaLink="false">CAS-0278324</guid>
+    <pubDate>Thu, 03 Dec 2026 20:06:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278322</link>
     <guid isPermaLink="false">CAS-0278322</guid>
@@ -582,17 +590,6 @@ Vă informez că am transmis o solicitare și către Direcția de Mediu a PMB. �
 1. dacă instituția dumneavoastră a solicitat Direcției de Mediu a PMB avizul pentru acești arbori și, dacă da, numărul și data cererii;
 2. dacă nu a fost solicitat, să depuneți cererea de aviz pentru toaletare sau, după caz, tăiere;
 3. termenul estimat în care este programată intervenția, după obținerea avizului.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277908</link>
-    <guid isPermaLink="false">CAS-0277908</guid>
-    <pubDate>Tue, 01 Dec 2026 20:32:47 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-Rugam toaletare arbori pe aleea Fuiorului nr 5 inclusiv în zona parcării mari de lângă punctul termic (Fuiorului nr 2). Noi avem alocat locul nominal 15 între 2 arbori care au multe crengi uscate. Unul dintre ei chiar pare uscat de jos, punând în pericol mașinile si pietonii la eventualele rafale de vânt. Menționez ca anul trecut in urma unei furtuni a fost doborât de vânt un copac avariind o parte din balcoanele vecinilor noștri. Daca ar fi cazut spre trotuar si parcare probabil ca ar fi existat si victime :(.
-Rugam intervenție rapida 
-Mulțumim</description>
   </item>
 </channel>
 </rss>
