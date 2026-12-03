@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278259</link>
+    <guid isPermaLink="false">CAS-0278259</guid>
+    <pubDate>Thu, 03 Dec 2026 16:17:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278253</link>
     <guid isPermaLink="false">CAS-0278253</guid>
@@ -582,18 +590,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
 Pe Str Minis, nr.8, bl.PM91, sc 1, în grădină din față blocului se află un copac uscat care riscă să cadă peste mașinile parcate sau peste trecători de pe trotuar.
 
 Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277818</link>
-    <guid isPermaLink="false">CAS-0277818</guid>
-    <pubDate>Tue, 01 Dec 2026 13:05:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-
-Prin aceasta sesizare va aduc la cunostinta un fenomen des intalnit in aceasta zona si anume parcarea masinilor complet pe trotuar. Aceste masini sunt parcate de-a lungul bulevardului pana la intersectia cu strada Marului.
-
-Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in termenul legal, in limita capacitatii tehnice si logistice a Serviciului Circulatie.</description>
   </item>
 </channel>
 </rss>

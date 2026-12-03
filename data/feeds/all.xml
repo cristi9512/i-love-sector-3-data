@@ -6,7 +6,40 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278262</link>
+    <guid isPermaLink="false">CAS-0278262</guid>
+    <pubDate>Thu, 03 Dec 2026 16:29:30 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Gunoiul biodegradabil este blocat</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278261</link>
+    <guid isPermaLink="false">CAS-0278261</guid>
+    <pubDate>Thu, 03 Dec 2026 16:27:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278260</link>
+    <guid isPermaLink="false">CAS-0278260</guid>
+    <pubDate>Thu, 03 Dec 2026 16:21:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare neregulamentară pe partea laterală chiar sub recent montatul indicator de staționare interzisă 
+Aleea fizicienilor 6-11</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278259</link>
+    <guid isPermaLink="false">CAS-0278259</guid>
+    <pubDate>Thu, 03 Dec 2026 16:17:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278258</link>
     <guid isPermaLink="false">CAS-0278258</guid>
     <pubDate>Thu, 03 Dec 2026 16:14:22 GMT</pubDate>
@@ -568,44 +601,6 @@ Data: 3.12.2026</description>
     <pubDate>Thu, 03 Dec 2026 11:28:46 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278202</link>
-    <guid isPermaLink="false">CAS-0278202</guid>
-    <pubDate>Thu, 03 Dec 2026 11:23:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Automobilul cu numărul de înmatriculare B 76 YLC a parcat în dreptul a două porți de acces pe care le-a blocat. Nu a lăsat număr de telefon pentru a fi contactat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278201</link>
-    <guid isPermaLink="false">CAS-0278201</guid>
-    <pubDate>Thu, 03 Dec 2026 11:21:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA SOSIREA IN LOCATIE, LOCUL DE PARCARE NENOMINAL ERA LIBER. AUTO IN CAUZA A PARASIT LOCATIA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278200</link>
-    <guid isPermaLink="false">CAS-0278200</guid>
-    <pubDate>Thu, 03 Dec 2026 11:11:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua , mașina din imagine ocupă un loc de reședință plătit
-
-Răspuns: LA FATA LOCULUI AUTO CARE OCUPA LOCUL DE PARCARE AVEA AFISAT UN NR.DE TELEFON, IAR IN URMA APELULUI S-A PREZENTAT CONDUCATORUL AUTO CARE A ELIBERAT LOCUL DE PARCARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278199</link>
-    <guid isPermaLink="false">CAS-0278199</guid>
-    <pubDate>Thu, 03 Dec 2026 10:51:29 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Locul de parcare din imagine a fost desființat pentru ca bloca accesul la parcare dar in fiecare zi se găsește cineva care sa își lase masina acolo! Azi este parcat un autoturism de GL, ieri era un BMW de OT!
-Rog să se ia măsuri sau să se monteze stalpisori pentru a bloca parcarea ilegala.
-Mulțumesc</description>
   </item>
 </channel>
 </rss>
