@@ -1934,3 +1934,12 @@
 {"at":"2026-12-03T21:31:03.640Z","ticket":"CAS-0278332","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T21:31:03.640Z","ticket":"CAS-0278332","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-03T21:31:03.640Z","ticket":"CAS-0278332","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 23:27, însă, autoturismul în cauză nu a mai fost identificat în locație."}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278270","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278270","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278270","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0277943","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0277943","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0277943","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278323","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278323","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T21:45:38.216Z","ticket":"CAS-0278323","field":"reply","from":"","to":"Nespecificat Registratura NU AU FOST LUATE MASURI DEOARECE LOCUL DE PARCARE NU ESTE MARCAT/SEMNALIZAT VIZIBIL LA SOL.INSCRIPTIA DE CULOARE GALBENA NU ESTE VIZIBILA."}
