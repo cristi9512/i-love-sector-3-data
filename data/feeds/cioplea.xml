@@ -6,7 +6,20 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278232</link>
+    <guid isPermaLink="false">CAS-0278232</guid>
+    <pubDate>Thu, 03 Dec 2026 14:32:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua, 
+
+
+Parcare și acces blocat de către nesimțiți ! 
+
+Când se iau măsuri !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278231</link>
     <guid isPermaLink="false">CAS-0278231</guid>
     <pubDate>Thu, 03 Dec 2026 14:29:44 GMT</pubDate>
@@ -646,16 +659,6 @@ Vă mulțumesc și aștept soluționarea sesizării.</description>
     <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 27.12.2026 18:00.
 
 Răspuns: După cum scrie în sesizarea dvs, autoturismul reclamat deține  plata efectuată pentru loc nenominal.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277390</link>
-    <guid isPermaLink="false">CAS-0277390</guid>
-    <pubDate>Sat, 28 Nov 2026 14:28:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe loc galben fara sa fie achitat tarif
-
-Răspuns: auto nu a fost depistat in locatie</description>
   </item>
 </channel>
 </rss>
