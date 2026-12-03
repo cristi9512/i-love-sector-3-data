@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278137</link>
+    <guid isPermaLink="false">CAS-0278137</guid>
+    <pubDate>Thu, 03 Dec 2026 04:33:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278123</link>
     <guid isPermaLink="false">CAS-0278123</guid>
@@ -621,14 +629,6 @@ Vă mulțumesc!</description>
     <description>Parcare recurenta pe carosabil. Masini (diferite) care parcheaza recurent pe carosabil, obturand spatiul de manevra si vizibilitatea. desi am ridicat nenumarate sesizari, toate au fost inchise fara rezolvarea problemei. ROG INSISTENT TRASAREA SPATIILOR RESPECTIVE SI INGRADIREA LOR CU STALPI.
 
 Răspuns: SE CONFIRMA , AM APLICAT TREI SOMATII</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277666</link>
-    <guid isPermaLink="false">CAS-0277666</guid>
-    <pubDate>Mon, 30 Nov 2026 12:25:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 25</description>
   </item>
 </channel>
 </rss>
