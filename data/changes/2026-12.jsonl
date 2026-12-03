@@ -1957,3 +1957,6 @@
 {"at":"2026-12-03T22:45:41.594Z","ticket":"CAS-0277935","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T22:45:41.594Z","ticket":"CAS-0277935","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-03T22:45:41.594Z","ticket":"CAS-0277935","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}
+{"at":"2026-12-03T23:30:50.478Z","ticket":"CAS-0278319","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T23:30:50.478Z","ticket":"CAS-0278319","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T23:30:50.478Z","ticket":"CAS-0278319","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dvs a fost preluata la ora 01:15. Sesizarea dvs nu a putut fi verificata deoarece numarul de inmatriculare din plansa foto atasata nu corespunde cu numarul de inmatriculare din sesizare. \nVa multumim."}
