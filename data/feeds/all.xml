@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278227</link>
+    <guid isPermaLink="false">CAS-0278227</guid>
+    <pubDate>Thu, 03 Dec 2026 14:00:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, aceasta masina sta parcata de cateva ore si blocheaza accesul in scara blocului. Nu are numar de telefon lasat la vedere.
+Va rog rezolvati situatia, multumesc!
+Adresa: str. Valeriu Braniste, nr.56, bloc B, sc. B</description>
+  </item>
+  <item>
+    <title>Reabilitare blocuri · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278226</link>
+    <guid isPermaLink="false">CAS-0278226</guid>
+    <pubDate>Thu, 03 Dec 2026 13:53:12 GMT</pubDate>
+    <category>Reabilitare blocuri</category>
+    <description>Buna ziua.
+Dorim o copie dupa contractul de mandat din data 18.05.2024
+Noi avem doar semnat de vechiul presedinte</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278225</link>
     <guid isPermaLink="false">CAS-0278225</guid>
@@ -26,12 +46,14 @@ Mulțumesc!
 Atașez fotografii cu mașinile.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278223</link>
     <guid isPermaLink="false">CAS-0278223</guid>
     <pubDate>Thu, 03 Dec 2026 13:24:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE TOCMAI PARASEA LOCATIA.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Baba Novac</title>
@@ -279,12 +301,14 @@ Data: 3.12.2026</description>
     <description>Automobilul cu numărul de înmatriculare B 76 YLC a parcat în dreptul a două porți de acces pe care le-a blocat. Nu a lăsat număr de telefon pentru a fi contactat.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278201</link>
     <guid isPermaLink="false">CAS-0278201</guid>
     <pubDate>Thu, 03 Dec 2026 11:21:22 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA SOSIREA IN LOCATIE, LOCUL DE PARCARE NENOMINAL ERA LIBER. AUTO IN CAUZA A PARASIT LOCATIA.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
@@ -612,22 +636,6 @@ Vă mulțumesc anticipat.</description>
     <description>Revenire la CAS-0272273
 Va dati seama probabil ca este imposibil ca la momentul controlului dvs aceste placute sa nu fi fost si ulterior sa fi aparut din nou, asa cun se vad in fotografiile trimise. 
 In fine, la momentul 03.12.26 au inca placute cu care rezerva locul de parcare detinatorii autorizatiilpr pentru locurile 2 si 4. Deci tot nu s-a rezolvat inca.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278167</link>
-    <guid isPermaLink="false">CAS-0278167</guid>
-    <pubDate>Thu, 03 Dec 2026 07:50:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blochează parcarea și staționează ilegal!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278166</link>
-    <guid isPermaLink="false">CAS-0278166</guid>
-    <pubDate>Thu, 03 Dec 2026 07:40:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>2 Mașini parcate direct pe stradă. Nu se mai poate circula corespunzător. Îngustează drumul și mașinile nu mai pot trece. În spatele blocului U1. Aleea Codrii Neamțului. Vis a vis de punctul termic. Mereu se parchează paralel cu bordură ca să nu se plătească parcare.</description>
   </item>
 </channel>
 </rss>

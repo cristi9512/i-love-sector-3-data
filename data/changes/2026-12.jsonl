@@ -1683,3 +1683,9 @@
 {"at":"2026-12-03T13:30:52.594Z","ticket":"CAS-0278210","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T13:30:52.594Z","ticket":"CAS-0278210","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-03T13:30:52.594Z","ticket":"CAS-0278210","field":"reply","from":"","to":"Nespecificat Registratura NUMARUL DE INMATRICULARE PE CARE L-ATI VERIFICAT ESTE TRECUT ERONAT. AUTO RECLAMAT DETINE AUTORIZATIE DE PARCARE NENOMINALA."}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278201","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278201","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278201","field":"reply","from":"","to":"Nespecificat Registratura LA SOSIREA IN LOCATIE, LOCUL DE PARCARE NENOMINAL ERA LIBER. AUTO IN CAUZA A PARASIT LOCATIA."}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278223","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278223","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T14:01:14.161Z","ticket":"CAS-0278223","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE TOCMAI PARASEA LOCATIA."}
