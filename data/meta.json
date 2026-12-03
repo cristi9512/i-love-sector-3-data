@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-03T11:45:37.138Z",
-  "lastChange": "2026-12-03T11:45:37.138Z",
+  "lastRun": "2026-12-03T12:01:03.807Z",
+  "lastChange": "2026-12-03T12:01:03.807Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2685,
-    "added": 0,
-    "updated": 1,
+    "fetched": 2167,
+    "added": 5,
+    "updated": 14,
     "removed": 0,
-    "changes": 1
+    "changes": 42
   },
   "totals": {
-    "incidents": 48787,
-    "open": 2112,
+    "incidents": 48792,
+    "open": 2103,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T11:45:37.138Z",
+    "asOf": "2026-12-03T12:01:03.807Z",
     "days": 30,
-    "open": 2112,
+    "open": 2103,
     "total": 217,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 34,
+        "open": 35,
         "n": 7
       },
       "3": {
@@ -53,22 +53,22 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 111,
+        "open": 113,
         "n": 5
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 36,
+        "open": 31,
         "n": 4
       },
       "9": {
         "name": "Altele",
-        "open": 233,
+        "open": 231,
         "n": 10
       },
       "10": {
         "name": "Străzi",
-        "open": 396,
+        "open": 395,
         "n": 49
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 32,
+        "open": 28,
         "n": 0
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 206,
+        "open": 207,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 34,
+        "open": 33,
         "n": 0
       },
       "17": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 12,
+        "open": 11,
         "n": 4
       },
       "20": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 15,
+        "open": 16,
         "n": 1
       },
       "22": {
