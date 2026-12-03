@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278302</link>
+    <guid isPermaLink="false">CAS-0278302</guid>
+    <pubDate>Thu, 03 Dec 2026 18:52:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278299</link>
+    <guid isPermaLink="false">CAS-0278299</guid>
+    <pubDate>Thu, 03 Dec 2026 18:45:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278286</link>
     <guid isPermaLink="false">CAS-0278286</guid>
@@ -628,26 +644,6 @@ Vă mulțumesc!</description>
 
 Răspuns: In curs de rezolvare Am luat act de aspectele semnalate urmand sa dispunem verificari si masuri legale in consecinta , in limita resurselor umane de care dispumnem .
 Va multumim si va asiguram de intreaga noastra disponibilitate . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277627</link>
-    <guid isPermaLink="false">CAS-0277627</guid>
-    <pubDate>Mon, 30 Nov 2026 06:27:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B 113 CUY mitsubishi colt negru parcat pe locurile de parcare destinate motocicletelor, incalcand marcajul si totodata regulamentul de parcare sector3. Locurile moto 4 si 5 din bateria 2016_1 sunt ocupate frecvent de masini!.
-
-Răspuns: Sesizarea a fost verificată la data de 30.11.2026, ambele locuri de parcare fiind găsite libere. Vehiculul despre care faceți referire nu se afla parcat pe loc de parcare sistematizat. Acesta se afla intre locurile de parcare 5M pe partea stanga si 49 pe partea dreapta.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277616</link>
-    <guid isPermaLink="false">CAS-0277616</guid>
-    <pubDate>Sun, 29 Nov 2026 21:08:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pe viitor, fotografia pe care o atașați trebuie să fie concludentă, mai exact, să arate numărul autoturismului care ocupă și tipul de parcaj ocupat, în vederea deplasării echipajului și a luării măsurilor ce se impun.</description>
   </item>
 </channel>
 </rss>
