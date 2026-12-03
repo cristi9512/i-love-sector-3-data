@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278254</link>
+    <guid isPermaLink="false">CAS-0278254</guid>
+    <pubDate>Thu, 03 Dec 2026 15:42:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278248</link>
     <guid isPermaLink="false">CAS-0278248</guid>
     <pubDate>Thu, 03 Dec 2026 15:29:56 GMT</pubDate>
@@ -651,14 +659,6 @@ Vă mulțumesc și aștept soluționarea sesizării.</description>
     <pubDate>Sat, 28 Nov 2026 17:15:25 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>A cazut un copac pe o masina pe Intrarea Odobesti 1, cum mergi dinspre intrarea in parc catre Park Lake. Masina e skoda octavia gri cu nr B127LGE</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277414</link>
-    <guid isPermaLink="false">CAS-0277414</guid>
-    <pubDate>Sat, 28 Nov 2026 16:54:09 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna, joi 25 noiembrie,ora 13.00 venind de la Lidl pe  toata lungimea str Foisorului luminile stradele erau aprise.. Am mai scris acum vreo 2 luni ca seara,pe acelasi traseu nici o lumina nu era aprinsa.. Nu mi-a raspuns nimeni nici atunci si probabil nici acum... Cine raspunde pentru aceste sincope ale iluinatului public???? Multumesc</description>
   </item>
 </channel>
 </rss>
