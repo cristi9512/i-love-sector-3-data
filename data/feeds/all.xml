@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Dristor</title>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278231</link>
+    <guid isPermaLink="false">CAS-0278231</guid>
+    <pubDate>Thu, 03 Dec 2026 14:29:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278230</link>
+    <guid isPermaLink="false">CAS-0278230</guid>
+    <pubDate>Thu, 03 Dec 2026 14:22:32 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Copac cazut în gradina blocului , de weekend ul  acesta . strada Soldat Stelian N Mihale Nr 3,bl 2, sc 1</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278229</link>
     <guid isPermaLink="false">CAS-0278229</guid>
     <pubDate>Thu, 03 Dec 2026 14:14:39 GMT</pubDate>
@@ -614,24 +630,6 @@ Consider ca amplasarea arborilor ar fi fost benefica in zona frontala (vedeti po
 Va rog sa dispuneti de urgenta masuri de corectare a situatiei.
 
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278171</link>
-    <guid isPermaLink="false">CAS-0278171</guid>
-    <pubDate>Thu, 03 Dec 2026 08:12:58 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua. In aceasta zona, si nu numai, iliminatul stradal lispeste cu desavarsire. Puteti semnala asta celor care ar trebui sa se ocupe de aceasta problema? Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278170</link>
-    <guid isPermaLink="false">CAS-0278170</guid>
-    <pubDate>Thu, 03 Dec 2026 08:10:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul H........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: REVENITI CU O ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDNTIAT TIPUL LOCULUI DE PARCARE </description>
   </item>
 </channel>
 </rss>
