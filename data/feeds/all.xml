@@ -6,12 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278181</link>
+    <guid isPermaLink="false">CAS-0278181</guid>
+    <pubDate>Thu, 03 Dec 2026 09:07:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>auto marca audi culoare rosie cu nr de inmatriculare B 835 CIC blocheaza accesul on parcare si stradal pt autospeciale</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278180</link>
+    <guid isPermaLink="false">CAS-0278180</guid>
+    <pubDate>Thu, 03 Dec 2026 09:04:29 GMT</pubDate>
+    <category>Altele</category>
+    <description>Am mai deschis câteva sesizari in decursul lunii noiembrie, toate au fost rezolvate favorabil, insa motorul se afla tot acolo. 
+Ar fi frumos daca chiar v ati ocupa de asta. 
+Strada Odobești 13, bl v35,scara ,B</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278179</link>
     <guid isPermaLink="false">CAS-0278179</guid>
     <pubDate>Thu, 03 Dec 2026 08:48:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST APLICATE MASURILE LGALE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -533,24 +553,6 @@ Cu stima, Costin</description>
     <pubDate>Wed, 02 Dec 2026 20:41:09 GMT</pubDate>
     <category>Altele</category>
     <description>Buna seara. De cateva zile nu exista lumina stradala in zona strazii Anastasie Panu. Este foarte periculos si neplacut , mai ales ca acum se face noapte devreme. Va rog sa luati masuri pentru remediere.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278121</link>
-    <guid isPermaLink="false">CAS-0278121</guid>
-    <pubDate>Wed, 02 Dec 2026 20:35:27 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașină parcată pe trotuar. de 3 luni de zile nu ați mai venit la nicio sesizare. cât va mai bateți joc de cetățenii acestui sector?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278120</link>
-    <guid isPermaLink="false">CAS-0278120</guid>
-    <pubDate>Wed, 02 Dec 2026 20:27:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor in locatie, autoturismul nu a fost identificat</description>
   </item>
 </channel>
 </rss>
