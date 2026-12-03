@@ -6,7 +6,33 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278199</link>
+    <guid isPermaLink="false">CAS-0278199</guid>
+    <pubDate>Thu, 03 Dec 2026 10:51:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Locul de parcare din imagine a fost desființat pentru ca bloca accesul la parcare dar in fiecare zi se găsește cineva care sa își lase masina acolo! Azi este parcat un autoturism de GL, ieri era un BMW de OT!
+Rog să se ia măsuri sau să se monteze stalpisori pentru a bloca parcarea ilegala.
+Mulțumesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278198</link>
+    <guid isPermaLink="false">CAS-0278198</guid>
+    <pubDate>Thu, 03 Dec 2026 10:50:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Strada Rotunda nr 4 peste 30 de masini blocheaza trotuarul!</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278197</link>
+    <guid isPermaLink="false">CAS-0278197</guid>
+    <pubDate>Thu, 03 Dec 2026 10:49:00 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe stada Lacul Greaca exista 4 stalpi de iluminat care nu functioneaza de o saptamana. Siguranta locuitorilor este in pericol extrem de mare. Am semnalat in nenumarate randuri catre iluminatul public si discursul lor este: &quot;este in curs de remediere. nu va putem oferi un termen pentru remediere, facem cerere urgentare &quot; Va rog sa ne ajutati si dvs in acest sent. Multumesc</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278196</link>
     <guid isPermaLink="false">CAS-0278196</guid>
     <pubDate>Thu, 03 Dec 2026 10:45:07 GMT</pubDate>
@@ -540,30 +566,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEP
     <pubDate>Thu, 03 Dec 2026 05:29:46 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278139</link>
-    <guid isPermaLink="false">CAS-0278139</guid>
-    <pubDate>Thu, 03 Dec 2026 05:24:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278138</link>
-    <guid isPermaLink="false">CAS-0278138</guid>
-    <pubDate>Thu, 03 Dec 2026 05:16:27 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Ref 449553 / 02.12.2026. Lucrările au fost efectuate ieri. Am revenit acasa azi de dimineața in jurul orei 6. Accesul in curte si garaj este complet blocat. Am fost nevoit deblochez poarta prin forța. Atașez poze.rog solutionare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278137</link>
-    <guid isPermaLink="false">CAS-0278137</guid>
-    <pubDate>Thu, 03 Dec 2026 04:33:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
