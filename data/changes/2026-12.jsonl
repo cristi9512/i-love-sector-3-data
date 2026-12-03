@@ -1772,3 +1772,6 @@
 {"at":"2026-12-03T17:01:12.701Z","ticket":"CAS-0278263","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T17:01:12.701Z","ticket":"CAS-0278263","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-03T17:01:12.701Z","ticket":"CAS-0278263","field":"reply","from":"","to":"Nespecificat Registratura POSESORUL AUTOTURISMULUI CU NR.DE INMATRICULARE B 03 KAI DETINE AUTORIZATIE DE PARCARE NENOMINALA VALABILA PENTRU ZONA A3 SI ZONELE INVECINATE A5 SI A6, FARA A SE AFLA IN AFARA INTERVALULUI ORAR, MOTIV PENTRU CARE SESIZAREA ESTE NEFONDATA."}
+{"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-03T17:15:52.650Z","ticket":"CAS-0278261","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE."}

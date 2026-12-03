@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278273</link>
+    <guid isPermaLink="false">CAS-0278273</guid>
+    <pubDate>Thu, 03 Dec 2026 17:13:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașina blochează accesul în parcare</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278272</link>
+    <guid isPermaLink="false">CAS-0278272</guid>
+    <pubDate>Thu, 03 Dec 2026 17:03:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Acest autovehicul este parcat pe trotuar. Blochează accesul pietonal.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278271</link>
+    <guid isPermaLink="false">CAS-0278271</guid>
+    <pubDate>Thu, 03 Dec 2026 17:01:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278270</link>
+    <guid isPermaLink="false">CAS-0278270</guid>
+    <pubDate>Thu, 03 Dec 2026 17:01:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278269</link>
     <guid isPermaLink="false">CAS-0278269</guid>
@@ -72,12 +104,14 @@ Răspuns: POSESORUL AUTOTURISMULUI CU NR.DE INMATRICULARE B 03 KAI DETINE AUTORI
     <description>Gunoiul biodegradabil este blocat</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278261</link>
     <guid isPermaLink="false">CAS-0278261</guid>
     <pubDate>Thu, 03 Dec 2026 16:27:08 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -529,44 +563,6 @@ Nu mai pot trece ambulanța sau popieri pe stradă din cauza acestor autoturisme
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278213</link>
-    <guid isPermaLink="false">CAS-0278213</guid>
-    <pubDate>Thu, 03 Dec 2026 12:48:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat încurca circulația pe stradă!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278212</link>
-    <guid isPermaLink="false">CAS-0278212</guid>
-    <pubDate>Thu, 03 Dec 2026 12:38:33 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Bună ziua !
-
-In fata Bd Unirii, nr 55, bloc E4A se află mai mulți bolarzi de beton care trebuie reparați și curățați de graffitti.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278211</link>
-    <guid isPermaLink="false">CAS-0278211</guid>
-    <pubDate>Thu, 03 Dec 2026 12:35:32 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Vă rugăm să trimiteți o echipă la adresa strada Banul Udrea nr 8 bl.g5 sc 1, pentru a ridica crengile uscate adunate pe trotuar și pentru a goli coșul de gunoi aflat lângă gard.
-
-După trecerile echipelor de salubritate de marți și sâmbătă, crengile uscate au rămas pe trotuar, iar coșul a rămas plin. Atașăm trei fotografii pentru a vă ajuta să identificați locul.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278210</link>
-    <guid isPermaLink="false">CAS-0278210</guid>
-    <pubDate>Thu, 03 Dec 2026 12:03:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: NUMARUL DE INMATRICULARE PE CARE L-ATI VERIFICAT ESTE TRECUT ERONAT. AUTO RECLAMAT DETINE AUTORIZATIE DE PARCARE NENOMINALA.</description>
   </item>
 </channel>
 </rss>
