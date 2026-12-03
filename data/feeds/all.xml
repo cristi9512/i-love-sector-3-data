@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278258</link>
+    <guid isPermaLink="false">CAS-0278258</guid>
+    <pubDate>Thu, 03 Dec 2026 16:14:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278257</link>
+    <guid isPermaLink="false">CAS-0278257</guid>
+    <pubDate>Thu, 03 Dec 2026 16:12:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278256</link>
+    <guid isPermaLink="false">CAS-0278256</guid>
+    <pubDate>Thu, 03 Dec 2026 16:07:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278255</link>
     <guid isPermaLink="false">CAS-0278255</guid>
@@ -23,12 +47,14 @@ strada Dristorului nr 104, bl 15B, sc b.</description>
     <description>autovehicule parcate in zona de stationare interzisa</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278253</link>
     <guid isPermaLink="false">CAS-0278253</guid>
     <pubDate>Thu, 03 Dec 2026 15:41:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Parcare ilegala pe trotuar str. Firidei 1, bl.H15, sc.4</description>
+    <description>Parcare ilegala pe trotuar str. Firidei 1, bl.H15, sc.4
+
+Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -47,12 +73,15 @@ strada Dristorului nr 104, bl 15B, sc b.</description>
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278250</link>
     <guid isPermaLink="false">CAS-0278250</guid>
     <pubDate>Thu, 03 Dec 2026 15:33:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora, însă, autoturismul în cauză detine numar de telefon afisat la loc vizibil. Acesta se afla parcat pe loc de parcare nominal cu numar de telefon afisat la loc vizibil conform HCGMB 124/2008.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -164,12 +193,14 @@ Răspuns: AU FOST LUATE MASURILE LEGALE CONFORM HCLS3 346/2022.</description>
     <description>Intreg trotuarul este blocat de masini. Trebuie sa mergem cu copiii pe partea carosabilia. Sa va fie rusine domnule primar. O sa votam altceva la viitoarele alegeri. Nu va intereseaza soarta si siguranta copiilot nostrii.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278236</link>
     <guid isPermaLink="false">CAS-0278236</guid>
     <pubDate>Thu, 03 Dec 2026 14:40:32 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35
+
+Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -188,12 +219,14 @@ Răspuns: AU FOST LUATE MASURILE LEGALE CONFORM HCLS3 346/2022.</description>
     <description>Vă sesizez o parcare neregulamentară B 088133 în dreptul indicatorului de Oprire interzisă pe str.Breaza vis-a-vis de Comandamentul de pompieri Vitan. Au mai fost sesizări în acest sens.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278233</link>
     <guid isPermaLink="false">CAS-0278233</guid>
     <pubDate>Thu, 03 Dec 2026 14:36:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -573,30 +606,6 @@ Răspuns: LA FATA LOCULUI AUTO CARE OCUPA LOCUL DE PARCARE AVEA AFISAT UN NR.DE 
     <description>Locul de parcare din imagine a fost desființat pentru ca bloca accesul la parcare dar in fiecare zi se găsește cineva care sa își lase masina acolo! Azi este parcat un autoturism de GL, ieri era un BMW de OT!
 Rog să se ia măsuri sau să se monteze stalpisori pentru a bloca parcarea ilegala.
 Mulțumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278198</link>
-    <guid isPermaLink="false">CAS-0278198</guid>
-    <pubDate>Thu, 03 Dec 2026 10:50:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Strada Rotunda nr 4 peste 30 de masini blocheaza trotuarul!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278197</link>
-    <guid isPermaLink="false">CAS-0278197</guid>
-    <pubDate>Thu, 03 Dec 2026 10:49:00 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe stada Lacul Greaca exista 4 stalpi de iluminat care nu functioneaza de o saptamana. Siguranta locuitorilor este in pericol extrem de mare. Am semnalat in nenumarate randuri catre iluminatul public si discursul lor este: &quot;este in curs de remediere. nu va putem oferi un termen pentru remediere, facem cerere urgentare &quot; Va rog sa ne ajutati si dvs in acest sent. Multumesc</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278196</link>
-    <guid isPermaLink="false">CAS-0278196</guid>
-    <pubDate>Thu, 03 Dec 2026 10:45:07 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe rond la Republica sunt din nou cratere pe sensul catre Morarilor. A fos un asfalt provizoriu.care a tinut pana la prima ploaie. Cand puneti unul mai de calitate? Pietonii care ies de la metrou nu sunt vizibili ami ales ca cei mai multi se imbraca in negru iarna. Nu exista iluminare pe zona!</description>
   </item>
 </channel>
 </rss>
