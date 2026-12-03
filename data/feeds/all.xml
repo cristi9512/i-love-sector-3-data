@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278210</link>
+    <guid isPermaLink="false">CAS-0278210</guid>
+    <pubDate>Thu, 03 Dec 2026 12:03:54 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278209</link>
     <guid isPermaLink="false">CAS-0278209</guid>
@@ -599,14 +607,6 @@ Răspuns: BUNA ZIUA,VA ROG REVENITI CU O NOUĂ SESIZARE LA CARE SĂ ATAȘAȚI MI
     <pubDate>Thu, 03 Dec 2026 06:20:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Blochează trotuarul</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278150</link>
-    <guid isPermaLink="false">CAS-0278150</guid>
-    <pubDate>Thu, 03 Dec 2026 06:18:10 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuarul catre scoala 195 complet blocat de masini...va rog frumos interveniti...copii sunt nevoiti sa mearga pe strada...nu este normal</description>
   </item>
 </channel>
 </rss>

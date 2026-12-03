@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-03T12:01:03.807Z",
-  "lastChange": "2026-12-03T12:01:03.807Z",
+  "lastRun": "2026-12-03T12:15:40.417Z",
+  "lastChange": "2026-12-03T12:15:40.417Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2167,
-    "added": 5,
-    "updated": 14,
+    "fetched": 2486,
+    "added": 1,
+    "updated": 16,
     "removed": 0,
-    "changes": 42
+    "changes": 48
   },
   "totals": {
-    "incidents": 48792,
-    "open": 2103,
+    "incidents": 48793,
+    "open": 2088,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,24 +26,24 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-03T12:01:03.807Z",
+    "asOf": "2026-12-03T12:15:40.417Z",
     "days": 30,
-    "open": 2103,
+    "open": 2088,
     "total": 217,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 35,
+        "open": 36,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 49,
+        "open": 48,
         "n": 5
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 178,
+        "open": 177,
         "n": 16
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 113,
+        "open": 112,
         "n": 5
       },
       "7": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 395,
+        "open": 394,
         "n": 49
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 28,
+        "open": 27,
         "n": 0
       },
       "13": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 28,
+        "open": 25,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 529,
+        "open": 521,
         "n": 2
       },
       "32": {
