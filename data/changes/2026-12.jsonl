@@ -1907,3 +1907,7 @@
 {"at":"2026-12-03T20:01:03.664Z","ticket":"CAS-0278306","field":"status","from":"O","to":"C"}
 {"at":"2026-12-03T20:01:03.664Z","ticket":"CAS-0278306","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-03T20:01:03.664Z","ticket":"CAS-0278306","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.\nVă mulțumim!"}
+{"at":"2026-12-03T20:45:40.740Z","ticket":"CAS-0278316","field":"status","from":"O","to":"C"}
+{"at":"2026-12-03T20:45:40.740Z","ticket":"CAS-0278316","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-03T20:45:40.740Z","ticket":"CAS-0278316","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații"}
+{"at":"2026-12-03T20:45:40.740Z","ticket":"CAS-0278327","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

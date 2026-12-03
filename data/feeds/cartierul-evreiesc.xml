@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278328</link>
+    <guid isPermaLink="false">CAS-0278328</guid>
+    <pubDate>Thu, 03 Dec 2026 20:45:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Deține autorizație nenominala de parcare pentru  zona B-9, precum și pentru zonele A-10,B-10,B-8,</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278212</link>
     <guid isPermaLink="false">CAS-0278212</guid>
@@ -616,14 +624,6 @@ Răspuns: Ajunsi la fata locului, am constatat ca auto indicat in sesizare ocupa
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Ajunsi la fata locului, autovehiculul indicat in sesizare nu se mai afla in locatie.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0273922</link>
-    <guid isPermaLink="false">CAS-0273922</guid>
-    <pubDate>Fri, 13 Nov 2026 09:04:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar plin de masini, str cauzasi nr 22</description>
   </item>
 </channel>
 </rss>
