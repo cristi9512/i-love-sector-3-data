@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278407</link>
+    <guid isPermaLink="false">CAS-0278407</guid>
+    <pubDate>Fri, 04 Dec 2026 09:36:07 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Vă rog să dispuneți salubrizarea străzii Aleea Budacu, în dreptul blocului M4, Sector 3, deoarece zona necesită curățenie și îndepărtarea deșeurilor și a murdăriei acumulate.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278400</link>
     <guid isPermaLink="false">CAS-0278400</guid>
@@ -399,14 +407,16 @@ Răspuns: PERSOANA A FOST GASITĂ IN LOCATIE,A FOST LEGITIMATA ,ACEASTA A REFUZA
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONA,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <title>Altele · Rezolvată Parţial · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278096</link>
     <guid isPermaLink="false">CAS-0278096</guid>
     <pubDate>Wed, 02 Dec 2026 18:26:50 GMT</pubDate>
     <category>Altele</category>
     <description>Azi la ora 12:52 am primit un SMS că programul de curățenie al parcării de mâine s-a sistat din cauza condițiilor meteo. 
 La ora 19:05 primesc un email că trebuie să eliberez parcarea mâine, pentru curățenie!!!
-Care mesaj e corect?</description>
+Care mesaj e corect?
+
+Răspuns: Trimis raspuns Vă comunicăm faptul că înștiințarea de tip E-mail cu privire la eliberarea locului de parcare în vederea salubrizării zonei în data de 03.12.2026 a fost transmisă dintr-o eroare de sistem, aceasă acțiune fiind sistată pentru data de 03.12.2026. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -575,16 +585,6 @@ Vă mulțumesc!</description>
 Având în vedere cele semnalate, vă solicit să dispuneți verificarea situației la fața locului și efectuarea lucrărilor de toaletare a arborilor, prin îndepărtarea sau scurtarea ramurilor care intră în contact cu imobilul, cu respectarea normelor privind protecția și întreținerea spațiilor verzi.
 
 Vă rog să tratați această sesizare cu atenție și să dispuneți măsurile necesare pentru remedierea situației.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277967</link>
-    <guid isPermaLink="false">CAS-0277967</guid>
-    <pubDate>Wed, 02 Dec 2026 08:46:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea se confirma. La fata locului s-a prezentat conducatorul auto . Acesta a fost sanctionat contraventional conform HCLS3 346/2022 M12.</description>
   </item>
 </channel>
 </rss>

@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T09:30:52.883Z",
-  "lastChange": "2026-12-04T09:30:52.883Z",
+  "lastRun": "2026-12-04T09:45:42.987Z",
+  "lastChange": "2026-12-04T09:45:42.987Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2344,
+    "fetched": 2306,
     "added": 2,
-    "updated": 1,
+    "updated": 5,
     "removed": 0,
-    "changes": 3
+    "changes": 15
   },
   "totals": {
-    "incidents": 48989,
-    "open": 2088,
+    "incidents": 48991,
+    "open": 2085,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T09:30:52.883Z",
+    "asOf": "2026-12-04T09:45:42.987Z",
     "days": 30,
-    "open": 2088,
+    "open": 2085,
     "total": 217,
     "byCategory": {
       "2": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 122,
+        "open": 123,
         "n": 5
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 227,
+        "open": 222,
         "n": 9
       },
       "10": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 517,
+        "open": 518,
         "n": 2
       },
       "32": {

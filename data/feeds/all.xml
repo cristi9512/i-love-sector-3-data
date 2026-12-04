@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278408</link>
+    <guid isPermaLink="false">CAS-0278408</guid>
+    <pubDate>Fri, 04 Dec 2026 09:39:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vehicule parcate neregulamentar zilnic între 9 și 17.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278407</link>
+    <guid isPermaLink="false">CAS-0278407</guid>
+    <pubDate>Fri, 04 Dec 2026 09:36:07 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Vă rog să dispuneți salubrizarea străzii Aleea Budacu, în dreptul blocului M4, Sector 3, deoarece zona necesită curățenie și îndepărtarea deșeurilor și a murdăriei acumulate.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278406</link>
     <guid isPermaLink="false">CAS-0278406</guid>
@@ -606,25 +622,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care 
     <description>BZ-12-AXL parcat neregulamentar în intersecție, direct pe marcajul hașurat care interzice staționarea vehiculelor pe suprafața sa. Prin această poziționare, blochează vizibilitatea în intersecție și reduce spațiul de manevră al celorlalte vehicule.Incalca prevederile O.U.G 195/2002 privind circulatia pe drumurile publice si hotararea Consiliului local sector 3 nr.9/19.01.2021
 
 Răspuns: Sesizarea nu se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278348</link>
-    <guid isPermaLink="false">CAS-0278348</guid>
-    <pubDate>Thu, 03 Dec 2026 23:18:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278347</link>
-    <guid isPermaLink="false">CAS-0278347</guid>
-    <pubDate>Thu, 03 Dec 2026 23:01:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar</description>
   </item>
 </channel>
 </rss>
