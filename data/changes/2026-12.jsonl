@@ -2629,3 +2629,21 @@
 {"at":"2026-12-04T18:15:38.778Z","ticket":"CAS-0278448","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T18:15:38.778Z","ticket":"CAS-0278448","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T18:15:38.778Z","ticket":"CAS-0278448","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278517","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278517","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278517","field":"reply","from":"","to":"Nespecificat Registratura Vehiculul reclamat are tarif orar achitat la momentul înregistrării sesizării."}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278449","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278449","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278449","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278470","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278470","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0278470","field":"reply","from":"","to":"Nespecificat Registratura in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273100","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273100","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273100","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0272648","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0272648","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0272648","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}

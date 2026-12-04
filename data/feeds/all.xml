@@ -6,6 +6,72 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278536</link>
+    <guid isPermaLink="false">CAS-0278536</guid>
+    <pubDate>Fri, 04 Dec 2026 18:29:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278535</link>
+    <guid isPermaLink="false">CAS-0278535</guid>
+    <pubDate>Fri, 04 Dec 2026 18:27:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-8, precum și pentru zonele A-10,A-6,A-7,A-9,</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278534</link>
+    <guid isPermaLink="false">CAS-0278534</guid>
+    <pubDate>Fri, 04 Dec 2026 18:23:45 GMT</pubDate>
+    <category>Străzi</category>
+    <description>iluminat stradal defect in fata nr. 1, bl. 1 , de pe str. Mihale N. Stelian</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278533</link>
+    <guid isPermaLink="false">CAS-0278533</guid>
+    <pubDate>Fri, 04 Dec 2026 18:19:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278532</link>
+    <guid isPermaLink="false">CAS-0278532</guid>
+    <pubDate>Fri, 04 Dec 2026 18:18:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZARE NECONFORMA, LIPSA FOTO.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278531</link>
+    <guid isPermaLink="false">CAS-0278531</guid>
+    <pubDate>Fri, 04 Dec 2026 18:16:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 04.12.2026 20:36.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278530</link>
+    <guid isPermaLink="false">CAS-0278530</guid>
+    <pubDate>Fri, 04 Dec 2026 18:16:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278529</link>
+    <guid isPermaLink="false">CAS-0278529</guid>
+    <pubDate>Fri, 04 Dec 2026 18:15:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278528</link>
     <guid isPermaLink="false">CAS-0278528</guid>
@@ -95,12 +161,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278517</link>
     <guid isPermaLink="false">CAS-0278517</guid>
     <pubDate>Fri, 04 Dec 2026 17:38:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 04.12.2026 20:36.</description>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 04.12.2026 20:36.
+
+Răspuns: Vehiculul reclamat are tarif orar achitat la momentul înregistrării sesizării.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
@@ -472,80 +540,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AUTOTURISMUL LA CARE 
     <pubDate>Fri, 04 Dec 2026 15:10:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza coborarea de pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278476</link>
-    <guid isPermaLink="false">CAS-0278476</guid>
-    <pubDate>Fri, 04 Dec 2026 15:02:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Frecvent sunt stationate masini pe trotuar iar pietonii sunt obligati sa ocoleasca pe carosabil. Aceasta este o zona foarte frecventata de copii, fiind pe traseul spre scoala sau gradinita
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278475</link>
-    <guid isPermaLink="false">CAS-0278475</guid>
-    <pubDate>Fri, 04 Dec 2026 15:01:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza accesul!
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278474</link>
-    <guid isPermaLink="false">CAS-0278474</guid>
-    <pubDate>Fri, 04 Dec 2026 15:00:23 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>bună ziua. locuiesc în zona cu B20 Lucrețiu Pătrășcanu -aleea textilistilor. marcajul cu locurile nenominale abia se disting, iar în unele locuri nu se mai disting deloc. dacă nu intru in aplicație de unde știu pe care loc parca? urgentati și trimiteți să marcheze.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278473</link>
-    <guid isPermaLink="false">CAS-0278473</guid>
-    <pubDate>Fri, 04 Dec 2026 14:58:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Rampe de acces persoane cu dizabilitati · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278472</link>
-    <guid isPermaLink="false">CAS-0278472</guid>
-    <pubDate>Fri, 04 Dec 2026 14:56:43 GMT</pubDate>
-    <category>Rampe de acces persoane cu dizabilitati</category>
-    <description>rampa de acces blocata</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278471</link>
-    <guid isPermaLink="false">CAS-0278471</guid>
-    <pubDate>Fri, 04 Dec 2026 14:54:47 GMT</pubDate>
-    <category>Altele</category>
-    <description>cămin apă spart care face gheață pe strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278470</link>
-    <guid isPermaLink="false">CAS-0278470</guid>
-    <pubDate>Fri, 04 Dec 2026 14:50:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ca in fiecare zi, aveti aviz de la Rutiera sa puneti stalpisori sau mobilier stradal. Puteti face chiar si o trecere aici. e asa greu? mulțumesc.</description>
-  </item>
-  <item>
-    <title>Rampe de acces persoane cu dizabilitati · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278469</link>
-    <guid isPermaLink="false">CAS-0278469</guid>
-    <pubDate>Fri, 04 Dec 2026 14:48:47 GMT</pubDate>
-    <category>Rampe de acces persoane cu dizabilitati</category>
-    <description>Bună ziua,
-
-Masina blochează accesul persoanelor cu handicap de mai mult de 3 zile.
-Am primit în cele 3 zile mai multe plângeri verbale de la clienți în legătură cu aceasta masina.
-Va rugam sa luați masurile legale în acest sens.
-
-Mulțumesc!</description>
   </item>
 </channel>
 </rss>
