@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278525</link>
+    <guid isPermaLink="false">CAS-0278525</guid>
+    <pubDate>Fri, 04 Dec 2026 17:54:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata in strada si reduce vizibilitatea in intersectie</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278484</link>
     <guid isPermaLink="false">CAS-0278484</guid>
@@ -604,19 +612,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277554</link>
-    <guid isPermaLink="false">CAS-0277554</guid>
-    <pubDate>Sun, 29 Nov 2026 14:12:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-DACĂ FACEȚI SESIZARE ,VĂ ROG SĂ RĂSPUNDETI SI LA TELEFON.
-MULTUMESC!
-</description>
   </item>
 </channel>
 </rss>
