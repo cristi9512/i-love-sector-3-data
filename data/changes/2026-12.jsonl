@@ -2496,3 +2496,6 @@
 {"at":"2026-12-04T14:30:57.086Z","ticket":"CAS-0278451","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T14:30:57.086Z","ticket":"CAS-0278451","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-04T14:30:57.086Z","ticket":"CAS-0278451","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, CELE SESIZATE SE CONFIRMA, MOTIV PENTRU CARE AM APLICAT INSTIINTARE IN VEDREA LUARII MASURILOR CE SE IMPUN IN ASTFEL DE SITUATII"}
+{"at":"2026-12-04T15:01:25.990Z","ticket":"CAS-0278463","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T15:01:25.990Z","ticket":"CAS-0278463","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T15:01:25.990Z","ticket":"CAS-0278463","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
