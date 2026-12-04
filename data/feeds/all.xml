@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278554</link>
+    <guid isPermaLink="false">CAS-0278554</guid>
+    <pubDate>Fri, 04 Dec 2026 19:58:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașină parcată pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278553</link>
     <guid isPermaLink="false">CAS-0278553</guid>
@@ -560,14 +568,6 @@ Vă atașez răspunsul primit anterior și captura Google Maps pentru localizare
     <pubDate>Fri, 04 Dec 2026 16:20:19 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278494</link>
-    <guid isPermaLink="false">CAS-0278494</guid>
-    <pubDate>Fri, 04 Dec 2026 16:18:56 GMT</pubDate>
-    <category>Străzi</category>
-    <description>cand se repara strada si cand se redeschide, cand se curata ,este Inchisa de mai bine de o luna si pentru riverani, este fix santier pe ea</description>
   </item>
 </channel>
 </rss>
