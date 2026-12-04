@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278508</link>
+    <guid isPermaLink="false">CAS-0278508</guid>
+    <pubDate>Fri, 04 Dec 2026 17:20:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare nergulamentara</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278495</link>
     <guid isPermaLink="false">CAS-0278495</guid>
@@ -179,7 +187,7 @@ Răspuns: LOCATIA A FOST VERIFICATA ,AUTO MENTIONAT IN SESIZARE ESTE PARCAT PE U
 Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONA,AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278358</link>
     <guid isPermaLink="false">CAS-0278358</guid>
     <pubDate>Fri, 04 Dec 2026 06:10:29 GMT</pubDate>
@@ -187,7 +195,9 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE FIIND DEPISTAT IN
     <description>Bună ziua,
 Va rugam sa procedați la aplicarea legii
 aplicarea legii, avand in vedere parcările neregulamentara.
-Multumesc</description>
+Multumesc
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
@@ -555,14 +565,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFIC
     <pubDate>Wed, 02 Dec 2026 17:04:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcat pe strada</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278050</link>
-    <guid isPermaLink="false">CAS-0278050</guid>
-    <pubDate>Wed, 02 Dec 2026 16:14:26 GMT</pubDate>
-    <category>Străzi</category>
-    <description>amenzi parcare ,doresc probe , poze oră, data ,luna, locul de parcare cu mașina că nu a fost mutată.De la prima amendă din august care a fost plătită ,a doua lună sa primit iar ,deși luna de luna a fost mutată.</description>
   </item>
 </channel>
 </rss>

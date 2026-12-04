@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T17:15:54.466Z",
-  "lastChange": "2026-12-04T17:15:54.466Z",
+  "lastRun": "2026-12-04T17:30:59.033Z",
+  "lastChange": "2026-12-04T17:30:59.033Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2502,
-    "added": 4,
-    "updated": 4,
+    "fetched": 2559,
+    "added": 7,
+    "updated": 2,
     "removed": 0,
-    "changes": 12
+    "changes": 6
   },
   "totals": {
-    "incidents": 49086,
-    "open": 2021,
+    "incidents": 49093,
+    "open": 2026,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T17:15:54.466Z",
+    "asOf": "2026-12-04T17:30:59.033Z",
     "days": 30,
-    "open": 2021,
-    "total": 227,
+    "open": 2026,
+    "total": 230,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 41,
+        "open": 40,
         "n": 7
       },
       "3": {
@@ -64,11 +64,11 @@
       "9": {
         "name": "Altele",
         "open": 209,
-        "n": 13
+        "n": 15
       },
       "10": {
         "name": "Străzi",
-        "open": 396,
+        "open": 399,
         "n": 52
       },
       "11": {
@@ -79,7 +79,7 @@
       "12": {
         "name": "Trasare parcare",
         "open": 32,
-        "n": 0
+        "n": 1
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "18": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 26,
+        "open": 27,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 479,
+        "open": 480,
         "n": 2
       },
       "32": {

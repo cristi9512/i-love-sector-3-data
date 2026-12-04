@@ -2604,3 +2604,9 @@
 {"at":"2026-12-04T17:15:54.466Z","ticket":"CAS-0278458","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T17:15:54.466Z","ticket":"CAS-0278458","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T17:15:54.466Z","ticket":"CAS-0278458","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022."}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278453","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278453","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278453","field":"reply","from":"","to":"Nespecificat Registratura marcajul la sol nu este vizibil, nu se pot lua masurile legale."}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278358","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278358","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T17:30:59.033Z","ticket":"CAS-0278358","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
