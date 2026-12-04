@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278412</link>
+    <guid isPermaLink="false">CAS-0278412</guid>
+    <pubDate>Fri, 04 Dec 2026 10:12:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina stationata pe trotuar neregulamentar langa AutoSmart, Bulevardul Nicolae Grigorescu, trebuie sa ocolesc pe carosabil pentru a imi continua drumul.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278411</link>
     <guid isPermaLink="false">CAS-0278411</guid>
@@ -637,16 +645,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
 
 Răspuns: SESIZAREA DUMNEAVOASTRA   A FOST VERIFICATA  LA ORELE 15 25 ,INSA AUTOTURISMELE  LA CARE FACETI REFERIRE ,PARCATE PE LOCURI NENOMINALE MARCATE LA SOL B6 ,DETIN  AUTORIZATIE PENTRU LOC NENOMINAL .
 VA MULTUMIM !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277979</link>
-    <guid isPermaLink="false">CAS-0277979</guid>
-    <pubDate>Wed, 02 Dec 2026 10:17:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autovehiculul reclamat a fost gasit in locatie , insa nu ocupa un loc de parcare sistematizat pe raza Sectorului 3.</description>
   </item>
 </channel>
 </rss>
