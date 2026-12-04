@@ -2048,3 +2048,6 @@
 {"at":"2026-12-04T06:15:37.008Z","ticket":"CAS-0275739","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T06:15:37.008Z","ticket":"CAS-0275739","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-04T06:15:37.008Z","ticket":"CAS-0275739","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"reply","from":"","to":"Fara raspuns Inchis intern"}
