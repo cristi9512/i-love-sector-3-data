@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T23:15:37.841Z",
-  "lastChange": "2026-12-04T23:15:37.841Z",
+  "lastRun": "2026-12-04T23:30:50.451Z",
+  "lastChange": "2026-12-04T23:30:50.451Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2336,
-    "added": 0,
+    "fetched": 2557,
+    "added": 3,
     "updated": 1,
     "removed": 0,
     "changes": 3
   },
   "totals": {
-    "incidents": 49149,
-    "open": 2034,
+    "incidents": 49152,
+    "open": 2036,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T23:15:37.841Z",
+    "asOf": "2026-12-04T23:30:50.451Z",
     "days": 30,
-    "open": 2034,
+    "open": 2036,
     "total": 237,
     "byCategory": {
       "2": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 28,
+        "open": 29,
         "n": 4
       },
       "9": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 485,
+        "open": 486,
         "n": 2
       },
       "32": {
