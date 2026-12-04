@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278406</link>
+    <guid isPermaLink="false">CAS-0278406</guid>
+    <pubDate>Fri, 04 Dec 2026 09:26:06 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Propunere trasare locuri de parcare nenominale pe această stradă care permite acest lucru</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278405</link>
+    <guid isPermaLink="false">CAS-0278405</guid>
+    <pubDate>Fri, 04 Dec 2026 09:16:32 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Propunere trasare locuri de parcare nenominale pe această stradă care permite acest lucru</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278404</link>
     <guid isPermaLink="false">CAS-0278404</guid>
@@ -50,12 +66,16 @@ Pe Bulevardul Unirii, nr. 55, bloc E4A, domeniul public este murdar de graffitii
     <description>Lipsă marcaje locuri cu galben nenominale. Dimensiuni incorecte ale locurilor de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278399</link>
     <guid isPermaLink="false">CAS-0278399</guid>
     <pubDate>Fri, 04 Dec 2026 08:45:04 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ ZIUA!
+AȘA CUM ȘTIȚI DE LA FAȚA LOCULUI,
+AUTOTURISMUL RECLAMAT A ELIBERAT LOCUL DE PARCARE.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Traian</title>
@@ -605,28 +625,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Thu, 03 Dec 2026 23:01:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278346</link>
-    <guid isPermaLink="false">CAS-0278346</guid>
-    <pubDate>Thu, 03 Dec 2026 22:34:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 03:40. Autovehiculul reclamat ocupa locul de parcare indicat. Nu au putut fi luate masurile legale care se impun deoarece locurile de parcare nenominale indicate nu sunt marcate corespunzator la sol. A fost transmisa solicitare catre serviciul trasari din cadrul Primariei sector 3 in vederea remedierii acestei situatii. 
-Va multumim.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278345</link>
-    <guid isPermaLink="false">CAS-0278345</guid>
-    <pubDate>Thu, 03 Dec 2026 22:34:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 03:40. Autovehiculul reclamat ocupa locul de parcare indicat. Nu au putut fi luate masurile legale care se impun deoarece locurile de parcare nenominale indicate nu sunt marcate corespunzator la sol. A fost transmisa solicitare catre serviciul trasari din cadrul Primariei sector 3 in vederea remedierii acestei situatii. 
-Va multumim.</description>
   </item>
 </channel>
 </rss>
