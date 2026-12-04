@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278431</link>
+    <guid isPermaLink="false">CAS-0278431</guid>
+    <pubDate>Fri, 04 Dec 2026 11:55:43 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Subiect: Revenire sesizare – nerespectarea orelor legale de liniște
+
+Bună ziua,
+
+Revin cu sesizarea privind nerespectarea orelor legale de liniște de către locatarii apartamentului 14, din Bulevardul Unirii nr. 66, bloc K3, scara 1.
+
+Vă aduc la cunoștință că nici ieri, nici astăzi, 4 decembrie, nu au fost respectate orele legale de liniște. Întrucât nu reușim să ajungem la o înțelegere pe cale amiabilă cu proprietarii, vă rog să interveniți și să dispuneți măsurile legale care se impun.
+
+Situația poate fi confirmată și de ceilalți locatari, atât de pe scara 1, cât și de pe scara 2.
+
+Vă rog să tratați această sesizare cu seriozitate și să luați măsurile necesare pentru remedierea situației, astfel încât dreptul celorlalți locatari la liniște și odihnă să fie respectat.
+
+Vă mulțumesc.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278425</link>
     <guid isPermaLink="false">CAS-0278425</guid>
@@ -366,12 +386,14 @@ Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in t
 Răspuns: La fața locului aspectele sesizate nu se confirmă întrucât locul de parcare nu este marcat corespunzător ca loc de parcare nenominal, în zonă fiind locuri de parcare de reședință.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0277729</link>
     <guid isPermaLink="false">CAS-0277729</guid>
     <pubDate>Mon, 30 Nov 2026 19:38:09 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>M-am învârtit 15 minute sa gasesc un loc de parcare nenominal pentru că locul ce este liber este blocat din față de un autoturism parcat neregulamentar.</description>
+    <description>M-am învârtit 15 minute sa gasesc un loc de parcare nenominal pentru că locul ce este liber este blocat din față de un autoturism parcat neregulamentar.
+
+Răspuns: Sesizarea nu se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -596,20 +618,6 @@ Vă aducem la cunoştinţă faptul că aspectele prezentate au fost transmise ec
 Cu deosebită consideratie,
 Direcţia Generală de Salubritate Sector 3
  </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277137</link>
-    <guid isPermaLink="false">CAS-0277137</guid>
-    <pubDate>Fri, 27 Nov 2026 07:18:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua!
-Vă aduc la cunoștință că autoturismul VL50PAC este parcat neregulamentar lângă trecerea de pietoni aflată la intersecția dintre str. Valeriu Braniște și str. Turturelelor.
-Vă rog să dispuneți ridicarea autoturismului, pentru ca strada să se poată traversa în siguranță.
-Mulțumesc!
-O zi bună!
-
-Răspuns: In locatie au fost  aplicate  masurile  legale  conform OUG 195/2002 r </description>
   </item>
 </channel>
 </rss>

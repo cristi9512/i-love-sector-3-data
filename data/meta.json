@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T11:45:37.262Z",
-  "lastChange": "2026-12-04T11:45:37.262Z",
+  "lastRun": "2026-12-04T12:01:01.245Z",
+  "lastChange": "2026-12-04T12:01:01.245Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2726,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2184,
+    "added": 7,
+    "updated": 33,
     "removed": 0,
-    "changes": 1
+    "changes": 97
   },
   "totals": {
-    "incidents": 49009,
-    "open": 2099,
+    "incidents": 49016,
+    "open": 2074,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,19 +26,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T11:45:37.262Z",
+    "asOf": "2026-12-04T12:01:01.245Z",
     "days": 30,
-    "open": 2099,
+    "open": 2074,
     "total": 221,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 33,
+        "open": 36,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 50,
+        "open": 48,
         "n": 5
       },
       "4": {
@@ -53,22 +53,22 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 123,
+        "open": 124,
         "n": 5
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 29,
+        "open": 28,
         "n": 4
       },
       "9": {
         "name": "Altele",
-        "open": 225,
+        "open": 219,
         "n": 9
       },
       "10": {
         "name": "Străzi",
-        "open": 398,
+        "open": 397,
         "n": 51
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 34,
+        "open": 32,
         "n": 0
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 197,
+        "open": 196,
         "n": 1
       },
       "15": {
@@ -108,17 +108,17 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 17,
+        "open": 16,
         "n": 1
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 12,
+        "open": 13,
         "n": 4
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 26,
+        "open": 25,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 521,
+        "open": 506,
         "n": 2
       },
       "32": {
