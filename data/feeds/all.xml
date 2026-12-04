@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278379</link>
+    <guid isPermaLink="false">CAS-0278379</guid>
+    <pubDate>Fri, 04 Dec 2026 07:15:41 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua,
+am primit e-mail ca s a livrat certificatul de urbanism conf cererii nr 438378/20.11.2026.Nu am primit nici pe email si nici in contul dnului Marin Ion.ce eyde făcut in acest caz?</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278378</link>
+    <guid isPermaLink="false">CAS-0278378</guid>
+    <pubDate>Fri, 04 Dec 2026 07:04:03 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Semn afectat - posibila cadere</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278377</link>
     <guid isPermaLink="false">CAS-0278377</guid>
@@ -613,28 +630,6 @@ Răspuns: NU AU FOST LUATE MASURI DEOARECE LOCUL DE PARCARE NU ESTE MARCAT/SEMNA
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:35. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
-Va multumim.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278319</link>
-    <guid isPermaLink="false">CAS-0278319</guid>
-    <pubDate>Thu, 03 Dec 2026 19:47:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata la ora 01:15. Sesizarea dvs nu a putut fi verificata deoarece numarul de inmatriculare din plansa foto atasata nu corespunde cu numarul de inmatriculare din sesizare. 
-Va multumim.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278318</link>
-    <guid isPermaLink="false">CAS-0278318</guid>
-    <pubDate>Thu, 03 Dec 2026 19:46:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:30. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
 Va multumim.</description>
   </item>
 </channel>
