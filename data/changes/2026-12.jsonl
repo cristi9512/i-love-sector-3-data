@@ -2647,3 +2647,18 @@
 {"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T18:30:51.431Z","ticket":"CAS-0273234","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278531","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278531","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278531","field":"reply","from":"","to":"Nespecificat Registratura Pentru vehiculul reclamat există achitat tarif orar la momentul înregistrării sesizării."}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278536","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278536","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278536","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță între numărul de înmatriculare menționat în sesizare și numărul d eînmatriculare al vehiculului din fotografia atașată. Pe viitor atașați o fotografie în care se se vadă clar numărul de înmatriculare al vehiculului pentru care înregistrați sesizarea."}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278498","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278498","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278498","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278484","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278484","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278484","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU SE AFLA PE UN LOC DE PARCARE SISTEMATIZAT."}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DVS. A FOST TRANSMISA CATRE SERVICIILE ABILITATE."}
