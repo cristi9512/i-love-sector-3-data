@@ -2051,3 +2051,6 @@
 {"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-04T06:30:50.804Z","ticket":"CAS-0272948","field":"reply","from":"","to":"Fara raspuns Inchis intern"}
+{"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fiie sancționat proprietarul/conducătorul auto."}
