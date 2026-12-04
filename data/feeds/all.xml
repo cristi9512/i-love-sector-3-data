@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278560</link>
+    <guid isPermaLink="false">CAS-0278560</guid>
+    <pubDate>Fri, 04 Dec 2026 21:41:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 12</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278559</link>
     <guid isPermaLink="false">CAS-0278559</guid>
     <pubDate>Fri, 04 Dec 2026 21:07:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 73</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 73
+
+Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
@@ -559,14 +569,6 @@ ați răspuns că nu se confirmă sesizarea, este și normal să nu se confirme 
 In acest interval veți găsi întotdeauna mașini parcate în fața restaurantului mașinile fiind ale clienților cât și ale celor din staful restaurantului și veți găsi și acele popice care rezervă respectivele locuri pe spațiul public blocând o arteră de circulație
 
 Răspuns: VA RUGAM REVENITI CU SESIZARE ATUNCI CAND PROBLEMELE REAPAR.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278500</link>
-    <guid isPermaLink="false">CAS-0278500</guid>
-    <pubDate>Fri, 04 Dec 2026 17:04:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>

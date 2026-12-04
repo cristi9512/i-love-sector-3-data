@@ -2726,3 +2726,6 @@
 {"at":"2026-12-04T21:30:51.719Z","ticket":"CAS-0278543","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T21:30:51.719Z","ticket":"CAS-0278543","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-04T21:30:51.719Z","ticket":"CAS-0278543","field":"reply","from":"","to":"Nespecificat Registratura Am preluat si verificat sesizarea dumneavoatra, insa la momentul verificarii,  aspectele reclamate nu se mai confirmau."}
+{"at":"2026-12-04T21:45:41.549Z","ticket":"CAS-0278559","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T21:45:41.549Z","ticket":"CAS-0278559","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T21:45:41.549Z","ticket":"CAS-0278559","field":"reply","from":"","to":"Nespecificat Registratura LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ."}
