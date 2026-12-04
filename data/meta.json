@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T19:01:01.738Z",
-  "lastChange": "2026-12-04T19:01:01.738Z",
+  "lastRun": "2026-12-04T19:15:40.825Z",
+  "lastChange": "2026-12-04T19:15:40.825Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2421,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2787,
+    "added": 5,
+    "updated": 5,
     "removed": 0,
-    "changes": 6
+    "changes": 13
   },
   "totals": {
-    "incidents": 49125,
-    "open": 2038,
+    "incidents": 49130,
+    "open": 2039,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T19:01:01.738Z",
+    "asOf": "2026-12-04T19:15:40.825Z",
     "days": 30,
-    "open": 2038,
-    "total": 232,
+    "open": 2039,
+    "total": 234,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 49,
+        "open": 45,
         "n": 7
       },
       "3": {
@@ -44,7 +44,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 174,
-        "n": 16
+        "n": 17
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -54,7 +54,7 @@
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
         "open": 123,
-        "n": 5
+        "n": 6
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 209,
+        "open": 210,
         "n": 16
       },
       "10": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 13,
+        "open": 14,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 482,
+        "open": 485,
         "n": 2
       },
       "32": {

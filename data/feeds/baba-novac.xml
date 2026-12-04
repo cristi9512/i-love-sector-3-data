@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278547</link>
+    <guid isPermaLink="false">CAS-0278547</guid>
+    <pubDate>Fri, 04 Dec 2026 19:12:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe marcajul hasurat</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278542</link>
     <guid isPermaLink="false">CAS-0278542</guid>
     <pubDate>Fri, 04 Dec 2026 18:59:12 GMT</pubDate>
@@ -618,16 +626,6 @@ Răspuns: In urma verificarilor in locatie, am identificat autoturismul fiind in
 Pe strada Voronet 12 in dreptul scarii 2 iluminatul public nu functioneaza. 
 Va rog sa remediati. 
 Multumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278100</link>
-    <guid isPermaLink="false">CAS-0278100</guid>
-    <pubDate>Wed, 02 Dec 2026 18:41:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire nu se afla in zona la momentul verificarilor. O seara buna va doresc!</description>
   </item>
 </channel>
 </rss>
