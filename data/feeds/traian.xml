@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278553</link>
+    <guid isPermaLink="false">CAS-0278553</guid>
+    <pubDate>Fri, 04 Dec 2026 19:42:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara
+Autoturismul este parcat pe un trotuar absolut nou, reabilitat cu pavele de numai o zi, in zona inca fiind lucrari ample privind trotuarele.
+Va multumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278524</link>
     <guid isPermaLink="false">CAS-0278524</guid>
@@ -598,16 +608,6 @@ Multumesc</description>
     <pubDate>Sat, 28 Nov 2026 07:20:16 GMT</pubDate>
     <category>Altele</category>
     <description>Va rog sa imi aprobati montarea acestui afis pe stalpul acesta. Va multumesc</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277331</link>
-    <guid isPermaLink="false">CAS-0277331</guid>
-    <pubDate>Sat, 28 Nov 2026 07:12:09 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua, 
-
-Sunt printre putinii prosti care au contract de salubritate de pe strada? Domnul Costel de la nr 2, ap 1, are contract cu dvs? Pt ca tot depoziteaza gunoi la marginea strazii. Va multumesc</description>
   </item>
 </channel>
 </rss>
