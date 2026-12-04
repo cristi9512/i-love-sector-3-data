@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T12:45:39.232Z",
-  "lastChange": "2026-12-04T12:45:39.232Z",
+  "lastRun": "2026-12-04T13:01:08.852Z",
+  "lastChange": "2026-12-04T13:01:08.852Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2658,
-    "added": 5,
-    "updated": 9,
+    "fetched": 2322,
+    "added": 2,
+    "updated": 4,
     "removed": 0,
-    "changes": 27
+    "changes": 10
   },
   "totals": {
-    "incidents": 49024,
-    "open": 2007,
+    "incidents": 49026,
+    "open": 2006,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,25 +26,25 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T12:45:39.232Z",
+    "asOf": "2026-12-04T13:01:08.852Z",
     "days": 30,
-    "open": 2007,
-    "total": 223,
+    "open": 2006,
+    "total": 222,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 38,
+        "open": 37,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 40,
+        "open": 39,
         "n": 5
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 172,
-        "n": 16
+        "n": 15
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 25,
+        "open": 26,
         "n": 0
       },
       "21": {
