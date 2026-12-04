@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278445</link>
+    <guid isPermaLink="false">CAS-0278445</guid>
+    <pubDate>Fri, 04 Dec 2026 13:15:23 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Buna ziua este a 3 reclamatie cu iluminatul in acest parc am primit raspuns ca s-a rezolvat,aseară am fost in parc si este la fel de ce mințiți cu nerusinare</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278444</link>
+    <guid isPermaLink="false">CAS-0278444</guid>
+    <pubDate>Fri, 04 Dec 2026 13:03:32 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Este necesar un semafor în intersecția dintre străzile Prevederii și Trapezului. Este mereu haos în acea zonă, iar ca pieton îți este uneori foarte greu să traversezi în siguranță. Mi s-a întâmplat în repetate rânduri să fiu la un pas de a fi accidentată de șoferi care încearcă să pătrundă pe strada Trapezului și care, fiind nevoiți să fie atenți la mai multe direcții de circulație simultan, nu acordă suficientă atenție pietonilor.</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278443</link>
     <guid isPermaLink="false">CAS-0278443</guid>
@@ -610,26 +626,6 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CAR
     <pubDate>Fri, 04 Dec 2026 07:49:07 GMT</pubDate>
     <category>Străzi</category>
     <description>Pretind ca sunt colindători și fac zgomot infernal la tobe.</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278385</link>
-    <guid isPermaLink="false">CAS-0278385</guid>
-    <pubDate>Fri, 04 Dec 2026 07:42:32 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Buna ziua,
-
-Exista o constructie noua intersectie Ion Minulescu cu Vlad Dracul, care efectiv a ocupat o parte din trotuar. Situatia se va inrautati cand va fi finalizata intrucat se vor adauga si elementele de izolatie/exterioare. Va rog sa faceti verificari, trotuarul oricum nu era suficient de lat sa permita trecerea in siguranta a persoanelor cu carucior sau in scaun cu rotile. Se vede clar din poze ca au construit peste linia demarcata anterior cu pavele.
-
-Multumesc anticipat!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278384</link>
-    <guid isPermaLink="false">CAS-0278384</guid>
-    <pubDate>Fri, 04 Dec 2026 07:35:50 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Bună ziua , în dreptul imobilului situat în str brățării 79 trotuarul s-a deformat formând gropi foarte mari astfel îngreunându-se accesul auto in incinta imobilului, vă rugăm să interveniți pt remedierea acestuia .</description>
   </item>
 </channel>
 </rss>

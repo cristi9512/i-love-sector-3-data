@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278444</link>
+    <guid isPermaLink="false">CAS-0278444</guid>
+    <pubDate>Fri, 04 Dec 2026 13:03:32 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Este necesar un semafor în intersecția dintre străzile Prevederii și Trapezului. Este mereu haos în acea zonă, iar ca pieton îți este uneori foarte greu să traversezi în siguranță. Mi s-a întâmplat în repetate rânduri să fiu la un pas de a fi accidentată de șoferi care încearcă să pătrundă pe strada Trapezului și care, fiind nevoiți să fie atenți la mai multe direcții de circulație simultan, nu acordă suficientă atenție pietonilor.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278439</link>
     <guid isPermaLink="false">CAS-0278439</guid>
@@ -627,16 +635,6 @@ Multumesc.</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:00 însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278008</link>
-    <guid isPermaLink="false">CAS-0278008</guid>
-    <pubDate>Wed, 02 Dec 2026 14:00:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ocup loc nenominal de 1 saptamana
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:00, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>
