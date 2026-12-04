@@ -2555,3 +2555,15 @@
 {"at":"2026-12-04T16:30:51.003Z","ticket":"CAS-0278475","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T16:30:51.003Z","ticket":"CAS-0278475","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T16:30:51.003Z","ticket":"CAS-0278475","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278485","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278485","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278485","field":"reply","from":"","to":"Nespecificat Registratura CELE SESIZATE SE CONFIRMA. A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278427","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278427","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278427","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE."}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278429","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278429","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278429","field":"reply","from":"","to":"Nespecificat Registratura CELE SESIZATE NU SE CONFIRMA. RESTAURANTUL ERA INCHIS, AM LUAT LEGATURA CU OMUL DE LA PAZA DIN LOCATIE CARE NE-A COMUNICAT FAPTUL CA MASINILE PARCATE IN ZONA NU SUNT DE LA EI."}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278497","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278497","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T16:45:40.826Z","ticket":"CAS-0278497","field":"reply","from":"","to":"Nespecificat Registratura SESIZARE NECONFORMA, LIPSA FOTO."}
