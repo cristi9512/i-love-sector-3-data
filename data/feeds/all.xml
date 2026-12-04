@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278355</link>
+    <guid isPermaLink="false">CAS-0278355</guid>
+    <pubDate>Fri, 04 Dec 2026 05:51:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară CJ 63 TGF blocând accesul pietonilor pe trotuar în special cei cu cărucioare intr.Trubadurului-str.Breaza .</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278354</link>
+    <guid isPermaLink="false">CAS-0278354</guid>
+    <pubDate>Fri, 04 Dec 2026 05:50:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278353</link>
     <guid isPermaLink="false">CAS-0278353</guid>
@@ -650,25 +666,6 @@ Vă mulțumim!</description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278295</link>
-    <guid isPermaLink="false">CAS-0278295</guid>
-    <pubDate>Thu, 03 Dec 2026 18:32:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 03:13. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care s-a dispus ridicarea acestuia conform HCLS3 nr 346/2022.
-Va multumim.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278294</link>
-    <guid isPermaLink="false">CAS-0278294</guid>
-    <pubDate>Thu, 03 Dec 2026 18:31:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism stationat neregulamentar incurca circulatia in pararea din fata blocului M31 de pe Aleea Ilioara 8. Nu are numar de telefon in parbriz.Nu putem scoate masinile din parcare.</description>
   </item>
 </channel>
 </rss>
