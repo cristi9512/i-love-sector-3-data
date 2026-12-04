@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278447</link>
+    <guid isPermaLink="false">CAS-0278447</guid>
+    <pubDate>Fri, 04 Dec 2026 13:16:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278444</link>
     <guid isPermaLink="false">CAS-0278444</guid>
@@ -625,16 +633,6 @@ Tudor Ungureanu</description>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Buna seara.Pe strada Postavarul nr 1, intre scarile 3 si 4 , Bloc C3, este amplasat un tomberon stradal.Din pacate, acesta este folosit de locatari pentru a arunca gunoiul din casa! Acesta se umple zilnic si este transportat de personalul curatenie printre masini, producand daune acestora, deoarece este greu si efectiv este tarat pe jos! Se poate ridica  acest tomberon de pe strada, care nu este deloc util, mai ales ca nu este folosit pentru scopul pentru care a fost amplasat?
 Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278010</link>
-    <guid isPermaLink="false">CAS-0278010</guid>
-    <pubDate>Wed, 02 Dec 2026 14:03:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:00 însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>

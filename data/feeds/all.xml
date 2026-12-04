@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcuri · Noua · Timpuri Noi</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278448</link>
+    <guid isPermaLink="false">CAS-0278448</guid>
+    <pubDate>Fri, 04 Dec 2026 13:26:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceleasi masini pe contransens in nijlocul drumului</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278447</link>
+    <guid isPermaLink="false">CAS-0278447</guid>
+    <pubDate>Fri, 04 Dec 2026 13:16:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278446</link>
+    <guid isPermaLink="false">CAS-0278446</guid>
+    <pubDate>Fri, 04 Dec 2026 13:16:29 GMT</pubDate>
+    <category>Străzi</category>
+    <description>La fel si aici nu este luminata strada becurile nu funcționează</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278445</link>
     <guid isPermaLink="false">CAS-0278445</guid>
     <pubDate>Fri, 04 Dec 2026 13:15:23 GMT</pubDate>
@@ -442,12 +466,14 @@ AUTOTURISMUL RECLAMAT A ELIBERAT LOCUL DE PARCARE.</description>
 Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278397</link>
     <guid isPermaLink="false">CAS-0278397</guid>
     <pubDate>Fri, 04 Dec 2026 08:40:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Ozana</title>
@@ -598,34 +624,6 @@ Vă solicit să îmi comunicați temeiul administrativ al renumerotării, motivu
 De asemenea, solicit clarificarea situației juridice a locurilor de parcare până la actualizarea documentelor.
 Cu stima,
 Epure Amina</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278388</link>
-    <guid isPermaLink="false">CAS-0278388</guid>
-    <pubDate>Fri, 04 Dec 2026 07:56:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LOCUL DE PARCARE OCUPAT DE AUTOTURISMUL LA CARE FACETI REFERIRE NU ESTE MARCAT LA SOL , MOTIV PENTRU CARE NU SE POT LUA MASURI LEGALE . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278387</link>
-    <guid isPermaLink="false">CAS-0278387</guid>
-    <pubDate>Fri, 04 Dec 2026 07:54:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278386</link>
-    <guid isPermaLink="false">CAS-0278386</guid>
-    <pubDate>Fri, 04 Dec 2026 07:49:07 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pretind ca sunt colindători și fac zgomot infernal la tobe.</description>
   </item>
 </channel>
 </rss>
