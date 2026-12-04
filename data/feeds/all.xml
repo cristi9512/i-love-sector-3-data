@@ -6,7 +6,27 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278385</link>
+    <guid isPermaLink="false">CAS-0278385</guid>
+    <pubDate>Fri, 04 Dec 2026 07:42:32 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Buna ziua,
+
+Exista o constructie noua intersectie Ion Minulescu cu Vlad Dracul, care efectiv a ocupat o parte din trotuar. Situatia se va inrautati cand va fi finalizata intrucat se vor adauga si elementele de izolatie/exterioare. Va rog sa faceti verificari, trotuarul oricum nu era suficient de lat sa permita trecerea in siguranta a persoanelor cu carucior sau in scaun cu rotile. Se vede clar din poze ca au construit peste linia demarcata anterior cu pavele.
+
+Multumesc anticipat!</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278384</link>
+    <guid isPermaLink="false">CAS-0278384</guid>
+    <pubDate>Fri, 04 Dec 2026 07:35:50 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Bună ziua , în dreptul imobilului situat în str brățării 79 trotuarul s-a deformat formând gropi foarte mari astfel îngreunându-se accesul auto in incinta imobilului, vă rugăm să interveniți pt remedierea acestuia .</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278383</link>
     <guid isPermaLink="false">CAS-0278383</guid>
     <pubDate>Fri, 04 Dec 2026 07:30:23 GMT</pubDate>
@@ -605,25 +625,6 @@ Răspuns: VA RUGAM REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CONCLUDENTA D
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 02:26. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
-Va multumim.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278325</link>
-    <guid isPermaLink="false">CAS-0278325</guid>
-    <pubDate>Thu, 03 Dec 2026 20:22:56 GMT</pubDate>
-    <category>Altele</category>
-    <description>Pe str. penes curcanul 16-18 nu finctioneaza iliminatul stradal de ceva timp. E incredibil ca in centrul bucurestiului sa nu functioneze becurile.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278324</link>
-    <guid isPermaLink="false">CAS-0278324</guid>
-    <pubDate>Thu, 03 Dec 2026 20:06:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:45. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
 Va multumim.</description>
   </item>
 </channel>

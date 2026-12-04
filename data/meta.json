@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-04T07:30:57.615Z",
-  "lastChange": "2026-12-04T07:30:57.615Z",
+  "lastRun": "2026-12-04T07:45:37.484Z",
+  "lastChange": "2026-12-04T07:45:37.484Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2604,
-    "added": 4,
+    "fetched": 2427,
+    "added": 2,
     "updated": 1,
     "removed": 0,
     "changes": 1
   },
   "totals": {
-    "incidents": 48966,
-    "open": 2077,
+    "incidents": 48968,
+    "open": 2079,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-04T07:30:57.615Z",
+    "asOf": "2026-12-04T07:45:37.484Z",
     "days": 30,
-    "open": 2077,
+    "open": 2079,
     "total": 217,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 176,
+        "open": 177,
         "n": 15
       },
       "5": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 28,
+        "open": 29,
         "n": 4
       },
       "9": {
