@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278413</link>
+    <guid isPermaLink="false">CAS-0278413</guid>
+    <pubDate>Fri, 04 Dec 2026 10:41:25 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua, Asoc. Prop. Bl U6 - N9, Str, Rășinari Nr. 1 -3, are rugămintea să toaletați copacul și să reparați porțiunea unde a fost afectată de acesta. Aceasta problema este la Bl.U6, Sc.A, pe calcanul blocului.
+O zi buna!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278412</link>
     <guid isPermaLink="false">CAS-0278412</guid>
@@ -14,12 +23,14 @@
     <description>Masina stationata pe trotuar neregulamentar langa AutoSmart, Bulevardul Nicolae Grigorescu, trebuie sa ocolesc pe carosabil pentru a imi continua drumul.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278411</link>
     <guid isPermaLink="false">CAS-0278411</guid>
     <pubDate>Fri, 04 Dec 2026 09:58:04 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fiie sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Altele · În lucru · Trapezului</title>
@@ -613,14 +624,6 @@ Multumesc</description>
     <pubDate>Fri, 04 Dec 2026 05:50:13 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278353</link>
-    <guid isPermaLink="false">CAS-0278353</guid>
-    <pubDate>Fri, 04 Dec 2026 05:29:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
   </item>
 </channel>
 </rss>
