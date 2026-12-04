@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Ozana</title>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278399</link>
+    <guid isPermaLink="false">CAS-0278399</guid>
+    <pubDate>Fri, 04 Dec 2026 08:45:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278398</link>
+    <guid isPermaLink="false">CAS-0278398</guid>
+    <pubDate>Fri, 04 Dec 2026 08:43:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278397</link>
+    <guid isPermaLink="false">CAS-0278397</guid>
+    <pubDate>Fri, 04 Dec 2026 08:40:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278396</link>
     <guid isPermaLink="false">CAS-0278396</guid>
     <pubDate>Fri, 04 Dec 2026 08:29:52 GMT</pubDate>
@@ -280,20 +304,24 @@ am primit e-mail ca s a livrat certificatul de urbanism conf cererii nr 438378/2
 Răspuns: Sesizarea dumneavoastră a fosst veriicată, pentru autoturismul la care faceți referire fiind achitat abonament până în data de 01.01.2027</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278374</link>
     <guid isPermaLink="false">CAS-0278374</guid>
     <pubDate>Fri, 04 Dec 2026 06:38:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278373</link>
     <guid isPermaLink="false">CAS-0278373</guid>
     <pubDate>Fri, 04 Dec 2026 06:37:25 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE NU ESTE PARCAT PE UN LOC DE PARCARE SISTEMATIZAT CA LOC DE PARCARE DE RESEDINTA.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -601,69 +629,6 @@ Va multumim.</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor la fata locului ,locurile de parcare la care faceti referire(locuri de parcare nenominale)nu sunt vizibile la sol. In acest sens a fost transmit catre serviciul trasari si marcari in vederea trasarii si marcarii acestora pentru a se putea lua masurile legale care se impun.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278339</link>
-    <guid isPermaLink="false">CAS-0278339</guid>
-    <pubDate>Thu, 03 Dec 2026 22:30:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor la fata locului ,locurile de parcare la care faceti referire(locuri de parcare nenominale)nu sunt vizibile la sol. In acest sens a fost transmit catre serviciul trasari si marcari in vederea trasarii si marcarii acestora pentru a se putea lua masurile legale care se impun.</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278338</link>
-    <guid isPermaLink="false">CAS-0278338</guid>
-    <pubDate>Thu, 03 Dec 2026 22:21:04 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>CĂTRE: POLIȚIA LOCALĂ
-
-Subiect: Solicitare de clarificare privind refuzul ridicării unui autovehicul care ocupă un loc de parcare nominal destinat persoanelor cu dizabilități
-
-Subsemnatul Zamfir Marian , titular(ă) al/a unui loc de parcare nominal destinat persoanelor cu dizabilități, vă adresez prezenta sesizare în legătură cu modul în care a fost soluționată sesizarea nr. 85358.
-
-În urma solicitării mele de eliberare a locului de parcare ocupat necorespunzător de un alt autovehicul, la fața locului s-a prezentat un echipaj al Poliției Locale.
-
-Cu această ocazie, agentul de poliție mi-a comunicat că nu poate dispune ridicarea autovehiculului, motivând că, în seara respectivă, nu există nicio mașină disponibilă pentru a efectua ridicarea.
-
-Consider această explicație cel puțin nejustificată și doresc să aflu dacă aceasta reprezintă într-adevăr o procedură legală sau dacă agentul respectiv a refuzat, din proprie inițiativă, să solicite intervenția serviciului de ridicări auto.
-
-Prin urmare, vă solicit respectuos:
-
-1. Să îmi comunicați dacă este adevărat că Poliția Locală nu poate dispune ridicarea unui autovehicul care ocupă abuziv un loc de parcare nominal destinat unei persoane cu dizabilități, pe motiv că nu există o mașină de ridicări disponibilă în acel moment.
-2. Să îmi precizați care este procedura legală aplicabilă într-o asemenea situație și ce măsuri trebuie luate de către agenții constatatori.
-3. Să verificați modul în care agentul de poliție a gestionat sesizarea nr. 85358 și dacă acesta a întreprins toate demersurile necesare pentru eliberarea locului de parcare.
-4. Să îmi comunicați dacă a fost solicitat serviciul de ridicări auto și, în caz contrar, din ce motiv nu s-a făcut această solicitare.
-5. Să îmi transmiteți un răspuns oficial, în scris, cu indicarea temeiului legal care justifică decizia agentului.
-
-Menționez că un loc de parcare destinat persoanelor cu dizabilități nu reprezintă un privilegiu, ci o necesitate, iar ocuparea acestuia de către alte autovehicule îmi poate îngrădi dreptul de a beneficia de accesibilitatea prevăzută de lege.
-
-Nu consider normal ca respectarea drepturilor unei persoane cu dizabilități să depindă de disponibilitatea sau indisponibilitatea unui autovehicul de ridicări, fără ca autoritățile să ofere o soluție sau să explice ce măsuri alternative pot fi luate.
-
-Vă solicit să verificați cu seriozitate această situație și să îmi comunicați dacă intervenția agentului a respectat procedurile și obligațiile legale.
-
-Solicit răspuns în scris la prezenta sesizare, în termenul legal.
-
-Cu stimă,
-
-Nume și prenume: Zamfir Marian
-
-Data: ………………………………
-
-Telefon/e-mail:ionutdim7@gmail.com</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278337</link>
-    <guid isPermaLink="false">CAS-0278337</guid>
-    <pubDate>Thu, 03 Dec 2026 22:06:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>

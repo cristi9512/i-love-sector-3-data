@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278397</link>
+    <guid isPermaLink="false">CAS-0278397</guid>
+    <pubDate>Fri, 04 Dec 2026 08:40:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278346</link>
     <guid isPermaLink="false">CAS-0278346</guid>
@@ -600,16 +608,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. Locul de 
     <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor locul de parcare  la care faceti referire nu este vizibil trasat si marcat la sol. S-a  transmis catre serviciul trasari si marcari pentru trasarea si marcarea acestuia </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277096</link>
-    <guid isPermaLink="false">CAS-0277096</guid>
-    <pubDate>Thu, 26 Nov 2026 21:20:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.``S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS 3 nr 346/2022. Ulterior identificarii proprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
 </channel>
 </rss>
