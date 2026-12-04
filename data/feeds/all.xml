@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278542</link>
+    <guid isPermaLink="false">CAS-0278542</guid>
+    <pubDate>Fri, 04 Dec 2026 18:59:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278541</link>
+    <guid isPermaLink="false">CAS-0278541</guid>
+    <pubDate>Fri, 04 Dec 2026 18:53:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara, la intersecția străzii Păpădiei 16-18 cu blid Baba Novac, mașinile clienților restaurantului aflat la parterul blocului, fără aviz de funcționare si fără parcare proprie, parcjheaza pe trotuare, deși sunt locuri cu plata la o distanță mica, pe partea cu parcul IOR.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278540</link>
     <guid isPermaLink="false">CAS-0278540</guid>
@@ -232,20 +248,24 @@ Răspuns: Vehiculul reclamat are tarif orar achitat la momentul înregistrării 
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278513</link>
     <guid isPermaLink="false">CAS-0278513</guid>
     <pubDate>Fri, 04 Dec 2026 17:34:56 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022, IN VEDEREA SANCTIONARII.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278512</link>
     <guid isPermaLink="false">CAS-0278512</guid>
     <pubDate>Fri, 04 Dec 2026 17:32:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Deține autorizație nenominala de parcare pentru  zona B-2, precum și pentru zonele B-1,B-3,</description>
+    <description>Autovehiculul cu numarul P........ Deține autorizație nenominala de parcare pentru  zona B-2, precum și pentru zonele B-1,B-3,
+
+Răspuns: AUTO DETINE AUTORIZATIE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -526,27 +546,6 @@ Răspuns: AUTO LA CARE FACETI REFERIRE NU SE AFLA PE UN LOC DE PARCARE SISTEMATI
     <pubDate>Fri, 04 Dec 2026 15:33:12 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Strada Rotunda nr 2-4 Bloc Y1A Y1C nu a mai fost maturata de o luna. Intelegem ca vreti sa maturati parcarile si sa ne luati autorizatiile daca nu mutam masinile dar strada de ce nu o maturati? Veniti si maturati mizeria de nedescris ce se afla pe strada!!!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278482</link>
-    <guid isPermaLink="false">CAS-0278482</guid>
-    <pubDate>Fri, 04 Dec 2026 15:28:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe trotuar , în spate la bloc v10, lângă loc de parcare 19. 
-E a 10a sesizare
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278481</link>
-    <guid isPermaLink="false">CAS-0278481</guid>
-    <pubDate>Fri, 04 Dec 2026 15:25:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Această mașină este parcată pe B 7 si nu deține autorizație si nici nu a plătit! Va rog sa luați măsuri
-
-Răspuns: marcajul la sol nu este vizibil, nu se pot lua masurile legale.</description>
   </item>
 </channel>
 </rss>

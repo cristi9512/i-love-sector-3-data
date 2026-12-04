@@ -2662,3 +2662,9 @@
 {"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T18:45:38.581Z","ticket":"CAS-0278505","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DVS. A FOST TRANSMISA CATRE SERVICIILE ABILITATE."}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278512","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278512","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278512","field":"reply","from":"","to":"Nespecificat Registratura AUTO DETINE AUTORIZATIE."}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278513","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278513","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T19:01:01.738Z","ticket":"CAS-0278513","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022, IN VEDEREA SANCTIONARII."}
