@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278353</link>
+    <guid isPermaLink="false">CAS-0278353</guid>
+    <pubDate>Fri, 04 Dec 2026 05:29:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278352</link>
     <guid isPermaLink="false">CAS-0278352</guid>
@@ -22,12 +30,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278350</link>
     <guid isPermaLink="false">CAS-0278350</guid>
     <pubDate>Fri, 04 Dec 2026 04:37:02 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -659,19 +669,6 @@ Va multumim.</description>
     <pubDate>Thu, 03 Dec 2026 18:31:22 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autoturism stationat neregulamentar incurca circulatia in pararea din fata blocului M31 de pe Aleea Ilioara 8. Nu are numar de telefon in parbriz.Nu putem scoate masinile din parcare.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278293</link>
-    <guid isPermaLink="false">CAS-0278293</guid>
-    <pubDate>Thu, 03 Dec 2026 18:31:06 GMT</pubDate>
-    <category>Altele</category>
-    <description>buna seara, 
-
-din nou sunt probleme cu stalpul de iluminat public din str istriei 18, bl. 3a, sc.4 (grsdina din spatele blocului) care nu se mai aprinde noaptea. Am facut deja 2 sesizari la CMIPB dar fara vreun rezultat. 
-Va rog sa ne ajutați cu rezolvarea acestei situatii!  
-
-Multumesc!</description>
   </item>
 </channel>
 </rss>

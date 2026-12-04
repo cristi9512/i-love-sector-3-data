@@ -2029,3 +2029,6 @@
 {"at":"2026-12-04T03:01:05.669Z","ticket":"CAS-0277959","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T03:01:05.669Z","ticket":"CAS-0277959","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T03:01:05.669Z","ticket":"CAS-0277959","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}
+{"at":"2026-12-04T05:30:49.831Z","ticket":"CAS-0278350","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T05:30:49.831Z","ticket":"CAS-0278350","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T05:30:49.831Z","ticket":"CAS-0278350","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație."}
