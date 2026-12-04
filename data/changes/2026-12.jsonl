@@ -2054,3 +2054,12 @@
 {"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-04T06:45:40.456Z","ticket":"CAS-0278352","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fiie sancționat proprietarul/conducătorul auto."}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278375","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278375","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278375","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fosst veriicată, pentru autoturismul la care faceți referire fiind achitat abonament până în data de 01.01.2027"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278351","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278351","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278351","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ DIMINEAȚA!\nAM PRELUAT ȘI VERIFICAT SESIZAREA DUMNEAVOASTRĂ,\nAUTOTURISMUL RECLAMAT NU SE AFLA IN LOCAȚIA INDICATĂ POTRIVIT CODULUI PIN TRANSMIS."}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278349","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278349","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T07:01:05.322Z","ticket":"CAS-0278349","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea nu se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie."}
