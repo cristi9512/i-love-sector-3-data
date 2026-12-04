@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278462</link>
+    <guid isPermaLink="false">CAS-0278462</guid>
+    <pubDate>Fri, 04 Dec 2026 14:14:34 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua! Pe strada Marului se lucreaza, astfel este inchisa intrarea pe strada dinspre Lunca Cetatii, se poate intra doar de pe Nicolae Grigorescu, dar Marului este cu sens unic si pe jumatate de strada oamenii de la curti isi parcheaza masinile pe strada! Va rugam sa acoperiti/scoateti semnul de sens unic si sa eliberati strada de masini parcate astfel incat sa se poata circula.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278447</link>
     <guid isPermaLink="false">CAS-0278447</guid>
@@ -627,15 +635,6 @@ Va mulțumesc!</description>
 Va multumesc,
 
 Tudor Ungureanu</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278012</link>
-    <guid isPermaLink="false">CAS-0278012</guid>
-    <pubDate>Wed, 02 Dec 2026 14:10:32 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna seara.Pe strada Postavarul nr 1, intre scarile 3 si 4 , Bloc C3, este amplasat un tomberon stradal.Din pacate, acesta este folosit de locatari pentru a arunca gunoiul din casa! Acesta se umple zilnic si este transportat de personalul curatenie printre masini, producand daune acestora, deoarece este greu si efectiv este tarat pe jos! Se poate ridica  acest tomberon de pe strada, care nu este deloc util, mai ales ca nu este folosit pentru scopul pentru care a fost amplasat?
-Multumesc.</description>
   </item>
 </channel>
 </rss>
