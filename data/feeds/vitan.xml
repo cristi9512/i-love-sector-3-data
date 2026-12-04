@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278503</link>
+    <guid isPermaLink="false">CAS-0278503</guid>
+    <pubDate>Fri, 04 Dec 2026 17:13:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278475</link>
     <guid isPermaLink="false">CAS-0278475</guid>
@@ -590,17 +598,6 @@ La blocul V75A din strada Branduselor nr. 10 sector 3 eista cativa copaci care p
     <description>Ingreuneaza accesul
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277351</link>
-    <guid isPermaLink="false">CAS-0277351</guid>
-    <pubDate>Sat, 28 Nov 2026 09:43:08 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua,
-Pe strada Gradinarilor, in zona cladirilor de la numerele 19-21 si 23A, trotuarul prezinta un pericol pentru circulatie. Jumate de trotuar este desfacut, iar pavajul este depozitat pe partea ramasa de trotuar, la care se adauga motociclete parcate si gunoaie. Va rog sa remediati situatia si trotuarul sa fie practicabil fara a prezenta pericol de accidentare.
-In aceasta dimineata m-am accidentat aici (cu martor), puteti va rog sa imi spuneti, cine este responsabil pentru aceste lucrari, in cazul in care as dori sa pornesc un proces pentru daune?
-Multumesc!</description>
   </item>
 </channel>
 </rss>
