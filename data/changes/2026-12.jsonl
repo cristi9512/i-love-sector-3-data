@@ -2735,3 +2735,9 @@
 {"at":"2026-12-04T22:15:35.479Z","ticket":"CAS-0278555","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T22:15:35.479Z","ticket":"CAS-0278555","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-04T22:15:35.479Z","ticket":"CAS-0278555","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE."}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278564","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278564","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278564","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA ASPECTELE RECLAMATE, LA MOMENTUL VERIFICARII NU S AU CONFIRMAT."}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278562","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278562","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-04T22:30:55.516Z","ticket":"CAS-0278562","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AM PROCEDAT LA LEGITIMAREA PERSOANELOR IN CAUZA, AVERTIZATI CONFORM LEGII 61/1991."}

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278566</link>
+    <guid isPermaLink="false">CAS-0278566</guid>
+    <pubDate>Fri, 04 Dec 2026 22:19:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B 103 RJA este si in seara aceasta parcat neregulamentar pe trotuar</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278565</link>
     <guid isPermaLink="false">CAS-0278565</guid>
@@ -18,12 +26,14 @@ Deasemenea, spatiul dintre autoturismul meu si cel de langa este foarte mic.
 Va rog sa analizati situatia si sa dispuneti scoaterea acestora in cel mai scurt timp posibil.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278564</link>
     <guid isPermaLink="false">CAS-0278564</guid>
     <pubDate>Fri, 04 Dec 2026 21:53:52 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Muzica in aer liber data la maxim de rasuna in tot cartierul in timpul orelol de liniste</description>
+    <description>Muzica in aer liber data la maxim de rasuna in tot cartierul in timpul orelol de liniste
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA ASPECTELE RECLAMATE, LA MOMENTUL VERIFICARII NU S AU CONFIRMAT.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
@@ -36,12 +46,14 @@ Va rog sa analizati situatia si sa dispuneti scoaterea acestora in cel mai scurt
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278562</link>
     <guid isPermaLink="false">CAS-0278562</guid>
     <pubDate>Fri, 04 Dec 2026 21:48:30 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>La ap. 58 din str. Campia Libertatii nr. 29, bl B6, sc. 2, et. 4 are loc din nou o petrecere galagioasa care peturba linistea locatarilor.</description>
+    <description>La ap. 58 din str. Campia Libertatii nr. 29, bl B6, sc. 2, et. 4 are loc din nou o petrecere galagioasa care peturba linistea locatarilor.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AM PROCEDAT LA LEGITIMAREA PERSOANELOR IN CAUZA, AVERTIZATI CONFORM LEGII 61/1991.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -558,14 +570,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Bună seara ! 
 
 La intersecția dintre Calea Călărașilor și Popa Nan se află mai mulți stâlpișori anti-parcat desprinși care necesită reparați/înlocuiți. Administrația Străzilor a transmis pe e-mail că e de datoria dvs să îi reparați din cauza predării bulevardului către constructorul liniei de tramvai.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278506</link>
-    <guid isPermaLink="false">CAS-0278506</guid>
-    <pubDate>Fri, 04 Dec 2026 17:19:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>12 masini parcate pe trotuar langa oficul postal</description>
   </item>
 </channel>
 </rss>
