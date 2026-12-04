@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278394</link>
+    <guid isPermaLink="false">CAS-0278394</guid>
+    <pubDate>Fri, 04 Dec 2026 08:26:59 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua, va scriu in urma trasarii locurilor de parcare de pe strada Lunca Bradului. In acest caz, din punct de vedere personal de platior al unei autorizatii de pracare si presedinde al asociatiei de locatari bloc H2, va semnalez ca locurile noi de parcare trasate, pe ambele sensuri de drum, nu respecta „Normativ pentru proiectarea
+parcajelor, indicativ NP 24-2022”, cap. 6, tabel 6.1. Va semnalez aceste lucru deoarece nu se poate parca lateral pentru ca locurile de parcare au fost trasate cu lungimea de 5.1 m in loc de min 5.75 m conform Normativ NP 24/2022., majoritatea masinilor avind intre 4.8- si 5.0 m lungime. Banuiesc ca acest lucru s-a intimplat din graba sau neglijenta lucratorilor si va rog sa remediati cit mai repede aces lucru. Multumesc anticipat</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278376</link>
     <guid isPermaLink="false">CAS-0278376</guid>
@@ -30,20 +39,24 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278372</link>
     <guid isPermaLink="false">CAS-0278372</guid>
     <pubDate>Fri, 04 Dec 2026 06:35:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE NU ESTE PARCAT PE UN LOC DE PARCARE SISTEMATIZAT CA LOC DE PARCARE DE RESEDINTA.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278370</link>
     <guid isPermaLink="false">CAS-0278370</guid>
     <pubDate>Fri, 04 Dec 2026 06:35:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA ,AUTO MENTIONAT IN SESIZARE ESTE PARCAT PE UN LOC DE PARCARE REZERVAT UNITATILOR DE INVATAMANT.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -568,17 +581,6 @@ Răspuns: Sesizarea se confirma. La fata locului s-a prezentat conducatorul auto
     <description>Motocicleta parcată pe trotuar
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277947</link>
-    <guid isPermaLink="false">CAS-0277947</guid>
-    <pubDate>Wed, 02 Dec 2026 06:35:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>
