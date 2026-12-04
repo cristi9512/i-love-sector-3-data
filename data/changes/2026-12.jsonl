@@ -2750,3 +2750,6 @@
 {"at":"2026-12-04T23:01:14.884Z","ticket":"CAS-0278542","field":"status","from":"O","to":"C"}
 {"at":"2026-12-04T23:01:14.884Z","ticket":"CAS-0278542","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-04T23:01:14.884Z","ticket":"CAS-0278542","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație. Pe locul de parcare semnalizat se afla un alt autoturism ce detine autorizatie de parcare nenominala pe zona respectiva. Vă mulțumim! "}
+{"at":"2026-12-04T23:15:37.841Z","ticket":"CAS-0278560","field":"status","from":"O","to":"C"}
+{"at":"2026-12-04T23:15:37.841Z","ticket":"CAS-0278560","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-04T23:15:37.841Z","ticket":"CAS-0278560","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații. Vă mulțumim!"}
