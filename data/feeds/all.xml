@@ -6,7 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278482</link>
+    <guid isPermaLink="false">CAS-0278482</guid>
+    <pubDate>Fri, 04 Dec 2026 15:28:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar , în spate la bloc v10, lângă loc de parcare 19. 
+E a 10a sesizare</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278481</link>
+    <guid isPermaLink="false">CAS-0278481</guid>
+    <pubDate>Fri, 04 Dec 2026 15:25:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Această mașină este parcată pe B 7 si nu deține autorizație si nici nu a plătit! Va rog sa luați măsuri</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278480</link>
+    <guid isPermaLink="false">CAS-0278480</guid>
+    <pubDate>Fri, 04 Dec 2026 15:22:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe spatiul verde cu distrugerea gardului de protectie</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278479</link>
     <guid isPermaLink="false">CAS-0278479</guid>
     <pubDate>Fri, 04 Dec 2026 15:15:28 GMT</pubDate>
@@ -14,7 +39,7 @@
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278478</link>
     <guid isPermaLink="false">CAS-0278478</guid>
     <pubDate>Fri, 04 Dec 2026 15:14:49 GMT</pubDate>
@@ -511,30 +536,6 @@ Terenul de sport din acest părculeț este dezmembrat zilele acestea. Despre ce 
     <pubDate>Fri, 04 Dec 2026 11:29:54 GMT</pubDate>
     <category>Mașini ridicate</category>
     <description>un întreg trotuar cu materiale de construcții și mașini. refuzați să faceți ceva pana nu moare cineva in acea porțiune unde nu se poate circula pe trotuar ??</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278422</link>
-    <guid isPermaLink="false">CAS-0278422</guid>
-    <pubDate>Fri, 04 Dec 2026 11:26:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>În față la el barrio pe strada vulturilor. Administrația locală este incapabilă să facă ceva în acest sens sau doar refuză??? Am mai făcut nenumărate sesizări privind blocarea trotuarului pe acea porțiune!</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278421</link>
-    <guid isPermaLink="false">CAS-0278421</guid>
-    <pubDate>Fri, 04 Dec 2026 11:25:05 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Buna, am semnalat acum vreo jumatate de an situatia casei de pe str Calugareni 25A,aflata intr-un grad avansat de mizerie si degradare. Mi-ati raspuns ca monitorizati situatia.. Nu prea imi este clar ce intelegeti prin asta,caci azi situatia arata asa ( mai rau ca acum jumatate de an) si in gard era si o somatie de la EFelectrica de data recenta 11.11,2026 unde apare numele proprietarului si adresa.. Deci cum ati monitorizat aceasta proprietate si ce decizii ati luat??? Multumesc</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278420</link>
-    <guid isPermaLink="false">CAS-0278420</guid>
-    <pubDate>Fri, 04 Dec 2026 11:20:32 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Ma numesc Patru George Augustin si am locuit in sct.3 pina in anul 2017 luna Iulie, cand m-am mutat in sct.1. dar instiintari de plata a parcarii imi parvin mie.Va rog sa sterge-ti rolul nr.1031368 si sa-l contacta-ti pe proprietarul de drept al parcarii , numitul Georgescu Marian , care locuieste in str.A Vlahuta nr.2 sc.3,etj.1,ap.69,sct.3(tel.0722574931)</description>
   </item>
 </channel>
 </rss>
