@@ -6,12 +6,29 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Trasare parcare · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278389</link>
+    <guid isPermaLink="false">CAS-0278389</guid>
+    <pubDate>Fri, 04 Dec 2026 08:06:59 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua,
+Vă aduc la cunoștință faptul că locurile de parcare de reședință din zona codului de parcare 601_2 au fost renumerotate fără informarea prealabilă a titularilor autorizațiilor.
+Deși amplasamentul fizic al locurilor a rămas neschimbat, noile numere nu mai corespund celor înscrise în autorizațiile de parcare valabile, pentru care achităm taxele aferente.
+Consider că această situație creează neclarități juridice și riscul apariției unor conflicte între titulari sau al aplicării unor sancțiuni nejustificate.
+Vă solicit să îmi comunicați temeiul administrativ al renumerotării, motivul pentru care titularii nu au fost informați și modalitatea prin care veți asigura actualizarea gratuită a autorizațiilor, fără afectarea drepturilor de folosință existente.
+De asemenea, solicit clarificarea situației juridice a locurilor de parcare până la actualizarea documentelor.
+Cu stima,
+Epure Amina</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278383</link>
     <guid isPermaLink="false">CAS-0278383</guid>
     <pubDate>Fri, 04 Dec 2026 07:30:23 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 47</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 47
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Baba Novac</title>
@@ -592,14 +609,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita 
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277920</link>
-    <guid isPermaLink="false">CAS-0277920</guid>
-    <pubDate>Tue, 01 Dec 2026 22:50:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare pe trotuar</description>
   </item>
 </channel>
 </rss>
