@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278436</link>
+    <guid isPermaLink="false">CAS-0278436</guid>
+    <pubDate>Fri, 04 Dec 2026 12:19:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278371</link>
     <guid isPermaLink="false">CAS-0278371</guid>
@@ -601,16 +609,6 @@ O SEARĂ PLĂCUTĂ!</description>
 
 Răspuns: bună seara!
 am luat măsurile legale cu privire la autoturismul reclamat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277650</link>
-    <guid isPermaLink="false">CAS-0277650</guid>
-    <pubDate>Mon, 30 Nov 2026 10:11:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: .``-la fata locului , nu a fost depistat auto reclamat /adrresa cadastrala furnizata in reclamatie nu este locatia unde se afla auto cu numarul de mai sus , fiind depista in aceeasi locatie , str . Ion Nedelcu  / spatiul pe xare se afla parcat auto in cauza nu este marcat si desemnat ca ,, loc parcare ``.</description>
   </item>
 </channel>
 </rss>
