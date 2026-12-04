@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278485</link>
+    <guid isPermaLink="false">CAS-0278485</guid>
+    <pubDate>Fri, 04 Dec 2026 15:37:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278484</link>
+    <guid isPermaLink="false">CAS-0278484</guid>
+    <pubDate>Fri, 04 Dec 2026 15:37:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278483</link>
+    <guid isPermaLink="false">CAS-0278483</guid>
+    <pubDate>Fri, 04 Dec 2026 15:33:12 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Strada Rotunda nr 2-4 Bloc Y1A Y1C nu a mai fost maturata de o luna. Intelegem ca vreti sa maturati parcarile si sa ne luati autorizatiile daca nu mutam masinile dar strada de ce nu o maturati? Veniti si maturati mizeria de nedescris ce se afla pe strada!!!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278482</link>
     <guid isPermaLink="false">CAS-0278482</guid>
@@ -369,12 +393,14 @@ VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE.
     <description>auto stationeaza pe trotuar de cateva zile</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278440</link>
     <guid isPermaLink="false">CAS-0278440</guid>
     <pubDate>Fri, 04 Dec 2026 12:38:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina este patcata in intersectie, nu eate pe loc trasat. Ingreuneaza asigurarea masinilor care vor sa intre pe strada jean Steriadi</description>
+    <description>Masina este patcata in intersectie, nu eate pe loc trasat. Ingreuneaza asigurarea masinilor care vor sa intre pe strada jean Steriadi
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
@@ -435,12 +461,14 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 14.45
     <description>trotuarul este necuratat de 2 luni</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278432</link>
     <guid isPermaLink="false">CAS-0278432</guid>
     <pubDate>Fri, 04 Dec 2026 11:56:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: CELE SESIZATE SE CONFIRMA, A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
@@ -485,12 +513,14 @@ Mulțumesc!</description>
 Situația sesizată este în continuare de actualitate neregulile semnalate se manifestă zilnic Nu îmi explic cum la controalele dumneavoastră nu găsiți niciodată o neregulă iar eu care trec prin zonă de patru cinci ori pe zi văd aceeași situație repetată de a lungul zilei.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278428</link>
     <guid isPermaLink="false">CAS-0278428</guid>
     <pubDate>Fri, 04 Dec 2026 11:52:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
@@ -509,33 +539,6 @@ Situația sesizată este în continuare de actualitate neregulile semnalate se m
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.35, autovehiculul la care faceți referire nemaifiind identificat în locație. Locul de parcare evidențiat prin panșa foto - nenminal nr.35 marcat la sol C-4, din bateria 75_3 sistematizată în Aleea Iosif Hodoș nr.2, era liber.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278425</link>
-    <guid isPermaLink="false">CAS-0278425</guid>
-    <pubDate>Fri, 04 Dec 2026 11:37:12 GMT</pubDate>
-    <category>Altele</category>
-    <description>Revenire la CAS-0276722
-în răspunsul dumneavoastră se face referire la faptul că popicele de rezervarea locului au fost puse pe calea de acces către garaj. am sesizat însă și cu privire la semnele care sunt montate pe zid și care anunță rezervarea locurilor din fața din fața clădirii care sunt locuri de parcare de reședință. se observă și în fotografia pe care am trimis o cele două panouri montate pe zid la înălțimea ochilor. 
-iar popicele despre care am vorbit sunt folosite atunci când în fața respectivului imobil, pe cele două locuri de parcare, nu se află un autoturism și atunci ei scot acele popice și le pun pe locurile de parcare de reședință.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278424</link>
-    <guid isPermaLink="false">CAS-0278424</guid>
-    <pubDate>Fri, 04 Dec 2026 11:34:04 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Bună ziua, 
-Terenul de sport din acest părculeț este dezmembrat zilele acestea. Despre ce lucarare este vorba? Există vreo autorizație de construire pe acest spațiu verde sau e vorba de altceva?</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278423</link>
-    <guid isPermaLink="false">CAS-0278423</guid>
-    <pubDate>Fri, 04 Dec 2026 11:29:54 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>un întreg trotuar cu materiale de construcții și mașini. refuzați să faceți ceva pana nu moare cineva in acea porțiune unde nu se poate circula pe trotuar ??</description>
   </item>
 </channel>
 </rss>
