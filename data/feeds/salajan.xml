@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278736</link>
+    <guid isPermaLink="false">CAS-0278736</guid>
+    <pubDate>Sat, 05 Dec 2026 20:39:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278735</link>
+    <guid isPermaLink="false">CAS-0278735</guid>
+    <pubDate>Sat, 05 Dec 2026 20:37:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată intern · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278717</link>
     <guid isPermaLink="false">CAS-0278717</guid>
@@ -16,12 +32,15 @@
 Răspuns: CONEXATA LA SESIZAREA 454606/2026 - SEVA FORMULA UN SINGUR RASPUNS</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278716</link>
     <guid isPermaLink="false">CAS-0278716</guid>
     <pubDate>Sat, 05 Dec 2026 18:03:48 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
+Vă mulțumim! </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -603,26 +622,6 @@ Nu mai pot trece ambulanța sau popieri pe stradă din cauza acestor autoturisme
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278191</link>
-    <guid isPermaLink="false">CAS-0278191</guid>
-    <pubDate>Thu, 03 Dec 2026 10:01:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278186</link>
-    <guid isPermaLink="false">CAS-0278186</guid>
-    <pubDate>Thu, 03 Dec 2026 09:41:10 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe carosabil. Nu exista loc de parcare trasat.
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>
