@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278714</link>
+    <guid isPermaLink="false">CAS-0278714</guid>
+    <pubDate>Sat, 05 Dec 2026 17:55:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata IN MOD REPETAT pe trotuar (B 724 TIM)</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278697</link>
     <guid isPermaLink="false">CAS-0278697</guid>
@@ -563,14 +571,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Wed, 02 Dec 2026 16:14:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278049</link>
-    <guid isPermaLink="false">CAS-0278049</guid>
-    <pubDate>Wed, 02 Dec 2026 16:13:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar</description>
   </item>
 </channel>
 </rss>

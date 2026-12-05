@@ -6,6 +6,36 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278715</link>
+    <guid isPermaLink="false">CAS-0278715</guid>
+    <pubDate>Sat, 05 Dec 2026 17:56:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B80MCS parcat pe zona hasurata exact in fata trecerii de pietoni de la intersectia str soldat tanase polosca cu str istriei</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278714</link>
+    <guid isPermaLink="false">CAS-0278714</guid>
+    <pubDate>Sat, 05 Dec 2026 17:55:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata IN MOD REPETAT pe trotuar (B 724 TIM)</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278713</link>
+    <guid isPermaLink="false">CAS-0278713</guid>
+    <pubDate>Sat, 05 Dec 2026 17:49:37 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,ma numesc Kurbe Adriana si locuiesc pe bdul Unirii 55,zic eu un bulevard de elita al Bucurestiului.
+Daca in alti ani,iluminatul de Craciun si impodobirea strazii a fost precara(luminite din loc in loc in copaci si atat),anul asta imbodobirea strazii lipseste cu desavarsire.Ce se intampla? E mai rau ca niciodata,parca stam la țară,totusi e un bulevard .
+important,cunoscut si foarte circulat.Il frecventeaza f multi turisti romani si mai ales straini ,pt ca e foarte aproape de Centrul Vechi.
+Am fost zilele trecute in Sectorul 4 si am ramas profund impresionata de ce am vazut acolo.
+De ce acolo se poate si la noi nu?
+Ma gandesc ca deja trebuiau instalate luminitele incepand cu 1 decembrie.
+In case frig,afara frig,aveam o bucurie in decembrie cu impodobirea strazii noastre.Kurbe Adriana 0728985533</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278712</link>
     <guid isPermaLink="false">CAS-0278712</guid>
@@ -661,34 +691,6 @@ Răspuns: BUNA ZIUA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM 
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278655</link>
-    <guid isPermaLink="false">CAS-0278655</guid>
-    <pubDate>Sat, 05 Dec 2026 13:26:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ca deobicei chear cadac nu sunt locuri de parcare se parcheaza exact in capatul strazii si nu te poti asigura de nici un fel.Risti sa faci accident</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278654</link>
-    <guid isPermaLink="false">CAS-0278654</guid>
-    <pubDate>Sat, 05 Dec 2026 13:11:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022  , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278653</link>
-    <guid isPermaLink="false">CAS-0278653</guid>
-    <pubDate>Sat, 05 Dec 2026 13:11:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
 </channel>
 </rss>
