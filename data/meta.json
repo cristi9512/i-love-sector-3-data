@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-05T16:15:38.045Z",
-  "lastChange": "2026-12-05T16:15:38.045Z",
+  "lastRun": "2026-12-05T16:30:58.913Z",
+  "lastChange": "2026-12-05T16:30:58.913Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2587,
-    "added": 9,
-    "updated": 2,
+    "fetched": 2668,
+    "added": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 1
   },
   "totals": {
-    "incidents": 49269,
-    "open": 2077,
+    "incidents": 49271,
+    "open": 2079,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-05T16:15:38.045Z",
+    "asOf": "2026-12-05T16:30:58.913Z",
     "days": 30,
-    "open": 2077,
+    "open": 2079,
     "total": 249,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 404,
+        "open": 405,
         "n": 59
       },
       "11": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 200,
+        "open": 201,
         "n": 1
       },
       "15": {

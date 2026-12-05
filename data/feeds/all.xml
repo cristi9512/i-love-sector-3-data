@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278688</link>
+    <guid isPermaLink="false">CAS-0278688</guid>
+    <pubDate>Sat, 05 Dec 2026 16:20:29 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Aleile fără nume, adiacente străzii Buga, ce înconjoară grădinița 239B, de când a fost pavată (aleea dintre grădiniță și Blocul G6 din strada Fildesului nr 2) la solicitarea asociației de proprietari, a devenit un circuit de mașini care trec destul de tare, ținând cont ca scările blocului au direct ieșire pe aleea pavată. Prin urmare, solicităm marcarea cu interzis cu excepția riveranilor la începutul acestor alei ( de o parte și de alta a grădiniței)
+Vă mulțumim!</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278687</link>
+    <guid isPermaLink="false">CAS-0278687</guid>
+    <pubDate>Sat, 05 Dec 2026 16:18:22 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Aleile fără nume, adiacente străzii Buga, ce înconjoară grădinița 239B, de când a fost pavată (aleea dintre grădiniță și Blocul G6 din strada Fildesului nr 2) la solicitarea asociației de proprietari, a devenit un circuit de mașini care trec destul de tare, ținând cont ca scările blocului au direct ieșire pe aleea pavată. Prin urmare, solicităm marcarea cu interzis cu excepția riveranilor la începutul acestor alei ( de o parte și de alta a grădiniței)
+Vă mulțumim!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278686</link>
     <guid isPermaLink="false">CAS-0278686</guid>
     <pubDate>Sat, 05 Dec 2026 16:14:21 GMT</pubDate>
@@ -686,24 +704,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.25
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.25, autovehiculul la care faceți referire nemaifiind identificat în locație.  Locul de parcare evidențiat prin panșa foto - nenominal marcat la sol C-2, din bateria 1_2 sistematizată în spatele bl. M2 din bd. Th. Pallady nr.4, era liber.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278628</link>
-    <guid isPermaLink="false">CAS-0278628</guid>
-    <pubDate>Sat, 05 Dec 2026 11:00:00 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada drumul Gura Calitei iluminatul stradal lipsește cu desăvârșire.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278627</link>
-    <guid isPermaLink="false">CAS-0278627</guid>
-    <pubDate>Sat, 05 Dec 2026 10:50:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe strada Drumul Gura Calitei delimitată de stradă Brățării și strada Drumul Gura Bădicului, în dreptul complexului Astorium Life se parchează neregulamentar, îngreunând traficul și punând în pericol pietonii. Strada este suficient de lată dar linia de mașini parcate la trotuar o îngustează făcând-o impracticabila.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
