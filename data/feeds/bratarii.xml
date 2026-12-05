@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278644</link>
+    <guid isPermaLink="false">CAS-0278644</guid>
+    <pubDate>Sat, 05 Dec 2026 12:32:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua,
+Trotuarul din spatele blocurilor PM70, 71, 72( liviu rebreanu 32A, 32B) este blocat de mașini, iar pietonii sunt forțați sa meargă pe carosabil, iar afara ninge și începe sa alunece.
+
+Va rog sa luati masurile ce se impun, pietonii merita sa meargă în siguranță pe trotuar, va rog sa descurajați acest comportament al soferilor ignoranți.</description>
+  </item>
+  <item>
     <title>Animale de companie · Rezolvată Nefavorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278597</link>
     <guid isPermaLink="false">CAS-0278597</guid>
@@ -631,14 +642,6 @@ Va multumim.
     <pubDate>Tue, 17 Nov 2026 17:46:45 GMT</pubDate>
     <category>Altele</category>
     <description>Aceasta stație de autobuz nu are lumina cand este seara. Este bezna.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274512</link>
-    <guid isPermaLink="false">CAS-0274512</guid>
-    <pubDate>Mon, 16 Nov 2026 05:41:57 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pubelele de colectare selectiva îngreunează vizibilitatea la intrarea pe strada Postasului de pe Drumul Gura Siriului.</description>
   </item>
 </channel>
 </rss>
