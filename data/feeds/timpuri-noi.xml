@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278666</link>
+    <guid isPermaLink="false">CAS-0278666</guid>
+    <pubDate>Sat, 05 Dec 2026 14:45:54 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278664</link>
     <guid isPermaLink="false">CAS-0278664</guid>
@@ -14,12 +22,14 @@
     <description>Puteti va rugam sa retrasati locurile de parcare nenominale in zona, multe din ele s-au sters si seara cautam pe GIS locurile nenominale, va multumim.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278660</link>
     <guid isPermaLink="false">CAS-0278660</guid>
     <pubDate>Sat, 05 Dec 2026 14:14:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 37</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 37
+
+Răspuns: BUNA ZIUA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR,SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -601,16 +611,6 @@ O zi buna, multumesc.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: -lipsa foto care sa ateste prezenta auto in locatia mentionata si categoria loculuide parcare /s-a patrulat pe strada indicata si adiacentele acesteia fara a putea fi depistat auto reclamat  / imposibilitate luare masuri legale .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277591</link>
-    <guid isPermaLink="false">CAS-0277591</guid>
-    <pubDate>Sun, 29 Nov 2026 18:42:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiințare. În viitor vă rugăm atașați poză/e cu locul de parcare, auto. număr de înmatriculare.</description>
   </item>
 </channel>
 </rss>

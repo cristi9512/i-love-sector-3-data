@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278668</link>
+    <guid isPermaLink="false">CAS-0278668</guid>
+    <pubDate>Sat, 05 Dec 2026 14:52:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278625</link>
     <guid isPermaLink="false">CAS-0278625</guid>
@@ -603,14 +611,6 @@ Răspuns: Autoturismul reclamat are achitat tariful orar.</description>
 
 Răspuns: BUNĂ SEARA!
 AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277454</link>
-    <guid isPermaLink="false">CAS-0277454</guid>
-    <pubDate>Sun, 29 Nov 2026 05:40:57 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Pubele cu gunoaie pline,langa ele saci cu gunoaie umblate,gunoi aruncat langa împrăștiat.</description>
   </item>
 </channel>
 </rss>
