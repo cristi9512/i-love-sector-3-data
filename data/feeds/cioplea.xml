@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278577</link>
+    <guid isPermaLink="false">CAS-0278577</guid>
+    <pubDate>Sat, 05 Dec 2026 05:55:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278576</link>
     <guid isPermaLink="false">CAS-0278576</guid>
     <pubDate>Sat, 05 Dec 2026 05:44:22 GMT</pubDate>
@@ -618,14 +626,6 @@ Răspuns: In curs de rezolvare vă comunicăm că am luat la cunoștință propu
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA LOCATIE, NU S-A PUTUT DA CURS SESIZARII, INTRUCAT LIPSESC FOTOGRAFII CU AUTO SUSPECTAT A FI PARCAT ILEGAL.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277896</link>
-    <guid isPermaLink="false">CAS-0277896</guid>
-    <pubDate>Tue, 01 Dec 2026 19:19:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate neregulamentar. Blochează accesul pe trotuar al persoanelor cu dizabilități locomotorii.</description>
   </item>
 </channel>
 </rss>

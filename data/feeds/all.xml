@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278577</link>
+    <guid isPermaLink="false">CAS-0278577</guid>
+    <pubDate>Sat, 05 Dec 2026 05:55:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278576</link>
     <guid isPermaLink="false">CAS-0278576</guid>
     <pubDate>Sat, 05 Dec 2026 05:44:22 GMT</pubDate>
@@ -567,16 +575,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoasră a fost preluată la ora 21.25. Am verificat locurile nenominale din bateria 4683 sistematizată în fața blocului G14 din str. Marin Pazon nr.3 dar autoturismul reclamat nu a fost depistat în locație. Am încercat să vă contactăm telefonic pentru a obține mai multe indicii dar nu ați răspuns la apelurile efectuate.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278517</link>
-    <guid isPermaLink="false">CAS-0278517</guid>
-    <pubDate>Fri, 04 Dec 2026 17:38:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 04.12.2026 20:36.
-
-Răspuns: Vehiculul reclamat are tarif orar achitat la momentul înregistrării sesizării.</description>
   </item>
 </channel>
 </rss>
