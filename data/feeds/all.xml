@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278636</link>
+    <guid isPermaLink="false">CAS-0278636</guid>
+    <pubDate>Sat, 05 Dec 2026 11:43:09 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua, dupa refacerea trotuarelor locurile de parcare au rămas netrasate, astfel se parcheaza chiar la iesirea din scara blocand accesul și ingreunand evacuarea tomberoanelor. Strada Rotundă 8, bloc Y2BCZ. Va mulțumim</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278635</link>
+    <guid isPermaLink="false">CAS-0278635</guid>
+    <pubDate>Sat, 05 Dec 2026 11:37:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturisme blocheaza in totalitate trotuarul de o saptamana.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278634</link>
     <guid isPermaLink="false">CAS-0278634</guid>
@@ -199,12 +215,16 @@ Răspuns: BUNĂ ZIUA!
 DIN FOTOGRAFIA TRIMISĂ AUTOTURISMUL NU ESTE PARCAT PE LOC DE PARCARE -REȘEDINȚĂ</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278620</link>
     <guid isPermaLink="false">CAS-0278620</guid>
     <pubDate>Sat, 05 Dec 2026 10:11:55 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ ZIUA!
+PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ
+ESTE NECESARĂ O FOTOGRAFIE ELOCVENTĂ.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -625,24 +645,6 @@ Răspuns: LOCATIA A FOST VERIFICATA SI MONITORIZATA,NU AU FOST DEPISTATE PERSOAN
 
 Răspuns: BUNĂ DIMINEAȚA!
 AUTOTURISMUL RECLAMAT  DE DUMNEAVOASTRĂ DETINE AUTORIZAȚIE DE PARCARE,SE AFLĂ IN DREPT.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278576</link>
-    <guid isPermaLink="false">CAS-0278576</guid>
-    <pubDate>Sat, 05 Dec 2026 05:44:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278575</link>
-    <guid isPermaLink="false">CAS-0278575</guid>
-    <pubDate>Sat, 05 Dec 2026 04:15:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului si tipul de parcaj ocupat</description>
   </item>
 </channel>
 </rss>
