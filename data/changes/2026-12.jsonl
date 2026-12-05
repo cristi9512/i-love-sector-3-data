@@ -3001,3 +3001,15 @@
 {"at":"2026-12-05T16:15:38.045Z","ticket":"CAS-0278666","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-05T16:15:38.045Z","ticket":"CAS-0278666","field":"reply","from":"","to":"Nespecificat Registratura CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE LA MOMENTUL VERIFICARII."}
 {"at":"2026-12-05T16:30:58.913Z","ticket":"CAS-0278686","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278631","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278631","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278631","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278679","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278679","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278679","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE SE FACE REFERIRE A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE."}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278680","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278680","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278680","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE."}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278600","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278600","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T16:45:36.077Z","ticket":"CAS-0278600","field":"reply","from":"","to":"Nespecificat Registratura Auto nu a fost depistat in locatie"}
