@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278634</link>
+    <guid isPermaLink="false">CAS-0278634</guid>
+    <pubDate>Sat, 05 Dec 2026 11:23:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278633</link>
     <guid isPermaLink="false">CAS-0278633</guid>
@@ -257,13 +265,15 @@ Răspuns: BUNĂ ZIUA ,
 AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278613</link>
     <guid isPermaLink="false">CAS-0278613</guid>
     <pubDate>Sat, 05 Dec 2026 09:42:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parchează de minim 2 săptămâni pe acest loc de parcare nenominal, s-a mai făcut o sesizare, s-a intervenit cu avertisment sau amendă însă proprietarul nu și-a mutat mașina, în continuare ocupă acest loc abuziv
-Dețin autorizație de parcare și nu am unde să parchez.</description>
+Dețin autorizație de parcare și nu am unde să parchez.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. Având în vedere cele constatate, a fost dispusă măsura tehnico-administrativă a ridicării, locul de parcare fiind eliberat.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Industriilor</title>
@@ -633,16 +643,6 @@ AUTOTURISMUL RECLAMAT  DE DUMNEAVOASTRĂ DETINE AUTORIZAȚIE DE PARCARE,SE AFLĂ
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului si tipul de parcaj ocupat</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278574</link>
-    <guid isPermaLink="false">CAS-0278574</guid>
-    <pubDate>Sat, 05 Dec 2026 04:03:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor in locatie, autoturismul nu a fost identificat.</description>
   </item>
 </channel>
 </rss>
