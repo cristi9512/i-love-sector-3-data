@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-05T19:45:37.256Z",
-  "lastChange": "2026-12-05T19:45:37.256Z",
+  "lastRun": "2026-12-05T20:01:01.317Z",
+  "lastChange": "2026-12-05T20:01:01.317Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2598,
-    "added": 2,
-    "updated": 1,
+    "fetched": 2647,
+    "added": 5,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 49309,
-    "open": 2093,
+    "incidents": 49314,
+    "open": 2098,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-05T19:45:37.256Z",
+    "asOf": "2026-12-05T20:01:01.317Z",
     "days": 30,
-    "open": 2093,
+    "open": 2098,
     "total": 257,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 47,
+        "open": 50,
         "n": 7
       },
       "3": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 215,
+        "open": 217,
         "n": 20
       },
       "10": {

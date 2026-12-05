@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278731</link>
+    <guid isPermaLink="false">CAS-0278731</guid>
+    <pubDate>Sat, 05 Dec 2026 20:00:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278719</link>
     <guid isPermaLink="false">CAS-0278719</guid>
@@ -657,14 +665,6 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CAR
     <pubDate>Fri, 04 Dec 2026 06:25:42 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Cod parcare 601_2 loc 21, ieri 3 decembrie au fost renumerotate locurile de parcare din zona noastră și acum locul meu de parcare are nr 14, as vrea sa stiu ce se întâmplă cu autorizația mea, se va schimba automat pe noul nr de loc? Multumesc, Marius Chintoiu</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278347</link>
-    <guid isPermaLink="false">CAS-0278347</guid>
-    <pubDate>Thu, 03 Dec 2026 23:01:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar</description>
   </item>
 </channel>
 </rss>
