@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278744</link>
+    <guid isPermaLink="false">CAS-0278744</guid>
+    <pubDate>Sat, 05 Dec 2026 21:57:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar (B 724 TIM, GR 10 ESA, B 05 AVY)</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278734</link>
     <guid isPermaLink="false">CAS-0278734</guid>
@@ -577,16 +585,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <pubDate>Wed, 02 Dec 2026 21:51:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Alta seara aceeasi parcare neregulamentara,si daca stau bine sa ma gandesc masina sta si ziua in n acelasi loc fara nicinum stres si langa ea cam tot timpul mai parcheaza inca o masina si aia a fost cu vizibilitatea.Rog sa luati masurile legale pt a inlatura masinile de pe coltul intersectiei fiindca nu ne putem asigura ca nu avem vizibilitate.Daca mai va uitati in celelalte reclamatii masina sta de cateva zile pe acelas loc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278087</link>
-    <guid isPermaLink="false">CAS-0278087</guid>
-    <pubDate>Wed, 02 Dec 2026 18:03:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-1, precum și pentru zonele B-6,B-7,C-2,
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:15, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>

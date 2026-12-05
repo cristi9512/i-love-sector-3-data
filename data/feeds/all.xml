@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278744</link>
+    <guid isPermaLink="false">CAS-0278744</guid>
+    <pubDate>Sat, 05 Dec 2026 21:57:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar (B 724 TIM, GR 10 ESA, B 05 AVY)</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278743</link>
     <guid isPermaLink="false">CAS-0278743</guid>
@@ -124,12 +132,14 @@ Cristina Ivanov</description>
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278730</link>
     <guid isPermaLink="false">CAS-0278730</guid>
     <pubDate>Sat, 05 Dec 2026 19:56:43 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: au fost luate masurile legale</description>
   </item>
   <item>
     <title>Altele · În lucru · Brățării</title>
@@ -572,16 +582,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: ASA CUM AM DISCUTAT CU DUMNEAVOASTRA LA FATA LOCULUI, LOCUL DE PARCARE A FOST ELIBERAT PANA LA SOSIREA POITISTULUI LOCAL.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278684</link>
-    <guid isPermaLink="false">CAS-0278684</guid>
-    <pubDate>Sat, 05 Dec 2026 16:09:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>ocupa loc de parcare fara abonament sau taxa achitata
-
-Răspuns: SESIZAREA SE CONFIRMA CU MENTIUNEA CA AUTOTURISMUL SE AFLA PARCAT PE UN LOC NOMINAL, AM INCHEIAT DOCUMENTATIA CF. HCGMB 124/2008 INVEDEREA IDENTIFICARII SI SANCTIONARII PERSOANEI RESPONSABILA</description>
   </item>
 </channel>
 </rss>
