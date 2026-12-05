@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Trapezului</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278751</link>
+    <guid isPermaLink="false">CAS-0278751</guid>
+    <pubDate>Sat, 05 Dec 2026 23:09:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașina parcată pe aleea de intrare în scara Blocului PM56.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278750</link>
+    <guid isPermaLink="false">CAS-0278750</guid>
+    <pubDate>Sat, 05 Dec 2026 23:02:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278749</link>
     <guid isPermaLink="false">CAS-0278749</guid>
     <pubDate>Sat, 05 Dec 2026 23:00:03 GMT</pubDate>
@@ -402,12 +418,14 @@ Răspuns: BUNA SEARA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 22:57, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278709</link>
     <guid isPermaLink="false">CAS-0278709</guid>
     <pubDate>Sat, 05 Dec 2026 17:24:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: au fost luate masurile legale</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -571,26 +589,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMELE CARE 
     <pubDate>Sat, 05 Dec 2026 16:39:31 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 14</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278691</link>
-    <guid isPermaLink="false">CAS-0278691</guid>
-    <pubDate>Sat, 05 Dec 2026 16:39:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 22:14, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278690</link>
-    <guid isPermaLink="false">CAS-0278690</guid>
-    <pubDate>Sat, 05 Dec 2026 16:37:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>
