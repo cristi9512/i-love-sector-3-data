@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278576</link>
+    <guid isPermaLink="false">CAS-0278576</guid>
+    <pubDate>Sat, 05 Dec 2026 05:44:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentara</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278575</link>
     <guid isPermaLink="false">CAS-0278575</guid>
@@ -569,16 +577,6 @@ Răspuns: Sesizarea dumneavoasră a fost preluată la ora 21.25. Am verificat lo
     <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 04.12.2026 20:36.
 
 Răspuns: Vehiculul reclamat are tarif orar achitat la momentul înregistrării sesizării.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278516</link>
-    <guid isPermaLink="false">CAS-0278516</guid>
-    <pubDate>Fri, 04 Dec 2026 17:37:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
