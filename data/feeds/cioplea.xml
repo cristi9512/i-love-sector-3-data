@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278659</link>
+    <guid isPermaLink="false">CAS-0278659</guid>
+    <pubDate>Sat, 05 Dec 2026 14:10:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 23</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278649</link>
     <guid isPermaLink="false">CAS-0278649</guid>
     <pubDate>Sat, 05 Dec 2026 12:59:57 GMT</pubDate>
@@ -24,12 +32,14 @@
 Răspuns: AUTO LA CARE SE FACE REFERIE A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278637</link>
     <guid isPermaLink="false">CAS-0278637</guid>
     <pubDate>Sat, 05 Dec 2026 11:56:45 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto B217BRA parcat neregulamentar pe trotuar blocandu-l complet.</description>
+    <description>Auto B217BRA parcat neregulamentar pe trotuar blocandu-l complet.
+
+Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
@@ -599,14 +609,6 @@ Răspuns: Ajunsi la fata locului am constatat ca auto indicat in sesizare se afl
     <description>Bună seara, în data de 02.12.2026 am fost anunțat la ora 13 prin SMS ca nu mai trebuie sa eliberam locurile de parcare pentru curățenia din data de 03.12.2026 din Bdul Râmnicu Sărat nr 14 Bloc 20J lateral. Dar seara tot in data de 02.12.2026 am fost anunțați pe adresa de email sa eliberam locurile de parcare. Pai....ce facem? Eliberam sau nu? Și noi avem serviciu...
 
 Răspuns: Trimis raspuns Vă comunicăm faptul că înștiințarea de tip E-mail cu privire la eliberarea locului de parcare în vederea salubrizării zonei în data de 03.12.2026 a fost transmisă dintr-o eroare de sistem, aceasă acțiune fiind sistată pentru data de 03.12.2026. </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278040</link>
-    <guid isPermaLink="false">CAS-0278040</guid>
-    <pubDate>Wed, 02 Dec 2026 15:57:41 GMT</pubDate>
-    <category>Altele</category>
-    <description>In subsolul blocului 21A, bd. Ramnicu Sarat, nr. 8, teava de apa calda prezinta rugina pronuntata, cu risc de spargere; administratia blocului doreste trimiterea unui tehnician la fata locului pentru constatarea problemei, multumesc; il puteti suna direct pe presedintele asociatiei, Ion Horchidan, la nr de telefon: 0747270804</description>
   </item>
 </channel>
 </rss>
