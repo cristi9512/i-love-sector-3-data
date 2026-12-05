@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278637</link>
+    <guid isPermaLink="false">CAS-0278637</guid>
+    <pubDate>Sat, 05 Dec 2026 11:56:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto B217BRA parcat neregulamentar pe trotuar blocandu-l complet.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278636</link>
     <guid isPermaLink="false">CAS-0278636</guid>
@@ -634,17 +642,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
 Cum se face ca in fiecare dimineata aleile puetonale arata asa?
 
 Răspuns: LOCATIA A FOST VERIFICATA SI MONITORIZATA,NU AU FOST DEPISTATE PERSOANE CARE SA INCALCE PREVEDERILE HCGMB 120/2010.ZONA VA RAMANE IN ATENTIA POLITIEI LOCALE SECTOR 3.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278577</link>
-    <guid isPermaLink="false">CAS-0278577</guid>
-    <pubDate>Sat, 05 Dec 2026 05:55:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,
-
-Răspuns: BUNĂ DIMINEAȚA!
-AUTOTURISMUL RECLAMAT  DE DUMNEAVOASTRĂ DETINE AUTORIZAȚIE DE PARCARE,SE AFLĂ IN DREPT.</description>
   </item>
 </channel>
 </rss>
