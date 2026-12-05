@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278609</link>
+    <guid isPermaLink="false">CAS-0278609</guid>
+    <pubDate>Sat, 05 Dec 2026 09:24:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278600</link>
     <guid isPermaLink="false">CAS-0278600</guid>
@@ -610,14 +618,6 @@ Răspuns: auto nu a fost depistat in locatie</description>
 Multumesc.
 
 Răspuns: Am luat act de aspectele semnalate. Se vor efectua verificari si se vor dispune masurile legale care se impun.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277413</link>
-    <guid isPermaLink="false">CAS-0277413</guid>
-    <pubDate>Sat, 28 Nov 2026 16:52:36 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Copaci cazuti pe auto</description>
   </item>
 </channel>
 </rss>

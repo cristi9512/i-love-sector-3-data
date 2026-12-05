@@ -2840,3 +2840,7 @@
 {"at":"2026-12-05T09:15:40.264Z","ticket":"CAS-0278597","field":"status","from":"O","to":"C"}
 {"at":"2026-12-05T09:15:40.264Z","ticket":"CAS-0278597","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-05T09:15:40.264Z","ticket":"CAS-0278597","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA SI MONITORIZATA,NU AM DEPISTAT IN ZONA ACEST ANIMAL DE COMPANIE.ZONA VA RAMANE IN ATENTIA POLITIEI LOCALE SECTOR 3."}
+{"at":"2026-12-05T09:30:50.239Z","ticket":"CAS-0278607","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-05T09:30:50.239Z","ticket":"CAS-0278606","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T09:30:50.239Z","ticket":"CAS-0278606","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T09:30:50.239Z","ticket":"CAS-0278606","field":"reply","from":"","to":"Nespecificat Registratura Ajunsi in locatie locul se elibera."}
