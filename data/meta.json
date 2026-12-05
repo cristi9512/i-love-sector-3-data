@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-05T19:00:58.781Z",
-  "lastChange": "2026-12-05T19:00:58.781Z",
+  "lastRun": "2026-12-05T19:15:35.985Z",
+  "lastChange": "2026-12-05T19:15:35.985Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2450,
-    "added": 0,
-    "updated": 1,
+    "fetched": 2716,
+    "added": 3,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 49302,
-    "open": 2091,
+    "incidents": 49305,
+    "open": 2094,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-05T19:00:58.781Z",
+    "asOf": "2026-12-05T19:15:35.985Z",
     "days": 30,
-    "open": 2091,
+    "open": 2094,
     "total": 256,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 175,
+        "open": 176,
         "n": 19
       },
       "5": {
@@ -128,7 +128,7 @@
       },
       "22": {
         "name": "Spații Comerciale",
-        "open": 4,
+        "open": 5,
         "n": 1
       },
       "25": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 503,
+        "open": 504,
         "n": 2
       },
       "32": {
