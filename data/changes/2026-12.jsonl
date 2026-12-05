@@ -2976,3 +2976,12 @@
 {"at":"2026-12-05T15:00:58.320Z","ticket":"CAS-0278651","field":"status","from":"O","to":"C"}
 {"at":"2026-12-05T15:00:58.320Z","ticket":"CAS-0278651","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-05T15:00:58.320Z","ticket":"CAS-0278651","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII OERSOANEI RESPONSABIAL"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278576","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278576","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278576","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278602","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278602","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278602","field":"reply","from":"","to":"Nespecificat Registratura CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE LA MOMENTUL VERIFICARII."}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278644","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278644","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-05T15:30:48.547Z","ticket":"CAS-0278644","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}

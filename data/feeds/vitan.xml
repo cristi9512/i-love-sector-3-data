@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278672</link>
+    <guid isPermaLink="false">CAS-0278672</guid>
+    <pubDate>Sat, 05 Dec 2026 15:17:18 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu merge iluminatul stradal</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278668</link>
     <guid isPermaLink="false">CAS-0278668</guid>
@@ -600,17 +608,6 @@ Răspuns: LA MOMENTUL VERIFICARII,PERSOANA FARA ADAPOST NU SE AFLA IN LOCATIE</d
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismul reclamat are achitat tariful orar.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277558</link>
-    <guid isPermaLink="false">CAS-0277558</guid>
-    <pubDate>Sun, 29 Nov 2026 14:25:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ.</description>
   </item>
 </channel>
 </rss>
