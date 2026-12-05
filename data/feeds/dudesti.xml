@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278709</link>
+    <guid isPermaLink="false">CAS-0278709</guid>
+    <pubDate>Sat, 05 Dec 2026 17:24:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278642</link>
     <guid isPermaLink="false">CAS-0278642</guid>
@@ -611,16 +619,6 @@ LA MOMENTUL VERIFICĂRII,ORA 17:12,NU SE AFLA IN LOCAȚIE.</description>
     <pubDate>Sun, 29 Nov 2026 09:05:34 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>pom uscat, mort complet de cateva luni, s -a incercat prin toaletare de catre dumneavosta salvarea in primavara, dar a murit, nu a mai avut frunze tot anul, cu toate ploile din ultima vreme si vantul puternic imi este teama ca se va rupe si v a pica peste masini</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277446</link>
-    <guid isPermaLink="false">CAS-0277446</guid>
-    <pubDate>Sun, 29 Nov 2026 00:55:03 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>În Foisorului 1 am făcut sesizarea 274937 / 13.07.2026, care a rămas în pom. Azi, stau la 02:30 dimineața să mut mașina pentru un copac al primăriei, uscat, stă să cadă pe mașini … 3 oameni și-au mutat mașinile din cauza neglijenței .. 
-
-Este necesară tăierea acestuia, DE URGENȚĂ.</description>
   </item>
 </channel>
 </rss>

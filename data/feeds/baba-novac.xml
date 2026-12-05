@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278708</link>
+    <guid isPermaLink="false">CAS-0278708</guid>
+    <pubDate>Sat, 05 Dec 2026 17:20:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278705</link>
+    <guid isPermaLink="false">CAS-0278705</guid>
+    <pubDate>Sat, 05 Dec 2026 17:16:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcat pe 2 locuri în parcarea subterană Decebal. Rog ridicarea mașinii si amendare! Bătaie de joc
+Loc 58, lângă dispecerat la -1</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278698</link>
     <guid isPermaLink="false">CAS-0278698</guid>
@@ -687,24 +704,6 @@ III. SOLICITĂRI
 Cu stimă,
 Popescu Mihail Gabriel
 03.12.2026</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278323</link>
-    <guid isPermaLink="false">CAS-0278323</guid>
-    <pubDate>Thu, 03 Dec 2026 20:02:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: NU AU FOST LUATE MASURI DEOARECE LOCUL DE PARCARE NU ESTE MARCAT/SEMNALIZAT VIZIBIL LA SOL.INSCRIPTIA DE CULOARE GALBENA NU ESTE VIZIBILA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278317</link>
-    <guid isPermaLink="false">CAS-0278317</guid>
-    <pubDate>Thu, 03 Dec 2026 19:37:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina stationata ilegal pe trotuar</description>
   </item>
 </channel>
 </rss>
