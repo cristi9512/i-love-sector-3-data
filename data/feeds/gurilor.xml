@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278628</link>
+    <guid isPermaLink="false">CAS-0278628</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe strada drumul Gura Calitei iluminatul stradal lipsește cu desăvârșire.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278627</link>
+    <guid isPermaLink="false">CAS-0278627</guid>
+    <pubDate>Sat, 05 Dec 2026 10:50:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe strada Drumul Gura Calitei delimitată de stradă Brățării și strada Drumul Gura Bădicului, în dreptul complexului Astorium Life se parchează neregulamentar, îngreunând traficul și punând în pericol pietonii. Strada este suficient de lată dar linia de mașini parcate la trotuar o îngustează făcând-o impracticabila.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278494</link>
     <guid isPermaLink="false">CAS-0278494</guid>
@@ -751,26 +767,6 @@ Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto 
     <description>Eliberati trotuarul de masini.
 
 Răspuns: au fost aplicate cinci instiintari informative </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275648</link>
-    <guid isPermaLink="false">CAS-0275648</guid>
-    <pubDate>Fri, 20 Nov 2026 09:50:08 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Lipsa iluminatului public între rondul de pe strada Victor Brauner și școala 149.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275647</link>
-    <guid isPermaLink="false">CAS-0275647</guid>
-    <pubDate>Fri, 20 Nov 2026 09:41:20 GMT</pubDate>
-    <category>Străzi</category>
-    <description>La fiecare ploaie se adună apă atât pe suprafața carosabilului, cât și pe trotuarul străzii Victor Brauner.
-Zonele cele mai problematice sunt:
-1. Porțiunea de lângă intrarea Leroy Merlin și semaforul montat lângă complexul rezidențial Estoria
-2. Porțiunea dintre spațiul comercial Corner și pizzeria Cucina di David
-3. Intrarea în complexul HILS Brauner (partea pietonală)</description>
   </item>
 </channel>
 </rss>
