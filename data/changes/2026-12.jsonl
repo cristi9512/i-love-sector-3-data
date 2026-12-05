@@ -3105,3 +3105,12 @@
 {"at":"2026-12-05T21:00:56.587Z","ticket":"CAS-0278710","field":"status","from":"O","to":"C"}
 {"at":"2026-12-05T21:00:56.587Z","ticket":"CAS-0278710","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-05T21:00:56.587Z","ticket":"CAS-0278710","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 22:57, însă, autoturismul în cauză nu a mai fost identificat în locație."}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278702","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278702","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278702","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.\nVă mulțumim! "}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278674","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278674","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278674","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA LA MOMENTUL VERIFICARII ASPECTELE RECLAMATE NU SE CONFIRMA."}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278728","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278728","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T21:15:38.679Z","ticket":"CAS-0278728","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC NENOMINAL, ESTE PARCAT PE LOCUL NOMINAL NR 2."}
