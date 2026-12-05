@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278631</link>
+    <guid isPermaLink="false">CAS-0278631</guid>
+    <pubDate>Sat, 05 Dec 2026 11:04:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina cu numarul GR98SNK, este parcata neregulamentar pe Aleea Mizil nr. 5</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278531</link>
     <guid isPermaLink="false">CAS-0278531</guid>
@@ -674,14 +682,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 10.30
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 20:58. Autovehiculul la care faceti referire ocupa locul de parcare indicat motiv pentru care au fost luate masurile legale care se impun conform HCGMB nr 124/2008 cat si ridicarea acestuia. 
 Va multumim. </description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276579</link>
-    <guid isPermaLink="false">CAS-0276579</guid>
-    <pubDate>Tue, 24 Nov 2026 17:43:01 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua! Pe aleea tornadei 12-16 s a spart in urma cu 1-2 saptamani aleea pietonala pt a trage utilitati spre noul bloc construit pe stradaiar dupa reparare au asfaltat toata suprafata de pamant de la baza tulpinii copacilor</description>
   </item>
 </channel>
 </rss>
