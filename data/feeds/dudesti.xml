@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278620</link>
+    <guid isPermaLink="false">CAS-0278620</guid>
+    <pubDate>Sat, 05 Dec 2026 10:11:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278609</link>
     <guid isPermaLink="false">CAS-0278609</guid>
@@ -608,18 +616,6 @@ Este necesară tăierea acestuia, DE URGENȚĂ.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: auto nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277428</link>
-    <guid isPermaLink="false">CAS-0277428</guid>
-    <pubDate>Sat, 28 Nov 2026 19:09:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina skoda B700EHM parchează in mod repetat blocând întrarea din spatele blocului V54 sc. 2 de pe Strada Alexandru Moruzzi nr.13. Având in vedere ca este întrarea blocului nu parchează nimeni decât aceasta masina. Mentionez ca cel care conduce masina nu sta in acest bloc, ci in blocul de langa.  Am avut de carat mobila si a trebuit sa ne chinuim sa ocolim masina ca sa putem intra in bloc. Nu este prima sesizare pe care o fac. Va rog sa luați masurile necesare.
-
-Multumesc.
-
-Răspuns: Am luat act de aspectele semnalate. Se vor efectua verificari si se vor dispune masurile legale care se impun.</description>
   </item>
 </channel>
 </rss>
