@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278575</link>
+    <guid isPermaLink="false">CAS-0278575</guid>
+    <pubDate>Sat, 05 Dec 2026 04:15:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278568</link>
     <guid isPermaLink="false">CAS-0278568</guid>
@@ -625,14 +633,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:35, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278067</link>
-    <guid isPermaLink="false">CAS-0278067</guid>
-    <pubDate>Wed, 02 Dec 2026 16:58:38 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Iluminat stradal la 2 stâlpi nu funcționează de sâmbătă noaptea, blocurile 1 și 2 , pe str sold Stelian Mihale nr 1 și nr 3. Am încercat să fac sesizare la serviciul primăriei capitalei care se ocupă de iluminat și nu răspunde nimeni la telefon.</description>
   </item>
 </channel>
 </rss>
