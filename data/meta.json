@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-05T16:00:58.500Z",
-  "lastChange": "2026-12-05T16:00:58.500Z",
+  "lastRun": "2026-12-05T16:15:38.045Z",
+  "lastChange": "2026-12-05T16:15:38.045Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2434,
-    "added": 0,
-    "updated": 1,
+    "fetched": 2587,
+    "added": 9,
+    "updated": 2,
     "removed": 0,
-    "changes": 3
+    "changes": 6
   },
   "totals": {
-    "incidents": 49260,
-    "open": 2070,
+    "incidents": 49269,
+    "open": 2077,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-05T16:00:58.500Z",
+    "asOf": "2026-12-05T16:15:38.045Z",
     "days": 30,
-    "open": 2070,
+    "open": 2077,
     "total": 249,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 45,
         "n": 7
       },
       "3": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 494,
+        "open": 498,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 10,
+        "open": 11,
         "n": 1
       }
     }

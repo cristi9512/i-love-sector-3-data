@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278680</link>
+    <guid isPermaLink="false">CAS-0278680</guid>
+    <pubDate>Sat, 05 Dec 2026 16:03:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278679</link>
+    <guid isPermaLink="false">CAS-0278679</guid>
+    <pubDate>Sat, 05 Dec 2026 16:02:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278672</link>
     <guid isPermaLink="false">CAS-0278672</guid>
@@ -14,12 +30,14 @@
     <description>Nu merge iluminatul stradal</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278668</link>
     <guid isPermaLink="false">CAS-0278668</guid>
     <pubDate>Sat, 05 Dec 2026 14:52:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA SEARA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM REVENITI CU SESIZARE PRECIZAND ADRESA EXACTA CU AUTO RECLAMAT.VA MULTUMIM</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
@@ -590,24 +608,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <description>Buna seara! Doresc sa semnalez prezenta unei persoane care doarme pe o banca, in parcul din spatele blocului meu, Vlaicu Voda 25. Persoana este complet acoperita cu o patura si nu cunosc starea acesteia, neputand sa imi dau seama daca este constienta. Avand in vedere temperaturile scazute din timpul noptii, ma tem ca exista riscul de hipotermie. Va rog sa dispuneti verificarea de urgenta a situatiei. Multumesc!
 
 Răspuns: LA MOMENTUL VERIFICARII,PERSOANA FARA ADAPOST NU SE AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277600</link>
-    <guid isPermaLink="false">CAS-0277600</guid>
-    <pubDate>Sun, 29 Nov 2026 19:45:57 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>In parcul din Vlaivu Voda 25 este o persoana intinsa pe banca sub o patura. Nu stiu daca doarme sau se simte rau.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277573</link>
-    <guid isPermaLink="false">CAS-0277573</guid>
-    <pubDate>Sun, 29 Nov 2026 16:24:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul reclamat are achitat tariful orar.</description>
   </item>
 </channel>
 </rss>
