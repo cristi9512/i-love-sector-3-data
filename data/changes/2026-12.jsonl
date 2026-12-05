@@ -2912,3 +2912,13 @@
 {"at":"2026-12-05T13:01:03.727Z","ticket":"CAS-0278590","field":"status","from":"O","to":"C"}
 {"at":"2026-12-05T13:01:03.727Z","ticket":"CAS-0278590","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-05T13:01:03.727Z","ticket":"CAS-0278590","field":"reply","from":"","to":"Nespecificat Registratura auto a fost ridicat"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278607","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278607","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278607","field":"reply","from":"","to":"Nespecificat Registratura IN URMA DISCUTIEI PURTATE CU DVS. A REIESIT FAPTUL CA LOCUL DE PARCARE A FOST ELIBERAT."}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278649","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278589","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278589","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278589","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278619","field":"status","from":"O","to":"C"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278619","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-05T13:15:35.515Z","ticket":"CAS-0278619","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT LOCATIA CF. PINULUI  DE PE HARTA , DAR NU AM IDENTIFICAT AUTOVEHICULUL LA CARE FACETI REFERIRE. DACA SITUATIA PERSISTA VA RUGAM SA EFECTUATI O NOUA SESIZARE PE CARE SA O LANSATI EXACT DIN LOCUL IN CARE SE AFLA AUTOVEHICULUL."}
