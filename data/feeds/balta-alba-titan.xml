@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278589</link>
+    <guid isPermaLink="false">CAS-0278589</guid>
+    <pubDate>Sat, 05 Dec 2026 07:15:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcata pe strada/hasura si putin pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278588</link>
     <guid isPermaLink="false">CAS-0278588</guid>
@@ -38,13 +46,15 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Animale de companie · În lucru · Balta Albă - Titan</title>
+    <title>Animale de companie · Rezolvată Parţial · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278578</link>
     <guid isPermaLink="false">CAS-0278578</guid>
     <pubDate>Sat, 05 Dec 2026 06:06:46 GMT</pubDate>
     <category>Animale de companie</category>
     <description>Va laudati ca aveti camere video
-Cum se face ca in fiecare dimineata aleile puetonale arata asa?</description>
+Cum se face ca in fiecare dimineata aleile puetonale arata asa?
+
+Răspuns: LOCATIA A FOST VERIFICATA SI MONITORIZATA,NU AU FOST DEPISTATE PERSOANE CARE SA INCALCE PREVEDERILE HCGMB 120/2010.ZONA VA RAMANE IN ATENTIA POLITIEI LOCALE SECTOR 3.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -561,14 +571,6 @@ Sesizarea trecuta a fost închisă cu un răspuns ce nu poate fi descarcat nici 
     <pubDate>Thu, 03 Dec 2026 11:50:54 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Toaletare plop coronament foarte mare. pericol de prăbușire. Adresa trecere de pietoni la întrare în parc Titanel restaurant  Gedi</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278198</link>
-    <guid isPermaLink="false">CAS-0278198</guid>
-    <pubDate>Thu, 03 Dec 2026 10:50:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Strada Rotunda nr 4 peste 30 de masini blocheaza trotuarul!</description>
   </item>
 </channel>
 </rss>
