@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278648</link>
+    <guid isPermaLink="false">CAS-0278648</guid>
+    <pubDate>Sat, 05 Dec 2026 12:52:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Azi 05.12.2026 ora 14:52</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278638</link>
     <guid isPermaLink="false">CAS-0278638</guid>
@@ -692,16 +700,6 @@ Răspuns: auto a părăsit locatia</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICARII, AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278223</link>
-    <guid isPermaLink="false">CAS-0278223</guid>
-    <pubDate>Thu, 03 Dec 2026 13:24:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE TOCMAI PARASEA LOCATIA.</description>
   </item>
 </channel>
 </rss>
