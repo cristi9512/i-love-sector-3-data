@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278604</link>
+    <guid isPermaLink="false">CAS-0278604</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278603</link>
+    <guid isPermaLink="false">CAS-0278603</guid>
+    <pubDate>Sat, 05 Dec 2026 08:48:42 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Copacii din poza au fost infoliati in iernile trecute, iar anul acesta, cand este foarte frig, nu au fost infoliati pentru a nu ingheta. In fata fostei cladiri a Primariei S3 se qfla acesti 3 maslini si 3 palmieri.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278602</link>
+    <guid isPermaLink="false">CAS-0278602</guid>
+    <pubDate>Sat, 05 Dec 2026 08:47:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcat pe A8 pt ca locul nominal e ocupat de cealalta masina pe care dl o detine. Nu are autorizatie sa parcheze pe nenominal</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278601</link>
     <guid isPermaLink="false">CAS-0278601</guid>
     <pubDate>Sat, 05 Dec 2026 08:44:23 GMT</pubDate>
@@ -542,34 +566,6 @@ Va multumesc anticipat!</description>
     <pubDate>Fri, 04 Dec 2026 19:08:45 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autovehicul (cel mai probabil motocicleta acoperita cu o husa) parcat pe trotuar. Va rog sa eliberati trotuarul!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278544</link>
-    <guid isPermaLink="false">CAS-0278544</guid>
-    <pubDate>Fri, 04 Dec 2026 19:05:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar, la mai putin de 25m de intersectiile cu Zizin si Foisoreanu. Solicit sanctionarea tuturor autoturismelor parcate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278543</link>
-    <guid isPermaLink="false">CAS-0278543</guid>
-    <pubDate>Fri, 04 Dec 2026 19:04:44 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>La parterul blocului din strada păpădiei 16-18, funcționează un restaurant, care zilnic deranjează liniștea in bloc, intre orele afișate la intrare 12-24, real, intre orele 9, 30 si 24.00. După ora 22, scutere, clienți gălăgioși, luminile puternice, zgomotele de bătut burgeri, repetitive, mirosurile de prăjeală, notele care vibrează pe clădire, toate creează un disconfort si o deranjare a liniștii in casele noastre, in special după ora 22, când trebuie sa se respecte programul de liniște impus de consiliul local. Va rugam ajutați-ne, cu limitarea de urgenta a programului de funcționare îal acestui restaurant si cu intrarea in legalitate la nivel de aprobări legale, mirosuri, hote, trafic intens la parterul unui bloc de locuințe. Spațiul comercial in care funcționează, nu are calitățile si cele necesare, de exemplu, locuri de parcare, izolație fonica, hote care sa tina mirosul departe de casele oamenilor si toate aceste lucruri, ne fac viața un coșmar zi de zi, de luni pana duminica, intre orele 9,30-24. 00 Va multumimim!
-
-Răspuns: Am preluat si verificat sesizarea dumneavoatra, insa la momentul verificarii,  aspectele reclamate nu se mai confirmau.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278542</link>
-    <guid isPermaLink="false">CAS-0278542</guid>
-    <pubDate>Fri, 04 Dec 2026 18:59:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație. Pe locul de parcare semnalizat se afla un alt autoturism ce detine autorizatie de parcare nenominala pe zona respectiva. Vă mulțumim! </description>
   </item>
 </channel>
 </rss>
