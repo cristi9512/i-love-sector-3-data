@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278755</link>
+    <guid isPermaLink="false">CAS-0278755</guid>
+    <pubDate>Sun, 06 Dec 2026 03:12:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Strada Sapte Drumuri ora 5.00 am blocare parcare</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278754</link>
     <guid isPermaLink="false">CAS-0278754</guid>
@@ -580,16 +588,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 22:19, însă
     <pubDate>Sat, 05 Dec 2026 16:51:45 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe tot trotuarul</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278695</link>
-    <guid isPermaLink="false">CAS-0278695</guid>
-    <pubDate>Sat, 05 Dec 2026 16:48:10 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua,
-
-pe strada Voronet, mai aproape de intersectia cu strada Mircea Badescu este un copac cazut care afecteaza circulatia pe trotuar. Noapte, mai ales ca nu este foarte luminata zona trecatori pot da cu fata in crengile care ajung pe trotuar si se pot rani grav. Va rog sa luati masuri urgent. Este de o sapatamana acolo, de cand a fost vantul puternic in oras. Multumesc</description>
   </item>
 </channel>
 </rss>
