@@ -3407,3 +3407,12 @@
 {"at":"2026-12-06T18:01:08.730Z","ticket":"CAS-0278880","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-06T18:01:08.730Z","ticket":"CAS-0278880","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}
 {"at":"2026-12-06T18:01:08.730Z","ticket":"CAS-0278885","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278866","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278866","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278866","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278885","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278885","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278885","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278867","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278867","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T18:15:41.824Z","ticket":"CAS-0278867","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
