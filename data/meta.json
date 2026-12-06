@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-06T13:01:06.133Z",
-  "lastChange": "2026-12-06T13:01:06.133Z",
+  "lastRun": "2026-12-06T13:15:48.871Z",
+  "lastChange": "2026-12-06T13:15:48.871Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2279,
+    "fetched": 2552,
     "added": 3,
-    "updated": 1,
+    "updated": 2,
     "removed": 0,
-    "changes": 1
+    "changes": 4
   },
   "totals": {
-    "incidents": 49403,
-    "open": 2111,
+    "incidents": 49406,
+    "open": 2113,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-06T13:01:06.133Z",
+    "asOf": "2026-12-06T13:15:48.871Z",
     "days": 30,
-    "open": 2111,
+    "open": 2113,
     "total": 263,
     "byCategory": {
       "2": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 128,
+        "open": 129,
         "n": 11
       },
       "7": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 14,
+        "open": 15,
         "n": 4
       },
       "20": {
