@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278833</link>
+    <guid isPermaLink="false">CAS-0278833</guid>
+    <pubDate>Sun, 06 Dec 2026 14:18:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoutilitara cu nr. B 33 LVB este staționată abuziv sub indicatorul „Oprirea interzisă” pe Aleea Berevoiești nr. 5, blocând complet singura bandă de circulație a străzii cu sens unic și accesul spre locurile de parcare plătite. Autoturismele nu pot înainta, existând risc de blocaj rutier total și imposibilitate de acces pentru cetățeni, cât și pentru autospecialele de urgență. 
+Solicit trimiterea de urgență a unui echipaj pentru sancționare și ridicarea vehiculului!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278832</link>
+    <guid isPermaLink="false">CAS-0278832</guid>
+    <pubDate>Sun, 06 Dec 2026 14:16:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278827</link>
     <guid isPermaLink="false">CAS-0278827</guid>
@@ -24,12 +41,14 @@
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.20 constatându-se faptul că autoturismul evidențiat prin planșa foto ocupă un loc de parcare nenominal din zona C-1, bateria 5011 sistematizată în Aleea Fizicienilor nr.15  având autorizație valabilă.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278822</link>
     <guid isPermaLink="false">CAS-0278822</guid>
     <pubDate>Sun, 06 Dec 2026 13:09:04 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Niste indivizi vin mereu cu o boxa mare portabila si deranjeaza tot cartierul cu muzica data la maxim fara drept (Legea 61), se plimba pe toate strazile din zona la orice ora (de exemplu au trecut si acum), asta se intampla in fiecare an in luna Decembrie, am facut de fiecare data sesizari, am sunat si la Politia Nationala, dar aparent nu se aplica legea/nu se dau amenzi, pentru ca sunt mereu aceiasi indivizi si pare ca nu le pasa de legi sau consecinte. Va rog frumos sa luati masuri, multumesc!</description>
+    <description>Niste indivizi vin mereu cu o boxa mare portabila si deranjeaza tot cartierul cu muzica data la maxim fara drept (Legea 61), se plimba pe toate strazile din zona la orice ora (de exemplu au trecut si acum), asta se intampla in fiecare an in luna Decembrie, am facut de fiecare data sesizari, am sunat si la Politia Nationala, dar aparent nu se aplica legea/nu se dau amenzi, pentru ca sunt mereu aceiasi indivizi si pare ca nu le pasa de legi sau consecinte. Va rog frumos sa luati masuri, multumesc!
+
+Răspuns: LA DATA SI ORA VERIFICARII PERSOANELE RECLAMATE NU AU FOST DEPISTATE IN LOCATIE,ZONA VA RAMANE IN ATENTIE PT REVERIFICARE/MONITORIZARE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
@@ -718,28 +737,6 @@ Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
     <description>Parcare neregulamentara
 
 Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278353</link>
-    <guid isPermaLink="false">CAS-0278353</guid>
-    <pubDate>Fri, 04 Dec 2026 05:29:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa
-
-Răspuns: a fost aplicata o somatie conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278351</link>
-    <guid isPermaLink="false">CAS-0278351</guid>
-    <pubDate>Fri, 04 Dec 2026 04:43:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ DIMINEAȚA!
-AM PRELUAT ȘI VERIFICAT SESIZAREA DUMNEAVOASTRĂ,
-AUTOTURISMUL RECLAMAT NU SE AFLA IN LOCAȚIA INDICATĂ POTRIVIT CODULUI PIN TRANSMIS.</description>
   </item>
 </channel>
 </rss>

@@ -3333,3 +3333,6 @@
 {"at":"2026-12-06T14:15:37.322Z","ticket":"CAS-0278784","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T14:15:37.322Z","ticket":"CAS-0278784","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T14:15:37.322Z","ticket":"CAS-0278784","field":"reply","from":"","to":"Nespecificat Registratura in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"reply","from":"","to":"Nespecificat Registratura LA DATA SI ORA VERIFICARII PERSOANELE RECLAMATE NU AU FOST DEPISTATE IN LOCATIE,ZONA VA RAMANE IN ATENTIE PT REVERIFICARE/MONITORIZARE."}
