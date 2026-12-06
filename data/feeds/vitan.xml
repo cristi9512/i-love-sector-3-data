@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Spații verzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278775</link>
+    <guid isPermaLink="false">CAS-0278775</guid>
+    <pubDate>Sun, 06 Dec 2026 08:41:41 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Pe acest spațiu vede să găsesc în mod regulat seringi folosite . 
+Este un focar de infecție pentru noi cat mai ales pentru copii . Exact lângă este un parc destinat copiilor</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278764</link>
     <guid isPermaLink="false">CAS-0278764</guid>
@@ -602,16 +611,6 @@ Răspuns: `- la fata locului , sesizarea se confirma / s-au luat masurile legale
     <pubDate>Mon, 30 Nov 2026 09:04:33 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>De cateva zile acest auto este abandonat pe calea de rulare. Traficul nu se poate desfășura simultan pe ambele sensuri .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277633</link>
-    <guid isPermaLink="false">CAS-0277633</guid>
-    <pubDate>Mon, 30 Nov 2026 07:51:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare repetata pe trotuar, blocare acces  pietonal
-
-Răspuns: Au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
