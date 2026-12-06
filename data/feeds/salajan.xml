@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278865</link>
+    <guid isPermaLink="false">CAS-0278865</guid>
+    <pubDate>Sun, 06 Dec 2026 16:32:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278863</link>
     <guid isPermaLink="false">CAS-0278863</guid>
@@ -635,14 +643,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:45. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
 Va multumim.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278322</link>
-    <guid isPermaLink="false">CAS-0278322</guid>
-    <pubDate>Thu, 03 Dec 2026 19:56:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara. Vă rog ridicați mașinile parcate ilegal în zona de acțiune a indicatorului staționarea interzisă. Legea este la fel pentru toți. Sunt locuri cu plată la bulevard. Noi plătim parcarea și alți parchează gratis ilegal. Vă rog aplicați legea. Mulțumesc anticipat. Cristian.</description>
   </item>
 </channel>
 </rss>
