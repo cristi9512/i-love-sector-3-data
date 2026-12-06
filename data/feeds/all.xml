@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278879</link>
+    <guid isPermaLink="false">CAS-0278879</guid>
+    <pubDate>Sun, 06 Dec 2026 17:29:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. Vă rog ridicat mașina care este parcată illegal pe trotuar și ne blochează ghenă la bloc V30 scara C spate bloc. Abia este refăcut trotuar. Și clar nu pentru mașini. Nu este prima oară când se întâmplă. Noi plătim parcările și alții parchează ilegal și gratis. Sunt locuri libere cu plată. Rog sancționare. Mulțumesc. Cristian.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278878</link>
+    <guid isPermaLink="false">CAS-0278878</guid>
+    <pubDate>Sun, 06 Dec 2026 17:27:28 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>dinou basul este foarte deranjant, am inteles vara petrecere lumea e afara acum imi bagati basul asta in urechi si iarna? pe bune?</description>
+  </item>
+  <item>
     <title>Unități de Învățământ(probleme administrative) · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278877</link>
     <guid isPermaLink="false">CAS-0278877</guid>
@@ -128,12 +144,14 @@ Copiii nu au căldură in clasă!</description>
     <description>Acest semn a fost pus ilegal. Vă rog verificați. Mărului cu Malu Spart.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278862</link>
     <guid isPermaLink="false">CAS-0278862</guid>
     <pubDate>Sun, 06 Dec 2026 16:28:10 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
     <title>Străzi · În lucru · Sălăjan</title>
@@ -515,22 +533,6 @@ Răspuns: LA DATA SI ORA VERIFICARII PERSOANELE RECLAMATE NU AU FOST DEPISTATE I
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO A FOST GASIT IN LOCATIE,S A APLICAT INSTIINTARE URMAND A FI SANCTIONAT CONTRAVENTIONAL CONDUCATORUL AUTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278819</link>
-    <guid isPermaLink="false">CAS-0278819</guid>
-    <pubDate>Sun, 06 Dec 2026 12:49:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278818</link>
-    <guid isPermaLink="false">CAS-0278818</guid>
-    <pubDate>Sun, 06 Dec 2026 12:44:56 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Auto hyundai abandonat pe loc nenominal C1 pozitia 98 bd ressu 74</description>
   </item>
 </channel>
 </rss>

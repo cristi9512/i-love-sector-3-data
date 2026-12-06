@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278879</link>
+    <guid isPermaLink="false">CAS-0278879</guid>
+    <pubDate>Sun, 06 Dec 2026 17:29:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. Vă rog ridicat mașina care este parcată illegal pe trotuar și ne blochează ghenă la bloc V30 scara C spate bloc. Abia este refăcut trotuar. Și clar nu pentru mașini. Nu este prima oară când se întâmplă. Noi plătim parcările și alții parchează ilegal și gratis. Sunt locuri libere cu plată. Rog sancționare. Mulțumesc. Cristian.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278865</link>
     <guid isPermaLink="false">CAS-0278865</guid>
@@ -105,12 +113,14 @@ O comunitate de câteva zeci de persoane au făcut mai multe sesizări degeaba
 Vom merge mai departe la primăria Capitalei făcând de rușine serviciile de salubritate a sectorului 3</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278819</link>
     <guid isPermaLink="false">CAS-0278819</guid>
     <pubDate>Sun, 06 Dec 2026 12:49:19 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 19.05 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Mașini abandonate · În lucru · Sălăjan</title>
@@ -634,17 +644,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278324</link>
-    <guid isPermaLink="false">CAS-0278324</guid>
-    <pubDate>Thu, 03 Dec 2026 20:06:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:45. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
-Va multumim.</description>
   </item>
 </channel>
 </rss>
