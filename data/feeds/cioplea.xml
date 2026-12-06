@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278790</link>
+    <guid isPermaLink="false">CAS-0278790</guid>
+    <pubDate>Sun, 06 Dec 2026 10:28:17 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Aceasta masina sta de cateva luni bune + inca 2 pe langa ea, nemiscate, se poate face ceva cu ele va rog?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278786</link>
+    <guid isPermaLink="false">CAS-0278786</guid>
+    <pubDate>Sun, 06 Dec 2026 10:18:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>In acest loc masinile parcheaza regulat pe trotuar. Pietonii traverseaza pe carosabil!  Montati stalpi anti parcare!</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278783</link>
     <guid isPermaLink="false">CAS-0278783</guid>
@@ -14,12 +30,15 @@
     <description>canalizare jumătate descoperită în mijlocul carosabilului la ieșirea din Aleea Fizicienilor spre Strada Fizicienilor</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278779</link>
     <guid isPermaLink="false">CAS-0278779</guid>
     <pubDate>Sun, 06 Dec 2026 09:06:51 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: bună ziua,
+autoturismul reclamat se află parcat pe un loc pentru care se necesita trasarea si marcarea.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
@@ -728,29 +747,6 @@ Totodata revin pe subiectul cu ghenele de pe strada Schitului intersectie cu Str
 Acu o saptamana era sa fie calcata o mamica cu 2 copii de mana, deoarece nu vedea de ghene, iar masina a oprit la maxim 1 metru ( masina ne circuland cu viteza).
 Vreti sa aveti pe constiinta pe cineva calcat ? Ganditi-va ca acu putin timp a fost calcata o fata de 17 ani in zona Mihai Bravo pentru ca soferul nu a vazut-o ( bineinteles din alte unghiuri de ne-vizibilitate, dar tot probleme in acest gen).
 Haideti sa fim oameni, si sa reactionam ca niste oameni.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278293</link>
-    <guid isPermaLink="false">CAS-0278293</guid>
-    <pubDate>Thu, 03 Dec 2026 18:31:06 GMT</pubDate>
-    <category>Altele</category>
-    <description>buna seara, 
-
-din nou sunt probleme cu stalpul de iluminat public din str istriei 18, bl. 3a, sc.4 (grsdina din spatele blocului) care nu se mai aprinde noaptea. Am facut deja 2 sesizari la CMIPB dar fara vreun rezultat. 
-Va rog sa ne ajutați cu rezolvarea acestei situatii!  
-
-Multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278275</link>
-    <guid isPermaLink="false">CAS-0278275</guid>
-    <pubDate>Thu, 03 Dec 2026 17:26:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,
-
-Răspuns: SESIZARE NECONFORMA. LIPSA FOTO</description>
   </item>
 </channel>
 </rss>
