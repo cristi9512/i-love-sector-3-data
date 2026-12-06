@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278900</link>
+    <guid isPermaLink="false">CAS-0278900</guid>
+    <pubDate>Sun, 06 Dec 2026 19:00:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278895</link>
+    <guid isPermaLink="false">CAS-0278895</guid>
+    <pubDate>Sun, 06 Dec 2026 18:56:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278890</link>
     <guid isPermaLink="false">CAS-0278890</guid>
@@ -626,23 +642,6 @@ Semnătura: Militaru Eduard George</description>
     <description>Auto blochează trotuarul!
 
 Răspuns: AM APLIACT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278379</link>
-    <guid isPermaLink="false">CAS-0278379</guid>
-    <pubDate>Fri, 04 Dec 2026 07:15:41 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua,
-am primit e-mail ca s a livrat certificatul de urbanism conf cererii nr 438378/20.11.2026.Nu am primit nici pe email si nici in contul dnului Marin Ion.ce eyde făcut in acest caz?</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278377</link>
-    <guid isPermaLink="false">CAS-0278377</guid>
-    <pubDate>Fri, 04 Dec 2026 06:52:45 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Ați considerat ca pe data de 4 decembrie a.c. să nu mai efectuați curățenia în locurile de parcare pe zona strada rotundă, datorită vremii nefavorabile. Dar nu ați luat în considerare și ce se întâmplă real pe acesta stradă, în urma vânturilor de săptămâna trecută, a rămas foarte multă mizerie… Așa ca vă rugăm să vă țineți de treabă așa cum și noi ne mutăm mașinile de fiecare data când dvs aveți nevoie să va executați promisiunile legate de această situație pe care mulți o detestă! Nu cred ca s-a mai auzit , văzut o astfel de situație…mută mașina , ia mașina, dacă nu …vai ce o să pățești! Așa ca haideți ieșiți la treabă, e doar puțin frig! În curând o să vină zăpada! Ce o să faceți atunci…</description>
   </item>
 </channel>
 </rss>
