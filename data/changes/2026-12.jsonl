@@ -3166,3 +3166,9 @@
 {"at":"2026-12-06T00:30:50.324Z","ticket":"CAS-0273356","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T00:30:50.324Z","ticket":"CAS-0273356","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-06T00:30:50.324Z","ticket":"CAS-0273356","field":"reply","from":"","to":"Trimis raspuns Trimis raspuns prin adresa nr. 425157"}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0278753","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0278753","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0278753","field":"reply","from":"","to":"Nespecificat Registratura NECONCORDANTA INTRE NUMARUL DE INMATRICULARE MENTIONAT IN SESIZARE SI NUMARUL DE INMATRICULARE DIN PLANSA FOTO ATASATA."}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0272577","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0272577","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T00:45:38.538Z","ticket":"CAS-0272577","field":"reply","from":"","to":"Nespecificat Registratura Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație"}
