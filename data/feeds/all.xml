@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mașini abandonate · Noua · Gurilor</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278814</link>
+    <guid isPermaLink="false">CAS-0278814</guid>
+    <pubDate>Sun, 06 Dec 2026 12:30:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcat neregulamentar si zero vizibilitate pt partea stanga cand iesi de pe strada Patriotilor.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278813</link>
     <guid isPermaLink="false">CAS-0278813</guid>
     <pubDate>Sun, 06 Dec 2026 12:14:41 GMT</pubDate>
@@ -62,12 +70,14 @@
     <description>avem un copac îndoit peste gard ce sta sa se rupă la orice furtuna pe cele 2 mașini parcate regulamentar , copacul este pe strada istriei nr 9 bloc c7 in spatele scări 1</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278806</link>
     <guid isPermaLink="false">CAS-0278806</guid>
     <pubDate>Sun, 06 Dec 2026 11:29:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
+    <description>autovehicule parcate in zona de stationare interzisa
+
+Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -557,16 +567,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278753</link>
-    <guid isPermaLink="false">CAS-0278753</guid>
-    <pubDate>Sun, 06 Dec 2026 00:08:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: NECONCORDANTA INTRE NUMARUL DE INMATRICULARE MENTIONAT IN SESIZARE SI NUMARUL DE INMATRICULARE DIN PLANSA FOTO ATASATA.</description>
   </item>
 </channel>
 </rss>
