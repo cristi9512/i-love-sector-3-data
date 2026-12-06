@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278845</link>
+    <guid isPermaLink="false">CAS-0278845</guid>
+    <pubDate>Sun, 06 Dec 2026 15:20:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>pe trotuar</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278840</link>
     <guid isPermaLink="false">CAS-0278840</guid>
@@ -574,14 +582,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 23:27, însă
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278310</link>
-    <guid isPermaLink="false">CAS-0278310</guid>
-    <pubDate>Thu, 03 Dec 2026 19:22:34 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Urmare solicitării dvs. vă trimit fotografii doveditoare de la locul de parcare, menționez că nu am mutat autoturismul. Autoturismul cu nr. înmatriculare B777JBB este parcat în str. Fetești nr.4, bl.F5, sc. H. loc parcare 73. Mulțumesc. puteți să mă contactați la nr. telefon 0722296181</description>
   </item>
 </channel>
 </rss>
