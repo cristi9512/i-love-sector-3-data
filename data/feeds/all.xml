@@ -6,7 +6,53 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278857</link>
+    <guid isPermaLink="false">CAS-0278857</guid>
+    <pubDate>Sun, 06 Dec 2026 15:55:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocat rampa persoane cu dizabilitati/trotuar, parcare pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278856</link>
+    <guid isPermaLink="false">CAS-0278856</guid>
+    <pubDate>Sun, 06 Dec 2026 15:53:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar pe str drumul murgului inainte de intersectia cu Blvd camil ressu</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278855</link>
+    <guid isPermaLink="false">CAS-0278855</guid>
+    <pubDate>Sun, 06 Dec 2026 15:53:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278854</link>
+    <guid isPermaLink="false">CAS-0278854</guid>
+    <pubDate>Sun, 06 Dec 2026 15:47:59 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Din cauza lipsei marcajelor rutiere de interzicere (zonă hașurată), acest perimetru este utilizat frecvent pentru parcarea neregulamentară a autovehiculelor. Acest lucru duce la:
+• blocarea sau îngreunarea accesului auto și pietonal pe aleea adiacentă;
+• reducerea vizibilității la ieșirea din zona locurilor de parcare amenajate;
+• îngustarea căii de rulare, inclusiv pentru autospecialele de intervenție (ambulanță, pompieri) sau salubritate.
+
+Vă rog să analizați situația din teren și să dispuneți trasarea unui marcaj rutier de interzicere a opririi/staționării (zonă hașurată) pe această porțiune de carosabil (eventual completată de montarea unor stâlpișori de delimitare, dacă configurația permite), imediat după finalizarea lucrărilor edilitare din zonă.
+Anexez prezentei solicitări fotografia realizată la fața locului pentru o mai bună identificare a perimetrului vizat.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278853</link>
+    <guid isPermaLink="false">CAS-0278853</guid>
+    <pubDate>Sun, 06 Dec 2026 15:47:01 GMT</pubDate>
+    <category>Altele</category>
+    <description>Iluminatul stradal nu functioneaza la adresa Aleea Prevederii nr. 2.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278852</link>
     <guid isPermaLink="false">CAS-0278852</guid>
     <pubDate>Sun, 06 Dec 2026 15:45:33 GMT</pubDate>
@@ -369,12 +415,14 @@ Răspuns: AUTO RECLAMAT A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEG
 Răspuns: Auto a fost ridicat</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278810</link>
     <guid isPermaLink="false">CAS-0278810</guid>
     <pubDate>Sun, 06 Dec 2026 12:02:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 17.50 constatându-se faptul că autoturismul evidențiat prin planșa foto ocupă un loc de parcare nenominal din zona C-4, bateria 3042 sistematizată în str. Jean Steriadi nr.1 având autorizație valabilă. Ați făcut o eroare de transcriere în momentul verificării prin aplicație.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -486,56 +534,6 @@ este necesară o fotografie elocventă. si adresă completă.</description>
     <pubDate>Sun, 06 Dec 2026 10:54:03 GMT</pubDate>
     <category>Parcuri</category>
     <description>URGENT - trotineta aruncata pe lacul inghetat langa intrarea de pe insula cainilor</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278796</link>
-    <guid isPermaLink="false">CAS-0278796</guid>
-    <pubDate>Sun, 06 Dec 2026 10:52:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcat pe hasura</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278795</link>
-    <guid isPermaLink="false">CAS-0278795</guid>
-    <pubDate>Sun, 06 Dec 2026 10:51:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO LA CARE SE FACE REFERIRE A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278794</link>
-    <guid isPermaLink="false">CAS-0278794</guid>
-    <pubDate>Sun, 06 Dec 2026 10:45:57 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Bună ziua,
-ce s-a întâmplat cu trasarea locurilor de parcare pe strada Emil Gârleanu Nr 11 în jurul blocului A8? 
-Au venit, au marcat cu spray roșu și de 1 lună a rămas așa. sunt zeci de mașini care așteaptă să își achite taxele de parcare la fel ca ceilalți cetățeni. plus că nu se face curățenie pe stradă din cauza lor, nu sunt înregistrate nicăieri, nu primesc mesaje de eliberare a parcării, strada rămâne murdară în fiecare lună de cel putin 2 ani.
-Aceeași situație și în spatele blocurilor A10, A11, A12 , zeci de mașini parcate fără să fie taxate.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278793</link>
-    <guid isPermaLink="false">CAS-0278793</guid>
-    <pubDate>Sun, 06 Dec 2026 10:39:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașini parcate pe marcajul hașurat și unde este interzisă parcarea B 17 RWV.
-o altă mașină blochează circulația pe stradă parcând fix în stradă, șoferii trebuie să ocolească toată parcarea ca să poată intra pe Vasile Cârlova - B 02 AKI.
-Zona ar trebui verificată mai des, șoferii parchează frecvent neregulamentar. 
-poliția să se autosesizeze când se încalcă regulamentul.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278792</link>
-    <guid isPermaLink="false">CAS-0278792</guid>
-    <pubDate>Sun, 06 Dec 2026 10:37:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 16.30 autovehiculul la care faceți referire fiind depistat în locație. Conducătorul auto a fost identificat și legitimat împotriva sa fiind luate măsurile legale ce se impun în astfel de situații. Locul de parcare a fost eliberat.</description>
   </item>
 </channel>
 </rss>

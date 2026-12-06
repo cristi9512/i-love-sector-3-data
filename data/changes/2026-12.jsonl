@@ -3361,3 +3361,7 @@
 {"at":"2026-12-06T15:45:41.352Z","ticket":"CAS-0278809","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T15:45:41.352Z","ticket":"CAS-0278809","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-06T15:45:41.352Z","ticket":"CAS-0278809","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 16.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022."}
+{"at":"2026-12-06T16:00:57.822Z","ticket":"CAS-0278810","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T16:00:57.822Z","ticket":"CAS-0278810","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T16:00:57.822Z","ticket":"CAS-0278810","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 17.50 constatându-se faptul că autoturismul evidențiat prin planșa foto ocupă un loc de parcare nenominal din zona C-4, bateria 3042 sistematizată în str. Jean Steriadi nr.1 având autorizație valabilă. Ați făcut o eroare de transcriere în momentul verificării prin aplicație."}
+{"at":"2026-12-06T16:00:57.822Z","ticket":"CAS-0278852","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

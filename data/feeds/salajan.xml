@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278854</link>
+    <guid isPermaLink="false">CAS-0278854</guid>
+    <pubDate>Sun, 06 Dec 2026 15:47:59 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Din cauza lipsei marcajelor rutiere de interzicere (zonă hașurată), acest perimetru este utilizat frecvent pentru parcarea neregulamentară a autovehiculelor. Acest lucru duce la:
+• blocarea sau îngreunarea accesului auto și pietonal pe aleea adiacentă;
+• reducerea vizibilității la ieșirea din zona locurilor de parcare amenajate;
+• îngustarea căii de rulare, inclusiv pentru autospecialele de intervenție (ambulanță, pompieri) sau salubritate.
+
+Vă rog să analizați situația din teren și să dispuneți trasarea unui marcaj rutier de interzicere a opririi/staționării (zonă hașurată) pe această porțiune de carosabil (eventual completată de montarea unor stâlpișori de delimitare, dacă configurația permite), imediat după finalizarea lucrărilor edilitare din zonă.
+Anexez prezentei solicitări fotografia realizată la fața locului pentru o mai bună identificare a perimetrului vizat.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278853</link>
+    <guid isPermaLink="false">CAS-0278853</guid>
+    <pubDate>Sun, 06 Dec 2026 15:47:01 GMT</pubDate>
+    <category>Altele</category>
+    <description>Iluminatul stradal nu functioneaza la adresa Aleea Prevederii nr. 2.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278850</link>
     <guid isPermaLink="false">CAS-0278850</guid>
@@ -619,24 +641,6 @@ Va multumim.</description>
 
 Răspuns: Sesizarea dvs a fost preluata si verificata la ora 01:30. Autovehiculul reclamat ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun conform HCLS3 nr 346/2022.
 Va multumim.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278307</link>
-    <guid isPermaLink="false">CAS-0278307</guid>
-    <pubDate>Thu, 03 Dec 2026 19:05:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-11, precum și pentru zonele B-12,B-6,C-2,C-4,
-
-Răspuns: Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278300</link>
-    <guid isPermaLink="false">CAS-0278300</guid>
-    <pubDate>Thu, 03 Dec 2026 18:49:26 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Arbore doborat de vijeliile din zilele trecute. Arborele se afla in gradina blocului 2 din strada Soldat Stelian Mihale nr 3 ,sc 1. Catre fatada blocului este un alt pom uscat ( in poza 3 ,arborele gros din partea stanga)</description>
   </item>
 </channel>
 </rss>
