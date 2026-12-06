@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278830</link>
+    <guid isPermaLink="false">CAS-0278830</guid>
+    <pubDate>Sun, 06 Dec 2026 13:56:54 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278829</link>
+    <guid isPermaLink="false">CAS-0278829</guid>
+    <pubDate>Sun, 06 Dec 2026 13:55:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278828</link>
+    <guid isPermaLink="false">CAS-0278828</guid>
+    <pubDate>Sun, 06 Dec 2026 13:52:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278827</link>
     <guid isPermaLink="false">CAS-0278827</guid>
     <pubDate>Sun, 06 Dec 2026 13:45:19 GMT</pubDate>
@@ -368,12 +392,14 @@ Răspuns: 13.44 am preluat si verificat sesizare infocet nr 454829/2026 . Ajunsi
     <description>In acest loc masinile parcheaza regulat pe trotuar. Pietonii traverseaza pe carosabil!  Montati stalpi anti parcare!</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278785</link>
     <guid isPermaLink="false">CAS-0278785</guid>
     <pubDate>Sun, 06 Dec 2026 10:16:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>iar eu plin trotuarul de masini</description>
+    <description>iar eu plin trotuarul de masini
+
+Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
@@ -523,37 +549,6 @@ Dacă dai frunzele sunt în jur de 15-20 cm.</description>
     <description>Colindatori cu boxe , calea Calrasilor nr 173.
 
 Răspuns: Am preluat si verificat sesizarea, zona la care se face referire cat si strazile adiacente au fost monitorizate nefiind gasite persoane care sa faca obiectul sesizarii.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278769</link>
-    <guid isPermaLink="false">CAS-0278769</guid>
-    <pubDate>Sun, 06 Dec 2026 07:20:48 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 09.55,MENTIONAM FAPTUL CA LOCUL DE PARCARE NU ESTE MARCAT CORESPUNZATOR,CA SI NENOMINAL,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE CONF.HCL S3 NR.346/2022.LOCATIA VA FII TRIMISA CATRE SERVICIUL TRASARI IN VEDEREA MARCAJULUI CORESPUNZATOR.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată intern · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278768</link>
-    <guid isPermaLink="false">CAS-0278768</guid>
-    <pubDate>Sun, 06 Dec 2026 07:09:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN CORELATIE CU SESIZAREA INFOCET NUMARUL 454769 LA CARE S-A RASPUNS PETENTULUI.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278767</link>
-    <guid isPermaLink="false">CAS-0278767</guid>
-    <pubDate>Sun, 06 Dec 2026 07:06:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Sunt parcati pe spațiul verde
-
-Răspuns: In urma verificarior efectuate la fata locului, am constatat ca suprafata pe care sunt parcate cele doua autovehicule, nu este amenajata, delimitata sau evidentiata ca spatiu verde, neavand caracteristicile specifice acestuia.
-In consecinta amplasamentul nu poate fi incadrat ca spatiu verde sau fapta nu intra sub incidenta prevederilor Lg 24/2007.</description>
   </item>
 </channel>
 </rss>
