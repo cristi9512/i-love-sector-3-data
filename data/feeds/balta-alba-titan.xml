@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278904</link>
+    <guid isPermaLink="false">CAS-0278904</guid>
+    <pubDate>Sun, 06 Dec 2026 19:26:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278891</link>
     <guid isPermaLink="false">CAS-0278891</guid>
@@ -43,12 +51,14 @@ Vă rog să dispuneți:
 Vă mulțumesc.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278886</link>
     <guid isPermaLink="false">CAS-0278886</guid>
     <pubDate>Sun, 06 Dec 2026 17:47:59 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.20 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -594,16 +604,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <description>Muzica in aer liber data la maxim de rasuna in tot cartierul in timpul orelol de liniste
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA ASPECTELE RECLAMATE, LA MOMENTUL VERIFICARII NU S AU CONFIRMAT.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278549</link>
-    <guid isPermaLink="false">CAS-0278549</guid>
-    <pubDate>Fri, 04 Dec 2026 19:27:37 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>nu vă supărați, dar locuitorii de lângă blestematul de parc IOR cand trebuie sa doarma? doar in ianuarie cand sunt -10 grade? e o galagie infernală acum si iarna, nu doar vara! nu ne pasă de autorizațiile date din burtă de primărie, vrem LINIȘTE, avem DREPTUL LA LINIȘTE, NU VREM BÂLCIURI!
-
-Răspuns: Am preluat si verificat sesizarea dumneavoatra, insa la momentul verificarii,  aspectele reclamate nu se mai confirmau.</description>
   </item>
 </channel>
 </rss>
