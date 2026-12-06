@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278892</link>
+    <guid isPermaLink="false">CAS-0278892</guid>
+    <pubDate>Sun, 06 Dec 2026 18:44:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278891</link>
+    <guid isPermaLink="false">CAS-0278891</guid>
+    <pubDate>Sun, 06 Dec 2026 18:37:50 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>toaleta ramane deschisa in timpul utilizarii</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278890</link>
+    <guid isPermaLink="false">CAS-0278890</guid>
+    <pubDate>Sun, 06 Dec 2026 18:36:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278889</link>
     <guid isPermaLink="false">CAS-0278889</guid>
@@ -182,12 +206,14 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278870</link>
     <guid isPermaLink="false">CAS-0278870</guid>
     <pubDate>Sun, 06 Dec 2026 16:41:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul T........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.35 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Vitan</title>
@@ -522,34 +548,6 @@ Răspuns: BUNA SEARA . CONFORM ART 39 , ALIN. 1 , LIT.S  DIN HCLS3 346/2022 PRIV
     <category>Stationare neregulamentara</category>
     <description>Autoutilitara cu nr. B 33 LVB este staționată abuziv sub indicatorul „Oprirea interzisă” pe Aleea Berevoiești nr. 5, blocând complet singura bandă de circulație a străzii cu sens unic și accesul spre locurile de parcare plătite. Autoturismele nu pot înainta, existând risc de blocaj rutier total și imposibilitate de acces pentru cetățeni, cât și pentru autospecialele de urgență. 
 Solicit trimiterea de urgență a unui echipaj pentru sancționare și ridicarea vehiculului!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278832</link>
-    <guid isPermaLink="false">CAS-0278832</guid>
-    <pubDate>Sun, 06 Dec 2026 14:16:08 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA ZIUA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR, SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278831</link>
-    <guid isPermaLink="false">CAS-0278831</guid>
-    <pubDate>Sun, 06 Dec 2026 14:08:46 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapa veche de luni de zile, aflata pe trecerea de pietoni, chiar la intrare pe Aleea Fetesti, dinspre Str. Jean Steriadi.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278830</link>
-    <guid isPermaLink="false">CAS-0278830</guid>
-    <pubDate>Sun, 06 Dec 2026 13:56:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.15, autovehiculul la care faceți referire nemaifiind identificat în locație.  Pe locul de parcare evidențiat prin panșa foto - nenominal nr.38 marcat la sol C-5, din bateria 70_2 sistematizată în str. Jean Steriadi nr.20, era parcat un alt autoturism având autorizație de parcare valabilă.</description>
   </item>
 </channel>
 </rss>

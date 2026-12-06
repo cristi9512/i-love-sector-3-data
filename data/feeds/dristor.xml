@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278892</link>
+    <guid isPermaLink="false">CAS-0278892</guid>
+    <pubDate>Sun, 06 Dec 2026 18:44:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278880</link>
     <guid isPermaLink="false">CAS-0278880</guid>
@@ -574,16 +582,6 @@ Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: NU SE POT LUA MASURILE LEGALE, MARCAJ ILIZIBIL</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277874</link>
-    <guid isPermaLink="false">CAS-0277874</guid>
-    <pubDate>Tue, 01 Dec 2026 17:37:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: REVENITI CU ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDENTIT TIPUL LOCULUI DE PARCARE </description>
   </item>
 </channel>
 </rss>

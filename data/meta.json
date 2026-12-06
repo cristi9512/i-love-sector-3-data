@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-06T18:30:45.739Z",
-  "lastChange": "2026-12-06T18:30:45.739Z",
+  "lastRun": "2026-12-06T18:45:44.889Z",
+  "lastChange": "2026-12-06T18:45:44.889Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2851,
-    "added": 0,
-    "updated": 3,
+    "fetched": 2772,
+    "added": 3,
+    "updated": 1,
     "removed": 0,
-    "changes": 9
+    "changes": 3
   },
   "totals": {
-    "incidents": 49471,
-    "open": 2145,
+    "incidents": 49474,
+    "open": 2147,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-06T18:30:45.739Z",
+    "asOf": "2026-12-06T18:45:44.889Z",
     "days": 30,
-    "open": 2145,
-    "total": 269,
+    "open": 2147,
+    "total": 273,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 52,
+        "open": 53,
         "n": 7
       },
       "3": {
@@ -64,22 +64,22 @@
       "9": {
         "name": "Altele",
         "open": 222,
-        "n": 21
+        "n": 22
       },
       "10": {
         "name": "Străzi",
         "open": 414,
-        "n": 70
+        "n": 72
       },
       "11": {
         "name": "Parcuri",
-        "open": 45,
+        "open": 46,
         "n": 4
       },
       "12": {
         "name": "Trasare parcare",
         "open": 36,
-        "n": 1
+        "n": 2
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
