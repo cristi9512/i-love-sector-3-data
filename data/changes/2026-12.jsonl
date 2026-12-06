@@ -3258,3 +3258,4 @@
 {"at":"2026-12-06T10:30:47.301Z","ticket":"CAS-0278779","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T10:30:47.301Z","ticket":"CAS-0278779","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T10:30:47.301Z","ticket":"CAS-0278779","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\nautoturismul reclamat se află parcat pe un loc pentru care se necesita trasarea si marcarea."}
+{"at":"2026-12-06T10:45:34.929Z","ticket":"CAS-0278791","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

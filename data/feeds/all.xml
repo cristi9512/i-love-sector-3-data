@@ -6,7 +6,26 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278793</link>
+    <guid isPermaLink="false">CAS-0278793</guid>
+    <pubDate>Sun, 06 Dec 2026 10:39:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașini parcate pe marcajul hașurat și unde este interzisă parcarea B 17 RWV.
+o altă mașină blochează circulația pe stradă parcând fix în stradă, șoferii trebuie să ocolească toată parcarea ca să poată intra pe Vasile Cârlova - B 02 AKI.
+Zona ar trebui verificată mai des, șoferii parchează frecvent neregulamentar. 
+poliția să se autosesizeze când se încalcă regulamentul.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278792</link>
+    <guid isPermaLink="false">CAS-0278792</guid>
+    <pubDate>Sun, 06 Dec 2026 10:37:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278791</link>
     <guid isPermaLink="false">CAS-0278791</guid>
     <pubDate>Sun, 06 Dec 2026 10:29:52 GMT</pubDate>
@@ -569,26 +588,6 @@ Cristina Ivanov</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278733</link>
-    <guid isPermaLink="false">CAS-0278733</guid>
-    <pubDate>Sat, 05 Dec 2026 20:27:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: au fost luate masurile legale</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278732</link>
-    <guid isPermaLink="false">CAS-0278732</guid>
-    <pubDate>Sat, 05 Dec 2026 20:19:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: au fost luate masurile legale</description>
   </item>
 </channel>
 </rss>

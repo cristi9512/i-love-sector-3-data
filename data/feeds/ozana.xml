@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278792</link>
+    <guid isPermaLink="false">CAS-0278792</guid>
+    <pubDate>Sun, 06 Dec 2026 10:37:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278788</link>
     <guid isPermaLink="false">CAS-0278788</guid>
@@ -583,16 +591,6 @@ Răspuns: Eliberat doc solicitat TRIMIS AUTORIZATIA PE E-MAIL Raspunsul a fost t
     <pubDate>Thu, 03 Dec 2026 14:55:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Aceasta masina sta de multa vreme in drum..</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278214</link>
-    <guid isPermaLink="false">CAS-0278214</guid>
-    <pubDate>Thu, 03 Dec 2026 12:51:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
