@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Cioplea</title>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278760</link>
+    <guid isPermaLink="false">CAS-0278760</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278759</link>
+    <guid isPermaLink="false">CAS-0278759</guid>
+    <pubDate>Sun, 06 Dec 2026 05:56:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278758</link>
     <guid isPermaLink="false">CAS-0278758</guid>
     <pubDate>Sun, 06 Dec 2026 05:44:20 GMT</pubDate>
@@ -14,7 +30,7 @@
     <description>Crengi mari, suspendate, care pot cadea pe masini sau pietoni.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278757</link>
     <guid isPermaLink="false">CAS-0278757</guid>
     <pubDate>Sun, 06 Dec 2026 05:44:12 GMT</pubDate>
@@ -722,29 +738,6 @@ Aleea fizicienilor 6-11</description>
     <pubDate>Thu, 03 Dec 2026 15:42:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>autovehicule parcate in zona de stationare interzisa</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278248</link>
-    <guid isPermaLink="false">CAS-0278248</guid>
-    <pubDate>Thu, 03 Dec 2026 15:29:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 21
-
-Răspuns: SESIZAREA NU ESTE CONFORMA, LIPSA FOTOGRAFII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278232</link>
-    <guid isPermaLink="false">CAS-0278232</guid>
-    <pubDate>Thu, 03 Dec 2026 14:32:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua, 
-
-
-Parcare și acces blocat de către nesimțiți ! 
-
-Când se iau măsuri !</description>
   </item>
 </channel>
 </rss>
