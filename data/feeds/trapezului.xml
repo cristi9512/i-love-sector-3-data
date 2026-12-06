@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278784</link>
+    <guid isPermaLink="false">CAS-0278784</guid>
+    <pubDate>Sun, 06 Dec 2026 10:08:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașina pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278750</link>
     <guid isPermaLink="false">CAS-0278750</guid>
@@ -673,16 +681,6 @@ Răspuns: Clasat Având în vedere sesizarea nr. 444283/2026, inregistrată la P
 Răspuns: In curs de rezolvare Vă comunicăm că sesizarea dumneavoastră se află în continuare în graficul de lucrări al echipei de trasări, având în vedere volumul mare de lucrări aflate în desfășurare pe întreaga rază a Sectorului 3.
 
 Intervenția urmează să fie efectuată în funcție de programul echipei, precum și de condițiile meteorologice, urmând ca situația semnalată să fie verificată și, după caz, să fie dispuse măsurile care se impun. </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276666</link>
-    <guid isPermaLink="false">CAS-0276666</guid>
-    <pubDate>Wed, 25 Nov 2026 07:56:07 GMT</pubDate>
-    <category>Străzi</category>
-    <description>S au început niște lucrări de canalizare pe Aleea Mizil și Lunca Marcusului iar noi cei din Lunca Marcusului 37, 37A și blocul de lângă noi suntem in imposibilitatea de a ieși sau intra cu mașinile.
-O bucată este blocată de excavator și bucata din spate, care dă în Detașamentul de Pompieri, are semn interzis de intrare/ ieșire.
-Este inuman să se apuce de niște lucrări fără să se gândească la permisiunile normale de plecat/ ajuns acasă.</description>
   </item>
 </channel>
 </rss>
