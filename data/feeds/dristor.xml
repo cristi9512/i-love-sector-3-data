@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278880</link>
+    <guid isPermaLink="false">CAS-0278880</guid>
+    <pubDate>Sun, 06 Dec 2026 17:30:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278876</link>
     <guid isPermaLink="false">CAS-0278876</guid>
     <pubDate>Sun, 06 Dec 2026 16:56:21 GMT</pubDate>
@@ -572,16 +580,6 @@ Răspuns: NU SE POT LUA MASURILE LEGALE, MARCAJ ILIZIBIL</description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: REVENITI CU ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDENTIT TIPUL LOCULUI DE PARCARE </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277872</link>
-    <guid isPermaLink="false">CAS-0277872</guid>
-    <pubDate>Tue, 01 Dec 2026 17:36:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR NU SE POT LUA MASURILE LEGALE, MARCAJ ILIZIBIL!</description>
   </item>
 </channel>
 </rss>

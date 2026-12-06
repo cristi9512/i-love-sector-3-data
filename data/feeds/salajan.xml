@@ -6,7 +6,18 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278881</link>
+    <guid isPermaLink="false">CAS-0278881</guid>
+    <pubDate>Sun, 06 Dec 2026 17:32:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara !
+Aceasta masina ,in fiecare zi stationeaza pe intrarea in bloc .
+Adresa este bd.1 Decembrie 1918 nr 72 bl vn5
+Am făcut nenumărate sesizări ,dar nu s au luat măsuri ,incontinuare parcheaza acolo .</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278879</link>
     <guid isPermaLink="false">CAS-0278879</guid>
     <pubDate>Sun, 06 Dec 2026 17:29:38 GMT</pubDate>
@@ -44,7 +55,7 @@ Vă rog să analizați situația din teren și să dispuneți montarea a 2–3 s
 Anexez prezentei solicitări fotografia realizată la fața locului pentru identificarea exactă a amplasamentului.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278860</link>
     <guid isPermaLink="false">CAS-0278860</guid>
     <pubDate>Sun, 06 Dec 2026 16:08:33 GMT</pubDate>
@@ -52,7 +63,9 @@ Anexez prezentei solicitări fotografia realizată la fața locului pentru ident
     <description>Autoutilitară de culoare albă cu numărul de înmatriculare B 800 WDG, se afla staționată neregulamentar, fiind urcată peste bordură pe scuarul/trotuarul pavat dintre locurile de parcare și rampa de acces.
 Prin această poziționare, conducătorul auto încalcă prevederile O.U.G. nr. 195/2002 (Codul Rutier) privind interdicția opririi și staționării pe trotuare/scuaruri în lipsa indicatoarelor rutiere care să permită acest lucru, precum și normele locale privind staționarea autoutilitarelor pe domeniul public.
 Anexez prezentei sesizări fotografiile realizate la fața locului, din care reies clar numărul de înmatriculare și poziția neregulamentară a autovehiculului.
-Vă rog să dispuneți trimiterea unui echipaj la fața locului pentru constatarea contravenției și sancționarea conducătorului auto conform prevederilor legale.</description>
+Vă rog să dispuneți trimiterea unui echipaj la fața locului pentru constatarea contravenției și sancționarea conducătorului auto conform prevederilor legale.
+
+Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Sălăjan</title>
@@ -633,17 +646,6 @@ Răspuns: Sesizarea dumneavoastră a fosst veriicată, pentru autoturismul la ca
 Auto parcate pun în pericol circulația în zona!
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278348</link>
-    <guid isPermaLink="false">CAS-0278348</guid>
-    <pubDate>Thu, 03 Dec 2026 23:18:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-</description>
   </item>
 </channel>
 </rss>
