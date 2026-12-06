@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278850</link>
+    <guid isPermaLink="false">CAS-0278850</guid>
+    <pubDate>Sun, 06 Dec 2026 15:37:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul marca Volkswagen T-Roc, de culoare albă, cu numărul de înmatriculare B 120 LJH, se afla staționat neregulamentar pe marcajul de interzicere (zona hașurată).</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278838</link>
     <guid isPermaLink="false">CAS-0278838</guid>
@@ -629,16 +637,6 @@ Răspuns: Lipsește fotografia necesară verificării și soluționării sesiză
     <pubDate>Thu, 03 Dec 2026 18:49:26 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Arbore doborat de vijeliile din zilele trecute. Arborele se afla in gradina blocului 2 din strada Soldat Stelian Mihale nr 3 ,sc 1. Catre fatada blocului este un alt pom uscat ( in poza 3 ,arborele gros din partea stanga)</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278298</link>
-    <guid isPermaLink="false">CAS-0278298</guid>
-    <pubDate>Thu, 03 Dec 2026 18:36:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>

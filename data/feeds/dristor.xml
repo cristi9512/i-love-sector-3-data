@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278852</link>
+    <guid isPermaLink="false">CAS-0278852</guid>
+    <pubDate>Sun, 06 Dec 2026 15:45:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara! Va rog mult sa amendati cele 2 autoturisme. Ma chinui sa parchez pe locul platit de la ADP, iar restul masinilor parcheaza linistite langa trotuar, pe locuri interzise. E a 13 sesizare pe care o fac.
+
+Mai mult, de cand a fost pus trotuarul, nu numai ca nu pot intra pe trotuar, dar acum nu este loc de mai mult de o masina pe banda. 
+
+Va rog sa va deplasati in Drumul Murgului 3, stiu ca este duminica seara, dar as aprecia.
+
+Cu stima!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278834</link>
     <guid isPermaLink="false">CAS-0278834</guid>
@@ -574,16 +588,6 @@ Răspuns: Am luat act de aspectele semnalate. Se vor efectua verificari si se vo
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: REVENITI CU O ALTA SESIZARE UNDE SA ATASATI O FOTOGRAFIE IN CARE SA FIE EVIDENTIAT TIPUL LOCULUI DE PARCARE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277860</link>
-    <guid isPermaLink="false">CAS-0277860</guid>
-    <pubDate>Tue, 01 Dec 2026 17:04:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiițare.</description>
   </item>
 </channel>
 </rss>
