@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-06T11:45:37.432Z",
-  "lastChange": "2026-12-06T11:45:37.432Z",
+  "lastRun": "2026-12-06T12:01:04.572Z",
+  "lastChange": "2026-12-06T12:01:04.572Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2628,
-    "added": 2,
+    "fetched": 2156,
+    "added": 1,
     "updated": 1,
     "removed": 0,
-    "changes": 1
+    "changes": 3
   },
   "totals": {
-    "incidents": 49390,
+    "incidents": 49391,
     "open": 2113,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-06T11:45:37.432Z",
+    "asOf": "2026-12-06T12:01:04.572Z",
     "days": 30,
     "open": 2113,
     "total": 261,
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 14,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 512,
+        "open": 513,
         "n": 2
       },
       "32": {

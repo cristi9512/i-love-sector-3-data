@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278809</link>
+    <guid isPermaLink="false">CAS-0278809</guid>
+    <pubDate>Sun, 06 Dec 2026 11:50:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Este a 2 a sesizare făcut pentru acesta mașină precum nu deține autorizație parcare și nu s-a făcut nimic în privința ei</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278808</link>
     <guid isPermaLink="false">CAS-0278808</guid>
@@ -183,13 +191,15 @@ daca fac sesizare pt parcare sunt teleportati deja</description>
 Vă rog sa luați măsurile ce se impun in cazul asociației de proprietari de la blocul U21 de pe bd 1 Decembrie unde se aruncă in permanență gunoi pe domeniul public.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278787</link>
     <guid isPermaLink="false">CAS-0278787</guid>
     <pubDate>Sun, 06 Dec 2026 10:20:00 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Bună ziua,
-Vă rog să luați măsuri împotriva &quot;colindătorilor&quot; care vin și bat toba și rag printre blocuri. Avem dreptul la liniște în propriile case. De jumătate de oră face harmalaie o ceata de 8-10 indivizi in zona 1 Decembrie-Radu Gheorghe-Petre Ionescu.</description>
+Vă rog să luați măsuri împotriva &quot;colindătorilor&quot; care vin și bat toba și rag printre blocuri. Avem dreptul la liniște în propriile case. De jumătate de oră face harmalaie o ceata de 8-10 indivizi in zona 1 Decembrie-Radu Gheorghe-Petre Ionescu.
+
+Răspuns: 13.44 am preluat si verificat sesizare infocet nr 454829/2026 . Ajunsi in zona la care se face referire  nu am identificat nici un grup de &quot; colindatori&quot;  prezenti in locatie.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -563,16 +573,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 01:32, însă
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 01:36, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278748</link>
-    <guid isPermaLink="false">CAS-0278748</guid>
-    <pubDate>Sat, 05 Dec 2026 22:37:33 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFIICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC DE RESEDINTA.</description>
   </item>
 </channel>
 </rss>
