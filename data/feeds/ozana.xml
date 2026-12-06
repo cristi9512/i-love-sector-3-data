@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Ordine și liniște publică · Noua · Ozana</title>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278923</link>
+    <guid isPermaLink="false">CAS-0278923</guid>
+    <pubDate>Sun, 06 Dec 2026 21:29:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278922</link>
+    <guid isPermaLink="false">CAS-0278922</guid>
+    <pubDate>Sun, 06 Dec 2026 21:29:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278921</link>
     <guid isPermaLink="false">CAS-0278921</guid>
     <pubDate>Sun, 06 Dec 2026 21:14:36 GMT</pubDate>
@@ -568,27 +584,6 @@ O zi buna!</description>
     <pubDate>Fri, 04 Dec 2026 09:16:32 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Propunere trasare locuri de parcare nenominale pe această stradă care permite acest lucru</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278396</link>
-    <guid isPermaLink="false">CAS-0278396</guid>
-    <pubDate>Fri, 04 Dec 2026 08:29:52 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Propunere trasare locuri de parcare nenominale pe această stradă care permite acest lucru</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278391</link>
-    <guid isPermaLink="false">CAS-0278391</guid>
-    <pubDate>Fri, 04 Dec 2026 08:17:21 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Solicitare retraseare locuri de parcare nenominale – Aleea Giurgeni, în dreptul Bl. F7 (nr. 5)
-Bună ziua,
-Vă rog să analizați posibilitatea retraseării și includerii în sistemul de parcări nenominale a segmentului de carosabil situat pe Aleea Giurgeni, paralel cu Blocul F7 (nr. 5), imediat în continuarea ultimului loc marcat (nr. 3, vizibil în fotografia atașată), până la grupul de locuri din dreptul blocului vecin.
-În acest perimetru au existat în trecut locuri de parcare trasate paralel cu bordura, însă în prezent segmentul nu mai figurează în harta GIS. Din acest motiv, spațiul este ocupat permanent, fără plata vreunei taxe, de aceleași persoane care parchează câte 2–3 autoturisme și blochează abuziv accesul altor locatari, generând conflicte în zonă.
-Având în vedere că configurația și lățimea străzii au permis anterior amenajarea acestor locuri, solicităm reevaluarea și retrasearea lor ca locuri nenominale pentru a restabili ordinea și utilizarea echitabilă a domeniului public.
-Mulțumesc!</description>
   </item>
 </channel>
 </rss>

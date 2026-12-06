@@ -3462,3 +3462,8 @@
 {"at":"2026-12-06T21:15:46.112Z","ticket":"CAS-0278843","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T21:15:46.112Z","ticket":"CAS-0278843","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T21:15:46.112Z","ticket":"CAS-0278843","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-06T21:30:47.929Z","ticket":"CAS-0278921","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-06T21:30:47.929Z","ticket":"CAS-0278871","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T21:30:47.929Z","ticket":"CAS-0278871","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T21:30:47.929Z","ticket":"CAS-0278871","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-06T21:30:47.929Z","ticket":"CAS-0278920","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
