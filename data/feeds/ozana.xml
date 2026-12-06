@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278831</link>
+    <guid isPermaLink="false">CAS-0278831</guid>
+    <pubDate>Sun, 06 Dec 2026 14:08:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Groapa veche de luni de zile, aflata pe trecerea de pietoni, chiar la intrare pe Aleea Fetesti, dinspre Str. Jean Steriadi.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278830</link>
     <guid isPermaLink="false">CAS-0278830</guid>
@@ -575,16 +583,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizare se confirma. La fata locului s-a prezentat conducatorul . Acesta a fost legitimat , urmand a fi aplicate masurile legale ce se impun. Locul de parcare a fost eliberat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278286</link>
-    <guid isPermaLink="false">CAS-0278286</guid>
-    <pubDate>Thu, 03 Dec 2026 18:07:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>cale de acces blocată Bl L17 sc 3
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278831</link>
+    <guid isPermaLink="false">CAS-0278831</guid>
+    <pubDate>Sun, 06 Dec 2026 14:08:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Groapa veche de luni de zile, aflata pe trecerea de pietoni, chiar la intrare pe Aleea Fetesti, dinspre Str. Jean Steriadi.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278830</link>
     <guid isPermaLink="false">CAS-0278830</guid>
@@ -402,12 +410,14 @@ Răspuns: 13.44 am preluat si verificat sesizare infocet nr 454829/2026 . Ajunsi
 Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278784</link>
     <guid isPermaLink="false">CAS-0278784</guid>
     <pubDate>Sun, 06 Dec 2026 10:08:34 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>mașina pe trotuar</description>
+    <description>mașina pe trotuar
+
+Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Străzi · În lucru · Cioplea</title>
@@ -539,16 +549,6 @@ Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
     <description>De peste o lună de zile mizeriile care trebuiau să își facă treaba au lăsat treaba neterminată.Acum o lună,întuneric fiind am călcat în această groapă având în urma cu câteva luni coloana fracturată.
 Haideți să vă face treaba și nu o mai lălăiți.
 Dacă dai frunzele sunt în jur de 15-20 cm.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278770</link>
-    <guid isPermaLink="false">CAS-0278770</guid>
-    <pubDate>Sun, 06 Dec 2026 07:31:15 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Colindatori cu boxe , calea Calrasilor nr 173.
-
-Răspuns: Am preluat si verificat sesizarea, zona la care se face referire cat si strazile adiacente au fost monitorizate nefiind gasite persoane care sa faca obiectul sesizarii.</description>
   </item>
 </channel>
 </rss>
