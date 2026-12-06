@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-06T21:01:02.254Z",
-  "lastChange": "2026-12-06T21:01:02.254Z",
+  "lastRun": "2026-12-06T21:15:46.112Z",
+  "lastChange": "2026-12-06T21:15:46.112Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2513,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2645,
+    "added": 3,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 49500,
+    "incidents": 49503,
     "open": 2166,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-06T21:01:02.254Z",
+    "asOf": "2026-12-06T21:15:46.112Z",
     "days": 30,
     "open": 2166,
     "total": 275,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 53,
+        "open": 52,
         "n": 7
       },
       "3": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 527,
+        "open": 528,
         "n": 2
       },
       "32": {

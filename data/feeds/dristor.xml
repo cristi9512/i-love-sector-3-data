@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278920</link>
+    <guid isPermaLink="false">CAS-0278920</guid>
+    <pubDate>Sun, 06 Dec 2026 21:14:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278914</link>
     <guid isPermaLink="false">CAS-0278914</guid>
@@ -572,16 +580,6 @@ adresa este camil ressu 27 bloc n1, in spatele blocului (pe odobesti) intre scar
 cei de la capitala mi au transmis ca s a emis avizul inca din data de 11.05.2026.
 rog a va grabi cu taierea lui. cu vanturile din z8lele trecute s a agravat situatia
 multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277897</link>
-    <guid isPermaLink="false">CAS-0277897</guid>
-    <pubDate>Tue, 01 Dec 2026 19:24:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AJUNSI LA LOCATIE AM CONSTATAT CA AUTO B 34XAY OCUPA FARA DREPT UN LOC DE PARCARE NENOMINAL, FIIND INTOCMITA DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
   </item>
 </channel>
 </rss>
