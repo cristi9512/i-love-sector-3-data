@@ -3230,3 +3230,9 @@
 {"at":"2026-12-06T08:00:57.903Z","ticket":"CAS-0278770","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T08:00:57.903Z","ticket":"CAS-0278770","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T08:00:57.903Z","ticket":"CAS-0278770","field":"reply","from":"","to":"Nespecificat Registratura Am preluat si verificat sesizarea, zona la care se face referire cat si strazile adiacente au fost monitorizate nefiind gasite persoane care sa faca obiectul sesizarii."}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278768","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278768","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278768","field":"reply","from":"","to":"Nespecificat Registratura IN CORELATIE CU SESIZAREA INFOCET NUMARUL 454769 LA CARE S-A RASPUNS PETENTULUI."}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278766","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278766","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T08:15:35.986Z","ticket":"CAS-0278766","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORA 09.55,  INSA AUTOTURISMUL IN CAUZA NU A MAI FOST IDENTIFICAT IN LOCATIE."}
