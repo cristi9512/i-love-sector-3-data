@@ -3177,3 +3177,28 @@
 {"at":"2026-12-06T01:15:38.637Z","ticket":"CAS-0278754","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII."}
 {"at":"2026-12-06T06:00:57.835Z","ticket":"CAS-0278757","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-06T06:00:57.835Z","ticket":"CAS-0278758","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0278760","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275776","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275776","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275776","field":"reply","from":"","to":"Nespecificat Registratura a fost aplicata instiintare informativa "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275803","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275803","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275803","field":"reply","from":"","to":"Nespecificat Registratura auto sesizate nu se mai afla in locatie "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275793","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275793","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275793","field":"reply","from":"","to":"Nespecificat Registratura a fost aplicata instiintare informativa "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275777","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275777","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275777","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275791","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275791","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275791","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275799","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275799","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275799","field":"reply","from":"","to":"Nespecificat Registratura auto nu se mai afla in locatie "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275773","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275773","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275773","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275774","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275774","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T06:15:35.251Z","ticket":"CAS-0275774","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
