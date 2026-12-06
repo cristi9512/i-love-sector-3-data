@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278806</link>
+    <guid isPermaLink="false">CAS-0278806</guid>
+    <pubDate>Sun, 06 Dec 2026 11:29:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278805</link>
+    <guid isPermaLink="false">CAS-0278805</guid>
+    <pubDate>Sun, 06 Dec 2026 11:28:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278790</link>
     <guid isPermaLink="false">CAS-0278790</guid>
@@ -717,36 +733,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <pubDate>Thu, 03 Dec 2026 19:16:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto cu nr B 184 NDA a parcat pe coltul strazii si nu vezi sa iesi din parcare din cauza lui. Parcheaza constant in felul asta, mereu a primit doar avertismente de la voi, recomand sa-i dati amenda sau ridicati masina.</description>
-  </item>
-  <item>
-    <title>Unități de Învățământ(probleme administrative) · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278305</link>
-    <guid isPermaLink="false">CAS-0278305</guid>
-    <pubDate>Thu, 03 Dec 2026 19:01:42 GMT</pubDate>
-    <category>Unități de Învățământ(probleme administrative)</category>
-    <description>Buna ziua,
-
-De cel putin 2 luni de zile, in Gradinita nr. 3, din Strada Plt. Ion Nedelcu, nu este curent constant. Merge curentul, pica curentul, merge curentul, pica curentul.
-In dimineata zilei de luni, la ora sosirii copiilor in gradinita, erau 19 grade in sala.
-Din cauza lispei de curent nici incalzirea nu functioneza, mai ales ca gradinita a fost “renovata” si au fost eliminate caloriferele pentru a avea “caldura” din tavan…dar ghiciti: daca nu merge curentul, nu vine caldura.
-Mentionez ca de foarte multe ori directiunea acestei gradinite solicita rezolvare, si nu se primeste nici un ajutor.
-Sunt atatia copii care au racit si din aceasta cauza.
-Va rog rezolvare.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278303</link>
-    <guid isPermaLink="false">CAS-0278303</guid>
-    <pubDate>Thu, 03 Dec 2026 18:54:24 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-
-Imi puteti spune cum este posibil ca sesizarile facute de mine (una “rezolvata”, alta “trimisa” ) sa nu se vada pe harta interactiva ? ( in atasament poza cu harta filtrata de la 1 septembrie 2026 pana in prezent, si cealalata sesizare “rezolvata”).
-
-Totodata revin pe subiectul cu ghenele de pe strada Schitului intersectie cu Strada Schitului: va mai arat o proba precum ca nu exista nicio vizibilitate pentru copii si oameni pana la inaltimea de ~160cm.
-Acu o saptamana era sa fie calcata o mamica cu 2 copii de mana, deoarece nu vedea de ghene, iar masina a oprit la maxim 1 metru ( masina ne circuland cu viteza).
-Vreti sa aveti pe constiinta pe cineva calcat ? Ganditi-va ca acu putin timp a fost calcata o fata de 17 ani in zona Mihai Bravo pentru ca soferul nu a vazut-o ( bineinteles din alte unghiuri de ne-vizibilitate, dar tot probleme in acest gen).
-Haideti sa fim oameni, si sa reactionam ca niste oameni.</description>
   </item>
 </channel>
 </rss>

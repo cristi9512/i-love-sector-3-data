@@ -3263,3 +3263,6 @@
 {"at":"2026-12-06T11:15:41.207Z","ticket":"CAS-0278800","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T11:15:41.207Z","ticket":"CAS-0278800","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T11:15:41.207Z","ticket":"CAS-0278800","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\npentru a prelua și verifica sesizarea dumneavoastră\neste necesară o fotografie elocventă. si adresă completă."}
+{"at":"2026-12-06T11:30:48.085Z","ticket":"CAS-0278801","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T11:30:48.085Z","ticket":"CAS-0278801","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-06T11:30:48.085Z","ticket":"CAS-0278801","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ ZIUA!\nPOZA TRIMISĂ NU ESTE CONCLUDENTĂ PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ."}

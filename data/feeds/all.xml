@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278806</link>
+    <guid isPermaLink="false">CAS-0278806</guid>
+    <pubDate>Sun, 06 Dec 2026 11:29:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278805</link>
+    <guid isPermaLink="false">CAS-0278805</guid>
+    <pubDate>Sun, 06 Dec 2026 11:28:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278804</link>
+    <guid isPermaLink="false">CAS-0278804</guid>
+    <pubDate>Sun, 06 Dec 2026 11:18:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278803</link>
     <guid isPermaLink="false">CAS-0278803</guid>
@@ -22,12 +46,15 @@
     <description>Bună ziua! Din cauza resturilor de pe jos de la animalele de companie a oamenilor nu se poate circula pe alee și nici pe aleile adiacente, vă rugăm frumos luați măsuri împotriva acestor oameni cat și măsuri de prevenire pentru următoarele dăți. Mulțumim!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278801</link>
     <guid isPermaLink="false">CAS-0278801</guid>
     <pubDate>Sun, 06 Dec 2026 10:58:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ ZIUA!
+POZA TRIMISĂ NU ESTE CONCLUDENTĂ PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
@@ -551,32 +578,6 @@ Răspuns: au fost luate masurile legale</description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278745</link>
-    <guid isPermaLink="false">CAS-0278745</guid>
-    <pubDate>Sat, 05 Dec 2026 22:24:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278744</link>
-    <guid isPermaLink="false">CAS-0278744</guid>
-    <pubDate>Sat, 05 Dec 2026 21:57:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar (B 724 TIM, GR 10 ESA, B 05 AVY)</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278743</link>
-    <guid isPermaLink="false">CAS-0278743</guid>
-    <pubDate>Sat, 05 Dec 2026 21:22:06 GMT</pubDate>
-    <category>Altele</category>
-    <description>Loc B ocupat</description>
   </item>
 </channel>
 </rss>
