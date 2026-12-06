@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278926</link>
+    <guid isPermaLink="false">CAS-0278926</guid>
+    <pubDate>Sun, 06 Dec 2026 21:49:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278918</link>
     <guid isPermaLink="false">CAS-0278918</guid>
@@ -712,14 +720,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu 
     <category>Stationare neregulamentara</category>
     <description>Autoturisme parcate neregulamentar pe carosabil (Aleea Berevoiești nr. 5), inclusiv auto cu nr. B 707 MTV și autoutilitara din fața acestuia. Lățimea drumului este sub limita legală pentru staționare, blocând circulația și accesul în locurile de parcare de reședință din stânga. 
 Solicit sancționarea și ridicarea acestora.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278486</link>
-    <guid isPermaLink="false">CAS-0278486</guid>
-    <pubDate>Fri, 04 Dec 2026 15:49:00 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Va rog frumos sa nu mai dati voie sa parcheze aceste masini aici deoarece tocmai am facut accident pentru ca nu exista vizibilitate strazi de unde vin masinile iar eu am indicatorul cedeaza</description>
   </item>
 </channel>
 </rss>

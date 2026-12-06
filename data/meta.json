@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-06T21:45:46.640Z",
-  "lastChange": "2026-12-06T21:45:46.640Z",
+  "lastRun": "2026-12-06T21:51:20.834Z",
+  "lastChange": "2026-12-06T21:51:20.834Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2448,
+    "fetched": 2450,
     "added": 2,
-    "updated": 3,
+    "updated": 0,
     "removed": 0,
-    "changes": 7
+    "changes": 0
   },
   "totals": {
-    "incidents": 49507,
-    "open": 2167,
+    "incidents": 49509,
+    "open": 2169,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-06T21:45:46.640Z",
+    "asOf": "2026-12-06T21:51:20.834Z",
     "days": 30,
-    "open": 2167,
+    "open": 2169,
     "total": 275,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 54,
+        "open": 55,
         "n": 7
       },
       "3": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 205,
+        "open": 206,
         "n": 1
       },
       "15": {
