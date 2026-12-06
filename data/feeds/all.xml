@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278917</link>
+    <guid isPermaLink="false">CAS-0278917</guid>
+    <pubDate>Sun, 06 Dec 2026 20:37:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto cu nr TR 21 CXM nu detine autorizatie parcare si nu a achitat tariful orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278916</link>
+    <guid isPermaLink="false">CAS-0278916</guid>
+    <pubDate>Sun, 06 Dec 2026 20:31:36 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Rondul Alba-Iulia copac foarte aplecat si cu risc ridicat de cadere peste autovehicul.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278915</link>
     <guid isPermaLink="false">CAS-0278915</guid>
     <pubDate>Sun, 06 Dec 2026 20:30:00 GMT</pubDate>
@@ -525,24 +541,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <pubDate>Sun, 06 Dec 2026 16:01:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>3 masini parcate in linie in spate la tomberoane de abia se mai trece pe strada.In fiecare zi aceeasi poveste, fac sesizari de 3 luni si numa avertismente.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278857</link>
-    <guid isPermaLink="false">CAS-0278857</guid>
-    <pubDate>Sun, 06 Dec 2026 15:55:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>blocat rampa persoane cu dizabilitati/trotuar, parcare pe trotuar
-
-Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278856</link>
-    <guid isPermaLink="false">CAS-0278856</guid>
-    <pubDate>Sun, 06 Dec 2026 15:53:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar pe str drumul murgului inainte de intersectia cu Blvd camil ressu</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278917</link>
+    <guid isPermaLink="false">CAS-0278917</guid>
+    <pubDate>Sun, 06 Dec 2026 20:37:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto cu nr TR 21 CXM nu detine autorizatie parcare si nu a achitat tariful orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278902</link>
     <guid isPermaLink="false">CAS-0278902</guid>
@@ -714,21 +722,6 @@ Solicit sancționarea și ridicarea acestora.</description>
     <description>Această mașină este parcată pe B 7 si nu deține autorizație si nici nu a plătit! Va rog sa luați măsuri
 
 Răspuns: marcajul la sol nu este vizibil, nu se pot lua masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278460</link>
-    <guid isPermaLink="false">CAS-0278460</guid>
-    <pubDate>Fri, 04 Dec 2026 14:07:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-
-Zilnic trebuie să ocolim această mașină ! 
-Zilnic fac sesizare și nu se întâmplă nimic. 
-
-Noi cetățeni și copii noștri suntem puși în situați dificile ! 
-
-Când se rezolvă această problemă ???</description>
   </item>
 </channel>
 </rss>
