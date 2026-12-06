@@ -3211,3 +3211,6 @@
 {"at":"2026-12-06T07:01:02.143Z","ticket":"CAS-0278757","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T07:01:02.143Z","ticket":"CAS-0278757","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-06T07:01:02.143Z","ticket":"CAS-0278757","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ DIMINEAȚA,\nAM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT."}
+{"at":"2026-12-06T07:15:35.681Z","ticket":"CAS-0278763","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T07:15:35.681Z","ticket":"CAS-0278763","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T07:15:35.681Z","ticket":"CAS-0278763","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor, autoturismul a fost idntificat in locatie fiind intocmite documentele in vederea luarii masurilor legale."}
