@@ -3336,3 +3336,9 @@
 {"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"status","from":"O","to":"C"}
 {"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-06T14:30:48.170Z","ticket":"CAS-0278822","field":"reply","from":"","to":"Nespecificat Registratura LA DATA SI ORA VERIFICARII PERSOANELE RECLAMATE NU AU FOST DEPISTATE IN LOCATIE,ZONA VA RAMANE IN ATENTIE PT REVERIFICARE/MONITORIZARE."}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278792","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278792","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278792","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 16.30 autovehiculul la care faceți referire fiind depistat în locație. Conducătorul auto a fost identificat și legitimat împotriva sa fiind luate măsurile legale ce se impun în astfel de situații. Locul de parcare a fost eliberat."}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278815","field":"status","from":"O","to":"C"}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278815","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-06T14:45:36.316Z","ticket":"CAS-0278815","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE."}

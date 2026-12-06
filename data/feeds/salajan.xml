@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278838</link>
+    <guid isPermaLink="false">CAS-0278838</guid>
+    <pubDate>Sun, 06 Dec 2026 14:42:49 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Asfaltul s-a surpat periculos pe prima banda, in dreptul Petrom.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278836</link>
+    <guid isPermaLink="false">CAS-0278836</guid>
+    <pubDate>Sun, 06 Dec 2026 14:35:50 GMT</pubDate>
+    <category>Altele</category>
+    <description>azi 06.12. in jurul orei 16.00 niste copii au aruncat cu petarde pe strada, in apropierea pubelelor amplasate de ps3 in strada. astfel, au reusit sa dea foc unor pantofi care erau aruncati langa pubele. aveti o camera de supraveghere pe blocul turn M3G, care sper ca functioneaza, ca sa-i puteti identifica pe cei care au aruncat petardele. de asemenea, poate mai patruleaza pls3 printre blocuri, ca sa fim lipsiti de astfel de evenimente sau altele mai grave.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278824</link>
     <guid isPermaLink="false">CAS-0278824</guid>
@@ -623,24 +639,6 @@ Răspuns: Lipsește fotografia necesară verificării și soluționării sesiză
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278294</link>
-    <guid isPermaLink="false">CAS-0278294</guid>
-    <pubDate>Thu, 03 Dec 2026 18:31:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism stationat neregulamentar incurca circulatia in pararea din fata blocului M31 de pe Aleea Ilioara 8. Nu are numar de telefon in parbriz.Nu putem scoate masinile din parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278288</link>
-    <guid isPermaLink="false">CAS-0278288</guid>
-    <pubDate>Thu, 03 Dec 2026 18:11:09 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-Va aduc la cunostina o problema care se repeta in fiecare seara pe Bulevardul Nicolae Grigorescu intre strazile Marului si Malva, sunt autoturisme parcate complet pe trotuar ingreunand accesul pietonal.</description>
   </item>
 </channel>
 </rss>
