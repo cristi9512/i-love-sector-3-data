@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278764</link>
+    <guid isPermaLink="false">CAS-0278764</guid>
+    <pubDate>Sun, 06 Dec 2026 06:50:13 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Buna ziua,
+Pe strada Vailor, la numarul 10, cineva tot arunca tot felul de deseuri pe trotuar, au ajuns pe strada si aproape ca incurca circulatia. Sursa deseurilor este chiar curtea de vis-a-vis de acestea, Doliei colt cu Vailor, am vazut personal cum cineva scotea deseurile din aceasta curte si le ducea acolo.
+Va rog sa luati masuri!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278680</link>
     <guid isPermaLink="false">CAS-0278680</guid>
@@ -602,16 +612,6 @@ Răspuns: `- la fata locului , sesizarea se confirma / s-au luat masurile legale
     <description>parcare repetata pe trotuar, blocare acces  pietonal
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277606</link>
-    <guid isPermaLink="false">CAS-0277606</guid>
-    <pubDate>Sun, 29 Nov 2026 20:40:07 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara! Doresc sa semnalez prezenta unei persoane care doarme pe o banca, in parcul din spatele blocului meu, Vlaicu Voda 25. Persoana este complet acoperita cu o patura si nu cunosc starea acesteia, neputand sa imi dau seama daca este constienta. Avand in vedere temperaturile scazute din timpul noptii, ma tem ca exista riscul de hipotermie. Va rog sa dispuneti verificarea de urgenta a situatiei. Multumesc!
-
-Răspuns: LA MOMENTUL VERIFICARII,PERSOANA FARA ADAPOST NU SE AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>
