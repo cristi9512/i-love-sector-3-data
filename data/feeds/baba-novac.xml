@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279003</link>
+    <guid isPermaLink="false">CAS-0279003</guid>
+    <pubDate>Mon, 07 Dec 2026 13:22:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279001</link>
+    <guid isPermaLink="false">CAS-0279001</guid>
+    <pubDate>Mon, 07 Dec 2026 13:16:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278994</link>
     <guid isPermaLink="false">CAS-0278994</guid>
@@ -653,28 +669,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturism
     <pubDate>Fri, 04 Dec 2026 18:38:15 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278535</link>
-    <guid isPermaLink="false">CAS-0278535</guid>
-    <pubDate>Fri, 04 Dec 2026 18:27:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-8, precum și pentru zonele A-10,A-6,A-7,A-9,
-
-Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.
-
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278532</link>
-    <guid isPermaLink="false">CAS-0278532</guid>
-    <pubDate>Fri, 04 Dec 2026 18:18:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZARE NECONFORMA, LIPSA FOTO.</description>
   </item>
 </channel>
 </rss>

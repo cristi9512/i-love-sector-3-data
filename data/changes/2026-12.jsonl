@@ -4165,3 +4165,6 @@
 {"at":"2026-12-07T13:01:07.042Z","ticket":"CAS-0270150","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T13:01:07.042Z","ticket":"CAS-0270150","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
 {"at":"2026-12-07T13:01:07.042Z","ticket":"CAS-0270150","field":"reply","from":"","to":"Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU A FOST GASIT IN LOCTIA INDICATA DE CATRE DUMNEAVOASTRA."}
