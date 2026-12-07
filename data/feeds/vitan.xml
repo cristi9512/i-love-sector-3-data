@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279106</link>
+    <guid isPermaLink="false">CAS-0279106</guid>
+    <pubDate>Mon, 07 Dec 2026 19:32:51 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Buna ziua. Vă aduc la cunoștință o situație care afectează siguranța și ordinea publică în zona Șoseaua Mihai Bravu nr. 531–533, cod poștal 030336, București (clădirea abandonată situată imediat lângă imobilul Gerom Internațional).
+În ultima perioadă, în această clădire părăsită au pătruns persoane fără adăpost. Imobilul a fost vandalizat, mai multe geamuri au fost sparte, iar în prezent există indicii clare că aceste persoane locuiesc în interior.
+Situația prezintă riscuri majore pentru zona înconjurătoare, inclusiv pericol de incendiu, insalubritate, degradarea continuă a imobilului și potențiale incidente de ordine publică.
+Vă rog să dispuneți verificarea de urgență a situației la fața locului, identificarea proprietarului imobilului și luarea măsurilor legale care se impun pentru:
+evacuarea persoanelor aflate ilegal în clădire (și, după caz, direcționarea acestora către serviciile de asistență socială);
+securizarea și îngrădirea corespunzătoare a imobilului pentru a preveni noi pătrunderi neautorizate;
+igienizarea perimetrului.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279070</link>
     <guid isPermaLink="false">CAS-0279070</guid>
@@ -611,14 +625,6 @@ Răspuns: au fost luate masurile legae</description>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: AJUNSI  LA FATA LOCULUI AM CONSTATAT CA AUTO B 07 LTZ OCUPA ILEGAL UN LOC DE PARCARE NENOMINAL, DREPT PENTRU CARE AM INTOCMIT DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277885</link>
-    <guid isPermaLink="false">CAS-0277885</guid>
-    <pubDate>Tue, 01 Dec 2026 18:35:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto staționat neregulamentar pentru a 4a zi.</description>
   </item>
 </channel>
 </rss>

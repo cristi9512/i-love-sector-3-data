@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279101</link>
+    <guid isPermaLink="false">CAS-0279101</guid>
+    <pubDate>Mon, 07 Dec 2026 19:10:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar, seara de seara aceste masini sunt parcate pe trotuar.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279090</link>
     <guid isPermaLink="false">CAS-0279090</guid>
@@ -568,16 +576,6 @@ Răspuns: In urma verificarilor in locatie, am constatat ca locul de parcare nu 
     <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: In urma verificarilor in locatie, am identificat autoturismul fiind intocmite documentele in vederea luarii masurilor legale</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278116</link>
-    <guid isPermaLink="false">CAS-0278116</guid>
-    <pubDate>Wed, 02 Dec 2026 20:16:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Ajunsi la fata locului am constatat ca auto indicat in sesizare , ocupa ilegal un loc de parcare de resedinta nenominal, drept pentru care a fost intocmita documentatia in vederea sanctionarii ulterioare.</description>
   </item>
 </channel>
 </rss>
