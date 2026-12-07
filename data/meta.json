@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T15:45:40.537Z",
-  "lastChange": "2026-12-07T15:45:40.537Z",
+  "lastRun": "2026-12-07T16:01:05.884Z",
+  "lastChange": "2026-12-07T16:01:05.884Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2356,
-    "added": 2,
+    "fetched": 2460,
+    "added": 1,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 49615,
-    "open": 2037,
+    "incidents": 49616,
+    "open": 2038,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T15:45:40.537Z",
+    "asOf": "2026-12-07T16:01:05.884Z",
     "days": 30,
-    "open": 2037,
+    "open": 2038,
     "total": 264,
     "byCategory": {
       "2": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 33,
+        "open": 34,
         "n": 0
       },
       "21": {
