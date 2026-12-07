@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279011</link>
+    <guid isPermaLink="false">CAS-0279011</guid>
+    <pubDate>Mon, 07 Dec 2026 13:45:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278947</link>
     <guid isPermaLink="false">CAS-0278947</guid>
@@ -610,16 +618,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
 
 Răspuns: Buna seara,
 In urma verificarilor efectuate in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277686</link>
-    <guid isPermaLink="false">CAS-0277686</guid>
-    <pubDate>Mon, 30 Nov 2026 14:45:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 24 AHV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15
-
-Răspuns: Sesizarea nu se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279006</link>
+    <guid isPermaLink="false">CAS-0279006</guid>
+    <pubDate>Mon, 07 Dec 2026 13:35:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-9, precum și pentru zonele A-10,A-8,</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278977</link>
     <guid isPermaLink="false">CAS-0278977</guid>
@@ -610,16 +618,6 @@ Răspuns: BUNĂ ZIUA!
 PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ
 ESTE NECESAR SĂ TRIMITEȚ ICEL PUȚIN O FOTOGRAFIE 
 VĂ MULȚUMIM!.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277792</link>
-    <guid isPermaLink="false">CAS-0277792</guid>
-    <pubDate>Tue, 01 Dec 2026 10:33:25 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Altu care îngustează strada neregulamentar… și așa e îngust tare
-
-Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in termenul legal, in limita capacitatii tehnice si logistice a Serviciului Circulatie.</description>
   </item>
 </channel>
 </rss>

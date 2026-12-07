@@ -4168,3 +4168,6 @@
 {"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T13:30:52.265Z","ticket":"CAS-0278982","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU A FOST GASIT IN LOCTIA INDICATA DE CATRE DUMNEAVOASTRA."}
+{"at":"2026-12-07T13:45:47.529Z","ticket":"CAS-0278995","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T13:45:47.529Z","ticket":"CAS-0278995","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-07T13:45:47.529Z","ticket":"CAS-0278995","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 15.10 autovehiculul la care faceți referire fiind depistat în locație. Conducătorul auto a fost identificat și legitimat împotriva sa fiind luate măsurile legale ce se impun în astfel de situații. Locul de parcare a fost eliberat."}
