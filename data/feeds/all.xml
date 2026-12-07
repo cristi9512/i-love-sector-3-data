@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279045</link>
+    <guid isPermaLink="false">CAS-0279045</guid>
+    <pubDate>Mon, 07 Dec 2026 16:59:50 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>8 masini parcate pe trotuar langa oficiul postal</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279044</link>
     <guid isPermaLink="false">CAS-0279044</guid>
@@ -297,12 +305,15 @@ Va rog sa reparati banca de la acest loc de joaca. Multumesc
 Adresa Parc Panait Cerna</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279011</link>
     <guid isPermaLink="false">CAS-0279011</guid>
     <pubDate>Mon, 07 Dec 2026 13:45:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Pentru a putea da curs sesizării dvs.în mod eficient, vă rugăm ca, pe viitor, să ne comunicați adresa exactă a locului de parcare la care faceți referire, în vederea efectuării verificărilor în timp util și cu respectarea atribuțiilor legale.
+</description>
   </item>
   <item>
     <title>Altele · În lucru · Ozana</title>
@@ -351,12 +362,15 @@ Răspuns: ASPECTELE SESIZATE SE CONFIRMĂ, AUTOTURISMUL LA CARE FACEȚI REFERIRE
 Răspuns: ASPECTELE SESIZATE SE CONFIRMĂ, AUTOTURISMUL LA CARE FACEȚI REFERIRE NU DEȚINE AUTORIZAȚIE NENOMINALĂ MOTIV PENTRU CARE A FOST ÎNTOCMITĂ DOCUMENTAȚIA SPECIFICĂ ÎN VEDEREA SANCȚIONĂRII.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279006</link>
     <guid isPermaLink="false">CAS-0279006</guid>
     <pubDate>Mon, 07 Dec 2026 13:35:10 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-9, precum și pentru zonele A-10,A-8,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-9, precum și pentru zonele A-10,A-8,
+
+Răspuns: Pentru a putea da curs sesizării dvs.în mod eficient, vă rugăm ca, pe viitor, să ne furnizați fotografii concludente vizând elementele de individualizare ale locului de parcare marcat corespunzător la sol.
+</description>
   </item>
   <item>
     <title>Străzi · În lucru · Pallady</title>
@@ -562,14 +576,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 16.05
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278986</link>
     <guid isPermaLink="false">CAS-0278986</guid>
     <pubDate>Mon, 07 Dec 2026 12:03:18 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Strada a devenit o groapă ilegală de gunoi. Pentru că nu este asfaltată, deși a fost în trecut, acum este un mare depozit ilegal de gunoaie de toate felurile, iar noi, locatarii, nu mai facem față la șobolani și ciori.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278985</link>
-    <guid isPermaLink="false">CAS-0278985</guid>
-    <pubDate>Mon, 07 Dec 2026 12:02:36 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Strada a devenit o groapă ilegală de gunoi. Pentru că nu este asfaltată, deși a fost în trecut, acum este un mare depozit ilegal de gunoaie de toate felurile, iar noi, locatarii, nu mai facem față la șobolani și ciori.</description>
   </item>
