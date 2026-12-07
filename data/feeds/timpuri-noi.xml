@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278984</link>
+    <guid isPermaLink="false">CAS-0278984</guid>
+    <pubDate>Mon, 07 Dec 2026 11:59:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278968</link>
     <guid isPermaLink="false">CAS-0278968</guid>
@@ -360,12 +368,22 @@ Ce putem face? Ne temem ca ne veti ignora in continuare si le veti da noi avize,
     <description>in  parcarea  interioara aferenta blocurilor din str  Vlad  Dracul nr 13 bl C13 ,Anastasie  Panu  nr 20 iluminatul  lipseste  cu  desavarsire  din  data de 27 nov.2026.In speranta ca rezolvati,va multumesc anticipat</description>
   </item>
   <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
+    <title>Altele · Rezolvată Parţial · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278187</link>
     <guid isPermaLink="false">CAS-0278187</guid>
     <pubDate>Thu, 03 Dec 2026 09:44:14 GMT</pubDate>
     <category>Altele</category>
-    <description>Scursurilor,am mutat masinile din parcare,de ce nu faceti curatenie,este ora 11 40,stiti doar sa deranjati locatarii?</description>
+    <description>Scursurilor,am mutat masinile din parcare,de ce nu faceti curatenie,este ora 11 40,stiti doar sa deranjati locatarii?
+
+Răspuns: Trimis raspuns Bună ziua,
+
+Vă aducem la cunoștință faptul că, activitățile de salubrizare a cvartalelor, inclusiv a parcărilor de reședință, se desfășoară pe tot parcursul anului, cu respectarea programului afișat pe panourile informative, în funcție de condițiile meteorologice și de particularitățile operațiunilor specifice.
+Intervențiile programate nu se efectuează în zilele de sărbătoare legală, în perioadele cu temperaturi exterioare negative sau în situațiile în care condițiile meteorologice nu permit executarea lucrărilor în condiții corespunzătoare de siguranță.
+Prin urmare, activitățile de salubrizare vor fi reluate conform programului afișat pe panourile informative, atunci când condițiile meteorologice vor permite efectuarea intervențiilor în condiții de siguranță.
+
+Cu deosebită consideratie,
+Direcţia Generală de Salubritate Sector 3
+ </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -589,17 +607,6 @@ Multumesc!</description>
     <pubDate>Tue, 01 Dec 2026 18:23:30 GMT</pubDate>
     <category>Străzi</category>
     <description>Nu funcționează Iluminatul  public de o săptămână</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277881</link>
-    <guid isPermaLink="false">CAS-0277881</guid>
-    <pubDate>Tue, 01 Dec 2026 18:05:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-NU ESTE VIZIBIL MARCAJUL GALBEN ,LA SOL.</description>
   </item>
 </channel>
 </rss>

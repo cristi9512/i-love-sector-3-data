@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278983</link>
+    <guid isPermaLink="false">CAS-0278983</guid>
+    <pubDate>Mon, 07 Dec 2026 11:50:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>IF53TTT parcare în mod repetat pe zona hașurată, uneori chiar și pe locuri nominale. Va rog luați măsuri. Mulțumesc!</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278981</link>
     <guid isPermaLink="false">CAS-0278981</guid>
@@ -581,14 +589,6 @@ Răspuns: Parcajul a fost verificat la ora 01:05, vehiculul la care faceti refer
 
 Răspuns: AM ANALIZAT SESIZAREA DUMNEAVOASTRA, DAR AM OSERVAT CA NU ATI ATASAT FOTOGRAFII ALE AUTOTURISMULUI SI ALE PARCAJULUI LA CARE FACETI REFERIRE, FAPT PENTRU CARE NU SE POT STABILI INCALCARI ALE PREVEDERILOR LEGALE.
 VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278444</link>
-    <guid isPermaLink="false">CAS-0278444</guid>
-    <pubDate>Fri, 04 Dec 2026 13:03:32 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Este necesar un semafor în intersecția dintre străzile Prevederii și Trapezului. Este mereu haos în acea zonă, iar ca pieton îți este uneori foarte greu să traversezi în siguranță. Mi s-a întâmplat în repetate rânduri să fiu la un pas de a fi accidentată de șoferi care încearcă să pătrundă pe strada Trapezului și care, fiind nevoiți să fie atenți la mai multe direcții de circulație simultan, nu acordă suficientă atenție pietonilor.</description>
   </item>
 </channel>
 </rss>
