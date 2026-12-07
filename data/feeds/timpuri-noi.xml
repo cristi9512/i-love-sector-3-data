@@ -6,7 +6,29 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279066</link>
+    <guid isPermaLink="false">CAS-0279066</guid>
+    <pubDate>Mon, 07 Dec 2026 17:32:14 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Revin la sesizarea CAS-0273353, înregistrată cu nr. 425085/11.11.2026, privind lucrările de pe imobilul de la colțul Str. Ion Minulescu nr. 37, Sector 3, nr. cadastral 204294.
+
+Răspunsul primit în aplicație spune că s-a efectuat controlul pe teren și că beneficiarului i s-a emis o somație pentru prezentarea documentelor. De atunci a trecut aproape o lună, iar lucrările nu au fost oprite. Pe 01.12.2026 era ridicat deja parterul, iar astăzi, 07.12.2026, se turnau betoane. Sesizarea apare ca „rezolvată”, deși nu am primit rezultatul controlului.
+
+Locuința existentă a fost demolată integral, deși AC nr. 1386/23.09.2025 prevede consolidarea ei, iar în listele publice nu apare nicio autorizație de desființare. Dacă lucrările se execută fără autorizație sau cu nerespectarea ei, fiecare zi de continuare face mai greu de aplicat orice măsură ulterioară, inclusiv desființarea.
+
+Vă solicit să dispuneți de îndată oprirea executării lucrărilor, conform art. 28 alin. (1) din Legea nr. 50/1991, și să comunicați efectiv procesul-verbal contravenientului. La Str. Vlad Dracul nr. 31, pentru care am primit răspunsul dvs. la sesizarea nr. 334137/11.10.2024, procesul-verbal a fost trimis prin poștă fără dovadă de comunicare, iar lucrările au continuat până la finalizarea construcției. Vă rog să nu se repete aceeași situație.
+
+Vă rog să îmi comunicați pe e-mail, în termenul prevăzut de art. 8 alin. (1) din OG nr. 27/2002 (11.12.2026):
+
+• dacă beneficiarul a prezentat autorizație de construire și autorizație de desființare valabile pentru lucrările executate;
+• ce s-a constatat la control și dacă s-a întocmit proces-verbal, cu număr și dată;
+• dacă s-a dispus oprirea lucrărilor și la ce dată a fost comunicată.
+
+Vă rog să îmi comunicați și numărul de înregistrare al acestei reveniri.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279064</link>
     <guid isPermaLink="false">CAS-0279064</guid>
     <pubDate>Mon, 07 Dec 2026 17:30:35 GMT</pubDate>
@@ -14,7 +36,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279062</link>
     <guid isPermaLink="false">CAS-0279062</guid>
     <pubDate>Mon, 07 Dec 2026 17:29:46 GMT</pubDate>
@@ -22,12 +44,15 @@
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279059</link>
     <guid isPermaLink="false">CAS-0279059</guid>
     <pubDate>Mon, 07 Dec 2026 17:27:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Pentru a putea da curs sesizării dvs.în mod eficient, vă rugăm ca, pe viitor, să ne comunicați adresa exactă a locului de parcare la care faceți referire, în vederea efectuării verificărilor în timp util și cu respectarea atribuțiilor legale.
+</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -620,14 +645,6 @@ Răspuns: Auto reclamat detine autorizatie valabila pentru loc nenominal , fara 
     <description>Iluminat defect in intreg parcul Vlaicu Voda - langa Str Lt Col Dumitru Papazoglu - este intuneric bezna si sunt zeci de locuri de parcare de resedinta, este mediul ideal pentru hoti
 
 Răspuns: Sesizarea a fost transmisa catre compania municipala iluminat public . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278078</link>
-    <guid isPermaLink="false">CAS-0278078</guid>
-    <pubDate>Wed, 02 Dec 2026 17:41:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>acces trotuar blocat la moruzzi x vlad dracul</description>
   </item>
 </channel>
 </rss>
