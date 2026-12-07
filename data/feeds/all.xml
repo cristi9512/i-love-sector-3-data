@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278943</link>
+    <guid isPermaLink="false">CAS-0278943</guid>
+    <pubDate>Mon, 07 Dec 2026 05:27:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de stationare interzisa</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278942</link>
+    <guid isPermaLink="false">CAS-0278942</guid>
+    <pubDate>Mon, 07 Dec 2026 05:21:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278941</link>
+    <guid isPermaLink="false">CAS-0278941</guid>
+    <pubDate>Mon, 07 Dec 2026 05:16:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278940</link>
     <guid isPermaLink="false">CAS-0278940</guid>
@@ -562,36 +586,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <category>Stationare neregulamentara</category>
     <description>Buna seara! va rog sa luati masurile necesare pt ca noi nu avem pe unde sa trecem pe trotuar.
 Adresa este : str. Adrian Carstea nr 3 bl33b sc2 (in spatele blocului) am selectat si pe harta. Va multumim frumos pentru promtitudine!!!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278883</link>
-    <guid isPermaLink="false">CAS-0278883</guid>
-    <pubDate>Sun, 06 Dec 2026 17:39:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentară pe partea laterală chiar și în urma instalării semnalizării stradale de staționare interzisă 
-Aleea Fizicienilor 6-11</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278882</link>
-    <guid isPermaLink="false">CAS-0278882</guid>
-    <pubDate>Sun, 06 Dec 2026 17:35:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE SE AFLA PARCAT FARA RESPECTAREA SEMNIFICATIEI RUTIERE LA SOL, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278881</link>
-    <guid isPermaLink="false">CAS-0278881</guid>
-    <pubDate>Sun, 06 Dec 2026 17:32:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara !
-Aceasta masina ,in fiecare zi stationeaza pe intrarea in bloc .
-Adresa este bd.1 Decembrie 1918 nr 72 bl vn5
-Am făcut nenumărate sesizări ,dar nu s au luat măsuri ,incontinuare parcheaza acolo .</description>
   </item>
 </channel>
 </rss>
