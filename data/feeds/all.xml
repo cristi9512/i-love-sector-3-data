@@ -6,6 +6,43 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279017</link>
+    <guid isPermaLink="false">CAS-0279017</guid>
+    <pubDate>Mon, 07 Dec 2026 14:27:31 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Solicitare salubritate!
+Multe cioburi de sticla pe trotuar si in parcare!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279016</link>
+    <guid isPermaLink="false">CAS-0279016</guid>
+    <pubDate>Mon, 07 Dec 2026 14:25:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279015</link>
+    <guid isPermaLink="false">CAS-0279015</guid>
+    <pubDate>Mon, 07 Dec 2026 14:25:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279014</link>
+    <guid isPermaLink="false">CAS-0279014</guid>
+    <pubDate>Mon, 07 Dec 2026 14:22:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Rog echipaj politie locala, au blocat trotuarul si parcat pe trecere.
+
+Multumesc</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279013</link>
     <guid isPermaLink="false">CAS-0279013</guid>
@@ -528,40 +565,6 @@ Cctv si afis</description>
     <pubDate>Mon, 07 Dec 2026 08:57:24 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>De-a lungul aleii exista la fiecare colt de bloc cate un stalp de iluminat care nu functioneaza: 2 stalpi nefunctionali si unul care functioneaza intermitent.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278957</link>
-    <guid isPermaLink="false">CAS-0278957</guid>
-    <pubDate>Mon, 07 Dec 2026 08:53:51 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Buna ziua, în legătură cu locurile family din spatele blocului PE de pe Armenis nr 2... cum rezolvăm cu nesimtiti care parchează gratuit și nu vor să îți facă abonament ( există înțelegere între ei pentru parcare da nu le închiriază ) mai sunt și nesimțiți și blochează aceste locuri în așa fel încât să își păstreze loc când ajung acasă. daca nu le închiriază transformați le în nenominale să faceți bani la buget. ce se întâmplă cu acest lucru este discriminare... unii plătesc și pe alții în doare in cur. vorbesc de locurile 15ab 17ab 20 AB 21 AB 22ab 23ab 24 an 26ab 27ab ... va rugăm să rezolvați această discriminare și să eliberați locurile de nesimțiți! 
-
-Va mulțumesc anticipat.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278956</link>
-    <guid isPermaLink="false">CAS-0278956</guid>
-    <pubDate>Mon, 07 Dec 2026 08:06:09 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>copac abia plantat a cazut peste gard</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278955</link>
-    <guid isPermaLink="false">CAS-0278955</guid>
-    <pubDate>Mon, 07 Dec 2026 08:05:23 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>copac abia plantat a cazut pe gard</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278954</link>
-    <guid isPermaLink="false">CAS-0278954</guid>
-    <pubDate>Mon, 07 Dec 2026 07:25:45 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Am facut solicitare de parcare pe loc nenominal si am primit raspuns ca nu mai sunt locuri. Ce facem pana atunci?  Ni se ridica masinile? Pe strada racari sunt locuri b8 goale. De ce nu dati autorizatii??</description>
   </item>
 </channel>
 </rss>

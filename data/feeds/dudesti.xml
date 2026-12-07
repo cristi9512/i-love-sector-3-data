@@ -6,6 +6,18 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279014</link>
+    <guid isPermaLink="false">CAS-0279014</guid>
+    <pubDate>Mon, 07 Dec 2026 14:22:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Rog echipaj politie locala, au blocat trotuarul si parcat pe trecere.
+
+Multumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279011</link>
     <guid isPermaLink="false">CAS-0279011</guid>
@@ -607,17 +619,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <pubDate>Tue, 01 Dec 2026 09:44:03 GMT</pubDate>
     <category>Altele</category>
     <description>Revenire la CAS-0276698, sper ca de aceasta data aplicatia sa va arate locatia corecta, langa Spring Time din Piata Alba Iulia. Mai adaug ca, pe langa locul 2 care a adaugat un panou ce rezerva locul de parcare,  si locul cu namarul 4 a montat un asemenea panou.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277743</link>
-    <guid isPermaLink="false">CAS-0277743</guid>
-    <pubDate>Mon, 30 Nov 2026 20:42:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-In urma verificarilor efectuate in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
 </channel>
 </rss>
