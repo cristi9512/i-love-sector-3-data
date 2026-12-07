@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T12:30:54.192Z",
-  "lastChange": "2026-12-07T12:30:54.192Z",
+  "lastRun": "2026-12-07T12:45:40.519Z",
+  "lastChange": "2026-12-07T12:45:40.519Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2721,
-    "added": 2,
-    "updated": 57,
+    "fetched": 2774,
+    "added": 3,
+    "updated": 53,
     "removed": 0,
-    "changes": 171
+    "changes": 157
   },
   "totals": {
-    "incidents": 49576,
-    "open": 2063,
+    "incidents": 49579,
+    "open": 2014,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T12:30:54.192Z",
+    "asOf": "2026-12-07T12:45:40.519Z",
     "days": 30,
-    "open": 2063,
-    "total": 281,
+    "open": 2014,
+    "total": 267,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 42,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 179,
+        "open": 177,
         "n": 21
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 121,
+        "open": 120,
         "n": 11
       },
       "7": {
@@ -63,18 +63,18 @@
       },
       "9": {
         "name": "Altele",
-        "open": 215,
-        "n": 25
+        "open": 206,
+        "n": 17
       },
       "10": {
         "name": "Străzi",
-        "open": 411,
-        "n": 74
+        "open": 402,
+        "n": 69
       },
       "11": {
         "name": "Parcuri",
-        "open": 44,
-        "n": 5
+        "open": 43,
+        "n": 4
       },
       "12": {
         "name": "Trasare parcare",
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 30,
+        "open": 28,
         "n": 0
       },
       "17": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 488,
+        "open": 463,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 11,
+        "open": 12,
         "n": 1
       }
     }
