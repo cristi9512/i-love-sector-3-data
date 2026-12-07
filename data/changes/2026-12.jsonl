@@ -3600,3 +3600,6 @@
 {"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-07T05:01:03.338Z","ticket":"CAS-0278937","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T05:01:03.338Z","ticket":"CAS-0278937","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T05:01:03.338Z","ticket":"CAS-0278937","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță între numărul de înmatriculare menționat în sesizare și numărul de înmatriculare din planșa foto atașată. Autoturismul atasat in fotografie detine autorizatie valabila de parcare."}
