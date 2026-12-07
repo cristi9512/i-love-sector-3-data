@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T12:45:40.519Z",
-  "lastChange": "2026-12-07T12:45:40.519Z",
+  "lastRun": "2026-12-07T13:01:07.042Z",
+  "lastChange": "2026-12-07T13:01:07.042Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2774,
-    "added": 3,
-    "updated": 53,
+    "fetched": 2280,
+    "added": 1,
+    "updated": 3,
     "removed": 0,
-    "changes": 157
+    "changes": 9
   },
   "totals": {
-    "incidents": 49579,
-    "open": 2014,
+    "incidents": 49580,
+    "open": 2012,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T12:45:40.519Z",
+    "asOf": "2026-12-07T13:01:07.042Z",
     "days": 30,
-    "open": 2014,
-    "total": 267,
+    "open": 2012,
+    "total": 264,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -38,8 +38,8 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 42,
-        "n": 7
+        "open": 41,
+        "n": 6
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 120,
-        "n": 11
+        "open": 119,
+        "n": 10
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -73,8 +73,8 @@
       },
       "11": {
         "name": "Parcuri",
-        "open": 43,
-        "n": 4
+        "open": 42,
+        "n": 3
       },
       "12": {
         "name": "Trasare parcare",
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 463,
+        "open": 464,
         "n": 2
       },
       "32": {
