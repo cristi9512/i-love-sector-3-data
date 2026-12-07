@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279032</link>
+    <guid isPermaLink="false">CAS-0279032</guid>
+    <pubDate>Mon, 07 Dec 2026 15:43:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto B20WIW ocupa neregulamentar un loc pentru persoanele cu dizabilitati fara a avea afisat vizibil legitimatie de parcare. Parcarea Decebal nivel -1, bateria 331</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279024</link>
     <guid isPermaLink="false">CAS-0279024</guid>
@@ -665,16 +673,6 @@ am rugămintea să identificați persoana și să ne ajutați la curatarea zonei
     <pubDate>Fri, 04 Dec 2026 19:12:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe marcajul hasurat</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278542</link>
-    <guid isPermaLink="false">CAS-0278542</guid>
-    <pubDate>Fri, 04 Dec 2026 18:59:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație. Pe locul de parcare semnalizat se afla un alt autoturism ce detine autorizatie de parcare nenominala pe zona respectiva. Vă mulțumim! </description>
   </item>
 </channel>
 </rss>
