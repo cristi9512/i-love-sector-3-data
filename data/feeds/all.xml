@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278940</link>
+    <guid isPermaLink="false">CAS-0278940</guid>
+    <pubDate>Mon, 07 Dec 2026 05:01:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocare strada prin parcare neregulamentara a 2 masini</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278939</link>
     <guid isPermaLink="false">CAS-0278939</guid>
@@ -41,12 +49,14 @@ Răspuns: Neconcordanță între numărul de înmatriculare menționat în sesiz
     <description>Montati panou si cctv si bagati in puscarie responsabilii. Fiti cu noi, nu fiti gunoi!!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278935</link>
     <guid isPermaLink="false">CAS-0278935</guid>
     <pubDate>Mon, 07 Dec 2026 03:41:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 07.00.MENTIONAM FAPTUL CA AUTO LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE NENOMINAL,MARCAT CORESPUNZATOR,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE.VA MULTUMIM.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -582,16 +592,6 @@ Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE SE AFLA PARCAT FARA RESPECTAREA S
 Aceasta masina ,in fiecare zi stationeaza pe intrarea in bloc .
 Adresa este bd.1 Decembrie 1918 nr 72 bl vn5
 Am făcut nenumărate sesizări ,dar nu s au luat măsuri ,incontinuare parcheaza acolo .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278880</link>
-    <guid isPermaLink="false">CAS-0278880</guid>
-    <pubDate>Sun, 06 Dec 2026 17:30:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
 </channel>
 </rss>
