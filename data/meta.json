@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T10:30:51.164Z",
-  "lastChange": "2026-12-07T10:30:51.164Z",
+  "lastRun": "2026-12-07T10:45:40.552Z",
+  "lastChange": "2026-12-07T10:45:40.552Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2433,
-    "added": 2,
-    "updated": 1,
+    "fetched": 2495,
+    "added": 3,
+    "updated": 5,
     "removed": 0,
-    "changes": 3
+    "changes": 15
   },
   "totals": {
-    "incidents": 49552,
-    "open": 2143,
+    "incidents": 49555,
+    "open": 2141,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T10:30:51.164Z",
+    "asOf": "2026-12-07T10:45:40.552Z",
     "days": 30,
-    "open": 2143,
-    "total": 280,
+    "open": 2141,
+    "total": 281,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 42,
+        "open": 41,
         "n": 7
       },
       "3": {
@@ -48,12 +48,12 @@
       },
       "5": {
         "name": "Taxe şi impozite",
-        "open": 126,
+        "open": 127,
         "n": 108
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 131,
+        "open": 128,
         "n": 11
       },
       "7": {
@@ -74,7 +74,7 @@
       "11": {
         "name": "Parcuri",
         "open": 44,
-        "n": 4
+        "n": 5
       },
       "12": {
         "name": "Trasare parcare",
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 17,
+        "open": 18,
         "n": 4
       },
       "20": {
