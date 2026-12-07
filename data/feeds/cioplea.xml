@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279082</link>
+    <guid isPermaLink="false">CAS-0279082</guid>
+    <pubDate>Mon, 07 Dec 2026 18:15:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279074</link>
     <guid isPermaLink="false">CAS-0279074</guid>
@@ -24,12 +32,14 @@ Răspuns: Pentru a putea da curs sesizării dumneavoastră în mod eficient, vă
     <description>Autovehiculul cu numarul C........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279060</link>
     <guid isPermaLink="false">CAS-0279060</guid>
     <pubDate>Mon, 07 Dec 2026 17:28:22 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Pentru a putea da curs sesizării dumneavoastră în mod eficient, vă rugăm ca, pe viitor, să ne furnizați fotografii concludente vizând elementele de individualizare ale locului de parcare marcat corespunzător la sol.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -723,16 +733,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM IDENTIFICAT PERSOANA RESPONSAB
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO LA CARE SE FACE REFERIE A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278637</link>
-    <guid isPermaLink="false">CAS-0278637</guid>
-    <pubDate>Sat, 05 Dec 2026 11:56:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto B217BRA parcat neregulamentar pe trotuar blocandu-l complet.
-
-Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
 </channel>
 </rss>
