@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278961</link>
+    <guid isPermaLink="false">CAS-0278961</guid>
+    <pubDate>Mon, 07 Dec 2026 09:23:07 GMT</pubDate>
+    <category>Altele</category>
+    <description>Fiti cu noi, nu fiti gunoi!!
+
+Cctv si afis</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278959</link>
     <guid isPermaLink="false">CAS-0278959</guid>
@@ -48,12 +58,19 @@ Autoturismul este parcat de trei zile pe un trotuar refacut cu pavele exact de t
 Va multunesc!</description>
   </item>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
+    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278893</link>
     <guid isPermaLink="false">CAS-0278893</guid>
     <pubDate>Sun, 06 Dec 2026 18:51:00 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Cei de pe strada Voinicului arunca zi de zi gunoiul pe trotuar si drumul public, mi se pare inadmisibil ca cei de pe turturelelor sa simtim in fiecare dimineata un miros de gunoi statut cu tot felul de amestecaturi! Este gunoiul lor sa il scoata in fata proprietatii lor in tomberoane! Asta daca platesc la gunoi ceea ce ar trebui verificat!</description>
+    <description>Cei de pe strada Voinicului arunca zi de zi gunoiul pe trotuar si drumul public, mi se pare inadmisibil ca cei de pe turturelelor sa simtim in fiecare dimineata un miros de gunoi statut cu tot felul de amestecaturi! Este gunoiul lor sa il scoata in fata proprietatii lor in tomberoane! Asta daca platesc la gunoi ceea ce ar trebui verificat!
+
+Răspuns: Trimis raspuns Buna ziua,
+Referitor la aspectele sesizate privind depozitarea deșeurilor pe trotuar și pe partea carosabilă a străzii Voinicului, vă informăm că sesizarea a fost transmisă echipelor din teren, în vederea verificării situației și efectuării operațiunilor de salubrizare necesare.
+
+Totodată, precizăm că depozitarea necorespunzătoare a deșeurilor pe domeniul public și identificarea persoanelor responsabile intră în competența organelor abilitate de control, respectiv Poliția Locală Sector 3.
+
+Direcția Generală de Salubritate Sector 3 va asigura intervențiile de curățenie care intră în atribuțiile sale, în vederea menținerii unui mediu curat și a unor condiții corespunzătoare de igienă. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -605,16 +622,6 @@ Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in t
     <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 18:00.
 
 Răspuns: LOCATIA A FOST VERIFICATA, AUTOTURISMUL NU A FOST IDENTIFICAT</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277830</link>
-    <guid isPermaLink="false">CAS-0277830</guid>
-    <pubDate>Tue, 01 Dec 2026 14:35:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza de luni de zile si nu avem ce face. Trec echipaje de politie, vad si pleaca mai departe… oribila atitudine. Am discutat cu soferul, l-am rugat sa nu mai parcheze aici, nici nu l-a interesat!!!
-
-Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in termenul legal, in limita capacitatii tehnice si logistice a Serviciului Circulatie.</description>
   </item>
 </channel>
 </rss>
