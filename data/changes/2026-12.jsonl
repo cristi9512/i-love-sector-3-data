@@ -3591,3 +3591,9 @@
 {"at":"2026-12-07T00:15:39.866Z","ticket":"CAS-0275831","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T00:15:39.866Z","ticket":"CAS-0275831","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T00:15:39.866Z","ticket":"CAS-0275831","field":"reply","from":"","to":"Nespecificat Registratura ajuns la fata locului aspectele sesizate nu se confirma."}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278932","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278932","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278932","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA  NU SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE INDICATA IN SESIZARE."}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"reply","from":"","to":"Nespecificat Registratura LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.NU SE POT LUA MASURI LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR ,,LIPSA MARCAJ NENOMINAL,,\n"}
