@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279041</link>
+    <guid isPermaLink="false">CAS-0279041</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279036</link>
+    <guid isPermaLink="false">CAS-0279036</guid>
+    <pubDate>Mon, 07 Dec 2026 16:17:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>S-a straduit sa parcheze pe trotuar, chiar daca laga trotuar e spart asfaltul pentru lucrari. Super, nota 10 pentru perseverenta.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279017</link>
     <guid isPermaLink="false">CAS-0279017</guid>
@@ -598,22 +614,6 @@ Răspuns: AJUNSI  LA FATA LOCULUI AM CONSTATAT CA AUTO B 07 LTZ OCUPA ILEGAL UN 
     <pubDate>Tue, 01 Dec 2026 18:33:17 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>.Auto staționate neregulamentar!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277858</link>
-    <guid isPermaLink="false">CAS-0277858</guid>
-    <pubDate>Tue, 01 Dec 2026 17:01:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă adresez rugămintea de a dispune măsurile necesare în vederea trasării unor locuri special amenajate în vederea parcării regulamentare a acestor autoturisme. În cazul în care această activitate nu este posibilă, vă adresez rugămintea de a dispune măsurile necesare în vederea montării stâlpilor cu parcare interzisă deoarece, pe această stradă sunt parcate mașini haotic și pe partea stângă și pe partea dreaptă iar accesul este îngreunat dacă persoana care intră pe această stradă are o mașină mai mare. Totodată, menționez faptul ca, urmare a acestor parcări haotice pe această stradă, în cazul unui eveniment nefericit, o mașină de pompieri nu poate pătrunde la timp în locațiile de interes. Vă mulțumesc</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277857</link>
-    <guid isPermaLink="false">CAS-0277857</guid>
-    <pubDate>Tue, 01 Dec 2026 17:00:48 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Vă adresez rugămintea de a dispune măsurile necesare în vederea trasării unor locuri special amenajate în vederea parcării regulamentare a acestor autoturisme. În cazul în care această activitate nu este posibilă, vă adresez rugămintea de a dispune măsurile necesare în vederea montării stâlpilor cu parcare interzisă deoarece, pe această stradă sunt parcate mașini haotic și pe partea stângă și pe partea dreaptă iar accesul este îngreunat dacă persoana care intră pe această stradă are o mașină mai mare. Totodată, menționez faptul ca, urmare a acestor parcări haotice pe această stradă, în cazul unui eveniment nefericit, o mașină de pompieri nu poate pătrunde la timp în locațiile de interes. Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>

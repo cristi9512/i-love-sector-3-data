@@ -4215,3 +4215,9 @@
 {"at":"2026-12-07T16:15:40.608Z","ticket":"CAS-0279019","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T16:15:40.608Z","ticket":"CAS-0279019","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T16:15:40.608Z","ticket":"CAS-0279019","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACEȚI REFERIRE NU A FOST GĂSITĂ ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ."}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278984","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278984","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278984","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICĂRII, AUTO LA CARE FACEȚI REFERIRE NU SE MAI AFLA ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ."}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278999","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278999","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T16:31:08.538Z","ticket":"CAS-0278999","field":"reply","from":"","to":"Nespecificat Registratura VĂ RUGĂM REVENIȚI CU O NOUĂ SESIZARE ,LA CARE SĂ ATAȘAȚI MINIM O FOTOGRAFIE,DIN CARE SĂ REIASĂ TIPUL DE PARCAJ DE REȘEDINȚĂ,CAT ȘI NUMARUL DE INMATRICULARE AL AUTOTURISMULUI CARE IL OCUPĂ."}
