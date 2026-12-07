@@ -4242,3 +4242,6 @@
 {"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279040","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279040","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 18.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022."}
 {"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279045","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-07T17:30:53.144Z","ticket":"CAS-0279026","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T17:30:53.144Z","ticket":"CAS-0279026","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T17:30:53.144Z","ticket":"CAS-0279026","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}

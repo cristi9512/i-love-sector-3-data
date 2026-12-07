@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279057</link>
+    <guid isPermaLink="false">CAS-0279057</guid>
+    <pubDate>Mon, 07 Dec 2026 17:19:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina este parcata in mijlocul intersectiei si îngreunează traficul!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279026</link>
     <guid isPermaLink="false">CAS-0279026</guid>
     <pubDate>Mon, 07 Dec 2026 15:14:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
@@ -615,16 +625,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <description>Buna ziua!
 Va rog sa trimiteti de urgenta o echipa pentru taierea arborelui din dreptul locului de parcare nr 16 situat in bateria 270_ 1 (in spatetele blocului L122 scara 3, str Matei Basarab mr 96). Arborelui i-au fost taiate radacinile si s-a uscat  in urma schimbarii bordurlor si prezinta pericol iminent de prabusire peste masinile di  proximitate.
 Mentionez ca nu mai pot parca pe locul atribuit si platit pentru ca riscul de prabusire este ridicat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277886</link>
-    <guid isPermaLink="false">CAS-0277886</guid>
-    <pubDate>Tue, 01 Dec 2026 18:51:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara
-Autoturismul parcheaza sistematic pe trotuar.
-Va mulumesc.</description>
   </item>
 </channel>
 </rss>

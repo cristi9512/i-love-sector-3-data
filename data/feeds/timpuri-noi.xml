@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279064</link>
+    <guid isPermaLink="false">CAS-0279064</guid>
+    <pubDate>Mon, 07 Dec 2026 17:30:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279062</link>
+    <guid isPermaLink="false">CAS-0279062</guid>
+    <pubDate>Mon, 07 Dec 2026 17:29:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279059</link>
+    <guid isPermaLink="false">CAS-0279059</guid>
+    <pubDate>Mon, 07 Dec 2026 17:27:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279018</link>
     <guid isPermaLink="false">CAS-0279018</guid>
@@ -604,39 +628,6 @@ Răspuns: Sesizarea a fost transmisa catre compania municipala iluminat public .
     <pubDate>Wed, 02 Dec 2026 17:41:37 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>acces trotuar blocat la moruzzi x vlad dracul</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278075</link>
-    <guid isPermaLink="false">CAS-0278075</guid>
-    <pubDate>Wed, 02 Dec 2026 17:19:13 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna seara,
-Va semnalez o problema la sistemul de iluminat stradal pe Strada Anastasie Panu nr. 20 (în dreptul/zona blocului C15), Sector 3, Bucuresti:
- - zona este complet neiluminată de aproape 1 saptamana de zile!
-Va rog sa dispuneti verificarea și remedierea defectiunii.
-Mulțumesc.
-Alexandru Ghionea</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278062</link>
-    <guid isPermaLink="false">CAS-0278062</guid>
-    <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Buna ziua,
-Având in vedere faptul ca am mai facut o sesizare si nu s a întâmplat nimic, revin cu rugămintea de a ne sprijini in toaletare copacilor care afecteaza masinile stationate pe lovule de parcare de pe Strada Dimitrie Stelaru * parcarea br 1) in dreptul bisericii. Menționez ca sunt foarte uscați si vor avaria mașinile. Pentru o identificare mai ușoară va rog sa ma contactați. 0728889967- Jean Comanescu</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278018</link>
-    <guid isPermaLink="false">CAS-0278018</guid>
-    <pubDate>Wed, 02 Dec 2026 14:41:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR,SA
-NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL,IN VEDEREA APLICARII MASURILOR LEGALE.VA MULTUMIM </description>
   </item>
 </channel>
 </rss>
