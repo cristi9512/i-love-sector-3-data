@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T20:01:00.287Z",
-  "lastChange": "2026-12-07T20:01:00.287Z",
+  "lastRun": "2026-12-07T20:15:37.789Z",
+  "lastChange": "2026-12-07T20:15:37.789Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2661,
-    "added": 4,
+    "fetched": 2634,
+    "added": 1,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 49692,
-    "open": 2017,
+    "incidents": 49693,
+    "open": 2018,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T20:01:00.287Z",
+    "asOf": "2026-12-07T20:15:37.789Z",
     "days": 30,
-    "open": 2017,
+    "open": 2018,
     "total": 248,
     "byCategory": {
       "2": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 205,
+        "open": 206,
         "n": 15
       },
       "10": {
