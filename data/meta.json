@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-07T12:01:02.061Z",
-  "lastChange": "2026-12-07T12:01:02.061Z",
+  "lastRun": "2026-12-07T12:15:50.938Z",
+  "lastChange": "2026-12-07T12:15:50.938Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2102,
-    "added": 3,
-    "updated": 26,
+    "fetched": 2480,
+    "added": 8,
+    "updated": 13,
     "removed": 0,
-    "changes": 78
+    "changes": 39
   },
   "totals": {
-    "incidents": 49566,
-    "open": 2123,
+    "incidents": 49574,
+    "open": 2118,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-07T12:01:02.061Z",
+    "asOf": "2026-12-07T12:15:50.938Z",
     "days": 30,
-    "open": 2123,
+    "open": 2118,
     "total": 281,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 42,
+        "open": 43,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 182,
+        "open": 181,
         "n": 21
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 123,
+        "open": 122,
         "n": 11
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 222,
+        "open": 220,
         "n": 25
       },
       "10": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 32,
+        "open": 30,
         "n": 0
       },
       "17": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 26,
+        "open": 33,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 504,
+        "open": 497,
         "n": 2
       },
       "32": {
