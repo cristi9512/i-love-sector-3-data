@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279115</link>
+    <guid isPermaLink="false">CAS-0279115</guid>
+    <pubDate>Mon, 07 Dec 2026 20:43:02 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>nu au venit masinile de colectat gunoiul. deja tomberoanele au fost răsturnate și gunoiul împrăștiat. Gura Ialomiței Nr 22A</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279114</link>
+    <guid isPermaLink="false">CAS-0279114</guid>
+    <pubDate>Mon, 07 Dec 2026 20:42:10 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>nu au venit mașinile de gunoi de câteva zile. gura Ialomiței Nr 22A. deja au fost răsturnate și împrăștiate pe jos.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279113</link>
+    <guid isPermaLink="false">CAS-0279113</guid>
+    <pubDate>Mon, 07 Dec 2026 20:31:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>pe unde traversăm??? peste mașina parcată aiurea in colt de strada?</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279112</link>
     <guid isPermaLink="false">CAS-0279112</guid>
@@ -535,31 +559,6 @@ Răspuns: În urma verificărilor efectuate, auto la care faceți referire nu a 
     <category>Străzi</category>
     <description>Buna seara, este a doua sesizare pe care o fac, strada Soldat Constantin Teodorescu, becul de la numarul 18 nu se mai aprinde, va rog sa urgentati schimbarea lui!!!!
 Multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279055</link>
-    <guid isPermaLink="false">CAS-0279055</guid>
-    <pubDate>Mon, 07 Dec 2026 17:16:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina a parcat o prost.
-NU  se poate face acces cu duba pe strada din cauza a cum a parcat iar pentru accesul masinilor mici e greu.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279054</link>
-    <guid isPermaLink="false">CAS-0279054</guid>
-    <pubDate>Mon, 07 Dec 2026 17:15:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279053</link>
-    <guid isPermaLink="false">CAS-0279053</guid>
-    <pubDate>Mon, 07 Dec 2026 17:13:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza trotuarul</description>
   </item>
 </channel>
 </rss>
