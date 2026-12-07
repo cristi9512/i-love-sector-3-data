@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278968</link>
+    <guid isPermaLink="false">CAS-0278968</guid>
+    <pubDate>Mon, 07 Dec 2026 09:53:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Loc A8 impracticabil din cauza Golfului parcat neregulamentar. Daca parcheaza cineva pe A8, se blocheaza strada. Veniti si probati ca sa va convingeti :)</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278949</link>
     <guid isPermaLink="false">CAS-0278949</guid>
@@ -592,17 +600,6 @@ Multumesc!</description>
 
 Răspuns: BUNĂ SEARA!
 NU ESTE VIZIBIL MARCAJUL GALBEN ,LA SOL.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277864</link>
-    <guid isPermaLink="false">CAS-0277864</guid>
-    <pubDate>Tue, 01 Dec 2026 17:16:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: BUNĂ SEARA!
-AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ</description>
   </item>
 </channel>
 </rss>
