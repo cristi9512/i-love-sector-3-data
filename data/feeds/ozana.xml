@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279052</link>
+    <guid isPermaLink="false">CAS-0279052</guid>
+    <pubDate>Mon, 07 Dec 2026 17:10:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279035</link>
     <guid isPermaLink="false">CAS-0279035</guid>
@@ -571,14 +579,6 @@ Adresa: Bd 1 Decembrie 1918, colt cu Strada Plutonier Petre D. Ionescu</descript
     <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278545</link>
-    <guid isPermaLink="false">CAS-0278545</guid>
-    <pubDate>Fri, 04 Dec 2026 19:08:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autovehicul (cel mai probabil motocicleta acoperita cu o husa) parcat pe trotuar. Va rog sa eliberati trotuarul!</description>
   </item>
 </channel>
 </rss>

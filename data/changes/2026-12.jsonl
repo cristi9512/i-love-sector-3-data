@@ -4238,3 +4238,7 @@
 {"at":"2026-12-07T17:01:03.899Z","ticket":"CAS-0279011","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T17:01:03.899Z","ticket":"CAS-0279011","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T17:01:03.899Z","ticket":"CAS-0279011","field":"reply","from":"","to":"Nespecificat Registratura Pentru a putea da curs sesizării dvs.în mod eficient, vă rugăm ca, pe viitor, să ne comunicați adresa exactă a locului de parcare la care faceți referire, în vederea efectuării verificărilor în timp util și cu respectarea atribuțiilor legale.\n"}
+{"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279040","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279040","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279040","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 18.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022."}
+{"at":"2026-12-07T17:15:47.330Z","ticket":"CAS-0279045","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
