@@ -3606,3 +3606,9 @@
 {"at":"2026-12-07T05:15:36.514Z","ticket":"CAS-0278935","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T05:15:36.514Z","ticket":"CAS-0278935","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T05:15:36.514Z","ticket":"CAS-0278935","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 07.00.MENTIONAM FAPTUL CA AUTO LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE NENOMINAL,MARCAT CORESPUNZATOR,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE.VA MULTUMIM."}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278940","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278940","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278940","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278386","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278386","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-07T05:45:37.110Z","ticket":"CAS-0278386","field":"reply","from":"","to":"Trimis raspuns Au fost aplicate 2 sancțiuni contravenționale pentru încălcarea prevederilor art.2 pct.25 din Legea nr.61/1991. "}
