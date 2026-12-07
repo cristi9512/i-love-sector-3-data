@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278970</link>
+    <guid isPermaLink="false">CAS-0278970</guid>
+    <pubDate>Mon, 07 Dec 2026 10:25:38 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua,
+Rog trasare locuri parcare 23 si 25, cod parcare 1025</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278969</link>
+    <guid isPermaLink="false">CAS-0278969</guid>
+    <pubDate>Mon, 07 Dec 2026 10:20:41 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Bună ziua ! 
+
+Lipsesc mai multe plăci ornamentale de pe marginea bulevardului Unirii, langa statia de autobuz IC Brătianu, pe partea cu Magazinul Unirea.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278968</link>
     <guid isPermaLink="false">CAS-0278968</guid>
@@ -54,12 +73,14 @@
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 73</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278962</link>
     <guid isPermaLink="false">CAS-0278962</guid>
     <pubDate>Mon, 07 Dec 2026 09:24:50 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>deranjarea linistii publice. muzica la boxa portabila si petarde. se plimba printre strazi si pun muzica la maxim si dau cu petarde. eu lucrez de acasa si nu pot face sedinte in galagia asta.</description>
+    <description>deranjarea linistii publice. muzica la boxa portabila si petarde. se plimba printre strazi si pun muzica la maxim si dau cu petarde. eu lucrez de acasa si nu pot face sedinte in galagia asta.
+
+Răspuns: Aspectele sesizate de dvs, nu se confirma, orele de liniște sunt 22-08 si 13-14.O zi bună.</description>
   </item>
   <item>
     <title>Altele · În lucru · Traian</title>
@@ -585,25 +606,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFIC
     <pubDate>Sun, 06 Dec 2026 20:13:05 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>blocare acces imobil bloc apartamente pe str Anton Pann Nr 19A, parcare neregulamentara perpendicular pe trotuar, ocupă integral trotuar, parcare în dreptul aleii de acces imobil. problema continuă, luați măsuri!!!!!</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278910</link>
-    <guid isPermaLink="false">CAS-0278910</guid>
-    <pubDate>Sun, 06 Dec 2026 20:12:43 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Doi copaci plantați acum 4 zile, au fost plantați direct strâmbi. Domnilor care cheltuiți o grămadă de bani de la primăria sectorului 3 pe cine angajați? E cineva care verifică calitatea lucrărilor? Trimiteți urgent echipa care i-a plantat să remedieze situația. Nu îmi vine să cred, parcă faceți lucrurile numai pe dos. aștept să văd când remediați situația.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278909</link>
-    <guid isPermaLink="false">CAS-0278909</guid>
-    <pubDate>Sun, 06 Dec 2026 20:08:29 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Gălăgie + muzica la LittleS pallady dupa ora 22. parca la 22 se închide,nu? asteptam sa aplicați masurile in vigoare
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, la localul respectiv, fiind identificat un grup de prieteni care sărbătoreau o zi onomastică. Au fost luate măsurile ce se impun în astfel de cazuri, activitatea încetând. Pe viitor, în momentul când sesizați astfel de aspecte, vă rugăm să atașați un nume și un număr de telefon, pentru a putea fii contactat în cazul unor lămuriri suplimentare.
-Cu stimă,</description>
   </item>
 </channel>
 </rss>

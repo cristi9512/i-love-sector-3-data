@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278970</link>
+    <guid isPermaLink="false">CAS-0278970</guid>
+    <pubDate>Mon, 07 Dec 2026 10:25:38 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua,
+Rog trasare locuri parcare 23 si 25, cod parcare 1025</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278941</link>
     <guid isPermaLink="false">CAS-0278941</guid>
@@ -603,17 +612,6 @@ Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in t
     <description>În fiecare zi o pune aici și blochează
 
 Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in termenul legal, in limita capacitatii tehnice si logistice a Serviciului Circulatie.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277707</link>
-    <guid isPermaLink="false">CAS-0277707</guid>
-    <pubDate>Mon, 30 Nov 2026 16:51:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Singurul auto care blocheaza efectiv trotuarul.
-Este a doua sesizare in decursul unei singure saptamani. 
-Luăm măsurile legale care se impun sau dormim ? 
-p.s. Repet, atenție la GDPR si pe unde ajung datele cu caracter personal.</description>
   </item>
 </channel>
 </rss>
