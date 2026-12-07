@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278959</link>
+    <guid isPermaLink="false">CAS-0278959</guid>
+    <pubDate>Mon, 07 Dec 2026 08:57:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocare trecere de pietoni</description>
+  </item>
+  <item>
     <title>Altele · Rezolvată Parţial · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278936</link>
     <guid isPermaLink="false">CAS-0278936</guid>
@@ -607,16 +615,6 @@ Răspuns: LOCATIA A FOST VERIFICATA, AUTOTURISMUL NU A FOST IDENTIFICAT</descrip
     <description>Blocheaza de luni de zile si nu avem ce face. Trec echipaje de politie, vad si pleaca mai departe… oribila atitudine. Am discutat cu soferul, l-am rugat sa nu mai parcheze aici, nici nu l-a interesat!!!
 
 Răspuns: Va multumim pentru sesizare. Verificarile in teren se vor realiza in termenul legal, in limita capacitatii tehnice si logistice a Serviciului Circulatie.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277786</link>
-    <guid isPermaLink="false">CAS-0277786</guid>
-    <pubDate>Tue, 01 Dec 2026 09:55:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La fața locului aspectele sesizate nu se confirmă întrucât locul de parcare nu este marcat corespunzător ca loc de parcare nenominal, în zonă fiind locuri de parcare de reședință.</description>
   </item>
 </channel>
 </rss>
