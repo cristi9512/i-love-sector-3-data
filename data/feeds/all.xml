@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Spații verzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278956</link>
+    <guid isPermaLink="false">CAS-0278956</guid>
+    <pubDate>Mon, 07 Dec 2026 08:06:09 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>copac abia plantat a cazut peste gard</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278955</link>
+    <guid isPermaLink="false">CAS-0278955</guid>
+    <pubDate>Mon, 07 Dec 2026 08:05:23 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>copac abia plantat a cazut pe gard</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278954</link>
     <guid isPermaLink="false">CAS-0278954</guid>
@@ -189,12 +205,20 @@ In special cum vad pe Str Campia Libertatii si strazile adiacente. Doar ne teror
 Răspuns: Neconcordanță între numărul de înmatriculare menționat în sesizare și numărul de înmatriculare din planșa foto atașată. Autoturismul atasat in fotografie detine autorizatie valabila de parcare.</description>
   </item>
   <item>
-    <title>Altele · În lucru · Traian</title>
+    <title>Altele · Rezolvată Parţial · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278936</link>
     <guid isPermaLink="false">CAS-0278936</guid>
     <pubDate>Mon, 07 Dec 2026 03:51:38 GMT</pubDate>
     <category>Altele</category>
-    <description>Montati panou si cctv si bagati in puscarie responsabilii. Fiti cu noi, nu fiti gunoi!!</description>
+    <description>Montati panou si cctv si bagati in puscarie responsabilii. Fiti cu noi, nu fiti gunoi!!
+
+Răspuns: Trimis raspuns Buna ziua,
+Referitor la solicitarea privind montarea unui panou de avertizare și instalarea unui sistem de supraveghere video, precizăm că aceste măsuri nu intră în atribuțiile Direcției Generale de Salubritate Sector 3. Pentru analizarea și soluționarea acestor aspecte, vă puteți adresa Poliției Locale Sector 3.
+
+În ceea ce privește salubrizarea, vă asigurăm că echipele Direcției Generale de Salubritate Sector 3 desfășoară activități zilnice de curățenie în zonă, în vederea menținerii unui mediu curat și a unor condiții corespunzătoare de igienă.
+
+Menționăm că instituția noastră își îndeplinește atribuțiile de salubrizare, iar prevenirea și sancționarea faptelor de depozitare necorespunzătoare a deșeurilor revin instituțiilor abilitate.
+Cu consideratie, Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -579,24 +603,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <description>Buna seara!
 Autoturismul este parcat de trei zile pe un trotuar refacut cu pavele exact de trei zile, lucrarea find inca in desfasurare!
 Va multunesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278896</link>
-    <guid isPermaLink="false">CAS-0278896</guid>
-    <pubDate>Sun, 06 Dec 2026 18:57:03 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>auto ocupa locul abuziv nu are abonament nu a plătit locul de parcare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278895</link>
-    <guid isPermaLink="false">CAS-0278895</guid>
-    <pubDate>Sun, 06 Dec 2026 18:56:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
   </item>
 </channel>
 </rss>
