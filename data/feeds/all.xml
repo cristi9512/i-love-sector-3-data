@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278994</link>
+    <guid isPermaLink="false">CAS-0278994</guid>
+    <pubDate>Mon, 07 Dec 2026 12:30:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar. In spate la Decebal peste tot dai de masini parcate pe trotuar care impiedica circulatia cu carucior de copil mic.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278993</link>
+    <guid isPermaLink="false">CAS-0278993</guid>
+    <pubDate>Mon, 07 Dec 2026 12:16:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Multiple masini stationate ilegal zilnic pe strada Ion Minulescu, in proximitatea Biofarm, pe portiunea strazii fara sens unic. Acest lucru face dificila trecerea a doua masini in acelasi timp pe langa ele</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278992</link>
     <guid isPermaLink="false">CAS-0278992</guid>
@@ -550,25 +566,6 @@ Cu consideratie, Raspunsul a fost trimis prin email catre cetatean.</description
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 07.00.MENTIONAM FAPTUL CA AUTO LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE NENOMINAL,MARCAT CORESPUNZATOR,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278934</link>
-    <guid isPermaLink="false">CAS-0278934</guid>
-    <pubDate>Mon, 07 Dec 2026 01:21:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278933</link>
-    <guid isPermaLink="false">CAS-0278933</guid>
-    <pubDate>Sun, 06 Dec 2026 23:44:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.NU SE POT LUA MASURI LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR ,,LIPSA MARCAJ NENOMINAL,,
-</description>
   </item>
 </channel>
 </rss>
