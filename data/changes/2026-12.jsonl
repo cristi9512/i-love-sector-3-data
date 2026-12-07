@@ -3597,3 +3597,6 @@
 {"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"status","from":"O","to":"C"}
 {"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-07T01:01:00.925Z","ticket":"CAS-0278933","field":"reply","from":"","to":"Nespecificat Registratura LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.NU SE POT LUA MASURI LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR ,,LIPSA MARCAJ NENOMINAL,,\n"}
+{"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"status","from":"O","to":"C"}
+{"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-07T02:30:49.785Z","ticket":"CAS-0278707","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
