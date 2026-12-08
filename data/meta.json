@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T18:01:02.279Z",
-  "lastChange": "2026-12-08T18:01:02.279Z",
+  "lastRun": "2026-12-08T18:15:42.020Z",
+  "lastChange": "2026-12-08T18:15:42.020Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2174,
-    "added": 3,
-    "updated": 5,
+    "fetched": 2580,
+    "added": 5,
+    "updated": 10,
     "removed": 0,
-    "changes": 15
+    "changes": 30
   },
   "totals": {
-    "incidents": 49880,
-    "open": 1970,
+    "incidents": 49885,
+    "open": 1965,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T18:01:02.279Z",
+    "asOf": "2026-12-08T18:15:42.020Z",
     "days": 30,
-    "open": 1970,
-    "total": 239,
+    "open": 1965,
+    "total": 240,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 55,
+        "open": 57,
         "n": 7
       },
       "3": {
@@ -63,8 +63,8 @@
       },
       "9": {
         "name": "Altele",
-        "open": 207,
-        "n": 14
+        "open": 206,
+        "n": 15
       },
       "10": {
         "name": "Străzi",
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 14,
+        "open": 13,
         "n": 0
       },
       "22": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 481,
+        "open": 476,
         "n": 2
       },
       "32": {
