@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279276</link>
+    <guid isPermaLink="false">CAS-0279276</guid>
+    <pubDate>Tue, 08 Dec 2026 16:16:36 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Pe Bulevardul Mircea Voda, in apropiere de intersectia cu strada Matei Basarab, este o masina de foarte mult timp nemiscata, ce are toate semnalmentele ca ar fi abandonata si merita verificata. Este Skoda Superb, culoare albastru inchis, cu numar de inmatriculare BZ 23 GLW. Am atasat si doua poze.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279207</link>
     <guid isPermaLink="false">CAS-0279207</guid>
@@ -602,16 +610,6 @@ Răspuns: Am luat act de aspectele semnalate. Vom efectua verificarile necesare 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0274612</link>
-    <guid isPermaLink="false">CAS-0274612</guid>
-    <pubDate>Mon, 16 Nov 2026 11:20:36 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina pe trotuar
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPCTELE SESIZATE NU SE MAI CONFIRMA</description>
   </item>
 </channel>
 </rss>
