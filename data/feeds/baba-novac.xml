@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279235</link>
+    <guid isPermaLink="false">CAS-0279235</guid>
+    <pubDate>Tue, 08 Dec 2026 14:05:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279224</link>
     <guid isPermaLink="false">CAS-0279224</guid>
@@ -575,14 +583,6 @@ Răspuns: In urma verificarilor, autoturismul a fost idntificat in locatie fiind
     <pubDate>Sun, 06 Dec 2026 03:12:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Strada Sapte Drumuri ora 5.00 am blocare parcare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278751</link>
-    <guid isPermaLink="false">CAS-0278751</guid>
-    <pubDate>Sat, 05 Dec 2026 23:09:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina parcată pe aleea de intrare în scara Blocului PM56.</description>
   </item>
 </channel>
 </rss>
