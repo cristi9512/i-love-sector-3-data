@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279288</link>
+    <guid isPermaLink="false">CAS-0279288</guid>
+    <pubDate>Tue, 08 Dec 2026 16:43:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara,trotuar ocupat, măsurile legale vă rog .</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279287</link>
     <guid isPermaLink="false">CAS-0279287</guid>
     <pubDate>Tue, 08 Dec 2026 16:40:33 GMT</pubDate>
@@ -15,7 +23,7 @@
 Rugam eliberarea trotuarului.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279286</link>
     <guid isPermaLink="false">CAS-0279286</guid>
     <pubDate>Tue, 08 Dec 2026 16:40:07 GMT</pubDate>
@@ -23,7 +31,7 @@ Rugam eliberarea trotuarului.</description>
     <description>B129SVP blocheaza trotuarul</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279285</link>
     <guid isPermaLink="false">CAS-0279285</guid>
     <pubDate>Tue, 08 Dec 2026 16:39:45 GMT</pubDate>
@@ -526,19 +534,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.00
     <pubDate>Tue, 08 Dec 2026 13:33:59 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279226</link>
-    <guid isPermaLink="false">CAS-0279226</guid>
-    <pubDate>Tue, 08 Dec 2026 13:18:27 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună ziua!
-Plopii din imagine se află în dreptul scării nr. 1 de la blocul G7Bis de pe str Plt maj Pazon Marin, nr. 2A.
-Primul plop, cel din partea stângă, scârțâie când este mișcat de vânt și există riscul sa se rupă și să cadă pe mașini la un vânt mai puternic.
-Din acest motiv vă rog să toaletați acești copaci.
-Mulțumesc!
-pot fi contactat la nr. 0722108251</description>
   </item>
 </channel>
 </rss>
