@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279178</link>
+    <guid isPermaLink="false">CAS-0279178</guid>
+    <pubDate>Tue, 08 Dec 2026 08:26:15 GMT</pubDate>
+    <category>Străzi</category>
+    <description>strada dristorului 96 bloc 17 în față la firma Generali în rond este o țeavă cu apă spartă se strânge apă încontinuu</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279163</link>
     <guid isPermaLink="false">CAS-0279163</guid>
@@ -22,12 +30,14 @@
     <description>b285raf este abandonată în dreptul unei treceri de pietoni de peste 2-3 luni.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279150</link>
     <guid isPermaLink="false">CAS-0279150</guid>
     <pubDate>Tue, 08 Dec 2026 06:39:19 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>In continuare trotuarul din strada Agricultori nr 150-nr 136 este ocupat in intregime de masini. Suntem obligati sa mergem pe strada alaturi de masini. Va rugam sa eliberati trotuarul.</description>
+    <description>In continuare trotuarul din strada Agricultori nr 150-nr 136 este ocupat in intregime de masini. Suntem obligati sa mergem pe strada alaturi de masini. Va rugam sa eliberati trotuarul.
+
+Răspuns: A FOST DISPUSA RIDICAREA UNUI AUT0  SI APLICAREA UNEI SANCTIUNI</description>
   </item>
   <item>
     <title>Terenuri insalubre · În lucru · Baba Novac</title>
@@ -566,14 +576,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACET
 Loc 58, lângă dispecerat la -1
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278698</link>
-    <guid isPermaLink="false">CAS-0278698</guid>
-    <pubDate>Sat, 05 Dec 2026 16:57:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata neregulamentar, st dristorului 88 bloc b13 sc 1</description>
   </item>
 </channel>
 </rss>
