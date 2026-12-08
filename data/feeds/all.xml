@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279262</link>
+    <guid isPermaLink="false">CAS-0279262</guid>
+    <pubDate>Tue, 08 Dec 2026 15:42:11 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>In continuare trotuarul de pe strada Agricultori nr 150-nr 136 este ocupat de masini. pietonii sunt obligati sa mearga pe strada.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279261</link>
+    <guid isPermaLink="false">CAS-0279261</guid>
+    <pubDate>Tue, 08 Dec 2026 15:40:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279260</link>
     <guid isPermaLink="false">CAS-0279260</guid>
     <pubDate>Tue, 08 Dec 2026 15:29:47 GMT</pubDate>
@@ -526,32 +542,6 @@ Multumim</description>
     <category>Străzi</category>
     <description>Semafor defect( stins) la intersecția Drum Între Tarlale și Str. Oxigenului.
 este defect din 3 decembrie și am făcut deja sesizare și mi s-a spus că ține de sectorul 3. Rog rezolvare rapidă.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279200</link>
-    <guid isPermaLink="false">CAS-0279200</guid>
-    <pubDate>Tue, 08 Dec 2026 10:22:14 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Sigur că este binevenită dezvoltarea infrastructurii – parcuri, străzi, construcții noi, digitalizare sau conceptul de oraș de 15 minute. Însă nimic din acestea nu are valoare dacă lipsește siguranța de bază a comunității.
-În zona Parcului Taylor și a străzilor adiacente (în special Strada Vărăști), situația s-a degradat constant. Un grup de preadolescenți și adolescenți, cunoscuți în zonă ca „Gașca Vesela”, terorizează cartierul zilnic. Printre faptele repetate se numără:
-
-Distrugerea locului de joacă (inclusiv defecarea în tobogane), bătăi între copii și prezența cuțitelor / lamelor la locul de joacă.
-Furturi zilnice din magazinul de vizavi, intimidarea vânzătoarei.
-Furt de mașină (prins de locuitori pe Strada Poștașului); poliția a confirmat identitatea minorilor și a transmis că „nu are ce face”.
-Intrări în blocuri (inclusiv High Class Residence), probarea ușilor, aruncarea cu obiecte, urmărirea și împingerea femeilor cu cărucioare.
-Intrare la bazin și furturi din vestiare.
-Episoade grave, precum cel din urmă cu aproximativ un an, când au ieșit cu macetă în parc, au tăiat lesa unui câine și l-au furat de la doi bătrâni (intervenție cu jandarmerie).
-Aceste fapte se întâmplă frecvent în timpul programului școlar. Poliția cunoaște persoanele (are poze), dar răspunsul constant este că sunt minori și nu se poate interveni. Locuitorii au ajuns să evite parcul (și mai întunecat după reducerea stâlpilor de iluminat) și să trăiască cu teama de a fi agresați.
-Siguranța este fundația oricărei comunități. Vă rog insistent să luați măsuri concrete pentru stoparea acestor infracțiuni și pentru protejarea rezidenților, a afacerilor locale și a spațiilor publice.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279199</link>
-    <guid isPermaLink="false">CAS-0279199</guid>
-    <pubDate>Tue, 08 Dec 2026 10:21:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe loc nenominal si nemutata de peste 30 zile</description>
   </item>
 </channel>
 </rss>
