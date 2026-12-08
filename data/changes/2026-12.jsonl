@@ -4707,3 +4707,13 @@
 {"at":"2026-12-08T06:45:39.072Z","ticket":"CAS-0273154","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T06:45:39.072Z","ticket":"CAS-0273154","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-08T06:45:39.072Z","ticket":"CAS-0273154","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279144","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279144","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279144","field":"reply","from":"","to":"Nespecificat Registratura auto nu se mai afla in loctie"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279143","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279143","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279143","field":"reply","from":"","to":"Nespecificat Registratura Nu au fost depistate auto in locatie"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279154","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
