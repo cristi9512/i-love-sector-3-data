@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Industriilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279291</link>
+    <guid isPermaLink="false">CAS-0279291</guid>
+    <pubDate>Tue, 08 Dec 2026 17:35:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B 103 RJA este si in aceasta seara parcat neregulamentar ( pe trotuar )</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Industriilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279201</link>
     <guid isPermaLink="false">CAS-0279201</guid>
@@ -686,16 +694,6 @@ Multumesc.
 Răspuns: Trimis raspuns Buna ziua,
 Vă transmitem atașat Ghidul de colectare a deșeurilor, în vederea informării cu privire la colectarea separată și depozitarea corespunzătoare a acestora.
 Cu consideratie, Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · Rezolvată Favorabil · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0269898</link>
-    <guid isPermaLink="false">CAS-0269898</guid>
-    <pubDate>Wed, 28 Oct 2026 11:29:10 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Trotuar nefinalizat si fara dimensiune necesara pentru circulatie umana. Chiar la semafor.
-
-Răspuns: Trimis raspuns trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

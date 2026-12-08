@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279294</link>
+    <guid isPermaLink="false">CAS-0279294</guid>
+    <pubDate>Tue, 08 Dec 2026 17:41:37 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna seara, pe str. Bogdan Gheorghe Tudor nu functioneaza iluminatul stradal. Va rog luati in considerare schimbarea becurilor sau identificarea problemei.
+Va multumesc, 
+Cu stima,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279292</link>
+    <guid isPermaLink="false">CAS-0279292</guid>
+    <pubDate>Tue, 08 Dec 2026 17:36:58 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279277</link>
     <guid isPermaLink="false">CAS-0279277</guid>
@@ -32,12 +50,14 @@ Răspuns: In urma verificarilor, autoturismul a fost identificat in locatie fiin
     <description>parcare neregulamentară pe trotoar acelasi loc in fiecare zi mașinile se înmulțesc</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279246</link>
     <guid isPermaLink="false">CAS-0279246</guid>
     <pubDate>Tue, 08 Dec 2026 14:48:01 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor in locatie conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Cioplea</title>
@@ -580,27 +600,6 @@ am luat măsurile legale cu privire la autoturismul reclamat de dumneavoastră</
 
 Răspuns: bună ziua!
 am luat măsurile legale cu privire la autoturismul reclamat de dumneavoastră</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278776</link>
-    <guid isPermaLink="false">CAS-0278776</guid>
-    <pubDate>Sun, 06 Dec 2026 09:03:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună ziua!
-autoturismul reclamat nu se mai afla in locatia indicată.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278772</link>
-    <guid isPermaLink="false">CAS-0278772</guid>
-    <pubDate>Sun, 06 Dec 2026 07:49:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe strada lugojana 7-9 pe o parte sunt parcări iar pe partea cealaltă pe trotuar tot mașini parcate,noi pe unde trebuie să circulăm?vă rugăm să ne eliberați trotuarul,care este la 20 metri de școală iar copii noștri ar trebui să l folosească și nu să se riște pe mijlocul străzii
-
-Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>

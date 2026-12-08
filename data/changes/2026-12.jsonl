@@ -5194,3 +5194,6 @@
 {"at":"2026-12-08T17:15:40.661Z","ticket":"CAS-0279281","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T17:15:40.661Z","ticket":"CAS-0279281","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-08T17:15:40.661Z","ticket":"CAS-0279281","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 18.50,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.3462022."}
+{"at":"2026-12-08T17:45:40.269Z","ticket":"CAS-0279246","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T17:45:40.269Z","ticket":"CAS-0279246","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T17:45:40.269Z","ticket":"CAS-0279246","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat."}
