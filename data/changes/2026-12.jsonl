@@ -5170,3 +5170,6 @@
 {"at":"2026-12-08T15:15:44.562Z","ticket":"CAS-0279251","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-08T15:30:52.629Z","ticket":"CAS-0279255","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-08T15:45:48.571Z","ticket":"CAS-0279260","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 17.50,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022."}
