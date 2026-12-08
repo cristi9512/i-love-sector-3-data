@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279287</link>
+    <guid isPermaLink="false">CAS-0279287</guid>
+    <pubDate>Tue, 08 Dec 2026 16:40:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Rm Valcea nr 20, in sptele bl 33B. 
+Rugam eliberarea trotuarului.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279285</link>
+    <guid isPermaLink="false">CAS-0279285</guid>
+    <pubDate>Tue, 08 Dec 2026 16:39:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Rm Valcea nr 20, in sptele bl 33B. 
+Rugam eliberarea trotuarului.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279265</link>
     <guid isPermaLink="false">CAS-0279265</guid>
@@ -564,24 +582,6 @@ Noi avem doar semnat de vechiul presedinte</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: NUMARUL DE INMATRICULARE PE CARE L-ATI VERIFICAT ESTE TRECUT ERONAT. AUTO RECLAMAT DETINE AUTORIZATIE DE PARCARE NENOMINALA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278181</link>
-    <guid isPermaLink="false">CAS-0278181</guid>
-    <pubDate>Thu, 03 Dec 2026 09:07:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>auto marca audi culoare rosie cu nr de inmatriculare B 835 CIC blocheaza accesul on parcare si stradal pt autospeciale</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278177</link>
-    <guid isPermaLink="false">CAS-0278177</guid>
-    <pubDate>Thu, 03 Dec 2026 08:43:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: pentru a putea da curs sesizarii dvs in mod eficient, va rugam ca, pe viitor, sa ne furnizati fotografii concludente vizand elementele de individualizare ale locului  de parcare marcat corespunzator la sol.</description>
   </item>
 </channel>
 </rss>
