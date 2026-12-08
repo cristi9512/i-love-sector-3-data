@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279128</link>
+    <guid isPermaLink="false">CAS-0279128</guid>
+    <pubDate>Tue, 08 Dec 2026 00:10:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar (B 574 DTV)</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279104</link>
     <guid isPermaLink="false">CAS-0279104</guid>
@@ -572,14 +580,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.25
     <description>mașina respectivă blochează ieșirea din parcare, bloc m32a, scară a, aleea Ilioara 16
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278608</link>
-    <guid isPermaLink="false">CAS-0278608</guid>
-    <pubDate>Sat, 05 Dec 2026 09:21:27 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Solicit eliminarea traficului de tranzit pe traseul Strada Fizicienilor – Aleea Fizicienilor – Bd. Camil Ressu (ieșirea de lângă Lukoil), prin instituirea sensului unic spre Strada Fizicienilor pe accesurile dinspre Strada Fizicienilor în Aleea Fizicienilor. Solicit totodată verificarea îndeplinirii obligației de supralărgire a Aleii Eprubetei la profilul de 12 m, asumată prin PUD-ul pentru Aleea Eprubetei nr. 7-11 (adresa PS3 nr. 389889, 518199/2020). Petiția completă, semnată, a fost transmisă pe e-mail la relatiipublice@primarie3.ro.</description>
   </item>
 </channel>
 </rss>
