@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279274</link>
+    <guid isPermaLink="false">CAS-0279274</guid>
+    <pubDate>Tue, 08 Dec 2026 16:11:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. Vă rog ridicați mașinile parcate ilegal în zona de acțiune a indicatorului staționare interzisă. Îmi îngreunează accesul și ieșiseră din parcare și nici nu pletesc nimic. Sunt locuri cu plată la bulevard. Dar noi plătim ca prostii. Alții nu. Mulțumesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279258</link>
     <guid isPermaLink="false">CAS-0279258</guid>
     <pubDate>Tue, 08 Dec 2026 15:27:24 GMT</pubDate>
@@ -67,12 +75,14 @@ Atașez fotografii relevante, care surprind situația semnalată.
 Vă mulțumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279230</link>
     <guid isPermaLink="false">CAS-0279230</guid>
     <pubDate>Tue, 08 Dec 2026 13:45:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.00, autovehiculul la care faceți referire nemaifiind identificat în locație.  Pe locul de parcare evidențiat prin panșa foto - nenominal nmarcat la sol C-2, din bateria 4038 sistematizată în str. Vlăhița nr.3, era parcat un alt autoturism având autorizație valabilă.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -566,14 +576,6 @@ Vom merge mai departe la primăria Capitalei făcând de rușine serviciile de s
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 19.05 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278818</link>
-    <guid isPermaLink="false">CAS-0278818</guid>
-    <pubDate>Sun, 06 Dec 2026 12:44:56 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Auto hyundai abandonat pe loc nenominal C1 pozitia 98 bd ressu 74</description>
   </item>
 </channel>
 </rss>

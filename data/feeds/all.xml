@@ -6,7 +6,47 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279274</link>
+    <guid isPermaLink="false">CAS-0279274</guid>
+    <pubDate>Tue, 08 Dec 2026 16:11:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. Vă rog ridicați mașinile parcate ilegal în zona de acțiune a indicatorului staționare interzisă. Îmi îngreunează accesul și ieșiseră din parcare și nici nu pletesc nimic. Sunt locuri cu plată la bulevard. Dar noi plătim ca prostii. Alții nu. Mulțumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279273</link>
+    <guid isPermaLink="false">CAS-0279273</guid>
+    <pubDate>Tue, 08 Dec 2026 16:08:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279272</link>
+    <guid isPermaLink="false">CAS-0279272</guid>
+    <pubDate>Tue, 08 Dec 2026 16:06:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279271</link>
+    <guid isPermaLink="false">CAS-0279271</guid>
+    <pubDate>Tue, 08 Dec 2026 16:05:02 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Masina cu numarul B 59 REM stationeaza pe un loc nenominal abuziv de mai mult de 30 de zile. Aceasta are autorizatie pentru loc nenominal dar ocupa in mod abuziv locul astfel alte persoane care detin autorizatie de loc nenominal nu pot beneficia de acest loc. Stiu ca este specificat ca stationarea maxima este de 7 zile. In aceasta situatie sunt si alte locuri de parcare din zona. Masina se afla pe strada Bogdan Gheorghe Tudor</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279270</link>
+    <guid isPermaLink="false">CAS-0279270</guid>
+    <pubDate>Tue, 08 Dec 2026 16:01:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>ca de o obicei trotuarul de vis-a-vis de kta market complet ocupat de masini. toti pietonii merg pe carosabil printre masini</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279269</link>
     <guid isPermaLink="false">CAS-0279269</guid>
     <pubDate>Tue, 08 Dec 2026 16:00:39 GMT</pubDate>
@@ -14,7 +54,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279268</link>
     <guid isPermaLink="false">CAS-0279268</guid>
     <pubDate>Tue, 08 Dec 2026 15:59:33 GMT</pubDate>
@@ -333,12 +373,14 @@ Vă mulțumesc!</description>
     <description>parcat neregulamentar.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279230</link>
     <guid isPermaLink="false">CAS-0279230</guid>
     <pubDate>Tue, 08 Dec 2026 13:45:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.00, autovehiculul la care faceți referire nemaifiind identificat în locație.  Pe locul de parcare evidențiat prin panșa foto - nenominal nmarcat la sol C-2, din bateria 4038 sistematizată în str. Vlăhița nr.3, era parcat un alt autoturism având autorizație valabilă.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
@@ -505,48 +547,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 17.50
     <pubDate>Tue, 08 Dec 2026 12:02:04 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>BGS - abonament parcare banda 1 pentru siguranța pacanelelor</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279212</link>
-    <guid isPermaLink="false">CAS-0279212</guid>
-    <pubDate>Tue, 08 Dec 2026 11:56:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar in fata sifa fast food si a magazinelor auto, inclusiv exact in statia stb</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279211</link>
-    <guid isPermaLink="false">CAS-0279211</guid>
-    <pubDate>Tue, 08 Dec 2026 11:49:00 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua, Doresc sa sesizez faptul ca stalpisorii de protectie montati pe trotuar, in dreptul locurilor de parcare pe care le detinem eu si sotul meu, au fost deteriorati sau rupti. În lipsa acestora, autoturismele parcheaza neregulamentar pe trotuar, ingreunand considerabil manevrele de parcare si, in anumite situatii, facand imposibila utilizarea corespunzatoare a locurilor de parcare. Atasez cateva poze pt exemplificare. \nVa rog sa dispuneti verificarea situatiei la fata locului si luarea masurilor necesare pentru inlocuirea stalpisorilor deteriorati sau montarea unora noi, astfel incat sa fie impiedicata parcarea autovehiculelor pe trotuar si sa fie asigurat accesul corespunzator la locurile de parcare. Pentru o identificare mai usoara, mentionez nr de contract pt locul de parcare. ZAHARIA ELENA, CTR NR. 161023 / 15.05.2024, ZAHARIA CLAUDIU-ION , CTR. NR. 139652/ 22.04.2024.Va multumesc pentru sprijin si solicit solutionarea acestei probleme in cel mai scurt timp. Mentionez ca am mai depus o sesizare cu privire la acest aspect in data de 03.11.2026 , nr. inreg.  413550, desi termenul de solutionare este de 30 de zile calendaristice, nu am primit niciun raspuns.  Cu stima, ZAHARIA ELENA (Locuitor sector 3, Bd. Unirii, nr. 61, bl. F3, sc. 2, ap. 203).</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279210</link>
-    <guid isPermaLink="false">CAS-0279210</guid>
-    <pubDate>Tue, 08 Dec 2026 11:46:07 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Buna ziua. Proprietarii apartamentelor de pe palierul etajului 1 al blocului 1, sc B, str Gura Putnei 48-50 dorim sa inchidem palierul cu o usa de termopan pentru a izola termic zona apartamentelor care este separata deja din constructie de restul holului in care se regasesc scara blocului, liftul, apometre etc. usa va fi din termopan si va ramane descuiata. Singurul scop este acela de a pastra caldura in spatiul apartamentelor deoarece ne confuntam cu probleme de natura termica, cu condens puternic, mucegai etc, etajul fiind situat deasupra parcarilor. Este foarte frig pe palier si avem multe probleme din cauza aceasta. Dorim sa stim daca este nevoie de autorizatie si care sunt pasii, avand in vedere ca nu se fac modificari la nivelul constructiei, ci doar se monteaza o usa intr-un loc deja delimitat de perete. Atasez poze pentru detalii exacte. Multumesc.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279209</link>
-    <guid isPermaLink="false">CAS-0279209</guid>
-    <pubDate>Tue, 08 Dec 2026 11:43:47 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>oameni far adapost dorm in parcare printre masini si apoi lasa in urma deseuri.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279208</link>
-    <guid isPermaLink="false">CAS-0279208</guid>
-    <pubDate>Tue, 08 Dec 2026 11:20:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE ,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>

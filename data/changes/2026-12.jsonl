@@ -5173,3 +5173,8 @@
 {"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-08T16:01:00.450Z","ticket":"CAS-0279259","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 17.50,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022."}
+{"at":"2026-12-08T16:15:38.244Z","ticket":"CAS-0279230","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T16:15:38.244Z","ticket":"CAS-0279230","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T16:15:38.244Z","ticket":"CAS-0279230","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 18.00, autovehiculul la care faceți referire nemaifiind identificat în locație.  Pe locul de parcare evidențiat prin panșa foto - nenominal nmarcat la sol C-2, din bateria 4038 sistematizată în str. Vlăhița nr.3, era parcat un alt autoturism având autorizație valabilă."}
+{"at":"2026-12-08T16:15:38.244Z","ticket":"CAS-0279269","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T16:15:38.244Z","ticket":"CAS-0279268","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
