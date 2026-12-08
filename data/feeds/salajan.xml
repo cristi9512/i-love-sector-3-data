@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279254</link>
+    <guid isPermaLink="false">CAS-0279254</guid>
+    <pubDate>Tue, 08 Dec 2026 15:03:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism parcat neregulamentar</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279249</link>
     <guid isPermaLink="false">CAS-0279249</guid>
@@ -566,17 +574,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 19.05
     <pubDate>Sun, 06 Dec 2026 12:30:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcat neregulamentar si zero vizibilitate pt partea stanga cand iesi de pe strada Patriotilor.</description>
-  </item>
-  <item>
-    <title>Animale de companie · Rezolvată intern · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278802</link>
-    <guid isPermaLink="false">CAS-0278802</guid>
-    <pubDate>Sun, 06 Dec 2026 10:59:26 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Bună ziua! Din cauza resturilor de pe jos de la animalele de companie a oamenilor nu se poate circula pe alee și nici pe aleile adiacente, vă rugăm frumos luați măsuri împotriva acestor oameni cat și măsuri de prevenire pentru următoarele dăți. Mulțumim!
-
-Răspuns: conexată la sesizarea cu nr.454859/2026 - se va formula un singur răspuns
-</description>
   </item>
 </channel>
 </rss>

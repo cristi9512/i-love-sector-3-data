@@ -6,7 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279255</link>
+    <guid isPermaLink="false">CAS-0279255</guid>
+    <pubDate>Tue, 08 Dec 2026 15:14:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar pe o stradă mai îngustă de 6 m, pe raza indicatorului oprirea interzisă și îngreunează accesul în parcare</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279254</link>
+    <guid isPermaLink="false">CAS-0279254</guid>
+    <pubDate>Tue, 08 Dec 2026 15:03:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism parcat neregulamentar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279253</link>
+    <guid isPermaLink="false">CAS-0279253</guid>
+    <pubDate>Tue, 08 Dec 2026 15:02:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare neregulamentară pe trotoar acelasi loc in fiecare zi mașinile se înmulțesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279252</link>
+    <guid isPermaLink="false">CAS-0279252</guid>
+    <pubDate>Tue, 08 Dec 2026 15:01:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturisme parcate pe trotuar, blocheaza accesul la trecerea pentru pietoni, ne contruntam cu aceasta situatie zilnic de mai bine de 2 saptamani. Mai ales dupa ora 18:00 si pana la 10:00 dimineata.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279251</link>
     <guid isPermaLink="false">CAS-0279251</guid>
     <pubDate>Tue, 08 Dec 2026 15:00:59 GMT</pubDate>
@@ -526,39 +558,6 @@ Adrian Penu</description>
     <description>Buna ziua . Trebuie luate masuri URGENT nu putem merge cu copii la Gradinita fara sa intram cu ceva noroc animal in incinta .
 
 Răspuns: conexat la sesizarea nr.457464/2026 - se va formula un singur răspuns</description>
-  </item>
-  <item>
-    <title>Animale de companie · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279193</link>
-    <guid isPermaLink="false">CAS-0279193</guid>
-    <pubDate>Tue, 08 Dec 2026 09:34:59 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Str Patriotilor nr 8 imobil PM12 SCARILE 1...5.Doamneler ....Domnilor NU SE MAI POATE ZILNIC COPII CALCA IN MIZERIA ANIMALELOR....DORM O MOBILIZARE TOATE TROTUARELW DE PE Patriotilor arata ca în poze ....păcat ca nu pot incarca mai multe poze ...Va rugam  faceți ceva concret.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279192</link>
-    <guid isPermaLink="false">CAS-0279192</guid>
-    <pubDate>Tue, 08 Dec 2026 09:22:00 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Buna ziua,
-Va rugam sa retrasati marcajele din zona parcarii de resedinta de pe Bd Nicolae Grigorescu nr 27-28-29-30</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279191</link>
-    <guid isPermaLink="false">CAS-0279191</guid>
-    <pubDate>Tue, 08 Dec 2026 09:05:06 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Revenire la sesizarea CAS-0266767 din 14/10/26. Nici pana in ziua de astazi nu s a luat nicio masura pentru a delimita caile de acces in imobil si a impiedica parcarea masinilor care blocheaza atat intrarile pietonale, cat si accesul la locurile de parcare ale blocului. Mi s a raspuns ca se va trimite echipa pentru marcaj stradal corespunzator acum 1 luna. Rog urgentare situatie. Va las nr de tel sa fiu contactat cand ajunge echipa. 0746135269 Sorin Istrate, presedinte Asoc de Prop Ion Minulescu 49a</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279190</link>
-    <guid isPermaLink="false">CAS-0279190</guid>
-    <pubDate>Tue, 08 Dec 2026 09:02:14 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Vă rugăm să remediați problema iluminatului stradal de pe Bld Theodor Pallady intersecție cu strada Balta Albina. Toata strada este in intuneric (mai ales ca se afla o scoala si un liceu acolo) si sectiunea bulevardului  până la benzinaria Mol. Este intuneric complet, abia vezi pe unde calci.</description>
   </item>
 </channel>
 </rss>
