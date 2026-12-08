@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T09:30:55.693Z",
-  "lastChange": "2026-12-08T09:30:55.693Z",
+  "lastRun": "2026-12-08T09:45:38.533Z",
+  "lastChange": "2026-12-08T09:45:38.533Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2330,
-    "added": 1,
+    "fetched": 2265,
+    "added": 2,
     "updated": 1,
     "removed": 0,
     "changes": 3
   },
   "totals": {
-    "incidents": 49774,
-    "open": 2001,
+    "incidents": 49776,
+    "open": 2002,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T09:30:55.693Z",
+    "asOf": "2026-12-08T09:45:38.533Z",
     "days": 30,
-    "open": 2001,
+    "open": 2002,
     "total": 242,
     "byCategory": {
       "2": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 1,
+        "open": 3,
         "n": 0
       },
       "16": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 468,
+        "open": 467,
         "n": 2
       },
       "32": {
