@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279349</link>
+    <guid isPermaLink="false">CAS-0279349</guid>
+    <pubDate>Tue, 08 Dec 2026 20:58:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279300</link>
     <guid isPermaLink="false">CAS-0279300</guid>
@@ -589,14 +597,6 @@ Multumesc</description>
     <description>Buna seara
 Autoturisme sunt parcate sistematic in zona oprire interzisa si pe trotuar.
 Multumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278081</link>
-    <guid isPermaLink="false">CAS-0278081</guid>
-    <pubDate>Wed, 02 Dec 2026 17:50:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare zilnica in buza trecerii, luati masuri pana nu se intampla vreo tragedie</description>
   </item>
 </channel>
 </rss>
