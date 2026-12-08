@@ -6,7 +6,17 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Verificări construcții/Lucrări neautorizate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279335</link>
+    <guid isPermaLink="false">CAS-0279335</guid>
+    <pubDate>Tue, 08 Dec 2026 19:29:19 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Presedintele de bloc, Doamna Dragomir a dat aviz de constructie a tubulaturii restaurantului de la parter pe fatada blocului, in mod ilegal, fara a avea vreo semnatura de la asociatia de locatatri in acest sens asa cum ar fi trebuit conform art. 38 din legea 196/2018,
+
+Mentionez am mai depus o sesizare in acest sens (422120 / 09.11.2026) la care am primit raspuns de &quot;solutionat&quot; fara a primii insa vreo explicatie. Va rog sa imi confirmati ca dna Dragomir a emis acest aviz in mod ilegal pentru a putea lua actiune juridica impotriva dansei in continuare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279333</link>
     <guid isPermaLink="false">CAS-0279333</guid>
     <pubDate>Tue, 08 Dec 2026 19:15:34 GMT</pubDate>
@@ -14,7 +24,7 @@
     <description>Auto blocheaza trotuarul</description>
   </item>
   <item>
-    <title>Comerț stradal neautorizat · Noua · Baba Novac</title>
+    <title>Comerț stradal neautorizat · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279332</link>
     <guid isPermaLink="false">CAS-0279332</guid>
     <pubDate>Tue, 08 Dec 2026 19:14:17 GMT</pubDate>
@@ -512,16 +522,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278994</link>
-    <guid isPermaLink="false">CAS-0278994</guid>
-    <pubDate>Mon, 07 Dec 2026 12:30:02 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar. In spate la Decebal peste tot dai de masini parcate pe trotuar care impiedica circulatia cu carucior de copil mic.
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE NU SE MAI CONFIRMA</description>
   </item>
 </channel>
 </rss>
