@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279127</link>
+    <guid isPermaLink="false">CAS-0279127</guid>
+    <pubDate>Mon, 07 Dec 2026 23:55:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279110</link>
     <guid isPermaLink="false">CAS-0279110</guid>
@@ -581,16 +589,6 @@ Vă mulțumim!</description>
     <category>Toaletare/Tăiere arbori</category>
     <description>Aleile fără nume, adiacente străzii Buga, ce înconjoară grădinița 239B, de când a fost pavată (aleea dintre grădiniță și Blocul G6 din strada Fildesului nr 2) la solicitarea asociației de proprietari, a devenit un circuit de mașini care trec destul de tare, ținând cont ca scările blocului au direct ieșire pe aleea pavată. Prin urmare, solicităm marcarea cu interzis cu excepția riveranilor la începutul acestor alei ( de o parte și de alta a grădiniței)
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278676</link>
-    <guid isPermaLink="false">CAS-0278676</guid>
-    <pubDate>Sat, 05 Dec 2026 15:38:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar pe raza indicatorului oprirea interzisă și pe o stradă cu sens unic mai îngustă de 6 m
-
-Răspuns: auto a parasit locatia </description>
   </item>
 </channel>
 </rss>
