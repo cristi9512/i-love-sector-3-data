@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279189</link>
+    <guid isPermaLink="false">CAS-0279189</guid>
+    <pubDate>Tue, 08 Dec 2026 08:59:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>NU EXISTA TRECERE DE PIETONI!Este inadmisibil cum au lasat dupa terminatea lucrarilor,pietonii pot muri pentru ca masinile circula cu viteza mare si nu cedeaza trecerea persoanelor de pe trotuar!</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279186</link>
+    <guid isPermaLink="false">CAS-0279186</guid>
+    <pubDate>Tue, 08 Dec 2026 08:52:24 GMT</pubDate>
+    <category>Altele</category>
+    <description>Marcaj pentru nevăzători încălcat.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279180</link>
     <guid isPermaLink="false">CAS-0279180</guid>
@@ -555,24 +571,6 @@ Răspuns: au fost luate masurile legale</description>
     <pubDate>Sat, 05 Dec 2026 20:00:39 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278719</link>
-    <guid isPermaLink="false">CAS-0278719</guid>
-    <pubDate>Sat, 05 Dec 2026 18:16:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina este parcata ilegal si incurca circulatia</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278708</link>
-    <guid isPermaLink="false">CAS-0278708</guid>
-    <pubDate>Sat, 05 Dec 2026 17:20:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 INTRUCAT LOCUL DE PARCARE OCUPAT ESTE NOMINAL . </description>
   </item>
 </channel>
 </rss>

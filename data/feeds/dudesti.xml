@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279182</link>
+    <guid isPermaLink="false">CAS-0279182</guid>
+    <pubDate>Tue, 08 Dec 2026 08:46:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina este lasata in intesectie efectiv pe strada</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279164</link>
     <guid isPermaLink="false">CAS-0279164</guid>
@@ -601,16 +609,6 @@ Răspuns: Buna ziua, am verificat aspectele sesizate de catre dvs, auto la care 
     <pubDate>Wed, 02 Dec 2026 08:20:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe trotuar pe Blvd burebista langa gradinita little princess</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277957</link>
-    <guid isPermaLink="false">CAS-0277957</guid>
-    <pubDate>Wed, 02 Dec 2026 07:55:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar pe Blvd burebista langa gradinita little princess
-
-Răspuns: Auto a parasit locatia.</description>
   </item>
 </channel>
 </rss>
