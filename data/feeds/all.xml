@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279198</link>
+    <guid isPermaLink="false">CAS-0279198</guid>
+    <pubDate>Tue, 08 Dec 2026 10:13:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279197</link>
+    <guid isPermaLink="false">CAS-0279197</guid>
+    <pubDate>Tue, 08 Dec 2026 10:04:49 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua!
+Revin cu solicitatea de taiere bucatii din arborele care a cazut in data de 08.12.2026 (bucata de copac marcat cu &quot;x&quot; de catre colegii dvs in data de 07.12.2026) situat spatele blocului L122 , str. Matei Basarab nr 96, cod parcare 270_ - in dreptul locului de parcare nr.16.
+Va rog sa-mi comunicati in cat timp se poate face taierea, pentru ca de o luna nu am unde sa parchez masina (chiar daca am platit locul de parcare)
+Tel 0724.539.099
+Adrian Penu</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Industriilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279196</link>
     <guid isPermaLink="false">CAS-0279196</guid>
@@ -22,12 +42,14 @@
     <description>Parcare neregulamentara, intrare in parc</description>
   </item>
   <item>
-    <title>Animale de companie · În lucru · Sălăjan</title>
+    <title>Animale de companie · Rezolvată intern · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279194</link>
     <guid isPermaLink="false">CAS-0279194</guid>
     <pubDate>Tue, 08 Dec 2026 09:36:38 GMT</pubDate>
     <category>Animale de companie</category>
-    <description>Buna ziua . Trebuie luate masuri URGENT nu putem merge cu copii la Gradinita fara sa intram cu ceva noroc animal in incinta .</description>
+    <description>Buna ziua . Trebuie luate masuri URGENT nu putem merge cu copii la Gradinita fara sa intram cu ceva noroc animal in incinta .
+
+Răspuns: conexat la sesizarea nr.457464/2026 - se va formula un singur răspuns</description>
   </item>
   <item>
     <title>Animale de companie · În lucru · Sălăjan</title>
@@ -535,27 +557,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 08 20 ,INSA AUTOTUR
     <pubDate>Tue, 08 Dec 2026 05:47:09 GMT</pubDate>
     <category>Străzi</category>
     <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 505 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!.......................</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279138</link>
-    <guid isPermaLink="false">CAS-0279138</guid>
-    <pubDate>Tue, 08 Dec 2026 05:34:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279137</link>
-    <guid isPermaLink="false">CAS-0279137</guid>
-    <pubDate>Tue, 08 Dec 2026 05:24:27 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună ziua.
-Sunt Președinte la Asociația de Proprietari, Aieea Budacu,nr.3,bl. M5.Avem o problemă cu iluminatul stradal de pe spatele blocului care nu funcționează.Vă rugăm să trimiteți o echipă de intervenție pentru a remedia acest fapt.Țin să menționez, că același lucru a fost și pe fața blocului dar care a fost soluționat, după ce D-nul Primar a fost la Adunarea care a fost la capătul blocului.
-Vă mulțumesc.
-Cu stimă.</description>
   </item>
 </channel>
 </rss>
