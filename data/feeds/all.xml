@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279241</link>
+    <guid isPermaLink="false">CAS-0279241</guid>
+    <pubDate>Tue, 08 Dec 2026 14:29:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Se parchează iarăși neregulamentar pe Strada Patriotului nr 1, în dreptul scării E și D. Practic nu se poate ieși cu mașina din locurile de parcare.
+Acum este parcat un mini camion care practic blochează accesul în/din locurile de parcare. La telefon nu răspunde, a trebuit să sun vecinul de pe locul de parcare alăturat pentru a muta puțin mașina și a putea iesi din locul de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279240</link>
+    <guid isPermaLink="false">CAS-0279240</guid>
+    <pubDate>Tue, 08 Dec 2026 14:27:34 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua, as dori sa stiu ce s-a intamplat cu locul 24 de pe Eufrosina Popescu 54.Locul era nenominal. De ce nu mai este nenominal?
+Multumesc.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279237</link>
     <guid isPermaLink="false">CAS-0279237</guid>
@@ -168,7 +186,7 @@ Va multumesc !</description>
 Cand veți face intervenția?</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279220</link>
     <guid isPermaLink="false">CAS-0279220</guid>
     <pubDate>Tue, 08 Dec 2026 12:44:44 GMT</pubDate>
@@ -178,7 +196,9 @@ Cand veți face intervenția?</description>
 in perimetrul străzii Aleea Buhuși înspre școală 116 și adiacent, vedeți că circula colindători CU  BOXA DATA TARE. 
 Pe legea 92/2026 consider că nu respectă liniștea publică și va rog sa luați măsuri. 
 
-Mulțumesc!</description>
+Mulțumesc!
+
+Răspuns: Din verificarile efectuate, grupul de colindatori nu a mai fost depistat in locatie. S-a patrulat pe strazile Buhuși, Gura Ialomiței, Fetești fara a fi identificate persoanele în cauză. Pe viitor, pentru operativitate, atunci când se petrec fapte care încalcă prevederile legale privind normele de convieţuire socială, a ordinii şi liniştii publice, vă recomandăm să apelați fie la Secția 13 Poliție la telefon 021-315.35.34 (centrala Ministerului Afacerilor Interne), fie dispeceratul direcției noastre la telefon 021-9543, apelurile telefonice prin care se reclamă tulburarea liniștii publice având prioritate în intervanția polițiștilor locali.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
@@ -545,25 +565,6 @@ Chiar nu l-ati verificat inainte sa dati banii pe prostia  aia de implemantare c
     <pubDate>Tue, 08 Dec 2026 08:34:18 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Accesul in parcarea subterana Decebal se face printre aceste gunoaie de cel putin o saptamana</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279179</link>
-    <guid isPermaLink="false">CAS-0279179</guid>
-    <pubDate>Tue, 08 Dec 2026 08:29:09 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Bună ziua,
-Avem colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI A FOST IDENTIFICAT GRUPUL DE COLINDATORI CARE UTILIZA O BOXA PENTRU REDAREA MUZICII . MENTIONAM FAPTUL CA PERSOANELE AU FOST AVERTIZATE VERBAL ,LE-AU FOST ADUSE LA CUNOSTINTA PREVEDERILE LEGALE SI AU PARASIT LOCATIA IN PREZENTA NOASTRA.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279178</link>
-    <guid isPermaLink="false">CAS-0279178</guid>
-    <pubDate>Tue, 08 Dec 2026 08:26:15 GMT</pubDate>
-    <category>Străzi</category>
-    <description>strada dristorului 96 bloc 17 în față la firma Generali în rond este o țeavă cu apă spartă se strânge apă încontinuu</description>
   </item>
 </channel>
 </rss>
