@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279358</link>
+    <guid isPermaLink="false">CAS-0279358</guid>
+    <pubDate>Tue, 08 Dec 2026 22:29:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-6, precum și pentru zonele B-11,B-5,B-7,C-1,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279357</link>
     <guid isPermaLink="false">CAS-0279357</guid>
@@ -564,18 +572,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <pubDate>Tue, 08 Dec 2026 17:46:56 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279298</link>
-    <guid isPermaLink="false">CAS-0279298</guid>
-    <pubDate>Tue, 08 Dec 2026 17:46:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol care semnalizeaza locul de parcare ca fiind nenominal, lipseste.
-Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
   </item>
 </channel>
 </rss>
