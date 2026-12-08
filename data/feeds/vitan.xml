@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279131</link>
+    <guid isPermaLink="false">CAS-0279131</guid>
+    <pubDate>Tue, 08 Dec 2026 01:11:56 GMT</pubDate>
+    <category>Altele</category>
+    <description>Stâlp iluminat stradal nefuncțional.</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279106</link>
     <guid isPermaLink="false">CAS-0279106</guid>
@@ -615,16 +623,6 @@ Răspuns: Auto a parasit locatia.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: au fost luate masurile legae</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277911</link>
-    <guid isPermaLink="false">CAS-0277911</guid>
-    <pubDate>Tue, 01 Dec 2026 20:37:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AJUNSI  LA FATA LOCULUI AM CONSTATAT CA AUTO B 07 LTZ OCUPA ILEGAL UN LOC DE PARCARE NENOMINAL, DREPT PENTRU CARE AM INTOCMIT DOCUMENTATIA IN VEDEREA SANCTIONARII ULTERIOARE.</description>
   </item>
 </channel>
 </rss>
