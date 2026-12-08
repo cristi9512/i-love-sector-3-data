@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279361</link>
+    <guid isPermaLink="false">CAS-0279361</guid>
+    <pubDate>Tue, 08 Dec 2026 22:46:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279360</link>
     <guid isPermaLink="false">CAS-0279360</guid>
     <pubDate>Tue, 08 Dec 2026 22:38:19 GMT</pubDate>
@@ -339,12 +347,15 @@ Răspuns: Buna seara,
 La data si ora efectuarii verificarilor, aspectele sesizate se confirma, autoturismul reclamat detine tarif orar achitat.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279326</link>
     <guid isPermaLink="false">CAS-0279326</guid>
     <pubDate>Tue, 08 Dec 2026 18:53:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul O........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -358,12 +369,15 @@ Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279324</link>
     <guid isPermaLink="false">CAS-0279324</guid>
     <pubDate>Tue, 08 Dec 2026 18:52:35 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -576,14 +590,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO B60FUD CE FACEA
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279301</link>
-    <guid isPermaLink="false">CAS-0279301</guid>
-    <pubDate>Tue, 08 Dec 2026 18:01:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
 </channel>
 </rss>
