@@ -5185,3 +5185,6 @@
 {"at":"2026-12-08T16:45:38.352Z","ticket":"CAS-0279286","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-08T16:45:38.352Z","ticket":"CAS-0279287","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-08T16:45:38.352Z","ticket":"CAS-0279285","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T17:01:08.421Z","ticket":"CAS-0279242","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T17:01:08.421Z","ticket":"CAS-0279242","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T17:01:08.421Z","ticket":"CAS-0279242","field":"reply","from":"","to":"Nespecificat Registratura  Sesizarea dumneavoastră a fost preluată și verificată la ora 18.40, autovehiculul la care faceți referire nemaifiind identificat în locație. Locul de parcare evidențiat prin panșa foto - nenominal nr.80 marcat la sol B-12, din bateria 153 sistematizată în str. Postăvarul nr.9, era liber."}
