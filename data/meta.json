@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T10:15:38.005Z",
-  "lastChange": "2026-12-08T10:15:38.005Z",
+  "lastRun": "2026-12-08T10:31:02.649Z",
+  "lastChange": "2026-12-08T10:31:02.649Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2520,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2496,
+    "added": 3,
+    "updated": 0,
     "removed": 0,
-    "changes": 6
+    "changes": 0
   },
   "totals": {
-    "incidents": 49780,
-    "open": 2003,
+    "incidents": 49783,
+    "open": 2006,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T10:15:38.005Z",
+    "asOf": "2026-12-08T10:31:02.649Z",
     "days": 30,
-    "open": 2003,
+    "open": 2006,
     "total": 242,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 386,
+        "open": 387,
         "n": 57
       },
       "11": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 16,
+        "open": 17,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 467,
+        "open": 468,
         "n": 2
       },
       "32": {
