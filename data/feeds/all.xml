@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279130</link>
+    <guid isPermaLink="false">CAS-0279130</guid>
+    <pubDate>Tue, 08 Dec 2026 00:26:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279129</link>
+    <guid isPermaLink="false">CAS-0279129</guid>
+    <pubDate>Tue, 08 Dec 2026 00:17:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279128</link>
     <guid isPermaLink="false">CAS-0279128</guid>
@@ -551,22 +567,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul D........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279070</link>
-    <guid isPermaLink="false">CAS-0279070</guid>
-    <pubDate>Mon, 07 Dec 2026 17:37:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto staționate neregulamentar</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279069</link>
-    <guid isPermaLink="false">CAS-0279069</guid>
-    <pubDate>Mon, 07 Dec 2026 17:36:50 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua, as dori instalarea unor limitatoare de viteaza pe Strada Lacul Greaca deoarece se circula cu viteza, inainte erau instalate dar s-au degradat si au fost scoase</description>
   </item>
 </channel>
 </rss>
