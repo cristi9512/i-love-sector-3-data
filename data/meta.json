@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T12:45:38.971Z",
-  "lastChange": "2026-12-08T12:45:38.971Z",
+  "lastRun": "2026-12-08T13:01:13.481Z",
+  "lastChange": "2026-12-08T13:01:13.481Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2793,
+    "fetched": 2320,
     "added": 1,
-    "updated": 35,
+    "updated": 4,
     "removed": 0,
-    "changes": 105
+    "changes": 10
   },
   "totals": {
-    "incidents": 49802,
-    "open": 1917,
+    "incidents": 49803,
+    "open": 1915,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T12:45:38.971Z",
+    "asOf": "2026-12-08T13:01:13.481Z",
     "days": 30,
-    "open": 1917,
-    "total": 235,
+    "open": 1915,
+    "total": 233,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -68,8 +68,8 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 362,
-        "n": 53
+        "open": 359,
+        "n": 51
       },
       "11": {
         "name": "Parcuri",
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 163,
+        "open": 164,
         "n": 1
       },
       "15": {

@@ -6,7 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Ordine și liniște publică · Noua · Balta Albă - Titan</title>
+    <title>Toaletare/Tăiere arbori · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279221</link>
+    <guid isPermaLink="false">CAS-0279221</guid>
+    <pubDate>Tue, 08 Dec 2026 13:00:17 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Bună ziua! Sunt Enache Petru și am solicitat cu mult timp in urmă, toaletarea unor arbori de pe Aleea Școlarilor 12,, bl.S25. Condițiile puse de dumneavoastră sunt îndeplinite de mult, respectiv avizul PMB(13149/192070/03.12.2025), precum și stagnarea vegetației.
+Cand veți face intervenția?</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279220</link>
     <guid isPermaLink="false">CAS-0279220</guid>
     <pubDate>Tue, 08 Dec 2026 12:44:44 GMT</pubDate>
@@ -552,14 +561,6 @@ Răspuns: au fost aplicate instiintar</description>
     <pubDate>Tue, 08 Dec 2026 07:00:03 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Nu putem intra pe strada din cauza parcarii eregulaentare</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279161</link>
-    <guid isPermaLink="false">CAS-0279161</guid>
-    <pubDate>Tue, 08 Dec 2026 06:59:47 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>b285raf este abandonată în dreptul unei treceri de pietoni de peste 2-3 luni.</description>
   </item>
 </channel>
 </rss>
