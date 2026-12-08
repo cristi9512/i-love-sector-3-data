@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T18:15:42.020Z",
-  "lastChange": "2026-12-08T18:15:42.020Z",
+  "lastRun": "2026-12-08T18:30:49.217Z",
+  "lastChange": "2026-12-08T18:30:49.217Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2580,
-    "added": 5,
-    "updated": 10,
+    "fetched": 2746,
+    "added": 6,
+    "updated": 13,
     "removed": 0,
-    "changes": 30
+    "changes": 39
   },
   "totals": {
-    "incidents": 49885,
-    "open": 1965,
+    "incidents": 49891,
+    "open": 1958,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T18:15:42.020Z",
+    "asOf": "2026-12-08T18:30:49.217Z",
     "days": 30,
-    "open": 1965,
+    "open": 1958,
     "total": 240,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 57,
+        "open": 59,
         "n": 7
       },
       "3": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 206,
+        "open": 205,
         "n": 15
       },
       "10": {
         "name": "Străzi",
-        "open": 355,
+        "open": 353,
         "n": 53
       },
       "11": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 476,
+        "open": 471,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 12,
+        "open": 11,
         "n": 1
       }
     }
