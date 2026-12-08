@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279192</link>
+    <guid isPermaLink="false">CAS-0279192</guid>
+    <pubDate>Tue, 08 Dec 2026 09:22:00 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua,
+Va rugam sa retrasati marcajele din zona parcarii de resedinta de pe Bd Nicolae Grigorescu nr 27-28-29-30</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279191</link>
     <guid isPermaLink="false">CAS-0279191</guid>
@@ -245,12 +254,14 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AUTOTURISMUL A FOST I
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AUTOTURISMUL A FOST IDENTIFICAT LA LOCATIA INDICATA ,IAR CONDUCATORUL AUTO S-A PREZENTAT LA FATA LOCULUI, FIIND IDENTIFICAT SI SANCTIONAT CONTRAVENTIONAL ,CONFORM PREVEDERILOR LEGALE IN VIGOARE. VA MULTUMIM!</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279165</link>
     <guid isPermaLink="false">CAS-0279165</guid>
     <pubDate>Tue, 08 Dec 2026 07:03:04 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Nu putem intra pe strada din cauza parcari neregulamentare</description>
+    <description>Nu putem intra pe strada din cauza parcari neregulamentare
+
+Răspuns: au fost aplicate instiintar</description>
   </item>
   <item>
     <title>Străzi · În lucru · Dudeşti</title>
@@ -543,16 +554,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 07 30 ,INSA AUTOTURIS
     <pubDate>Tue, 08 Dec 2026 04:04:48 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Teren insalubru</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279132</link>
-    <guid isPermaLink="false">CAS-0279132</guid>
-    <pubDate>Tue, 08 Dec 2026 01:49:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna dimineata. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform hcls3 nr 346/2022. Ulterior identificarii proprietarului,i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
 </channel>
 </rss>
