@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279153</link>
+    <guid isPermaLink="false">CAS-0279153</guid>
+    <pubDate>Tue, 08 Dec 2026 06:40:00 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Iluminat deficitar in fata Blocului D3B, Scara A.
+3 stalpi nu mai functioneaza</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279148</link>
+    <guid isPermaLink="false">CAS-0279148</guid>
+    <pubDate>Tue, 08 Dec 2026 06:37:28 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Capac de canal nesecurizat, am mai facut o sesizare si s-a precizat ca nu s-a observat nici un defect la nici un capac. Este intrarea pe Aleea Fizicienilor, de pe strada Fizicienilor.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279144</link>
     <guid isPermaLink="false">CAS-0279144</guid>
@@ -589,26 +606,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Sat, 05 Dec 2026 20:57:42 GMT</pubDate>
     <category>Altele</category>
     <description>În urma cu o luna și ceva, cineva a scos un stalpisor de metal de aici și de atunci intră constant mașini pe trotuarul nou pavat, stau puțin, aduc degradare pavajul ui, vin altele și tot asa. Ar trebui sa se instaleze alt stalp de metal.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278730</link>
-    <guid isPermaLink="false">CAS-0278730</guid>
-    <pubDate>Sat, 05 Dec 2026 19:56:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: au fost luate masurile legale</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278726</link>
-    <guid isPermaLink="false">CAS-0278726</guid>
-    <pubDate>Sat, 05 Dec 2026 19:33:30 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-8, precum și pentru zonele A-10,B-10,B-4,B-7,B-9,
-
-Răspuns: sesizare incompleta </description>
   </item>
 </channel>
 </rss>

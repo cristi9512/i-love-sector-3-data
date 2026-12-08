@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Mașini abandonate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279152</link>
+    <guid isPermaLink="false">CAS-0279152</guid>
+    <pubDate>Tue, 08 Dec 2026 06:39:46 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>nu s a mai miscat de cel putin 1 luna</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279149</link>
+    <guid isPermaLink="false">CAS-0279149</guid>
+    <pubDate>Tue, 08 Dec 2026 06:37:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcat pe trecere</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279145</link>
     <guid isPermaLink="false">CAS-0279145</guid>
     <pubDate>Tue, 08 Dec 2026 06:20:55 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA  LA ORA 08 25 ,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE ,MOTIV PENTRU CARE A FOST INTOCMIT  PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE ,URMAND A FI APLICATE MASURILE LEGALE  CE SE IMPUN IN ASTFEL DE SITUATII .</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -592,22 +610,6 @@ Răspuns: SESIZAREA SE CONFIRMA CU MENTIUNEA CA AUTOTURISMUL SE AFLA PARCAT PE U
     <pubDate>Sat, 05 Dec 2026 16:07:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcata pe strada, fara plata parcare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278681</link>
-    <guid isPermaLink="false">CAS-0278681</guid>
-    <pubDate>Sat, 05 Dec 2026 16:06:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcata pe strada, fara plata parcare</description>
-  </item>
-  <item>
-    <title>Rampe de acces persoane cu dizabilitati · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278678</link>
-    <guid isPermaLink="false">CAS-0278678</guid>
-    <pubDate>Sat, 05 Dec 2026 16:02:27 GMT</pubDate>
-    <category>Rampe de acces persoane cu dizabilitati</category>
-    <description>blocheaza rampa acces trotuar</description>
   </item>
 </channel>
 </rss>
