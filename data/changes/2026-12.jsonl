@@ -4717,3 +4717,6 @@
 {"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-08T07:01:02.374Z","ticket":"CAS-0279141","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2026-12-08T07:15:38.050Z","ticket":"CAS-0279162","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T07:15:38.050Z","ticket":"CAS-0279163","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T07:15:38.050Z","ticket":"CAS-0279161","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
