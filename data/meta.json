@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T19:01:02.631Z",
-  "lastChange": "2026-12-08T19:01:02.631Z",
+  "lastRun": "2026-12-08T19:15:38.936Z",
+  "lastChange": "2026-12-08T19:15:38.936Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2424,
-    "added": 8,
+    "fetched": 2655,
+    "added": 6,
     "updated": 3,
     "removed": 0,
     "changes": 9
   },
   "totals": {
-    "incidents": 49907,
-    "open": 1964,
+    "incidents": 49913,
+    "open": 1967,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T19:01:02.631Z",
+    "asOf": "2026-12-08T19:15:38.936Z",
     "days": 30,
-    "open": 1964,
+    "open": 1967,
     "total": 238,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 70,
+        "open": 68,
         "n": 7
       },
       "3": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 346,
+        "open": 347,
         "n": 51
       },
       "11": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "18": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 474,
+        "open": 477,
         "n": 2
       },
       "32": {
