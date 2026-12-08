@@ -5151,3 +5151,7 @@
 {"at":"2026-12-08T13:45:49.114Z","ticket":"CAS-0279224","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T13:45:49.114Z","ticket":"CAS-0279224","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-08T13:45:49.114Z","ticket":"CAS-0279224","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE, ESTE ACHITAT TARIFUL ORR . "}
+{"at":"2026-12-08T14:01:01.691Z","ticket":"CAS-0279230","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-08T14:01:01.691Z","ticket":"CAS-0279218","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T14:01:01.691Z","ticket":"CAS-0279218","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-08T14:01:01.691Z","ticket":"CAS-0279218","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 17.50, autovehiculul la care faceți referire nemaifiind identificat în locație. Pe locul de parcare evidențiat prin panșa foto - nenominal nmarcat la sol B-12, din bateria 364 sistematizată în bd. 1 Decembrie nr.52, era parcat un alt autoturism cu autorizație valabilă."}
