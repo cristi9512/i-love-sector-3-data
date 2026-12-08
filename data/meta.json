@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-08T23:01:12.843Z",
-  "lastChange": "2026-12-08T23:01:12.843Z",
+  "lastRun": "2026-12-08T23:30:49.456Z",
+  "lastChange": "2026-12-08T23:30:49.456Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2159,
+    "fetched": 2325,
     "added": 1,
-    "updated": 2,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 49941,
-    "open": 1959,
+    "incidents": 49942,
+    "open": 1957,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-08T23:01:12.843Z",
+    "asOf": "2026-12-08T23:30:49.456Z",
     "days": 30,
-    "open": 1959,
+    "open": 1957,
     "total": 244,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 51,
+        "open": 48,
         "n": 7
       },
       "3": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 28,
+        "open": 29,
         "n": 2
       },
       "13": {

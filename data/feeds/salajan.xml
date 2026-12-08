@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279362</link>
+    <guid isPermaLink="false">CAS-0279362</guid>
+    <pubDate>Tue, 08 Dec 2026 23:19:04 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua,
+
+În data de 28.11.2026 am înregistrat sesizarea cu numărul CAS-0277423, în cadrul căreia am menționat faptul că dețin autorizația de parcare nr. 442069/an 2026, aferentă locului de parcare nominal nr. 40, cod parcare 1401.
+
+Prin sesizarea respectivă am solicitat eliminarea indicelui B6, aferent locurilor de parcare nenominale din zona mea, având în vedere că autorizația pe care o dețin este pentru un loc de parcare nominal.
+
+De la data înregistrării sesizării și până în prezent, am reușit să parchez pe locul meu o singură dată. Din cauza programului de lucru, ajung acasă în mod obișnuit în jurul orelor 01:00–02:00, iar de fiecare dată găsesc locul ocupat.
+
+Nu consider normal să fiu nevoită să contactez proprietarii mașinilor respective la ore atât de târzii, cu atât mai mult cu cât majoritatea autoturismelor nu au afișat un număr de telefon. În aceste condiții, singura alternativă ar fi să apelez zilnic la Poliția Locală pentru eliberarea propriului loc de parcare?
+
+Vă rog să analizați și să soluționați această situație în cel mai scurt timp posibil. Nu mi se pare normal să achit contravaloarea unui loc de parcare nominal, fără să pot beneficia efectiv de acesta, fiind nevoită fie să ocup un loc nenominal, fie să pierd zilnic timp căutând un alt loc de parcare.
+
+Vă rog să îmi comunicați și măsurile care pot fi luate pentru a preveni ocuparea abuzivă a locului de parcare pentru care dețin autorizație valabilă.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279361</link>
     <guid isPermaLink="false">CAS-0279361</guid>
@@ -14,20 +36,24 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279360</link>
     <guid isPermaLink="false">CAS-0279360</guid>
     <pubDate>Tue, 08 Dec 2026 22:38:19 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS3 nr 346/20222. Ulterior identificarii proprietarului autovehiculului i se va aplica sanctiunea prevazuta de actul normativ .</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279359</link>
     <guid isPermaLink="false">CAS-0279359</guid>
     <pubDate>Tue, 08 Dec 2026 22:32:05 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor auto reclamat detine autorizatie locuri de parcare nenominale in zona indicata. Va rugam pe viitor verificati corect numerele de inmatriculare, in caz contrar alarmarea nejustificata a fortelor de ordine se sanctioneaza conform legii 61/1991R.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -563,16 +589,6 @@ Răspuns: Sesizrea dumneavoastră a fost verificată, autoturisul la care faceț
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278890</link>
-    <guid isPermaLink="false">CAS-0278890</guid>
-    <pubDate>Sun, 06 Dec 2026 18:36:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
   </item>
 </channel>
 </rss>
