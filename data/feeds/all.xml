@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Baba Novac</title>
+    <title>Străzi · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279191</link>
+    <guid isPermaLink="false">CAS-0279191</guid>
+    <pubDate>Tue, 08 Dec 2026 09:05:06 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Revenire la sesizarea CAS-0266767 din 14/10/26. Nici pana in ziua de astazi nu s a luat nicio masura pentru a delimita caile de acces in imobil si a impiedica parcarea masinilor care blocheaza atat intrarile pietonale, cat si accesul la locurile de parcare ale blocului. Mi s a raspuns ca se va trimite echipa pentru marcaj stradal corespunzator acum 1 luna. Rog urgentare situatie. Va las nr de tel sa fiu contactat cand ajunge echipa. 0746135269 Sorin Istrate, presedinte Asoc de Prop Ion Minulescu 49a</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279190</link>
+    <guid isPermaLink="false">CAS-0279190</guid>
+    <pubDate>Tue, 08 Dec 2026 09:02:14 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Vă rugăm să remediați problema iluminatului stradal de pe Bld Theodor Pallady intersecție cu strada Balta Albina. Toata strada este in intuneric (mai ales ca se afla o scoala si un liceu acolo) si sectiunea bulevardului  până la benzinaria Mol. Este intuneric complet, abia vezi pe unde calci.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279189</link>
     <guid isPermaLink="false">CAS-0279189</guid>
     <pubDate>Tue, 08 Dec 2026 08:59:46 GMT</pubDate>
@@ -92,13 +108,15 @@ Chiar nu l-ati verificat inainte sa dati banii pe prostia  aia de implemantare c
     <description>Accesul in parcarea subterana Decebal se face printre aceste gunoaie de cel putin o saptamana</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279179</link>
     <guid isPermaLink="false">CAS-0279179</guid>
     <pubDate>Tue, 08 Dec 2026 08:29:09 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Bună ziua,
-Avem colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu</description>
+Avem colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI A FOST IDENTIFICAT GRUPUL DE COLINDATORI CARE UTILIZA O BOXA PENTRU REDAREA MUZICII . MENTIONAM FAPTUL CA PERSOANELE AU FOST AVERTIZATE VERBAL ,LE-AU FOST ADUSE LA CUNOSTINTA PREVEDERILE LEGALE SI AU PARASIT LOCATIA IN PREZENTA NOASTRA.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Străzi · În lucru · Baba Novac</title>
@@ -535,24 +553,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 07 30 ,INSA AUTOTURIS
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna dimineata. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform hcls3 nr 346/2022. Ulterior identificarii proprietarului,i se va aplica sanctiunea prevazuta de actul normativ.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279131</link>
-    <guid isPermaLink="false">CAS-0279131</guid>
-    <pubDate>Tue, 08 Dec 2026 01:11:56 GMT</pubDate>
-    <category>Altele</category>
-    <description>Stâlp iluminat stradal nefuncțional.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279130</link>
-    <guid isPermaLink="false">CAS-0279130</guid>
-    <pubDate>Tue, 08 Dec 2026 00:26:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: SESIZAREA DUMNEAVOSTRA SE CONFIRMA AUTOTURISMUL LA CARE FACETI REFERIRE A FOST RIDICAT, LOC DE PARCARE ELIBERAT.</description>
   </item>
 </channel>
 </rss>
