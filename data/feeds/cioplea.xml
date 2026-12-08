@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279246</link>
+    <guid isPermaLink="false">CAS-0279246</guid>
+    <pubDate>Tue, 08 Dec 2026 14:48:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279243</link>
     <guid isPermaLink="false">CAS-0279243</guid>
@@ -597,17 +605,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
     <pubDate>Sun, 06 Dec 2026 05:44:20 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Crengi mari, suspendate, care pot cadea pe masini sau pietoni.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278757</link>
-    <guid isPermaLink="false">CAS-0278757</guid>
-    <pubDate>Sun, 06 Dec 2026 05:44:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ DIMINEAȚA,
-AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
   </item>
 </channel>
 </rss>
