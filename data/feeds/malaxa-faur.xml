@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279212</link>
+    <guid isPermaLink="false">CAS-0279212</guid>
+    <pubDate>Tue, 08 Dec 2026 11:56:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar in fata sifa fast food si a magazinelor auto, inclusiv exact in statia stb</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279168</link>
     <guid isPermaLink="false">CAS-0279168</guid>
@@ -197,12 +205,14 @@ Deasemenea, spatiul dintre autoturismul meu si cel de langa este foarte mic.
 Va rog sa analizati situatia si sa dispuneti scoaterea acestora in cel mai scurt timp posibil.</description>
   </item>
   <item>
-    <title>Trasare parcare · În lucru · Malaxa - Faur</title>
+    <title>Trasare parcare · Rezolvată Parţial · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278474</link>
     <guid isPermaLink="false">CAS-0278474</guid>
     <pubDate>Fri, 04 Dec 2026 15:00:23 GMT</pubDate>
     <category>Trasare parcare</category>
-    <description>bună ziua. locuiesc în zona cu B20 Lucrețiu Pătrășcanu -aleea textilistilor. marcajul cu locurile nenominale abia se disting, iar în unele locuri nu se mai disting deloc. dacă nu intru in aplicație de unde știu pe care loc parca? urgentati și trimiteți să marcheze.</description>
+    <description>bună ziua. locuiesc în zona cu B20 Lucrețiu Pătrășcanu -aleea textilistilor. marcajul cu locurile nenominale abia se disting, iar în unele locuri nu se mai disting deloc. dacă nu intru in aplicație de unde știu pe care loc parca? urgentati și trimiteți să marcheze.
+
+Răspuns: In curs de rezolvare vă comunicăm că am luat la cunoștință propunerile menționate. În funcție de graficul de lucru al echipei de trasări, precum și de condițiile meteorologice, echipa se va deplasa și în zona respectivă, în vederea verificării situației și a dispunerii măsurilor care se impun, după caz.           </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
@@ -590,16 +600,6 @@ Răspuns: AUTO IN CAUZA ARE TARIF ORAR PLĂTIT .</description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT  SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.20,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277451</link>
-    <guid isPermaLink="false">CAS-0277451</guid>
-    <pubDate>Sun, 29 Nov 2026 05:17:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Locul de parcare 21 este ocupat abuziv fara nr de telefon in geam
-
-Răspuns: AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU SE AFLA IN LOCATIE </description>
   </item>
 </channel>
 </rss>
