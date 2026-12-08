@@ -4563,3 +4563,6 @@
 {"at":"2026-12-08T03:01:02.361Z","ticket":"CAS-0279130","field":"status","from":"O","to":"C"}
 {"at":"2026-12-08T03:01:02.361Z","ticket":"CAS-0279130","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-08T03:01:02.361Z","ticket":"CAS-0279130","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA SE CONFIRMA AUTOTURISMUL LA CARE FACETI REFERIRE A FOST RIDICAT, LOC DE PARCARE ELIBERAT."}
+{"at":"2026-12-08T04:30:50.570Z","ticket":"CAS-0278743","field":"status","from":"O","to":"C"}
+{"at":"2026-12-08T04:30:50.570Z","ticket":"CAS-0278743","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-08T04:30:50.570Z","ticket":"CAS-0278743","field":"reply","from":"","to":"Trimis raspuns Sesizarea a fost verificată la data de 07.12.2026, ora 23:25, vehiculul reclamat nefiind găsit în locație. Pe locul de parcare din fotografia atașată era parcat un vehicul pentru care există autorizație de parcare loc nenominal. "}
