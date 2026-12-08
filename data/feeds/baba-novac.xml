@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279351</link>
+    <guid isPermaLink="false">CAS-0279351</guid>
+    <pubDate>Tue, 08 Dec 2026 21:19:30 GMT</pubDate>
+    <category>Străzi</category>
+    <description>asfalt ridicat in dreptul statie de autobuz care reprezinta un pericol pentru masini</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279350</link>
+    <guid isPermaLink="false">CAS-0279350</guid>
+    <pubDate>Tue, 08 Dec 2026 21:18:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279338</link>
     <guid isPermaLink="false">CAS-0279338</guid>
@@ -504,22 +520,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACET
     <pubDate>Mon, 07 Dec 2026 16:40:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autoturisme parcate pe trotuar, blocheaza tot trotuarul, fortand pietonii sa se deplaseze pe carosabil. Se intampla in fiecare seara de 2 saptamani.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279039</link>
-    <guid isPermaLink="false">CAS-0279039</guid>
-    <pubDate>Mon, 07 Dec 2026 16:26:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Este blocat trotuarul de masini parcate.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279032</link>
-    <guid isPermaLink="false">CAS-0279032</guid>
-    <pubDate>Mon, 07 Dec 2026 15:43:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto B20WIW ocupa neregulamentar un loc pentru persoanele cu dizabilitati fara a avea afisat vizibil legitimatie de parcare. Parcarea Decebal nivel -1, bateria 331</description>
   </item>
 </channel>
 </rss>
