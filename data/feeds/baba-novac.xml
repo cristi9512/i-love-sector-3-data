@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279583</link>
+    <guid isPermaLink="false">CAS-0279583</guid>
+    <pubDate>Wed, 09 Dec 2026 20:05:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279580</link>
     <guid isPermaLink="false">CAS-0279580</guid>
     <pubDate>Wed, 09 Dec 2026 20:00:04 GMT</pubDate>
@@ -15,7 +23,7 @@
 Va rugam veniti si luati masurile necesare</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279578</link>
     <guid isPermaLink="false">CAS-0279578</guid>
     <pubDate>Wed, 09 Dec 2026 19:59:16 GMT</pubDate>
@@ -567,14 +575,6 @@ Va rog sa luati masurile necesare pentru a mentine accesul liber la acea cale de
     <pubDate>Tue, 08 Dec 2026 15:14:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat neregulamentar pe o stradă mai îngustă de 6 m, pe raza indicatorului oprirea interzisă și îngreunează accesul în parcare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279252</link>
-    <guid isPermaLink="false">CAS-0279252</guid>
-    <pubDate>Tue, 08 Dec 2026 15:01:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturisme parcate pe trotuar, blocheaza accesul la trecerea pentru pietoni, ne contruntam cu aceasta situatie zilnic de mai bine de 2 saptamani. Mai ales dupa ora 18:00 si pana la 10:00 dimineata.</description>
   </item>
 </channel>
 </rss>
