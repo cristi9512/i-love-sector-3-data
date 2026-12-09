@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279397</link>
+    <guid isPermaLink="false">CAS-0279397</guid>
+    <pubDate>Wed, 09 Dec 2026 08:14:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata neregulamentar</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279383</link>
     <guid isPermaLink="false">CAS-0279383</guid>
@@ -516,12 +524,19 @@ Răspuns: Din verificarile efectuate, grupul de colindatori nu a mai fost depist
     <description>stationat pe spatiul verde/trotuar din imediata apropiere a accesului în parcarea supraterana.</description>
   </item>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0278975</link>
     <guid isPermaLink="false">CAS-0278975</guid>
     <pubDate>Mon, 07 Dec 2026 10:58:26 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Acum 10 minute a venit mașină de salubritate și iar a blocat calea de acces în bloc și locurile de parcare adiacente. Chiar nu se poate face nimic, nu se pot lua măsuri în aceste privințe? Trebuie să ajungem la scandaluri și injurii că sa se rezolve această situație neplăcută. Trebuie să se ajungă în presă, mass-media sau pe rețelele de socializare această situație? Nu se pot sancționa aceștia? Nu-și cunosc fișa postului acești lucrători? Nu pentru asta plătim serviciile lor complete? Plătim cumva parțial și noi nu știm?</description>
+    <description>Acum 10 minute a venit mașină de salubritate și iar a blocat calea de acces în bloc și locurile de parcare adiacente. Chiar nu se poate face nimic, nu se pot lua măsuri în aceste privințe? Trebuie să ajungem la scandaluri și injurii că sa se rezolve această situație neplăcută. Trebuie să se ajungă în presă, mass-media sau pe rețelele de socializare această situație? Nu se pot sancționa aceștia? Nu-și cunosc fișa postului acești lucrători? Nu pentru asta plătim serviciile lor complete? Plătim cumva parțial și noi nu știm?
+
+Răspuns: Trimis raspuns Buna ziua,
+
+Va comunicam ca am reinstruit echipajul cu privirea la amplasarea recipientelor.
+
+Cu consideratie,
+Directia Generala de Salubritate Sector 3 </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -581,16 +596,6 @@ Alt copac uscat complet căzut.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278900</link>
-    <guid isPermaLink="false">CAS-0278900</guid>
-    <pubDate>Sun, 06 Dec 2026 19:00:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35
-
-Răspuns: Sesizrea dumneavoastră a fost verificată, autoturisul la care faceți referire fiind depistat în locație. A fost identificat conducătorul auto, au fost luate măsurile ce se impun în astfel de siutuații, iar locul de parcare a fost eliberat.</description>
   </item>
 </channel>
 </rss>

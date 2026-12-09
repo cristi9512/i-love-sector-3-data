@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-09T08:00:58.153Z",
-  "lastChange": "2026-12-09T08:00:58.153Z",
+  "lastRun": "2026-12-09T08:15:39.365Z",
+  "lastChange": "2026-12-09T08:15:39.365Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2399,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2513,
+    "added": 4,
+    "updated": 4,
     "removed": 0,
-    "changes": 3
+    "changes": 12
   },
   "totals": {
-    "incidents": 49973,
+    "incidents": 49977,
     "open": 1956,
     "months": [
       "2026-05",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T08:00:58.153Z",
+    "asOf": "2026-12-09T08:15:39.365Z",
     "days": 30,
     "open": 1956,
-    "total": 246,
+    "total": 247,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 127,
+        "open": 126,
         "n": 12
       },
       "7": {
@@ -69,7 +69,7 @@
       "10": {
         "name": "Străzi",
         "open": 349,
-        "n": 54
+        "n": 55
       },
       "11": {
         "name": "Parcuri",
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 165,
+        "open": 163,
         "n": 1
       },
       "15": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 488,
+        "open": 490,
         "n": 2
       },
       "32": {
