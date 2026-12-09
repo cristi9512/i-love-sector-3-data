@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279401</link>
+    <guid isPermaLink="false">CAS-0279401</guid>
+    <pubDate>Wed, 09 Dec 2026 08:48:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar la Piata Dristor</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279398</link>
     <guid isPermaLink="false">CAS-0279398</guid>
@@ -596,16 +604,6 @@ Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fos
     <pubDate>Fri, 04 Dec 2026 14:34:46 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Stationare pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278388</link>
-    <guid isPermaLink="false">CAS-0278388</guid>
-    <pubDate>Fri, 04 Dec 2026 07:56:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LOCUL DE PARCARE OCUPAT DE AUTOTURISMUL LA CARE FACETI REFERIRE NU ESTE MARCAT LA SOL , MOTIV PENTRU CARE NU SE POT LUA MASURI LEGALE . </description>
   </item>
 </channel>
 </rss>
