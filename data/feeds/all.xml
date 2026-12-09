@@ -6,6 +6,45 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279415</link>
+    <guid isPermaLink="false">CAS-0279415</guid>
+    <pubDate>Wed, 09 Dec 2026 09:58:52 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Către: Primăria Sectorului 3 București
+
+Subiect: Sesizare privind un corp de iluminat defect, cu lumină intermitentă, de pe șantierul de pe Str. Ion Minulescu
+
+Stimată doamnă / Stimate domn,
+
+Subsemnatul Nicolae Manole locuiesc în București, Str. Ion Minulescu nr. 13, bloc ONE, scara A, etaj 2, ap. A2.7, Sector 3. Vă scriu cu privire la o problemă legată de șantierul alăturat blocului nostru, unde se construiește un proiect imobiliar al dezvoltatorului ROKA.
+
+Pe acest șantier se află un stâlp de iluminat cu două corpuri de iluminat. Stâlpul este amplasat chiar în fața apartamentului meu, iar lumina este orientată spre ferestrele acestuia. Unul dintre becuri pare să fie defect: de la lăsarea serii până dimineața, lumina pâlpâie continuu, toată noaptea.
+
+Lumina intermitentă intră direct în apartament pe timpul nopții și deranjează vizual. Din acest motiv, îmi este greu să mă odihnesc normal.
+
+Vă rog, respectuos, să dispuneți verificarea situației și să solicitați constructorului sau dezvoltatorului:
+
+remedierea sau înlocuirea corpului de iluminat defect;
+reorientarea ori ecranarea corpurilor de iluminat, astfel încât lumina să nu mai fie îndreptată spre locuințele învecinate.
+
+Anexez două fotografii făcute din balconul apartamentului, pe care se văd stâlpul și poziția lui față de bloc.
+
+Vă mulțumesc pentru atenție și aștept, vă rog, răspunsul dumneavoastră în termenul legal.</description>
+  </item>
+  <item>
+    <title>Taxe şi impozite · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279414</link>
+    <guid isPermaLink="false">CAS-0279414</guid>
+    <pubDate>Wed, 09 Dec 2026 09:52:46 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Subiect: Verificare situație plată taxă parcare (tranșa a II-a) – B996XLA
+Bună ziua,
+Mă numesc Alecu Nicușor Alexandru, deținător al autorizației de parcare pentru loc nenominal, aferentă autoturismului cu numărul de înmatriculare B996XLA (serie șasiu: WDD1173431N621177).
+Vă rog să îmi comunicați dacă mai figurez cu sume de plată aferente taxei pentru locul de parcare (în special pentru tranșa a II-a). Din câte îmi amintesc, am efectuat plata pe platforma Ghișeul.ro, iar în prezent nu îmi mai apare nicio obligație de plată afișată acolo, însă doresc o confirmare oficială din partea dumneavoastră pentru a mă asigură că situația este achitată la zi.
+Vă mulțumesc anticipat pentru sprijin și pentru răspuns! Contact: 0720364696</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279413</link>
     <guid isPermaLink="false">CAS-0279413</guid>
@@ -595,26 +634,6 @@ Răspuns: Pe viitor, atașați o fotografie dn care să reiasă numărul autotur
     <pubDate>Tue, 08 Dec 2026 21:47:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>În parcarea de pe strada Mizil, numerele 5 și 7, sunt mașini ce staționează neregulamentar care blochează accesul în parcare pe timpul nopții al mașinilor ce dețin locuri nominale. Acesta lucru se întâmplă zilnic. Vă rog să luați măsurile cuvenite.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279355</link>
-    <guid isPermaLink="false">CAS-0279355</guid>
-    <pubDate>Tue, 08 Dec 2026 21:39:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279354</link>
-    <guid isPermaLink="false">CAS-0279354</guid>
-    <pubDate>Tue, 08 Dec 2026 21:36:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
   </item>
 </channel>
 </rss>
