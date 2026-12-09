@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279526</link>
+    <guid isPermaLink="false">CAS-0279526</guid>
+    <pubDate>Wed, 09 Dec 2026 16:57:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279518</link>
     <guid isPermaLink="false">CAS-0279518</guid>
@@ -570,14 +578,6 @@ Multumim</description>
     <pubDate>Tue, 08 Dec 2026 07:00:53 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>b06skn este abandonată de peste 5-6 luni in intersecție, obstrucționând vizibilitatea și trecere a în siguranță a trecerii de pietoni.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279161</link>
-    <guid isPermaLink="false">CAS-0279161</guid>
-    <pubDate>Tue, 08 Dec 2026 06:59:47 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>b285raf este abandonată în dreptul unei treceri de pietoni de peste 2-3 luni.</description>
   </item>
 </channel>
 </rss>
