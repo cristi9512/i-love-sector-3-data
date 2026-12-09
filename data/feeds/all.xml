@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279495</link>
+    <guid isPermaLink="false">CAS-0279495</guid>
+    <pubDate>Wed, 09 Dec 2026 14:51:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279494</link>
     <guid isPermaLink="false">CAS-0279494</guid>
     <pubDate>Wed, 09 Dec 2026 14:45:26 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279493</link>
     <guid isPermaLink="false">CAS-0279493</guid>
     <pubDate>Wed, 09 Dec 2026 14:44:30 GMT</pubDate>
@@ -503,12 +511,14 @@ va rog sa luati măsurile ce se impun</description>
 La inceputul aleei pietonale, paralela cu lacul, din parcul IOR conform coordonate GPS, exista o creanga uscata, de dimensiuni destul de mari, care poate oricand sa cada. Va rog sa se intervina, pentru a limita orice fel de risc. Multumesc!</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279438</link>
     <guid isPermaLink="false">CAS-0279438</guid>
     <pubDate>Wed, 09 Dec 2026 11:42:40 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>același grup de persoane dubioase consuma alcool in fata scării nr 2 bl L111A str Matei Basarab</description>
+    <description>același grup de persoane dubioase consuma alcool in fata scării nr 2 bl L111A str Matei Basarab
+
+Răspuns: In urma verificarilor in locatie nu am identificat persoane care sa faca obiectul sesizarii.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Lipscani</title>
@@ -523,14 +533,6 @@ La inceputul aleei pietonale, paralela cu lacul, din parcul IOR conform coordona
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279436</link>
     <guid isPermaLink="false">CAS-0279436</guid>
     <pubDate>Wed, 09 Dec 2026 11:36:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate ilegal pe trotuar.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279435</link>
-    <guid isPermaLink="false">CAS-0279435</guid>
-    <pubDate>Wed, 09 Dec 2026 11:36:01 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masini parcate ilegal pe trotuar.</description>
   </item>

@@ -5930,3 +5930,8 @@
 {"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 16.35,IAR IN URMA DISCUTILOR AVUTE TELEFONIC, AM CONSTATAT CA LOCUL DE PARCARE RECLAMAT A FOST ELIBERAT."}
+{"at":"2026-12-09T15:01:04.901Z","ticket":"CAS-0279493","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T15:01:04.901Z","ticket":"CAS-0279494","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T15:01:04.901Z","ticket":"CAS-0279438","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T15:01:04.901Z","ticket":"CAS-0279438","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T15:01:04.901Z","ticket":"CAS-0279438","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie nu am identificat persoane care sa faca obiectul sesizarii."}
