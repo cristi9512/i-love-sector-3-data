@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279381</link>
+    <guid isPermaLink="false">CAS-0279381</guid>
+    <pubDate>Wed, 09 Dec 2026 06:38:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcheaza pe locuri rezervate sau blocheaza locuri de parcare pentru oameni care platesc parcare. are 2 masini si niciuna nu plateste parcare, se poate face ceva in acest sens ?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279380</link>
+    <guid isPermaLink="false">CAS-0279380</guid>
+    <pubDate>Wed, 09 Dec 2026 06:33:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcat pe trecere</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279378</link>
     <guid isPermaLink="false">CAS-0279378</guid>
@@ -46,12 +62,14 @@
     <description>Vă sesizez o parcare neregulamentară B 29 XSA blocând accesul pietonilor pe trotuar în special cei cu cărucioare intr.Trubadurului nr.2-2a.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279374</link>
     <guid isPermaLink="false">CAS-0279374</guid>
     <pubDate>Wed, 09 Dec 2026 05:23:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AU FOST APLICATE MASURILE LEGALE IN VIGOARE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -594,22 +612,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.20 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279321</link>
-    <guid isPermaLink="false">CAS-0279321</guid>
-    <pubDate>Tue, 08 Dec 2026 18:49:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina cu numarul de inmatriculare B333REN blocheaza strada, fiind parcata pe mijlocul acesteia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279320</link>
-    <guid isPermaLink="false">CAS-0279320</guid>
-    <pubDate>Tue, 08 Dec 2026 18:46:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuarul de langa liftul de la gura de metrou costin Georgian</description>
   </item>
 </channel>
 </rss>
