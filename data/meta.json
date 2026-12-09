@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-09T12:30:53.508Z",
-  "lastChange": "2026-12-09T12:30:53.508Z",
+  "lastRun": "2026-12-09T12:45:49.940Z",
+  "lastChange": "2026-12-09T12:45:49.940Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2698,
-    "added": 0,
-    "updated": 39,
+    "fetched": 2845,
+    "added": 4,
+    "updated": 9,
     "removed": 0,
-    "changes": 117
+    "changes": 27
   },
   "totals": {
-    "incidents": 50022,
-    "open": 1913,
+    "incidents": 50026,
+    "open": 1908,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,20 +26,20 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T12:30:53.508Z",
+    "asOf": "2026-12-09T12:45:49.940Z",
     "days": 30,
-    "open": 1913,
-    "total": 250,
+    "open": 1908,
+    "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 44,
+        "open": 45,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 38,
-        "n": 4
+        "open": 37,
+        "n": 3
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 111,
+        "open": 112,
         "n": 13
       },
       "7": {
@@ -63,13 +63,13 @@
       },
       "9": {
         "name": "Altele",
-        "open": 202,
-        "n": 18
+        "open": 201,
+        "n": 17
       },
       "10": {
         "name": "Străzi",
-        "open": 345,
-        "n": 56
+        "open": 339,
+        "n": 54
       },
       "11": {
         "name": "Parcuri",
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 27,
+        "open": 28,
         "n": 0
       },
       "17": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 28,
+        "open": 27,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 488,
+        "open": 489,
         "n": 2
       },
       "32": {

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279444</link>
+    <guid isPermaLink="false">CAS-0279444</guid>
+    <pubDate>Wed, 09 Dec 2026 12:38:25 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Buna ziua! La intersectia strazii Calugareni cu Foisorului, trotuarul cu ghena arata mereu ca in poza. Se poate face ceva in privinta asta? Chiar nu se poate ca mereu sa trecem peste mancare si ghunoaie imprastiate, cand este vara, este ceva ingrozitor si de miros.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279413</link>
     <guid isPermaLink="false">CAS-0279413</guid>
@@ -123,7 +131,7 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <description>Stâlp iluminat stradal nefuncțional.</description>
   </item>
   <item>
-    <title>Terenuri insalubre · În lucru · Vitan</title>
+    <title>Terenuri insalubre · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279106</link>
     <guid isPermaLink="false">CAS-0279106</guid>
     <pubDate>Mon, 07 Dec 2026 19:32:51 GMT</pubDate>
@@ -134,7 +142,9 @@ Situația prezintă riscuri majore pentru zona înconjurătoare, inclusiv perico
 Vă rog să dispuneți verificarea de urgență a situației la fața locului, identificarea proprietarului imobilului și luarea măsurilor legale care se impun pentru:
 evacuarea persoanelor aflate ilegal în clădire (și, după caz, direcționarea acestora către serviciile de asistență socială);
 securizarea și îngrădirea corespunzătoare a imobilului pentru a preveni noi pătrunderi neautorizate;
-igienizarea perimetrului.</description>
+igienizarea perimetrului.
+
+Răspuns: Trimis raspuns În urma sancționării contravenționale și a notificării comunicate de instituția noastră, proprietarul a procedat la demararea lucrărilor de salubrizare și de asigurare a imobilului </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -622,16 +632,6 @@ Răspuns: CONSILIERE TELEFONICA</description>
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: pentru a putea da curs sesizarii dvs in mod eficient, va rugam ca, pe viitor, sa ne furnizati fotografii concludente vizand elementele de individualizare ale locului  de parcare marcat corespunzator la sol.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278176</link>
-    <guid isPermaLink="false">CAS-0278176</guid>
-    <pubDate>Thu, 03 Dec 2026 08:42:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Foisorului 98 se parcheaza in mod constant neregulamentar. Solicit sanctionarea tuturor autoturismelor parcate neregulamentar.
-
-Răspuns: Nu se mai confirma.</description>
   </item>
 </channel>
 </rss>
