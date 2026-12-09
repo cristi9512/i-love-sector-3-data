@@ -5947,3 +5947,9 @@
 {"at":"2026-12-09T15:15:41.173Z","ticket":"CAS-0279465","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T15:15:41.173Z","ticket":"CAS-0279465","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T15:15:41.173Z","ticket":"CAS-0279465","field":"reply","from":"","to":"Nespecificat Registratura SESIZARE NECONFORMA. LIPSA FOTO."}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279479","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279479","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279479","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORA 17.00 , INSA AUTOTURISMUL IN CAUZA NU A MAI FOST IDENTIFICAT IN LOCATIE.\nVA MULTUMIM !"}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 17.30,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE."}
