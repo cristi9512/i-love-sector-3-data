@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279383</link>
+    <guid isPermaLink="false">CAS-0279383</guid>
+    <pubDate>Wed, 09 Dec 2026 06:57:11 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Autovehicul fara nr de inmatriculare abandonat in spatele blocului PM92, strada Minis. Marca BMW e60 gri</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279382</link>
+    <guid isPermaLink="false">CAS-0279382</guid>
+    <pubDate>Wed, 09 Dec 2026 06:46:36 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua,
+
+In raspunsul dumneavoastra nr. 360923/14.10.2026 mi ati comunicat ca partea din petitia mea nr. 365231/27.09.2026 care priveste riscul de incendiu si ventilatia parcarii subterane a fost trimisa catre ISU &quot;Dealul Spirii&quot; Bucuresti Ilfov, conform art. 6^1 din OG nr. 27/2002.
+
+De atunci au trecut aproape doua luni si ISU nu m a contactat deloc. Nu am primit nici numar de inregistrare, nici raspuns.
+
+Stiu ca, potrivit art. 6^1 din OG nr. 27/2002, petitiile care nu sunt de competenta institutiei trebuie trimise mai departe in 5 zile de la inregistrare, iar petentul trebuie anuntat. Stiu de asemenea ca, potrivit art. 8 alin. (2), termenul de 30 de zile pentru raspuns curge de la data la care petitia ajunge la institutia competenta. Daca nu stiu cand si cu ce numar a ajuns petitia la ISU, nu am cum sa urmaresc situatia si nici nu ma pot adresa lor.
+
+De aceea va rog sa imi trimiteti:
+
+1. numarul si data adresei cu care ati trimis petitia catre ISU Bucuresti Ilfov;
+2. o dovada ca a fost trimisa (adresa de inaintare si confirmarea de primire sau e mailul de trimitere);
+3. numarul de inregistrare de la ISU, daca il aveti.
+
+Daca petitia nu a ajuns totusi la ISU, va rog sa o trimiteti acum si sa imi comunicati numarul si data.
+
+Mentionez ca gunoaiele inflamabile sunt puse in continuare pe ventilatia parcarii subterane, deci riscul de incendiu exista si acum.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279381</link>
     <guid isPermaLink="false">CAS-0279381</guid>
@@ -591,27 +623,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279323</link>
-    <guid isPermaLink="false">CAS-0279323</guid>
-    <pubDate>Tue, 08 Dec 2026 18:52:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279322</link>
-    <guid isPermaLink="false">CAS-0279322</guid>
-    <pubDate>Tue, 08 Dec 2026 18:51:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.20 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
