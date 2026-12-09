@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279373</link>
+    <guid isPermaLink="false">CAS-0279373</guid>
+    <pubDate>Wed, 09 Dec 2026 04:10:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar ocupat de autovehicule parcate di  abandonate.
+În bulevard și în apropiere sunt locuri de parcare B libere.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279366</link>
     <guid isPermaLink="false">CAS-0279366</guid>
@@ -576,16 +585,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <description>blocat rampa persoane cu dizabilitati/trotuar, parcare pe trotuar
 
 Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278849</link>
-    <guid isPermaLink="false">CAS-0278849</guid>
-    <pubDate>Sun, 06 Dec 2026 15:35:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 06.12.2026 18:35.
-
-Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE SE AFLA PARCAT FARA RESPECTAREA SEMNIFICATIEI RUTIERE LA SOL, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
   </item>
 </channel>
 </rss>
