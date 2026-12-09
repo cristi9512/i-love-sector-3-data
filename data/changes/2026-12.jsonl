@@ -5959,3 +5959,5 @@
 {"at":"2026-12-09T16:01:05.373Z","ticket":"CAS-0279454","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T16:01:05.373Z","ticket":"CAS-0279454","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T16:01:05.373Z","ticket":"CAS-0279454","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SEISZAREA DUMNEAVOASTRA ,ORELE 18.00.PERSOANELE LA CARE FACETI REFERIRE NU AU MAI FOST IDENTICATE IN LOCATIE.ZONA VA RAMANE IN ATENTIA POLITISTILOR LOCALI DIN CADRUL DIRECTIEI ORDINE PUBLICA SI CONTROL.VA MULTUMIM."}
+{"at":"2026-12-09T16:30:48.971Z","ticket":"CAS-0279514","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T16:30:48.971Z","ticket":"CAS-0279513","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
