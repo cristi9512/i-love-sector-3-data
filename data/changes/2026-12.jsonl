@@ -5953,3 +5953,6 @@
 {"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T15:30:53.888Z","ticket":"CAS-0279476","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 17.30,AUTO LA CARE FACETI REFERIRE NU A MAI FOST IDENTIFICAT IN LOCATIE."}
+{"at":"2026-12-09T15:45:49.498Z","ticket":"CAS-0279491","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T15:45:49.498Z","ticket":"CAS-0279491","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T15:45:49.498Z","ticket":"CAS-0279491","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 17.40.MENTIONAM FAPTUL CA LOCUL DE PARCARE NU ESTE MARCAT CA SI NENOMINAL,,DREPT PT.CARE NU SE POT APLICA MASURILE LEGALE CONF.346/2022.VA MULTUMIM."}
