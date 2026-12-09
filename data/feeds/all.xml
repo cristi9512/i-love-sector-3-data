@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279418</link>
+    <guid isPermaLink="false">CAS-0279418</guid>
+    <pubDate>Wed, 09 Dec 2026 10:14:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceasta masina este stationata neregulamentar intr-un spatiu unde stationarea este interzisă.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279417</link>
+    <guid isPermaLink="false">CAS-0279417</guid>
+    <pubDate>Wed, 09 Dec 2026 10:12:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceasta masina este stationata neregulamentar in fătă easybox-ului, intr-un loc in care stationarea este interzisă. În permanență stationeaza aici masini.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279416</link>
+    <guid isPermaLink="false">CAS-0279416</guid>
+    <pubDate>Wed, 09 Dec 2026 10:12:42 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Rampă acces</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279415</link>
     <guid isPermaLink="false">CAS-0279415</guid>
@@ -203,12 +227,14 @@ Solicit Poliției Locale monitorizarea/patrularea preventivă a acestor zone in 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA ASPECTELE SESIZATE NU SE CONFIRMA.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279398</link>
     <guid isPermaLink="false">CAS-0279398</guid>
     <pubDate>Wed, 09 Dec 2026 08:17:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: În vederea verificării și soluționării sesizării dumneavoastră în mod favorabil, vă rugăm să atașați fotografii concludente de la fața locului, în speță autoturismul la care faceți referire și semnalizarea aferentă locului de parcare nenominal.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -606,34 +632,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intoc
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor auto reclamat detine autorizatie locuri de parcare nenominale in zona indicata. Va rugam pe viitor verificati corect numerele de inmatriculare, in caz contrar alarmarea nejustificata a fortelor de ordine se sanctioneaza conform legii 61/1991R.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279358</link>
-    <guid isPermaLink="false">CAS-0279358</guid>
-    <pubDate>Tue, 08 Dec 2026 22:29:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-6, precum și pentru zonele B-11,B-5,B-7,C-1,
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, pentru autoturismul la care faceți referir fiind eliberată autorizație de parcare pe loc nenominal.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279357</link>
-    <guid isPermaLink="false">CAS-0279357</guid>
-    <pubDate>Tue, 08 Dec 2026 21:53:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pe viitor, atașați o fotografie dn care să reiasă numărul autoturismului și tipul de parcaj ocupat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279356</link>
-    <guid isPermaLink="false">CAS-0279356</guid>
-    <pubDate>Tue, 08 Dec 2026 21:47:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>În parcarea de pe strada Mizil, numerele 5 și 7, sunt mașini ce staționează neregulamentar care blochează accesul în parcare pe timpul nopții al mașinilor ce dețin locuri nominale. Acesta lucru se întâmplă zilnic. Vă rog să luați măsurile cuvenite.</description>
   </item>
 </channel>
 </rss>

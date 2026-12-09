@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279416</link>
+    <guid isPermaLink="false">CAS-0279416</guid>
+    <pubDate>Wed, 09 Dec 2026 10:12:42 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Rampă acces</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279401</link>
     <guid isPermaLink="false">CAS-0279401</guid>
@@ -14,12 +22,14 @@
     <description>Masina parcata pe trotuar la Piata Dristor</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279398</link>
     <guid isPermaLink="false">CAS-0279398</guid>
     <pubDate>Wed, 09 Dec 2026 08:17:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: În vederea verificării și soluționării sesizării dumneavoastră în mod favorabil, vă rugăm să atașați fotografii concludente de la fața locului, în speță autoturismul la care faceți referire și semnalizarea aferentă locului de parcare nenominal.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -596,14 +606,6 @@ Răspuns: AUTO LA CARE FACETI REFERIRE NU SE AFLA PE UN LOC DE PARCARE SISTEMATI
     <description>Ca in fiecare zi, aveti aviz de la Rutiera sa puneti stalpisori sau mobilier stradal. Puteti face chiar si o trecere aici. e asa greu? mulțumesc.
 
 Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278467</link>
-    <guid isPermaLink="false">CAS-0278467</guid>
-    <pubDate>Fri, 04 Dec 2026 14:34:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare pe trotuar</description>
   </item>
 </channel>
 </rss>

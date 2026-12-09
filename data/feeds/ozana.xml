@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279418</link>
+    <guid isPermaLink="false">CAS-0279418</guid>
+    <pubDate>Wed, 09 Dec 2026 10:14:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceasta masina este stationata neregulamentar intr-un spatiu unde stationarea este interzisă.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279417</link>
+    <guid isPermaLink="false">CAS-0279417</guid>
+    <pubDate>Wed, 09 Dec 2026 10:12:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceasta masina este stationata neregulamentar in fătă easybox-ului, intr-un loc in care stationarea este interzisă. În permanență stationeaza aici masini.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279378</link>
     <guid isPermaLink="false">CAS-0279378</guid>
@@ -542,22 +558,6 @@ Răspuns: Trimis raspuns Zona la care va referiti, in limita resursei umane, pol
     <pubDate>Sun, 06 Dec 2026 14:57:19 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Pe partea laterala a blocului a fost un gard de lemn, vechie de multi ani de zile. Acest gard a putrezit si a cazut. Va rugam sa inlocuiti acest gard cu unul similar cu restul gardului din jurul blocului.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278839</link>
-    <guid isPermaLink="false">CAS-0278839</guid>
-    <pubDate>Sun, 06 Dec 2026 14:54:22 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Va rugam sa inlocuiti gardul blocului P17, de jur-imprejur, cu unul nou, similar cu al celorlalte blocuri din cartier.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278831</link>
-    <guid isPermaLink="false">CAS-0278831</guid>
-    <pubDate>Sun, 06 Dec 2026 14:08:46 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapa veche de luni de zile, aflata pe trecerea de pietoni, chiar la intrare pe Aleea Fetesti, dinspre Str. Jean Steriadi.</description>
   </item>
 </channel>
 </rss>
