@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279419</link>
+    <guid isPermaLink="false">CAS-0279419</guid>
+    <pubDate>Wed, 09 Dec 2026 10:37:10 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,
+
+Vă aduc la cunoștință existența unei gropi pe Soseaua Câmpia Libertății nr. 31, care afectează circulația și poate provoca avarii autovehiculelor, reprezentând totodată un risc pentru participanții la trafic.
+
+Vă rog să dispuneți verificarea zonei și remedierea problemei în cel mai scurt timp.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279387</link>
     <guid isPermaLink="false">CAS-0279387</guid>
@@ -458,12 +472,22 @@ Multumim</description>
 Răspuns: A FOST DISPUSA RIDICAREA UNUI AUT0  SI APLICAREA UNEI SANCTIUNI</description>
   </item>
   <item>
-    <title>Terenuri insalubre · În lucru · Baba Novac</title>
+    <title>Terenuri insalubre · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279133</link>
     <guid isPermaLink="false">CAS-0279133</guid>
     <pubDate>Tue, 08 Dec 2026 04:04:48 GMT</pubDate>
     <category>Terenuri insalubre</category>
-    <description>Teren insalubru</description>
+    <description>Teren insalubru
+
+Răspuns: Trimis raspuns Bună ziua,
+
+Aspectele semnalate au fost transmise echipelor din teren, în vederea verificării situației, golirii recipientelor de colectare și salubrizării amplasamentului.
+
+Vom urmări remedierea situației semnalate și menținerea curățeniei în zona respectivă.
+
+Vă mulțumim pentru implicare.
+Cu consideratie,
+Directia Generala de Salubritate Sector 3. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -556,14 +580,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul D........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279068</link>
-    <guid isPermaLink="false">CAS-0279068</guid>
-    <pubDate>Mon, 07 Dec 2026 17:35:10 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina parcată pe trotuar și noi mergem cu căruciorul cu copilul pe strada.</description>
   </item>
 </channel>
 </rss>

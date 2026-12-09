@@ -6,7 +6,37 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279421</link>
+    <guid isPermaLink="false">CAS-0279421</guid>
+    <pubDate>Wed, 09 Dec 2026 10:44:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B102KXL oprita exact in fata trecerii de pietoni pe zona hasurata</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279420</link>
+    <guid isPermaLink="false">CAS-0279420</guid>
+    <pubDate>Wed, 09 Dec 2026 10:41:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul R........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279419</link>
+    <guid isPermaLink="false">CAS-0279419</guid>
+    <pubDate>Wed, 09 Dec 2026 10:37:10 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,
+
+Vă aduc la cunoștință existența unei gropi pe Soseaua Câmpia Libertății nr. 31, care afectează circulația și poate provoca avarii autovehiculelor, reprezentând totodată un risc pentru participanții la trafic.
+
+Vă rog să dispuneți verificarea zonei și remedierea problemei în cel mai scurt timp.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279418</link>
     <guid isPermaLink="false">CAS-0279418</guid>
     <pubDate>Wed, 09 Dec 2026 10:14:35 GMT</pubDate>
@@ -602,36 +632,6 @@ Vă rog să analizați și să soluționați această situație în cel mai scur
 Vă rog să îmi comunicați și măsurile care pot fi luate pentru a preveni ocuparea abuzivă a locului de parcare pentru care dețin autorizație valabilă.
 
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279361</link>
-    <guid isPermaLink="false">CAS-0279361</guid>
-    <pubDate>Tue, 08 Dec 2026 22:46:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS3 nr 346/20222. Ulterior identificarii proprietarului autovehiculului i se va aplica sanctiunea prevazuta de actul normativ .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279360</link>
-    <guid isPermaLink="false">CAS-0279360</guid>
-    <pubDate>Tue, 08 Dec 2026 22:38:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS3 nr 346/20222. Ulterior identificarii proprietarului autovehiculului i se va aplica sanctiunea prevazuta de actul normativ .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279359</link>
-    <guid isPermaLink="false">CAS-0279359</guid>
-    <pubDate>Tue, 08 Dec 2026 22:32:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor auto reclamat detine autorizatie locuri de parcare nenominale in zona indicata. Va rugam pe viitor verificati corect numerele de inmatriculare, in caz contrar alarmarea nejustificata a fortelor de ordine se sanctioneaza conform legii 61/1991R.</description>
   </item>
 </channel>
 </rss>
