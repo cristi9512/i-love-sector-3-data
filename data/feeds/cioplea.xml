@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279533</link>
+    <guid isPermaLink="false">CAS-0279533</guid>
+    <pubDate>Wed, 09 Dec 2026 17:11:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279528</link>
     <guid isPermaLink="false">CAS-0279528</guid>
     <pubDate>Wed, 09 Dec 2026 17:00:36 GMT</pubDate>
@@ -592,16 +600,6 @@ Solicit trimiterea de urgență a unui echipaj pentru sancționare și ridicarea
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: BUNA ZIUA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR, SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278827</link>
-    <guid isPermaLink="false">CAS-0278827</guid>
-    <pubDate>Sun, 06 Dec 2026 13:45:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 42
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 00.12 AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN LOCATIA INDICATA.</description>
   </item>
 </channel>
 </rss>
