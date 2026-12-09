@@ -5901,3 +5901,10 @@
 {"at":"2026-12-09T14:01:02.918Z","ticket":"CAS-0279409","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T14:01:02.918Z","ticket":"CAS-0279409","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul nu a fost identificat."}
 {"at":"2026-12-09T14:01:02.918Z","ticket":"CAS-0279469","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279453","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279453","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279453","field":"reply","from":"","to":"Nespecificat Registratura In urma analizarii sesizarii am constatat ca autoturismul la care faceti referire detine autorizatie valabila nenominala."}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279481","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul nu a fost identificat."}
