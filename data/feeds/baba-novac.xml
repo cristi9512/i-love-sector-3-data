@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279564</link>
+    <guid isPermaLink="false">CAS-0279564</guid>
+    <pubDate>Wed, 09 Dec 2026 19:14:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279562</link>
+    <guid isPermaLink="false">CAS-0279562</guid>
+    <pubDate>Wed, 09 Dec 2026 19:09:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate trotuar care obtureaza circulatia pietoniilot pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279557</link>
     <guid isPermaLink="false">CAS-0279557</guid>
@@ -568,22 +584,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , 
 Pe strada Buga, in spatele magazinului Penny (complex Rucar) nu mai funcționează mai mulți stalpi de iluminat stradal de când au fost refacute trotuarele. va rugam sa remediați problema. 
 
 Multumim</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279195</link>
-    <guid isPermaLink="false">CAS-0279195</guid>
-    <pubDate>Tue, 08 Dec 2026 09:51:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara, intrare in parc</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279189</link>
-    <guid isPermaLink="false">CAS-0279189</guid>
-    <pubDate>Tue, 08 Dec 2026 08:59:46 GMT</pubDate>
-    <category>Străzi</category>
-    <description>NU EXISTA TRECERE DE PIETONI!Este inadmisibil cum au lasat dupa terminatea lucrarilor,pietonii pot muri pentru ca masinile circula cu viteza mare si nu cedeaza trecerea persoanelor de pe trotuar!</description>
   </item>
 </channel>
 </rss>

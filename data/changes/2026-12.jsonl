@@ -6142,3 +6142,6 @@
 {"at":"2026-12-09T19:00:59.373Z","ticket":"CAS-0279557","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T19:00:59.373Z","ticket":"CAS-0279557","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T19:00:59.373Z","ticket":"CAS-0279557","field":"reply","from":"","to":"Nespecificat Registratura In urma analizarii sesizarii am constatat ca in fotografia atasata nu se poate identifica tipul parcajului de resedinta."}
+{"at":"2026-12-09T19:15:38.792Z","ticket":"CAS-0279552","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T19:15:38.792Z","ticket":"CAS-0279552","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T19:15:38.792Z","ticket":"CAS-0279552","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORA 20.36, AUTOTURISMUL IN CAUZA A FOST IDENTIFICAT IN LOCATIE. A FOST IDENTIFICAT CONDUCATORUL , ACESTA FIIND SANCTIONAT CONTRAVENTIONAL CONFORM PREVEDERILOR LEGALE."}
