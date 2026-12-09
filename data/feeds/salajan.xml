@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279579</link>
+    <guid isPermaLink="false">CAS-0279579</guid>
+    <pubDate>Wed, 09 Dec 2026 19:59:18 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>pe strada Chitarei se executa lucrari  de constructii care nu au panou de o .s.!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279570</link>
     <guid isPermaLink="false">CAS-0279570</guid>
@@ -595,16 +603,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. In urma v
     <category>Stationare neregulamentara</category>
     <description>Masina a parcat o prost.
 NU  se poate face acces cu duba pe strada din cauza a cum a parcat iar pentru accesul masinilor mici e greu.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279040</link>
-    <guid isPermaLink="false">CAS-0279040</guid>
-    <pubDate>Mon, 07 Dec 2026 16:29:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
