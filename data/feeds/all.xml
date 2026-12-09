@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Verificări construcții/Lucrări neautorizate · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279587</link>
+    <guid isPermaLink="false">CAS-0279587</guid>
+    <pubDate>Wed, 09 Dec 2026 20:16:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat complet de masini parcate ilegal</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279586</link>
+    <guid isPermaLink="false">CAS-0279586</guid>
+    <pubDate>Wed, 09 Dec 2026 20:15:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
+  </item>
+  <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279585</link>
     <guid isPermaLink="false">CAS-0279585</guid>
     <pubDate>Wed, 09 Dec 2026 20:15:27 GMT</pubDate>
@@ -522,24 +538,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 19.25 ,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI AAPLICAT INSTINTARE IN PARBRIZ CONF.346/2022/</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279527</link>
-    <guid isPermaLink="false">CAS-0279527</guid>
-    <pubDate>Wed, 09 Dec 2026 16:57:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279526</link>
-    <guid isPermaLink="false">CAS-0279526</guid>
-    <pubDate>Wed, 09 Dec 2026 16:57:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma analizarii sesizarii am constatat ca numarul autoturismului din fotografie nu corespunde cu cel din descriere.</description>
   </item>
 </channel>
 </rss>
