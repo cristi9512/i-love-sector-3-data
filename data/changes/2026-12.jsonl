@@ -6230,3 +6230,6 @@
 {"at":"2026-12-09T23:30:54.662Z","ticket":"CAS-0279499","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T23:30:54.662Z","ticket":"CAS-0279499","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T23:30:54.662Z","ticket":"CAS-0279499","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nAUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ,\nLA MOMENTUL VERIFICĂRII,ORA 01:08,NU SE AFLA IN LOCATIA INDICATA."}
+{"at":"2026-12-09T23:45:50.821Z","ticket":"CAS-0279536","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T23:45:50.821Z","ticket":"CAS-0279536","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T23:45:50.821Z","ticket":"CAS-0279536","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nLA MOMENTUL VERIFICĂRII,ORA 01:31,\nAUTOTURISMUL RECLMAT DE DUMNEAVOASTRĂ\nNU SE AFLA IN LOCAȚIA INDICATĂ"}
