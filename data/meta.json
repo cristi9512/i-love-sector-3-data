@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-09T13:01:11.243Z",
-  "lastChange": "2026-12-09T13:01:11.243Z",
+  "lastRun": "2026-12-09T13:15:39.190Z",
+  "lastChange": "2026-12-09T13:15:39.190Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2421,
-    "added": 5,
-    "updated": 7,
+    "fetched": 2585,
+    "added": 8,
+    "updated": 1,
     "removed": 0,
-    "changes": 21
+    "changes": 1
   },
   "totals": {
-    "incidents": 50031,
-    "open": 1906,
+    "incidents": 50039,
+    "open": 1914,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T13:01:11.243Z",
+    "asOf": "2026-12-09T13:15:39.190Z",
     "days": 30,
-    "open": 1906,
+    "open": 1914,
     "total": 240,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 47,
+        "open": 51,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 158,
+        "open": 159,
         "n": 13
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 201,
+        "open": 202,
         "n": 17
       },
       "10": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 28,
+        "open": 29,
         "n": 0
       },
       "17": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279452</link>
+    <guid isPermaLink="false">CAS-0279452</guid>
+    <pubDate>Wed, 09 Dec 2026 13:02:21 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Asociaia de Proprietari Bl V39, Solicita verificarea autovehiculului cu nr. B 318 ANG, staționat de foarte mult timp în același loc, fără a fi deplasat aproape deloc. Există suspiciunea că acesta este abandonat. Vă rog să verificați situația la fața locului și să dispuneți măsurile legale. Totodată, solicit verificarea regimului locului de parcare ocupat: dacă este atribuit, dacă există autorizație valabilă și dacă utilizarea acestuia de către persoana care folosește autovehiculul este legală. Vă rog să comunicați rezultatul verificărilor.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279441</link>
     <guid isPermaLink="false">CAS-0279441</guid>
@@ -561,14 +569,6 @@ Răspuns: AUTO IN CAUZA NU SE MAI AFLA IN LOCATIE.</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO IN CAUZA NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278382</link>
-    <guid isPermaLink="false">CAS-0278382</guid>
-    <pubDate>Fri, 04 Dec 2026 07:27:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina parcată pe trotuar în drept cu trecerea de pietoni</description>
   </item>
 </channel>
 </rss>

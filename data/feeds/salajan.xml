@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279454</link>
+    <guid isPermaLink="false">CAS-0279454</guid>
+    <pubDate>Wed, 09 Dec 2026 13:03:03 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Vă rog să luați măsuri în privința grupurilor de colindători care bat cu violență în tobe și urlă printre blocurile din Sectorul 3, tulburând ordinea și liniștea publică.  Una este să respecți tradițiile de sărbători și alta este să deranjezi constant locuitorii.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279402</link>
     <guid isPermaLink="false">CAS-0279402</guid>
@@ -586,14 +594,6 @@ Răspuns: Parcajul a fost verificat la ora 09.05, constatându-se faptul că, pe
     <category>Toaletare/Tăiere arbori</category>
     <description>Copac uscat complet sta să cadă.
 Alt copac uscat complet căzut.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278906</link>
-    <guid isPermaLink="false">CAS-0278906</guid>
-    <pubDate>Sun, 06 Dec 2026 19:30:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentara.</description>
   </item>
 </channel>
 </rss>
