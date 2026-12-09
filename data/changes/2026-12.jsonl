@@ -5921,3 +5921,12 @@
 {"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.10,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022/"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279485","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279485","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279485","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care au fost aplicate masurile legale ,si  locul a fost eliberat."}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279407","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279407","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279407","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul nu a fost identificat."}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-09T14:45:40.051Z","ticket":"CAS-0279474","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 16.35,IAR IN URMA DISCUTILOR AVUTE TELEFONIC, AM CONSTATAT CA LOCUL DE PARCARE RECLAMAT A FOST ELIBERAT."}
