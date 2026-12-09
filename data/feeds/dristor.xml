@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279480</link>
+    <guid isPermaLink="false">CAS-0279480</guid>
+    <pubDate>Wed, 09 Dec 2026 13:58:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Posesorul a blocat bordura.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279477</link>
+    <guid isPermaLink="false">CAS-0279477</guid>
+    <pubDate>Wed, 09 Dec 2026 13:54:14 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Referitor la rezolvarea solicitării nr. 458033/  08.12.2026, cu răspuns” încheiată, rezolvată parțial “, vă transmit ca nu s-a întreprins nimic și totul este o dezinformare !
+Spre argumentare, atașez situația de fapt la zi!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279467</link>
     <guid isPermaLink="false">CAS-0279467</guid>
@@ -575,31 +592,6 @@ Răspuns: CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPIS
     <pubDate>Sat, 05 Dec 2026 13:36:11 GMT</pubDate>
     <category>Parcuri</category>
     <description>Acoperire gaura ramasa in tartan dupa ce a fost rupt un copac</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278624</link>
-    <guid isPermaLink="false">CAS-0278624</guid>
-    <pubDate>Sat, 05 Dec 2026 10:20:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-
-În fața centrului comercial Parklake sunt staționate pe trotuar scootere și trotinete care blochează circulația pietonilor. Având în vedere ca la marginea trotuarului se află și o pistă pentru biciclete siguranța pietonilor este pusă în pericol, în special cei care însoțesc copii.
-
-Vă rog să eliberați zona. Mulțumesc.
-
-Răspuns: zona sesizata este libera </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278614</link>
-    <guid isPermaLink="false">CAS-0278614</guid>
-    <pubDate>Sat, 05 Dec 2026 09:45:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ ZIUA ,
-AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
   </item>
 </channel>
 </rss>

@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-09T13:45:40.695Z",
-  "lastChange": "2026-12-09T13:45:40.695Z",
+  "lastRun": "2026-12-09T14:01:02.918Z",
+  "lastChange": "2026-12-09T14:01:02.918Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2577,
-    "added": 11,
-    "updated": 3,
+    "fetched": 2487,
+    "added": 10,
+    "updated": 6,
     "removed": 0,
-    "changes": 9
+    "changes": 12
   },
   "totals": {
-    "incidents": 50051,
-    "open": 1922,
+    "incidents": 50061,
+    "open": 1929,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T13:45:40.695Z",
+    "asOf": "2026-12-09T14:01:02.918Z",
     "days": 30,
-    "open": 1922,
+    "open": 1929,
     "total": 240,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 159,
+        "open": 160,
         "n": 13
       },
       "5": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 152,
+        "open": 153,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 29,
+        "open": 30,
         "n": 0
       },
       "17": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 17,
+        "open": 18,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 493,
+        "open": 496,
         "n": 2
       },
       "32": {

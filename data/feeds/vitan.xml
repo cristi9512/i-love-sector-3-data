@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279475</link>
+    <guid isPermaLink="false">CAS-0279475</guid>
+    <pubDate>Wed, 09 Dec 2026 13:51:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai putin de 25m de intersectiile cu Zizin si Foisoreanu. Intru-cat pana acum avertismentele politiei locale nu au avut nici un efect, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279444</link>
     <guid isPermaLink="false">CAS-0279444</guid>
@@ -622,16 +630,6 @@ Asociatia GVI TOWN SC.2,
 email: gvitownscara2@gmail.com
 
 Răspuns: CONSILIERE TELEFONICA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278182</link>
-    <guid isPermaLink="false">CAS-0278182</guid>
-    <pubDate>Thu, 03 Dec 2026 09:27:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: pentru a putea da curs sesizarii dvs in mod eficient, va rugam ca, pe viitor, sa ne furnizati fotografii concludente vizand elementele de individualizare ale locului  de parcare marcat corespunzator la sol.</description>
   </item>
 </channel>
 </rss>
