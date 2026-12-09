@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Balta Albă - Titan</title>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279558</link>
+    <guid isPermaLink="false">CAS-0279558</guid>
+    <pubDate>Wed, 09 Dec 2026 18:41:48 GMT</pubDate>
+    <category>Altele</category>
+    <description>Corpul de iluminare stradală de pe str. Gura Vadului, nr.8, din dreptul blocului G20 - scara F, nu mai funcționează. Rugăm respectuos înlocuirea becului și repunerea în funcțiune, întrucât seara este nevoie ca locatarii să folosească lanternele telefoanelor pentru a parcurge distanța până la punctul iluminat de alt stâlp. Vă mulțumim!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279557</link>
+    <guid isPermaLink="false">CAS-0279557</guid>
+    <pubDate>Wed, 09 Dec 2026 18:32:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279556</link>
     <guid isPermaLink="false">CAS-0279556</guid>
     <pubDate>Wed, 09 Dec 2026 18:29:57 GMT</pubDate>
@@ -62,12 +78,14 @@
     <description>Iluminat stradal nefunctional in zona Gradinitei nr.67, strada Gheorghe Petrascu</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279549</link>
     <guid isPermaLink="false">CAS-0279549</guid>
     <pubDate>Wed, 09 Dec 2026 17:54:40 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor efectuate in locatie, am constatat ca locul de parcare nu este sistematizat la sol cu culoarea galben, sesizarea fiind transmisa serviciului competent.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
@@ -528,22 +546,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita 
     <pubDate>Wed, 09 Dec 2026 15:09:50 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279498</link>
-    <guid isPermaLink="false">CAS-0279498</guid>
-    <pubDate>Wed, 09 Dec 2026 15:06:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Este a 3 zi consecutivă care auto nu s-a deplasat unde este parcat neregulamentar pe o stradă mai îngustă de 6 m în dreptul indicatorului oprirea interzisă. Strada este cu sens unic și tot odată îngreunează accesul în parcări</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279497</link>
-    <guid isPermaLink="false">CAS-0279497</guid>
-    <pubDate>Wed, 09 Dec 2026 15:03:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza coborarea de pe trotuar</description>
   </item>
 </channel>
 </rss>

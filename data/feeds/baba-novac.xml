@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279557</link>
+    <guid isPermaLink="false">CAS-0279557</guid>
+    <pubDate>Wed, 09 Dec 2026 18:32:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279551</link>
     <guid isPermaLink="false">CAS-0279551</guid>
     <pubDate>Wed, 09 Dec 2026 17:58:30 GMT</pubDate>
@@ -22,12 +30,14 @@
     <description>Iluminat stradal nefunctional in zona Gradinitei nr.67, strada Gheorghe Petrascu</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279549</link>
     <guid isPermaLink="false">CAS-0279549</guid>
     <pubDate>Wed, 09 Dec 2026 17:54:40 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor efectuate in locatie, am constatat ca locul de parcare nu este sistematizat la sol cu culoarea galben, sesizarea fiind transmisa serviciului competent.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -572,14 +582,6 @@ Multumim</description>
     <pubDate>Tue, 08 Dec 2026 08:59:46 GMT</pubDate>
     <category>Străzi</category>
     <description>NU EXISTA TRECERE DE PIETONI!Este inadmisibil cum au lasat dupa terminatea lucrarilor,pietonii pot muri pentru ca masinile circula cu viteza mare si nu cedeaza trecerea persoanelor de pe trotuar!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279186</link>
-    <guid isPermaLink="false">CAS-0279186</guid>
-    <pubDate>Tue, 08 Dec 2026 08:52:24 GMT</pubDate>
-    <category>Altele</category>
-    <description>Marcaj pentru nevăzători încălcat.</description>
   </item>
 </channel>
 </rss>

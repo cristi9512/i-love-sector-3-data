@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-09T18:30:54.930Z",
-  "lastChange": "2026-12-09T18:30:54.930Z",
+  "lastRun": "2026-12-09T18:45:38.001Z",
+  "lastChange": "2026-12-09T18:45:38.001Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2812,
-    "added": 3,
-    "updated": 8,
+    "fetched": 2957,
+    "added": 2,
+    "updated": 7,
     "removed": 0,
-    "changes": 24
+    "changes": 19
   },
   "totals": {
-    "incidents": 50136,
-    "open": 1937,
+    "incidents": 50138,
+    "open": 1933,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T18:30:54.930Z",
+    "asOf": "2026-12-09T18:45:38.001Z",
     "days": 30,
-    "open": 1937,
+    "open": 1933,
     "total": 242,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 65,
+        "open": 62,
         "n": 7
       },
       "3": {
@@ -63,13 +63,13 @@
       },
       "9": {
         "name": "Altele",
-        "open": 203,
-        "n": 17
+        "open": 204,
+        "n": 18
       },
       "10": {
         "name": "Străzi",
-        "open": 330,
-        "n": 52
+        "open": 329,
+        "n": 51
       },
       "11": {
         "name": "Parcuri",
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 28,
+        "open": 27,
         "n": 2
       },
       "13": {
