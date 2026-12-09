@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-09T07:15:38.515Z",
-  "lastChange": "2026-12-09T07:15:38.515Z",
+  "lastRun": "2026-12-09T07:30:53.168Z",
+  "lastChange": "2026-12-09T07:30:53.168Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2513,
-    "added": 4,
-    "updated": 2,
+    "fetched": 2515,
+    "added": 1,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 49967,
+    "incidents": 49968,
     "open": 1952,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-09T07:15:38.515Z",
+    "asOf": "2026-12-09T07:30:53.168Z",
     "days": 30,
     "open": 1952,
-    "total": 243,
+    "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 40,
+        "open": 41,
         "n": 7
       },
       "3": {
@@ -44,7 +44,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 166,
-        "n": 14
+        "n": 15
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -54,7 +54,7 @@
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
         "open": 127,
-        "n": 11
+        "n": 12
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -69,7 +69,7 @@
       "10": {
         "name": "Străzi",
         "open": 348,
-        "n": 53
+        "n": 54
       },
       "11": {
         "name": "Parcuri",
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 166,
+        "open": 165,
         "n": 1
       },
       "15": {
