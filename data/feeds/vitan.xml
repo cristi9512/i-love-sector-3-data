@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279487</link>
+    <guid isPermaLink="false">CAS-0279487</guid>
+    <pubDate>Wed, 09 Dec 2026 14:17:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 15</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279486</link>
     <guid isPermaLink="false">CAS-0279486</guid>
     <pubDate>Wed, 09 Dec 2026 14:15:18 GMT</pubDate>
@@ -609,22 +617,6 @@ Telefon: 0786223941
 Data: 3.12.2026
 
 Răspuns: Luat la cunostinta inchisa cu adresa 452187/2026 </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278194</link>
-    <guid isPermaLink="false">CAS-0278194</guid>
-    <pubDate>Thu, 03 Dec 2026 10:34:08 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua. Pe Banul Udrea 8, aceste crengi sunt în același loc de mai bine de 1 luna de zile. De asemenea, străzile sunt pline de frunze amestecate cu gunoaie. Puteți semnala asta celor responsabili de la salubritate? Mulțumesc
-
-Răspuns: Trimis raspuns Bună ziua,
-
-Vă comunicăm faptul că, aspectele sesizate au fost transmise echipelor operaționale din teren și soluționate prin ridicarea deşeurilor.
-
-Cu deosebită consideratie,
-Direcţia Generală de Salubritate Sector 3
- </description>
   </item>
 </channel>
 </rss>

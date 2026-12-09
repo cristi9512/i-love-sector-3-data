@@ -5908,3 +5908,16 @@
 {"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"status","from":"O","to":"C"}
 {"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-09T14:15:42.808Z","ticket":"CAS-0279461","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul nu a fost identificat."}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279486","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279460","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279460","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279460","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale."}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279472","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279472","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279472","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.15,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022/"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279463","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279463","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279463","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.10,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI AAPLICAT INSTINTARE IN PARBRIZ CONF.346/2022/"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"status","from":"O","to":"C"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-09T14:30:52.108Z","ticket":"CAS-0279469","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 16.10,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022/"}
