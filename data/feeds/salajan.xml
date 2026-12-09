@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279534</link>
+    <guid isPermaLink="false">CAS-0279534</guid>
+    <pubDate>Wed, 09 Dec 2026 17:15:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279517</link>
     <guid isPermaLink="false">CAS-0279517</guid>
@@ -593,16 +601,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.50
     <pubDate>Mon, 07 Dec 2026 11:50:32 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>IF53TTT parcare în mod repetat pe zona hașurată, uneori chiar și pe locuri nominale. Va rog luați măsuri. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278981</link>
-    <guid isPermaLink="false">CAS-0278981</guid>
-    <pubDate>Mon, 07 Dec 2026 11:44:00 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Pe strada Vlahita   chiar acum  un grup cu boxe deranjează liniștea cu colinde .
-
-Răspuns: Din verificarile efectuate, grupul de colindatori nu a mai fost depistat in locatie. S-a patrulat pe strazile Vlăhița, Patrioților,  Prevederii, Zemeș, fara a fi identificate persoanele în cauză. Pe viitor, pentru operativitate, atunci când se petrec fapte care încalcă prevederile legale privind normele de convieţuire socială, a ordinii şi liniştii publice, vă recomandăm să apelați fie la Secția 13 Poliție la telefon 021-315.35.34 (centrala Ministerului Afacerilor Interne), fie dispeceratul direcției noastre la telefon 021-9543, apelurile telefonice prin care se reclamă tulburarea liniștii publice având prioritate în intervanția polițiștilor locali.</description>
   </item>
 </channel>
 </rss>
