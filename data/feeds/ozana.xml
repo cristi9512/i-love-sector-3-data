@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279378</link>
+    <guid isPermaLink="false">CAS-0279378</guid>
+    <pubDate>Wed, 09 Dec 2026 06:20:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașina aceasta stă cu lunile pe câte un loc de parcare. A stat cred jumătate de an pe cel de înainte , acum stă pe acesta de nu se mai știe cat. Nu am pretenția să mă parchez în scara blocului dar nici să fie aceleași mașini într-una pe toate locurile nenominale, nemișcate.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279379</link>
+    <guid isPermaLink="false">CAS-0279379</guid>
+    <pubDate>Wed, 09 Dec 2026 06:20:48 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279377</link>
     <guid isPermaLink="false">CAS-0279377</guid>
     <pubDate>Wed, 09 Dec 2026 06:15:32 GMT</pubDate>
@@ -540,27 +556,6 @@ Răspuns: Trimis raspuns Zona la care va referiti, in limita resursei umane, pol
     <pubDate>Sun, 06 Dec 2026 14:08:46 GMT</pubDate>
     <category>Străzi</category>
     <description>Groapa veche de luni de zile, aflata pe trecerea de pietoni, chiar la intrare pe Aleea Fetesti, dinspre Str. Jean Steriadi.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278830</link>
-    <guid isPermaLink="false">CAS-0278830</guid>
-    <pubDate>Sun, 06 Dec 2026 13:56:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.15, autovehiculul la care faceți referire nemaifiind identificat în locație.  Pe locul de parcare evidențiat prin panșa foto - nenominal nr.38 marcat la sol C-5, din bateria 70_2 sistematizată în str. Jean Steriadi nr.20, era parcat un alt autoturism având autorizație de parcare valabilă.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278829</link>
-    <guid isPermaLink="false">CAS-0278829</guid>
-    <pubDate>Sun, 06 Dec 2026 13:55:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată la ora 18.20 autoturismul la care faceți referire fiind depistat parcat pe locul nenominal nr.37 din bateria 820_2 sistematizată în str. Jean Steriadi nr.9 având tariful orar achitat până la ora 18.47. În timpul verificării celor menționate mai sus, autoturismul a părăsit locația Nu sunt necesare măsuri administrative.
-</description>
   </item>
 </channel>
 </rss>
