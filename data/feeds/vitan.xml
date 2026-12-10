@@ -6,12 +6,26 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279623</link>
+    <guid isPermaLink="false">CAS-0279623</guid>
+    <pubDate>Thu, 10 Dec 2026 07:18:28 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Lucrare de amenajare nefinalizata sau cu imposibilitatea de a intra in garajul proprietate din cauza bordurii inalte
+
+La alte blocuri s-a efectuat. La noi nu
+Locatia: str. scarlat mares 14
+Atasat poza</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279605</link>
     <guid isPermaLink="false">CAS-0279605</guid>
     <pubDate>Thu, 10 Dec 2026 06:03:50 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>De 3 zile acest sofer parcheaza pe Splaiul Unirii in statia STB cu numele Piscul Rachitei unde opreste autobuzul 223. Soferii nu pot iesi pe Splaiul Unirii de pe Strada Piscuk Rachitei pentru ca blocheaza prima banda si astfel sunt obligati sa iasa direct in banda a 2-a unde vizibilitatea este mult scazuta din cauza masinilor parcate in partea dreapta .</description>
+    <description>De 3 zile acest sofer parcheaza pe Splaiul Unirii in statia STB cu numele Piscul Rachitei unde opreste autobuzul 223. Soferii nu pot iesi pe Splaiul Unirii de pe Strada Piscuk Rachitei pentru ca blocheaza prima banda si astfel sunt obligati sa iasa direct in banda a 2-a unde vizibilitatea este mult scazuta din cauza masinilor parcate in partea dreapta .
+
+Răspuns: Auto nu se mai afla in locatie</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
@@ -563,14 +577,6 @@ Răspuns: au fost luate masurile legale</description>
     <pubDate>Fri, 04 Dec 2026 06:28:02 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Moloz și gunoaie pe această intrare neamenajată. Se aruncă gunoi de ani de zile, întrucât această intrare nu este amenajată și nu sunt montate nici camere video</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278367</link>
-    <guid isPermaLink="false">CAS-0278367</guid>
-    <pubDate>Fri, 04 Dec 2026 06:26:14 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Gunoi pe stradă</description>
   </item>
 </channel>
 </rss>

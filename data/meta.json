@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T07:15:38.333Z",
-  "lastChange": "2026-12-10T07:15:38.333Z",
+  "lastRun": "2026-12-10T07:30:51.164Z",
+  "lastChange": "2026-12-10T07:30:51.164Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2479,
-    "added": 4,
-    "updated": 3,
+    "fetched": 2631,
+    "added": 7,
+    "updated": 1,
     "removed": 0,
-    "changes": 9
+    "changes": 3
   },
   "totals": {
-    "incidents": 50202,
-    "open": 1926,
+    "incidents": 50209,
+    "open": 1932,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T07:15:38.333Z",
+    "asOf": "2026-12-10T07:30:51.164Z",
     "days": 30,
-    "open": 1926,
+    "open": 1932,
     "total": 242,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 162,
+        "open": 163,
         "n": 13
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 112,
+        "open": 113,
         "n": 13
       },
       "7": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 328,
+        "open": 330,
         "n": 51
       },
       "11": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 502,
+        "open": 504,
         "n": 2
       },
       "32": {
