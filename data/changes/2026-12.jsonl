@@ -7058,3 +7058,6 @@
 {"at":"2026-12-10T22:01:03.517Z","ticket":"CAS-0279763","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-10T22:01:03.517Z","ticket":"CAS-0279763","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră, autovehiclul reclamat nu se mai afla în locația indicată . "}
 {"at":"2026-12-10T22:01:03.517Z","ticket":"CAS-0279807","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-10T22:15:41.743Z","ticket":"CAS-0279637","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T22:15:41.743Z","ticket":"CAS-0279637","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-10T22:15:41.743Z","ticket":"CAS-0279637","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE"}
