@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279770</link>
+    <guid isPermaLink="false">CAS-0279770</guid>
+    <pubDate>Thu, 10 Dec 2026 17:41:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279768</link>
+    <guid isPermaLink="false">CAS-0279768</guid>
+    <pubDate>Thu, 10 Dec 2026 17:31:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279762</link>
     <guid isPermaLink="false">CAS-0279762</guid>
@@ -611,26 +627,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <pubDate>Mon, 07 Dec 2026 17:05:52 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Mașini care blochează trotuarul</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279043</link>
-    <guid isPermaLink="false">CAS-0279043</guid>
-    <pubDate>Mon, 07 Dec 2026 16:40:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, 
-
-Aceiasi problema pe drumul murgului 3.
-
-Nu s a deplasat nicinun echipaj.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279042</link>
-    <guid isPermaLink="false">CAS-0279042</guid>
-    <pubDate>Mon, 07 Dec 2026 16:39:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>pe trotuar cu pavele</description>
   </item>
 </channel>
 </rss>
