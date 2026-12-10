@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279706</link>
+    <guid isPermaLink="false">CAS-0279706</guid>
+    <pubDate>Thu, 10 Dec 2026 13:09:05 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Craca din copac deasupra locurilor de parcare este rupta si se sprijina pe firul de electricitate</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279705</link>
+    <guid isPermaLink="false">CAS-0279705</guid>
+    <pubDate>Thu, 10 Dec 2026 13:01:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279704</link>
     <guid isPermaLink="false">CAS-0279704</guid>
     <pubDate>Thu, 10 Dec 2026 13:00:17 GMT</pubDate>
@@ -533,26 +549,6 @@ Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA , IN URMA VERIFICARILOR EFECTUATE A
     <pubDate>Thu, 10 Dec 2026 08:37:05 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autoturismul B 103 RJA ramane parcat neregulamentar ( pe trotuar ) ca si pana acum</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279645</link>
-    <guid isPermaLink="false">CAS-0279645</guid>
-    <pubDate>Thu, 10 Dec 2026 08:30:57 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe Str. Drumul Gura Calitei și Gura Badicului lipsesc stâlpii de iluminat stradal, ceea ce este un inconvenient pentru pietoni. 
-Sper ca această problemă să fie rezolvată cât mai repede.
-O zi frumoasă,</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279644</link>
-    <guid isPermaLink="false">CAS-0279644</guid>
-    <pubDate>Thu, 10 Dec 2026 08:30:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: FOTOGRAFIE NECONCLUDNTA</description>
   </item>
 </channel>
 </rss>
