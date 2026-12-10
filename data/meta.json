@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T14:30:56.266Z",
-  "lastChange": "2026-12-10T14:30:56.266Z",
+  "lastRun": "2026-12-10T14:45:48.069Z",
+  "lastChange": "2026-12-10T14:45:48.069Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2681,
-    "added": 4,
-    "updated": 1,
+    "fetched": 2650,
+    "added": 5,
+    "updated": 3,
     "removed": 0,
-    "changes": 1
+    "changes": 9
   },
   "totals": {
-    "incidents": 50298,
-    "open": 1873,
+    "incidents": 50303,
+    "open": 1875,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,19 +26,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T14:30:56.266Z",
+    "asOf": "2026-12-10T14:45:48.069Z",
     "days": 30,
-    "open": 1873,
+    "open": 1875,
     "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 46,
+        "open": 44,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 36,
+        "open": 37,
         "n": 4
       },
       "4": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 33,
+        "open": 34,
         "n": 5
       },
       "9": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 501,
+        "open": 503,
         "n": 2
       },
       "32": {
