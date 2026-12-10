@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279767</link>
+    <guid isPermaLink="false">CAS-0279767</guid>
+    <pubDate>Thu, 10 Dec 2026 17:30:21 GMT</pubDate>
+    <category>Străzi</category>
+    <description>iluminat stradal nefuncțional pe toată strada!!!!</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279766</link>
+    <guid isPermaLink="false">CAS-0279766</guid>
+    <pubDate>Thu, 10 Dec 2026 17:27:49 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Trotuar ne curatat de frunze si gunoi</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279765</link>
+    <guid isPermaLink="false">CAS-0279765</guid>
+    <pubDate>Thu, 10 Dec 2026 17:25:52 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>un grup de copii care dau cu petarde de stadion fix pe langa oamenii care se plimba prin parc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279764</link>
+    <guid isPermaLink="false">CAS-0279764</guid>
+    <pubDate>Thu, 10 Dec 2026 17:20:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279763</link>
     <guid isPermaLink="false">CAS-0279763</guid>
@@ -532,44 +564,6 @@ Răspuns: Vehiculul reclamat nu este parcat pe un loc de parcare de reședință
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: POZA NECLONCUDENTA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279707</link>
-    <guid isPermaLink="false">CAS-0279707</guid>
-    <pubDate>Thu, 10 Dec 2026 13:21:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LIPSA POZA</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279706</link>
-    <guid isPermaLink="false">CAS-0279706</guid>
-    <pubDate>Thu, 10 Dec 2026 13:09:05 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Craca din copac deasupra locurilor de parcare este rupta si se sprijina pe firul de electricitate</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279705</link>
-    <guid isPermaLink="false">CAS-0279705</guid>
-    <pubDate>Thu, 10 Dec 2026 13:01:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN ZONA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279704</link>
-    <guid isPermaLink="false">CAS-0279704</guid>
-    <pubDate>Thu, 10 Dec 2026 13:00:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE , URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
