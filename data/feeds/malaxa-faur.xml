@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279665</link>
+    <guid isPermaLink="false">CAS-0279665</guid>
+    <pubDate>Thu, 10 Dec 2026 09:41:49 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Sunt 2 căței care nu au stăpân, nu a mai fost acasă stăpânul de 3 săptămâni, apartamentul este deschis. Am vorbit cu poliția locală, au spus să fac o sesizare aici. Vă rog să ne ajutați în acest sens!</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279662</link>
+    <guid isPermaLink="false">CAS-0279662</guid>
+    <pubDate>Thu, 10 Dec 2026 09:37:06 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Multe leagane rupte, se tin doar in 3 din 4 lanturi</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279629</link>
     <guid isPermaLink="false">CAS-0279629</guid>
@@ -587,29 +603,6 @@ Va rog sa remediati situatia urgent!</description>
     <description>Autoturism staționat neregulamentar .
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Altele · Declinat competenţa · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277940</link>
-    <guid isPermaLink="false">CAS-0277940</guid>
-    <pubDate>Wed, 02 Dec 2026 06:07:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Blocurile din Aleea Solidaritatii 5 nu primesc caldura si apa calda. Caloriferele sunt cel mult caldute iar apa calda vine calaie, 5-7 minute apoi complet rece.
-
-Răspuns: Trimis spre executare Petitia dumneavoastra a fost transmisa spre competenta solutionare catre Primariei Municipiului Bucuresti.
- Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277931</link>
-    <guid isPermaLink="false">CAS-0277931</guid>
-    <pubDate>Wed, 02 Dec 2026 05:34:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua! 
-Pe strada Plesesti se afla o mașină Dacia care parcată de 2 zile in dreptul coșurilor de gunoi și blochează și circulația . 
-mai jos aveți poze .
-
-Răspuns: Auto a parasit locatia.</description>
   </item>
 </channel>
 </rss>
