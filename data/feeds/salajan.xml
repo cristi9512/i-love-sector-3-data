@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279760</link>
+    <guid isPermaLink="false">CAS-0279760</guid>
+    <pubDate>Thu, 10 Dec 2026 16:58:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>fix pe mijlocul trotuarului. nu este prima data cand fac sesizare pentru aceasta masina.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279739</link>
     <guid isPermaLink="false">CAS-0279739</guid>
@@ -628,15 +636,6 @@ Directia Generală de Salubritate Sector 3
 Avem colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI A FOST IDENTIFICAT GRUPUL DE COLINDATORI CARE UTILIZA O BOXA PENTRU REDAREA MUZICII . MENTIONAM FAPTUL CA PERSOANELE AU FOST AVERTIZATE VERBAL ,LE-AU FOST ADUSE LA CUNOSTINTA PREVEDERILE LEGALE SI AU PARASIT LOCATIA IN PREZENTA NOASTRA.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279172</link>
-    <guid isPermaLink="false">CAS-0279172</guid>
-    <pubDate>Tue, 08 Dec 2026 07:50:06 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua! strada este inchisa pe intrarea din capatul opus iesirii din fotografie. practic nu nai intra vidanjele si din cauza aceasta si refuleaza fosele, de 9 zile deja. Motiv pentru care va rugam, sugeram, pe durata lucrarilor de aductiune canalizare (pana prin februarie inteleg de la constructor) sa permiteti autoturismelor sa intre pe la semaforul de iesire din Nicolae Grigorescu. 
-Daca va uitati pe harta e posibil sa vedeti ca mai exista bretele care conecteaza Drumul Malu Spart cu Marului, insa aceste alei (drumuri private de servitute) sunt construite din pamant si pietris si s-ar strica la trafic sustinut, proprietarii se enerveaza si le tin inchise, ca dupa - ei raman cu drumurile defectate - pe buna dreptate. Si asta va rugam, ca sa ramanem mobili in zona aceasta, pana la metrou fiind 1,4 km la deal, apoi la vale, sa ne permiteti accesul auto din N Grigo, din Lunca Cetatii fiind blocat penrru ca se realizeaza caminuri de ape pluviale foarte adanci, escaveaza de 4 zile la unul singur, abia.</description>
   </item>
 </channel>
 </rss>

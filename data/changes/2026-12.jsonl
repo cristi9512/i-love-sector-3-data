@@ -6864,3 +6864,6 @@
 {"at":"2026-12-10T16:45:42.808Z","ticket":"CAS-0279737","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T16:45:42.808Z","ticket":"CAS-0279737","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-10T16:45:42.808Z","ticket":"CAS-0279737","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE"}
+{"at":"2026-12-10T17:01:17.708Z","ticket":"CAS-0279743","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T17:01:17.708Z","ticket":"CAS-0279743","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-10T17:01:17.708Z","ticket":"CAS-0279743","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 18:50 , însă, autoturismul în cauză nu a mai fost identificat în locație."}
