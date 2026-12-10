@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279803</link>
+    <guid isPermaLink="false">CAS-0279803</guid>
+    <pubDate>Thu, 10 Dec 2026 20:41:21 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>La adresa Strada Motilor, nr 8, intr-o casa parasita, locuieste un om al strazii care a umplut terenul de gunoaie si pentru ca nu mai incape in curte a iesit pe trotuar, a blocat trotuarul cu tot nfelul de lucruri, terorizeaza trecatorii, carandu-le bani, si daca nu primeste devine agresiv, cere bani pe locul de parcare din fata curtii ocupate abuziv, si la fel daca nu primeste face scandal. este consumator de alcool si posibil alte substante, deoarece de multe ori are un comportament total dezorganizat. Este efectiv o problema de ordine si liniste publica. Stiu ca nu are primaria ce sa faca, deorece este proprietate privata curtea plina de gunoaie, dar macar interveniti pe trotuar sa elibereze trotuarul.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279802</link>
+    <guid isPermaLink="false">CAS-0279802</guid>
+    <pubDate>Thu, 10 Dec 2026 20:35:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat de auto de peste 24 H</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279801</link>
     <guid isPermaLink="false">CAS-0279801</guid>
@@ -14,12 +30,14 @@
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 39</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată intern · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279800</link>
     <guid isPermaLink="false">CAS-0279800</guid>
     <pubDate>Thu, 10 Dec 2026 20:24:44 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-10, precum și pentru zonele B-23,C-3,C-5,D-2,D-3,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-10, precum și pentru zonele B-23,C-3,C-5,D-2,D-3,
+
+Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. SE MENTIONEAZA FAPTUL CA PETENTUL A FOST CONTACTAT TELEFONIC PENTRU MAI MULTE DETALII CU PRIVIRE LA PREZENTA SESIZARE INSA ACESTA NE-A COMUNICAT CA A FOST INREGISTRATA DIN GRESEALA NEFIIND NECESARA DEPLASAREA UNUI ECHIPAJ IN LOCATIE. </description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
@@ -567,24 +585,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Thu, 10 Dec 2026 16:05:36 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza vizibilitatea</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279743</link>
-    <guid isPermaLink="false">CAS-0279743</guid>
-    <pubDate>Thu, 10 Dec 2026 15:57:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:50 , însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279742</link>
-    <guid isPermaLink="false">CAS-0279742</guid>
-    <pubDate>Thu, 10 Dec 2026 15:53:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
   </item>
 </channel>
 </rss>
