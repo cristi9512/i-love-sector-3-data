@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mașini abandonate · Noua · Trapezului</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279789</link>
+    <guid isPermaLink="false">CAS-0279789</guid>
+    <pubDate>Thu, 10 Dec 2026 19:23:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul, marca Volvo - B 241 KMS , este parcat în intersecție și încurcă vizibilitatea acesteia.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279788</link>
+    <guid isPermaLink="false">CAS-0279788</guid>
+    <pubDate>Thu, 10 Dec 2026 19:21:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașină cu marca Volvo - B 27 DCO , nu este pe nici un loc de parcare atât nenominal cat nici nominal și încurcă intrarea/ ieșirea din zona de parcare.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279787</link>
     <guid isPermaLink="false">CAS-0279787</guid>
     <pubDate>Thu, 10 Dec 2026 19:15:39 GMT</pubDate>
@@ -30,12 +46,14 @@
     <description>blocare cale de acces in imobil</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279784</link>
     <guid isPermaLink="false">CAS-0279784</guid>
     <pubDate>Thu, 10 Dec 2026 18:49:43 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -562,27 +580,6 @@ Multumesc.</description>
     <pubDate>Thu, 10 Dec 2026 15:11:13 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Cu toate in urma altor sesizari astazi a fost un domn de la Politia Locala si a eliberat coltul blocului 3 de masini parcate langa bordura pe Aleea Buhusi, coltul este din nou plin de masini parcate neregulamentar. Aceste tipuri de interventii ar trebui facute mai des, deoarece circulatia si parcarea pe locurile nominale de vis a vis este ingreunata din cauza masinilor parcate zilnic. Pozele nu aduc nici o valoare deoarece se parcheaza in nesimtire de fiecare data cand este liber</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279729</link>
-    <guid isPermaLink="false">CAS-0279729</guid>
-    <pubDate>Thu, 10 Dec 2026 15:06:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>In urma sesizarii 460736 / 10.12.2026, azi dimineață au venit colegii dumneavoastrăsi probabil au sunat posesorul masinii VW negru DJ19AGP care este parcata pe trotuar și in dreptul ușii de la scară. Omul si-a luat mașina și peste ceva timp s-a întors și a lasat-o exact in același loc. Cum spuneam și in sesizare precedenta, asta se întâmplă de 3 săptămâni. Mai primește o amenda și o lasă tot acolo. Ceea ce mi se pare evident ca are cunoștințe la primărie sau la politia locală de pur și simplu nu îl interesează. Va rog din nou sa veniți și cu platforma sa ridicati aceasta mașină. După cum vedeți in poză ii îndeamnă prin gestul lui și pe alții sa facă la fel. Acum...dacă e sa ia ceva for, pe unde intra pompierii?
-   In prima poză se vede mașina de la politia locală și locul liber. In celelalte 2 poze, mașina e parcata in același loc. Cum spuneam, sper sa rezolvati problema venind cu platforma. Altfel ma gândesc ca are cunoștințe la dumneavoastră și e necesara o alta plangere la poliție pentru a verifica aceste aspecte.
-
-Va mulțumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279728</link>
-    <guid isPermaLink="false">CAS-0279728</guid>
-    <pubDate>Thu, 10 Dec 2026 15:02:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: A FOST APLICATA INSTIINTRE SI EFECTUATE FOTO</description>
   </item>
 </channel>
 </rss>

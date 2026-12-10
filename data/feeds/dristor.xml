@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279789</link>
+    <guid isPermaLink="false">CAS-0279789</guid>
+    <pubDate>Thu, 10 Dec 2026 19:23:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul, marca Volvo - B 241 KMS , este parcat în intersecție și încurcă vizibilitatea acesteia.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279788</link>
+    <guid isPermaLink="false">CAS-0279788</guid>
+    <pubDate>Thu, 10 Dec 2026 19:21:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașină cu marca Volvo - B 27 DCO , nu este pe nici un loc de parcare atât nenominal cat nici nominal și încurcă intrarea/ ieșirea din zona de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279778</link>
     <guid isPermaLink="false">CAS-0279778</guid>
@@ -612,25 +628,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
     <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO  B300DDU CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.ACESTA DETINE AUTORIZATIE PE B-4.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279101</link>
-    <guid isPermaLink="false">CAS-0279101</guid>
-    <pubDate>Mon, 07 Dec 2026 19:10:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe trotuar, seara de seara aceste masini sunt parcate pe trotuar.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279090</link>
-    <guid isPermaLink="false">CAS-0279090</guid>
-    <pubDate>Mon, 07 Dec 2026 18:28:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
