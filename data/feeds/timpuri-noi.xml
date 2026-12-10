@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279728</link>
+    <guid isPermaLink="false">CAS-0279728</guid>
+    <pubDate>Thu, 10 Dec 2026 15:02:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279725</link>
     <guid isPermaLink="false">CAS-0279725</guid>
@@ -46,12 +54,14 @@ Adresa: locul de joaca parc Panait Cerna</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279713</link>
     <guid isPermaLink="false">CAS-0279713</guid>
     <pubDate>Thu, 10 Dec 2026 13:57:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 17.12.2026 18:00.</description>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 17.12.2026 18:00.
+
+Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA NU SE AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -663,17 +673,6 @@ Răspuns: AUTO LA CARE SE FACE REFERIRE A FOST DEPISTAT IN LOCATIE,AU FOST APLIC
 ce s-a întâmplat cu trasarea locurilor de parcare pe strada Emil Gârleanu Nr 11 în jurul blocului A8? 
 Au venit, au marcat cu spray roșu și de 1 lună a rămas așa. sunt zeci de mașini care așteaptă să își achite taxele de parcare la fel ca ceilalți cetățeni. plus că nu se face curățenie pe stradă din cauza lor, nu sunt înregistrate nicăieri, nu primesc mesaje de eliberare a parcării, strada rămâne murdară în fiecare lună de cel putin 2 ani.
 Aceeași situație și în spatele blocurilor A10, A11, A12 , zeci de mașini parcate fără să fie taxate.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278793</link>
-    <guid isPermaLink="false">CAS-0278793</guid>
-    <pubDate>Sun, 06 Dec 2026 10:39:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașini parcate pe marcajul hașurat și unde este interzisă parcarea B 17 RWV.
-o altă mașină blochează circulația pe stradă parcând fix în stradă, șoferii trebuie să ocolească toată parcarea ca să poată intra pe Vasile Cârlova - B 02 AKI.
-Zona ar trebui verificată mai des, șoferii parchează frecvent neregulamentar. 
-poliția să se autosesizeze când se încalcă regulamentul.</description>
   </item>
 </channel>
 </rss>

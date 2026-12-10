@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279730</link>
+    <guid isPermaLink="false">CAS-0279730</guid>
+    <pubDate>Thu, 10 Dec 2026 15:11:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Cu toate in urma altor sesizari astazi a fost un domn de la Politia Locala si a eliberat coltul blocului 3 de masini parcate langa bordura pe Aleea Buhusi, coltul este din nou plin de masini parcate neregulamentar. Aceste tipuri de interventii ar trebui facute mai des, deoarece circulatia si parcarea pe locurile nominale de vis a vis este ingreunata din cauza masinilor parcate zilnic. Pozele nu aduc nici o valoare deoarece se parcheaza in nesimtire de fiecare data cand este liber</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279721</link>
     <guid isPermaLink="false">CAS-0279721</guid>
@@ -580,16 +588,6 @@ Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circu
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.55, autovehiculul la care faceți referire nemaifiind identificat în locație. Pe locul de parcare evidențiat prin panșa foto - nenominal nr.16 marcat la sol C-6, din bateria 6598 sistematizată în str. Jean Steriadi nr.46, era parcat un alt autoturism având autorizație de parcare valabilă.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279035</link>
-    <guid isPermaLink="false">CAS-0279035</guid>
-    <pubDate>Mon, 07 Dec 2026 16:16:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.30 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
