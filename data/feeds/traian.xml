@@ -6,20 +6,32 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279775</link>
+    <guid isPermaLink="false">CAS-0279775</guid>
+    <pubDate>Thu, 10 Dec 2026 18:17:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Reduce vizibilitatea drastic la iesirea de pe straduta și este parcata si pe zona cu staționarea interzisa.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279719</link>
     <guid isPermaLink="false">CAS-0279719</guid>
     <pubDate>Thu, 10 Dec 2026 14:28:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279703</link>
     <guid isPermaLink="false">CAS-0279703</guid>
     <pubDate>Thu, 10 Dec 2026 12:58:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
@@ -645,14 +657,6 @@ iar popicele despre care am vorbit sunt folosite atunci când în fața respecti
     <pubDate>Fri, 04 Dec 2026 11:26:14 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>În față la el barrio pe strada vulturilor. Administrația locală este incapabilă să facă ceva în acest sens sau doar refuză??? Am mai făcut nenumărate sesizări privind blocarea trotuarului pe acea porțiune!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278403</link>
-    <guid isPermaLink="false">CAS-0278403</guid>
-    <pubDate>Fri, 04 Dec 2026 08:55:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ora 16:43, 3 decembrie. În continuare nu sunteți în stare de nimic. Vin alegerile curând..</description>
   </item>
 </channel>
 </rss>
