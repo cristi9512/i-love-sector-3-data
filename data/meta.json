@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T12:15:40.162Z",
-  "lastChange": "2026-12-10T12:15:40.162Z",
+  "lastRun": "2026-12-10T12:30:57.863Z",
+  "lastChange": "2026-12-10T12:30:57.863Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2362,
-    "added": 1,
-    "updated": 9,
+    "fetched": 2741,
+    "added": 2,
+    "updated": 55,
     "removed": 0,
-    "changes": 27
+    "changes": 165
   },
   "totals": {
-    "incidents": 50276,
-    "open": 1930,
+    "incidents": 50278,
+    "open": 1877,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,24 +26,24 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T12:15:40.162Z",
+    "asOf": "2026-12-10T12:30:57.863Z",
     "days": 30,
-    "open": 1930,
-    "total": 245,
+    "open": 1877,
+    "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 39,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
         "open": 37,
-        "n": 3
+        "n": 4
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 162,
+        "open": 161,
         "n": 14
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 106,
+        "open": 104,
         "n": 13
       },
       "7": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 202,
+        "open": 198,
         "n": 18
       },
       "10": {
         "name": "Străzi",
-        "open": 328,
+        "open": 324,
         "n": 51
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 18,
+        "open": 16,
         "n": 2
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 152,
+        "open": 143,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 35,
+        "open": 34,
         "n": 0
       },
       "17": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 16,
+        "open": 14,
         "n": 1
       },
       "19": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 518,
+        "open": 496,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 15,
+        "open": 13,
         "n": 1
       }
     }

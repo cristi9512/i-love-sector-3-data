@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279699</link>
+    <guid isPermaLink="false">CAS-0279699</guid>
+    <pubDate>Thu, 10 Dec 2026 12:26:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceeasi problema! In fiecare zi! Stationare neregulamentara! Va rog frumos faceti ceva</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279698</link>
+    <guid isPermaLink="false">CAS-0279698</guid>
+    <pubDate>Thu, 10 Dec 2026 12:24:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Va rog sa luați masunit..parcata pe spațiul aferent trecerii de pietoni.
+Bd Nicolae Grigorescu trecerea de la biserica</description>
+  </item>
+  <item>
     <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279697</link>
     <guid isPermaLink="false">CAS-0279697</guid>
@@ -535,24 +552,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE F
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279638</link>
-    <guid isPermaLink="false">CAS-0279638</guid>
-    <pubDate>Thu, 10 Dec 2026 08:13:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABIALA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279637</link>
-    <guid isPermaLink="false">CAS-0279637</guid>
-    <pubDate>Thu, 10 Dec 2026 08:11:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>staționare pe trotuar</description>
   </item>
 </channel>
 </rss>
