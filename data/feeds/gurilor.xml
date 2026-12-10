@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279630</link>
+    <guid isPermaLink="false">CAS-0279630</guid>
+    <pubDate>Thu, 10 Dec 2026 07:31:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe contrasens pe Gura Calitei, aproape de Gura Crivatului. Se parcheaza acolo aproape zilnic, chiar si cate 2-3 camioane, ingreunand traficul</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279628</link>
     <guid isPermaLink="false">CAS-0279628</guid>
@@ -766,14 +774,6 @@ Data: 23.11.2026
 
 Cu stima,
 BADARAU FLORIN SEBASTIAN</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276312</link>
-    <guid isPermaLink="false">CAS-0276312</guid>
-    <pubDate>Mon, 23 Nov 2026 12:26:08 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Sensul giratoriu cu strazile Strada Victor Baruner-Drumul Gura Ariesului-Drumul Gura Crivatului este mereu blocat. Poate ar fi necesar un semafor, s-a aglomerat foarte mult aceasta zona.</description>
   </item>
 </channel>
 </rss>
