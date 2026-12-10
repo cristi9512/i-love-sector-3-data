@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279715</link>
+    <guid isPermaLink="false">CAS-0279715</guid>
+    <pubDate>Thu, 10 Dec 2026 14:14:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism parcat ilegal, pe trotuar.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279714</link>
+    <guid isPermaLink="false">CAS-0279714</guid>
+    <pubDate>Thu, 10 Dec 2026 14:13:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279713</link>
     <guid isPermaLink="false">CAS-0279713</guid>
@@ -654,26 +670,6 @@ Răspuns: BUNA SEARA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE LA MOMENTUL VERIFICARII.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · Rezolvată Parţial · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278664</link>
-    <guid isPermaLink="false">CAS-0278664</guid>
-    <pubDate>Sat, 05 Dec 2026 14:41:33 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Puteti va rugam sa retrasati locurile de parcare nenominale in zona, multe din ele s-au sters si seara cautam pe GIS locurile nenominale, va multumim.
-
-Răspuns: In curs de rezolvare vă comunicăm că am luat la cunoștință propunerile menționate. În funcție de graficul de lucru al echipei de trasări, precum și de condițiile meteorologice, echipa se va deplasa și în zona respectivă, în vederea verificării situației și a dispunerii măsurilor care se impun, după caz.           </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278660</link>
-    <guid isPermaLink="false">CAS-0278660</guid>
-    <pubDate>Sat, 05 Dec 2026 14:14:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 37
-
-Răspuns: BUNA ZIUA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR,SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
   </item>
 </channel>
 </rss>
