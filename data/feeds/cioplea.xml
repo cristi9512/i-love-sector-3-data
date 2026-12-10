@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279750</link>
+    <guid isPermaLink="false">CAS-0279750</guid>
+    <pubDate>Thu, 10 Dec 2026 16:17:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279747</link>
     <guid isPermaLink="false">CAS-0279747</guid>
@@ -604,15 +612,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFIC
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 00.10 AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN LOCATIA INDICATA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278884</link>
-    <guid isPermaLink="false">CAS-0278884</guid>
-    <pubDate>Sun, 06 Dec 2026 17:43:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara! va rog sa luati masurile necesare pt ca noi nu avem pe unde sa trecem pe trotuar.
-Adresa este : str. Adrian Carstea nr 3 bl33b sc2 (in spatele blocului) am selectat si pe harta. Va multumim frumos pentru promtitudine!!!</description>
   </item>
 </channel>
 </rss>

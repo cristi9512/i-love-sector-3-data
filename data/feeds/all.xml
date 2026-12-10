@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Dristor</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279750</link>
+    <guid isPermaLink="false">CAS-0279750</guid>
+    <pubDate>Thu, 10 Dec 2026 16:17:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279749</link>
+    <guid isPermaLink="false">CAS-0279749</guid>
+    <pubDate>Thu, 10 Dec 2026 16:16:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279748</link>
     <guid isPermaLink="false">CAS-0279748</guid>
     <pubDate>Thu, 10 Dec 2026 16:15:27 GMT</pubDate>
@@ -109,12 +125,15 @@ Va multumesc!</description>
     <description>Iluminat stradal nefunctional</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279739</link>
     <guid isPermaLink="false">CAS-0279739</guid>
     <pubDate>Thu, 10 Dec 2026 15:47:28 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:16, însă, autoturismul în cauză nu a mai fost identificat în locație.
+</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
@@ -565,30 +584,6 @@ Vă mulțumim pentru înțelegere. </description>
     <pubDate>Thu, 10 Dec 2026 11:28:01 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mainputin de 25m de intersecțiile cu Zizin si Foisoreanu. Intr-ucat masurile politiei locale de pana acum nu au avut efect, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279690</link>
-    <guid isPermaLink="false">CAS-0279690</guid>
-    <pubDate>Thu, 10 Dec 2026 11:27:48 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna ziua!
-Astazi am aflat cu mare surprindere ca am o amenda in cuantum de 1012,50 lei despre care nu stiu nimic. Va rog frumos sa ma ajutati cu clarificari. Cum e posibil sa primesc o amenda fara proces verbal? Pe ghiseul.ro sunt următoarele informații: Serie PV:C, numar PV 235531 data 29.10.2025. 
-Va rog ajutati-ma cu clarificari.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279689</link>
-    <guid isPermaLink="false">CAS-0279689</guid>
-    <pubDate>Thu, 10 Dec 2026 11:26:39 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Bună ziua,
-
-Vă aduc la cunoștință faptul că pe strada Intrarea Metalului, Sector 3, București, curățenia stradală este deficitară.
-
-Vă solicit să dispuneți efectuarea unei acțiuni de salubrizare a întregii străzi, inclusiv a trotuarelor, precum și includerea acesteia într-un program periodic de curățenie, pentru menținerea unui nivel corespunzător de igienă și salubritate.
-
-Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>
