@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279713</link>
+    <guid isPermaLink="false">CAS-0279713</guid>
+    <pubDate>Thu, 10 Dec 2026 13:57:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 17.12.2026 18:00.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279712</link>
+    <guid isPermaLink="false">CAS-0279712</guid>
+    <pubDate>Thu, 10 Dec 2026 13:56:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua. vă rog mai trimiteți echipaje în incinta complexului pallady ( ikea, auchan, decatlon etc ) pentru a verifica locurile de parcare destinate persoanelor cu dizabilități, locurile fiind ocupate de oricine altcineva decât de persoanele cărora le sunt destinate. mulțumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279711</link>
     <guid isPermaLink="false">CAS-0279711</guid>
     <pubDate>Thu, 10 Dec 2026 13:41:23 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Vehiculul reclamat nu este parcat pe un loc de parcare de reședință marcat la sol și sistematizat în GIS ca atare.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -142,12 +160,18 @@ Bd Nicolae Grigorescu trecerea de la biserica</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Spații verzi · În lucru · Sălăjan</title>
+    <title>Spații verzi · Declinat competenţa · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279695</link>
     <guid isPermaLink="false">CAS-0279695</guid>
     <pubDate>Thu, 10 Dec 2026 11:52:41 GMT</pubDate>
     <category>Spații verzi</category>
-    <description>Buna ziua! In cadrul unor lucrari de remediere a unor avarii, cei de la Radet au scos un copac din radacini. Va rog sa verificati situatia si sa le aduceti la cunostinta ca acest gen de defrisari se fac doar cu autorizatie de la PMB. Rog si sa le spuneti sa aduca la starea initiala sau sa planteze alt copac dupa terminarea lucrarilor.</description>
+    <description>Buna ziua! In cadrul unor lucrari de remediere a unor avarii, cei de la Radet au scos un copac din radacini. Va rog sa verificati situatia si sa le aduceti la cunostinta ca acest gen de defrisari se fac doar cu autorizatie de la PMB. Rog si sa le spuneti sa aduca la starea initiala sau sa planteze alt copac dupa terminarea lucrarilor.
+
+Răspuns: Trimis raspuns Bună ziua,
+Vă informăm că aspectele semnalate privind îndepărtarea arborelui, obținerea autorizațiilor necesare pentru efectuarea lucrărilor și refacerea amplasamentului exced competențelor Direcției Generale de Salubritate Sector 3.
+În acest sens, vă recomandăm să vă adresați direct operatorului care a executat lucrările de remediere a avariei, respectiv RADET/terțul executant, pentru clarificarea situației și dispunerea măsurilor necesare privind refacerea amplasamentului și, după caz, replantarea unui arbore.
+
+Vă mulțumim pentru înțelegere. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -521,24 +545,6 @@ Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, S-AU LUAT MASURILE LEGALE<
     <pubDate>Thu, 10 Dec 2026 09:21:46 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>4 masini parcate pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279652</link>
-    <guid isPermaLink="false">CAS-0279652</guid>
-    <pubDate>Thu, 10 Dec 2026 09:20:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar, ocupat tot trotuarul</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279651</link>
-    <guid isPermaLink="false">CAS-0279651</guid>
-    <pubDate>Thu, 10 Dec 2026 09:18:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
   </item>
 </channel>
 </rss>
