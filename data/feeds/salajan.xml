@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279739</link>
+    <guid isPermaLink="false">CAS-0279739</guid>
+    <pubDate>Thu, 10 Dec 2026 15:47:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279727</link>
     <guid isPermaLink="false">CAS-0279727</guid>
@@ -42,12 +50,14 @@ Vă informăm că aspectele semnalate privind îndepărtarea arborelui, obținer
 Vă mulțumim pentru înțelegere. </description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279683</link>
     <guid isPermaLink="false">CAS-0279683</guid>
     <pubDate>Thu, 10 Dec 2026 11:03:49 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..</description>
+    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..
+
+Răspuns: LA MOMENTUL VERIFICARII,NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
@@ -624,16 +634,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI A FOS
     <category>Străzi</category>
     <description>Buna ziua! strada este inchisa pe intrarea din capatul opus iesirii din fotografie. practic nu nai intra vidanjele si din cauza aceasta si refuleaza fosele, de 9 zile deja. Motiv pentru care va rugam, sugeram, pe durata lucrarilor de aductiune canalizare (pana prin februarie inteleg de la constructor) sa permiteti autoturismelor sa intre pe la semaforul de iesire din Nicolae Grigorescu. 
 Daca va uitati pe harta e posibil sa vedeti ca mai exista bretele care conecteaza Drumul Malu Spart cu Marului, insa aceste alei (drumuri private de servitute) sunt construite din pamant si pietris si s-ar strica la trafic sustinut, proprietarii se enerveaza si le tin inchise, ca dupa - ei raman cu drumurile defectate - pe buna dreptate. Si asta va rugam, ca sa ramanem mobili in zona aceasta, pana la metrou fiind 1,4 km la deal, apoi la vale, sa ne permiteti accesul auto din N Grigo, din Lunca Cetatii fiind blocat penrru ca se realizeaza caminuri de ape pluviale foarte adanci, escaveaza de 4 zile la unul singur, abia.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279147</link>
-    <guid isPermaLink="false">CAS-0279147</guid>
-    <pubDate>Tue, 08 Dec 2026 06:36:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 09 20 ,AUTOTURISMUL LA CARE  FACETI REFERIRE A FOST GASIT IN LOCATIE ,MOTIV PENTRU CARE A FOST APLCATA INSTIINTARE SI INTOCMIT PROCES VERBAL DE CONSTATARE  URMAND A FI APLICATE MASURILE LEGALE   CE SE IMPUN IN ASTFEL DE SITUATII .</description>
   </item>
 </channel>
 </rss>

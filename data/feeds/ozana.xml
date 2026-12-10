@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Noua · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279743</link>
+    <guid isPermaLink="false">CAS-0279743</guid>
+    <pubDate>Thu, 10 Dec 2026 15:57:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279742</link>
+    <guid isPermaLink="false">CAS-0279742</guid>
+    <pubDate>Thu, 10 Dec 2026 15:53:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279738</link>
     <guid isPermaLink="false">CAS-0279738</guid>
     <pubDate>Thu, 10 Dec 2026 15:45:05 GMT</pubDate>
@@ -564,27 +580,6 @@ Directia Generala de Salubritate Sector 3
     <description>pe unde traversăm??? peste mașina parcată aiurea in colt de strada?
 
 Răspuns: Trimis raspuns ;Zona la care va referiti, in limita resursei umane, politistii locali au actionat si luat masuri de identificare si sanctionare a conducatorilor auto care nu respecta prevederile legale cu privire la oprirea / stationarea pe drumurile public </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279097</link>
-    <guid isPermaLink="false">CAS-0279097</guid>
-    <pubDate>Mon, 07 Dec 2026 18:52:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aleea Iosif Hodos nr. 2
-
-Răspuns: Sesizarea dumneavoastră a fost deja verificată la ora 18.30 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279080</link>
-    <guid isPermaLink="false">CAS-0279080</guid>
-    <pubDate>Mon, 07 Dec 2026 18:04:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autovehicul (cel mai probabil motocicleta acoperita cu o husa) parcat pe trotuar. Va rog sa eliberati trotuarul!
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.
-</description>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,47 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Noua · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279743</link>
+    <guid isPermaLink="false">CAS-0279743</guid>
+    <pubDate>Thu, 10 Dec 2026 15:57:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279742</link>
+    <guid isPermaLink="false">CAS-0279742</guid>
+    <pubDate>Thu, 10 Dec 2026 15:53:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279741</link>
+    <guid isPermaLink="false">CAS-0279741</guid>
+    <pubDate>Thu, 10 Dec 2026 15:51:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe zona hasurata, blocheza vizibilitatea</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279740</link>
+    <guid isPermaLink="false">CAS-0279740</guid>
+    <pubDate>Thu, 10 Dec 2026 15:48:02 GMT</pubDate>
+    <category>Altele</category>
+    <description>Iluminat stradal nefunctional</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279739</link>
+    <guid isPermaLink="false">CAS-0279739</guid>
+    <pubDate>Thu, 10 Dec 2026 15:47:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279738</link>
     <guid isPermaLink="false">CAS-0279738</guid>
     <pubDate>Thu, 10 Dec 2026 15:45:05 GMT</pubDate>
@@ -230,12 +270,14 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <description>Autoturism parcat ilegal, pe trotuar.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279714</link>
     <guid isPermaLink="false">CAS-0279714</guid>
     <pubDate>Thu, 10 Dec 2026 14:13:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
@@ -509,56 +551,14 @@ Vă mulțumesc!</description>
 Mașini/ pietoni</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279683</link>
     <guid isPermaLink="false">CAS-0279683</guid>
     <pubDate>Thu, 10 Dec 2026 11:03:49 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279682</link>
-    <guid isPermaLink="false">CAS-0279682</guid>
-    <pubDate>Thu, 10 Dec 2026 11:00:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua , am făcut o sesizare  pe 09.12 2026 cu privire la un loc de parcare nenominal (B8), ocupat de o mașină care nu a achitat tarif orar , două ore mai târziu poliția locală a venit și l-a amendat , până aici este ok , numai ca acest șofer și-a ridicat amenda din geam și și-a pus o prelata pe mașina , în continuare locul este ocupat abuziv, adresa este  str laborator nr 125-127 in spatele blocului
+    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..
 
-Răspuns: ASPECTELE SESIZATE SE CONFIRMA, AUTOTURISMUL IN CAUZA NU DETINE AUTORIZATIE PENTRU LOC DE PARCARE NENOMINAL SI NU A ACHITAT TARIFUL ORAR AFERENT, MOTIV PENTRU CARE A FOST INTOCMITA DOCUMENTATIA CONFORM HCLS 346/2022 IN VEDEREA SANCTIONARII.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279681</link>
-    <guid isPermaLink="false">CAS-0279681</guid>
-    <pubDate>Thu, 10 Dec 2026 10:50:45 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Bună ziua,
-Urmare a raspunsului primit pe 9 decembrie 2026 la sesizarea depusa pe 19 noiembrie 2026 catre Politia Locala sector 3, urmare a incalcarilor repetate ale Legii 61/1991, art.2, norme ce sunt imperative si general obligatorii si de la care nu se poate deroga prin dispozitii administrative sau prin contracte incheiate intre anumite parti, cu ignorarea dispozitiilor acestei legi ce apara un interes general ale tuturor cetatenilor, rog Politia Locala sector 3 sa clarifice raspunsul primit la sesizare (atasez prezentei raspunsul si sesizarea initiala). Mai exact, solicit sa se clarifice raspunsul &quot;in urma verificarilor efectuate nu s-au constatat aspectele sesizate&quot;! Ceea ce am sesizat reprezinta ridicarea repetata a gunoiului in timpul programului de liniste dictat de art.
- 2 din Legea 61/1991, dar si de regulamentul de ordine interioara al condominiului unde se afla gunoiul agentului economic si de unde s-a ridicat in beneficiul unui singur locatar agent economic! Afirmati prin acel raspuns ca nu a avut loc ceea ce eu am sesizat? Cu atat mai mult cu cat metadatele inregistrarii video dar si a imaginii furnizate in cadrul sesizarii demostreaza cele sustinute. Am indicat inclusiv in cadrul discutiei telefonice cu politistul local ca pot pune la dispozitie inclusiv inregistrare video detaliata. Ce inseamna mai exact aspectele sesizate nu au putut fi constatate? Ele au avut loc si pot fi dovedite, inclusiv intervalul orar in care s-au desfasurat, nivelul de zgomot etc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279680</link>
-    <guid isPermaLink="false">CAS-0279680</guid>
-    <pubDate>Thu, 10 Dec 2026 10:50:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe strada rotunda la nr 2 trotuarul este blocat de masini. Am facut n sesizari si nu ati aplicat nici macar o amenda. Va bateti joc de noi pietonii. Vreti sa murim calcati de masina de gunoi??? Faceti trotuar ridicat sau aplicati amenzi!!!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279679</link>
-    <guid isPermaLink="false">CAS-0279679</guid>
-    <pubDate>Thu, 10 Dec 2026 10:48:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Zilnic se parcheaza in acest mod aici. Va sugerez sa montati stalpisori, cum este normal. Daca bunul simt al oamenilor nu exista</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279678</link>
-    <guid isPermaLink="false">CAS-0279678</guid>
-    <pubDate>Thu, 10 Dec 2026 10:47:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar blocat de masini pe strada rotunda nr 4 bloc Y1A</description>
+Răspuns: LA MOMENTUL VERIFICARII,NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII</description>
   </item>
 </channel>
 </rss>
