@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T13:15:40.685Z",
-  "lastChange": "2026-12-10T13:15:40.685Z",
+  "lastRun": "2026-12-10T13:31:02.017Z",
+  "lastChange": "2026-12-10T13:31:02.017Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2562,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2710,
+    "added": 3,
+    "updated": 4,
     "removed": 0,
-    "changes": 4
+    "changes": 12
   },
   "totals": {
-    "incidents": 50285,
-    "open": 1875,
+    "incidents": 50288,
+    "open": 1874,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T13:15:40.685Z",
+    "asOf": "2026-12-10T13:31:02.017Z",
     "days": 30,
-    "open": 1875,
-    "total": 247,
+    "open": 1874,
+    "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 44,
+        "open": 47,
         "n": 7
       },
       "3": {
@@ -68,8 +68,8 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 320,
-        "n": 51
+        "open": 319,
+        "n": 50
       },
       "11": {
         "name": "Parcuri",
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 27,
+        "open": 24,
         "n": 1
       },
       "21": {

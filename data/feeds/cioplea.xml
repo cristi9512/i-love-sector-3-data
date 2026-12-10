@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279708</link>
+    <guid isPermaLink="false">CAS-0279708</guid>
+    <pubDate>Thu, 10 Dec 2026 13:22:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279707</link>
+    <guid isPermaLink="false">CAS-0279707</guid>
+    <pubDate>Thu, 10 Dec 2026 13:21:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279611</link>
     <guid isPermaLink="false">CAS-0279611</guid>
@@ -591,27 +607,6 @@ Adresa este : str. Adrian Carstea nr 3 bl33b sc2 (in spatele blocului) am select
     <category>Stationare neregulamentara</category>
     <description>Staționare neregulamentară pe partea laterală chiar și în urma instalării semnalizării stradale de staționare interzisă 
 Aleea Fizicienilor 6-11</description>
-  </item>
-  <item>
-    <title>Unități de Învățământ(probleme administrative) · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278877</link>
-    <guid isPermaLink="false">CAS-0278877</guid>
-    <pubDate>Sun, 06 Dec 2026 17:06:43 GMT</pubDate>
-    <category>Unități de Învățământ(probleme administrative)</category>
-    <description>Buna ziua. 
-La Gradinita nr 3 rămâne mereu fară electricitate. 
-Copiii nu au căldură in clasă!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278875</link>
-    <guid isPermaLink="false">CAS-0278875</guid>
-    <pubDate>Sun, 06 Dec 2026 16:52:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
