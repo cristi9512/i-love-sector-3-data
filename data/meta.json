@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T07:01:07.354Z",
-  "lastChange": "2026-12-10T07:01:07.354Z",
+  "lastRun": "2026-12-10T07:15:38.333Z",
+  "lastChange": "2026-12-10T07:15:38.333Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2578,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2479,
+    "added": 4,
+    "updated": 3,
     "removed": 0,
-    "changes": 4
+    "changes": 9
   },
   "totals": {
-    "incidents": 50198,
-    "open": 1925,
+    "incidents": 50202,
+    "open": 1926,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T07:01:07.354Z",
+    "asOf": "2026-12-10T07:15:38.333Z",
     "days": 30,
-    "open": 1925,
+    "open": 1926,
     "total": 242,
     "byCategory": {
       "2": {
@@ -48,12 +48,12 @@
       },
       "5": {
         "name": "Taxe şi impozite",
-        "open": 130,
+        "open": 131,
         "n": 109
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 111,
+        "open": 112,
         "n": 13
       },
       "7": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 205,
+        "open": 204,
         "n": 18
       },
       "10": {
         "name": "Străzi",
-        "open": 329,
+        "open": 328,
         "n": 51
       },
       "11": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 501,
+        "open": 502,
         "n": 2
       },
       "32": {
