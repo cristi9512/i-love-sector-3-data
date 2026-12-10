@@ -6296,3 +6296,6 @@
 {"at":"2026-12-10T03:30:48.193Z","ticket":"CAS-0279586","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T03:30:48.193Z","ticket":"CAS-0279586","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-10T03:30:48.193Z","ticket":"CAS-0279586","field":"reply","from":"","to":"Nespecificat Registratura \n05:22 Verificare sesizare infocet nr 460394/10.12.2026, lipsa poza cu auto in cauza, motiv pentru care nu se pot lua masuri de serviciu.\nVa multumesc!"}
+{"at":"2026-12-10T05:30:51.570Z","ticket":"CAS-0279592","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T05:30:51.570Z","ticket":"CAS-0279592","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-10T05:30:51.570Z","ticket":"CAS-0279592","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră. Având în vedere\nparticularitatea locului indicat de dumneavoastră, serviciile specializate\ndin cadrul Primariei Sectorului 3 vor acționa în consecință.\nVă mulțumim!"}
