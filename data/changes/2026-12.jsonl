@@ -6323,3 +6323,6 @@
 {"at":"2026-12-10T06:01:00.768Z","ticket":"CAS-0277896","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T06:01:00.768Z","ticket":"CAS-0277896","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-10T06:01:00.768Z","ticket":"CAS-0277896","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
+{"at":"2026-12-10T06:15:38.553Z","ticket":"CAS-0279593","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T06:15:38.553Z","ticket":"CAS-0279593","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-10T06:15:38.553Z","ticket":"CAS-0279593","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL RECLAMAT NU A PUTUT FI IDENTIFICAT. \nGEOLOCATIA(PINUL) NU COINCIDE CU FOTOGRAFIA ATASATA. VA MULTUMIM!"}

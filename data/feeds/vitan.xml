@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279605</link>
+    <guid isPermaLink="false">CAS-0279605</guid>
+    <pubDate>Thu, 10 Dec 2026 06:03:50 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>De 3 zile acest sofer parcheaza pe Splaiul Unirii in statia STB cu numele Piscul Rachitei unde opreste autobuzul 223. Soferii nu pot iesi pe Splaiul Unirii de pe Strada Piscuk Rachitei pentru ca blocheaza prima banda si astfel sunt obligati sa iasa direct in banda a 2-a unde vizibilitatea este mult scazuta din cauza masinilor parcate in partea dreapta .</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279595</link>
     <guid isPermaLink="false">CAS-0279595</guid>
@@ -563,14 +571,6 @@ Răspuns: au fost luate masurile legale</description>
     <pubDate>Fri, 04 Dec 2026 06:26:14 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Gunoi pe stradă</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278365</link>
-    <guid isPermaLink="false">CAS-0278365</guid>
-    <pubDate>Fri, 04 Dec 2026 06:25:27 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapa</description>
   </item>
 </channel>
 </rss>
