@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279807</link>
+    <guid isPermaLink="false">CAS-0279807</guid>
+    <pubDate>Thu, 10 Dec 2026 21:44:55 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Daca tot nu functioneaza harta cu parcarile disponibile, macar la ceva vreme verificati parcarile sa fie marcate vizibil cu litera corespunzatoare. Dupa lasarea serii nu se poate distinge locul nenominal de cel nominal.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279806</link>
     <guid isPermaLink="false">CAS-0279806</guid>
@@ -93,12 +101,14 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. SE ME
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279796</link>
     <guid isPermaLink="false">CAS-0279796</guid>
     <pubDate>Thu, 10 Dec 2026 20:10:10 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, autovehiculul reclamat a fost identificat în locație fapt pentru care a fost întocmită documentația în vederea sancționări . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -579,17 +589,6 @@ Neaplicarea sancțiunii și clasarea constatării în cazul în care se confirm�
 Nu recunosc săvârșirea contravenției menționate și îmi rezerv dreptul de a formula plângere contravențională împotriva procesului-verbal, în termenul legal, dacă acesta va fi emis și comunicat.
 
 Vă rog să înregistrați solicitarea și să îmi transmiteți un răspuns scris.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279747</link>
-    <guid isPermaLink="false">CAS-0279747</guid>
-    <pubDate>Thu, 10 Dec 2026 16:12:00 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-Va rugam sa introduceti strada Drumetului intr-un program de salubrizare recurent. Strada este plina de gunoaie si vegetatie uscata ( buruieni si frunze uscate). Am mai sesizat acest aspect in trecut, nu se face curatenie pe aceasta strada. 
-Va rugam sa asigurati curatenia.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
