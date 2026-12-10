@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279618</link>
+    <guid isPermaLink="false">CAS-0279618</guid>
+    <pubDate>Thu, 10 Dec 2026 06:55:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar ocupat de masini. Zilnic se intampla la fel. Strada Agricultori nr. 148. Va multumim.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279617</link>
+    <guid isPermaLink="false">CAS-0279617</guid>
+    <pubDate>Thu, 10 Dec 2026 06:52:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul H........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279616</link>
     <guid isPermaLink="false">CAS-0279616</guid>
     <pubDate>Thu, 10 Dec 2026 06:50:16 GMT</pubDate>
@@ -170,12 +186,14 @@ burlacu georgiana
     <description>Deseuri imprastiate pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279597</link>
     <guid isPermaLink="false">CAS-0279597</guid>
     <pubDate>Thu, 10 Dec 2026 05:47:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza coborarea de pe trotuar</description>
+    <description>Auto blocheaza coborarea de pe trotuar
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Străzi · În lucru · Dudeşti</title>
@@ -543,24 +561,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 21:26, însă
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 15
 
 Răspuns: am preluat si verificat sesizarea dumneavoastra , autovehiculul reclamat  poate ocupa locul de parcare nenominal , intruct in zona in care detine autorizatie pentru loc nominal se efectueaza lucrari edilitare.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279558</link>
-    <guid isPermaLink="false">CAS-0279558</guid>
-    <pubDate>Wed, 09 Dec 2026 18:41:48 GMT</pubDate>
-    <category>Altele</category>
-    <description>Corpul de iluminare stradală de pe str. Gura Vadului, nr.8, din dreptul blocului G20 - scara F, nu mai funcționează. Rugăm respectuos înlocuirea becului și repunerea în funcțiune, întrucât seara este nevoie ca locatarii să folosească lanternele telefoanelor pentru a parcurge distanța până la punctul iluminat de alt stâlp. Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279557</link>
-    <guid isPermaLink="false">CAS-0279557</guid>
-    <pubDate>Wed, 09 Dec 2026 18:32:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma analizarii sesizarii am constatat ca in fotografia atasata nu se poate identifica tipul parcajului de resedinta.</description>
   </item>
 </channel>
 </rss>
