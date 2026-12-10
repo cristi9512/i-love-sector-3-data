@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279808</link>
+    <guid isPermaLink="false">CAS-0279808</guid>
+    <pubDate>Thu, 10 Dec 2026 21:58:43 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>va rog sa discutați cu le chateau și să le spuneti CA BASSUL DERANJEAZĂ TOTI LOCATARII DIN ZONA. BASSUL SE AUDE EXTREM DE TARE IN BLOCURILE NOASTRE MAI ALES CAND ÎNCERCĂM SA DORMIM SI NE VIBREAZĂ LUCRURILE PRIN CASA. VA ROG SA LUATI MASURILE NECESARE</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279807</link>
     <guid isPermaLink="false">CAS-0279807</guid>
     <pubDate>Thu, 10 Dec 2026 21:44:55 GMT</pubDate>
@@ -421,12 +429,14 @@ Răspuns: - sesizarea nu se confirma  - la fata locului  am patrulat pedestru si
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU  MAI FOST GASIT IN LOCATIE.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279763</link>
     <guid isPermaLink="false">CAS-0279763</guid>
     <pubDate>Thu, 10 Dec 2026 17:12:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, autovehiclul reclamat nu se mai afla în locația indicată . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -553,42 +563,6 @@ Răspuns: LA MOMENTU VERIFICARII,AUTO IN CAUZA,NU SE AFLA  IN LOCATIE</descripti
     <pubDate>Thu, 10 Dec 2026 16:16:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279748</link>
-    <guid isPermaLink="false">CAS-0279748</guid>
-    <pubDate>Thu, 10 Dec 2026 16:15:27 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Bună ziua,
-
-În legătură cu înștiințarea seria PS3-DGPL nr. 0160279, din data de 10.12.2026, referitoare la presupusa ocupare fără plată a unui loc de parcare nenominal în zona B-7, Strada Liviu Rebreanu nr. 2, Sector 3, solicit reanalizarea situației și verificarea corectitudinii încadrării contravenției.
-
-Menționez următoarele aspecte:
-
-Locurile de parcare din amplasamentul respectiv sunt delimitate cu marcaje albe și au numere individuale inscripționate cu alb.
-
-Marcajul galben B7 identifică zona parcării, nu demonstrează prin el însuși că fiecare loc din interiorul acesteia este nenominal.
-
-La momentul parcării nu exista niciun panou vizibil care să indice caracterul cu plată al locurilor, tariful orar sau modalitățile de achitare.
-
-Conform informațiilor publicate chiar de Primăria Sectorului 3, locurile nominale sunt marcate cu alb, iar cele nenominale cu galben.
-
-În aceste condiții, solicit:
-
-Verificarea statutului oficial al locului individual pe care a fost identificat autovehiculul BZ95STM.
-
-Verificarea încadrării acestuia în categoria locurilor nominale sau nenominale, conform evidențelor GIS.
-
-Reanalizarea constatării efectuate de agenții Poliției Locale.
-
-Comunicarea fotografiilor și a dovezilor care au stat la baza constatării.
-
-Neaplicarea sancțiunii și clasarea constatării în cazul în care se confirmă că locul nu era nenominal sau că fapta nu întrunește condițiile contravenției reținute.
-
-Nu recunosc săvârșirea contravenției menționate și îmi rezerv dreptul de a formula plângere contravențională împotriva procesului-verbal, în termenul legal, dacă acesta va fi emis și comunicat.
-
-Vă rog să înregistrați solicitarea și să îmi transmiteți un răspuns scris.</description>
   </item>
 </channel>
 </rss>
