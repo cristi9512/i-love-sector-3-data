@@ -6,7 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279727</link>
+    <guid isPermaLink="false">CAS-0279727</guid>
+    <pubDate>Thu, 10 Dec 2026 15:00:54 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279726</link>
+    <guid isPermaLink="false">CAS-0279726</guid>
+    <pubDate>Thu, 10 Dec 2026 14:50:50 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>A fost trotuar, se parcau autoturisme. 
+Acum s-a renunțat la trotuar, se parchează autoturisme. 
+Vin cu rugămintea locatarilor să se delimiteze locuri de parcare. 
+Pietonii sunt puși în pericol din cauza circulației autoturismelor, se poate observa și în foto.</description>
+  </item>
+  <item>
+    <title>Spații verzi · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279725</link>
+    <guid isPermaLink="false">CAS-0279725</guid>
+    <pubDate>Thu, 10 Dec 2026 14:47:18 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Buna ziua
+
+Va rog sa plantati un alt copac in locul trunchiului ramas, asigura umbra la locul de joaca. 
+
+Loc de joaca Parc Panait Cerna</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279724</link>
     <guid isPermaLink="false">CAS-0279724</guid>
     <pubDate>Thu, 10 Dec 2026 14:45:06 GMT</pubDate>
@@ -14,7 +45,7 @@
     <description>masina parcata pe spatiul verde</description>
   </item>
   <item>
-    <title>Spații verzi · Noua · Timpuri Noi</title>
+    <title>Spații verzi · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279723</link>
     <guid isPermaLink="false">CAS-0279723</guid>
     <pubDate>Thu, 10 Dec 2026 14:44:24 GMT</pubDate>
@@ -523,32 +554,6 @@ Va rog să-mi anulați amenda de o am la impozite deoarece aceasta a fost achita
 V-am trimis si dovada plății într-o solicitare anterioară!
 
 Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279666</link>
-    <guid isPermaLink="false">CAS-0279666</guid>
-    <pubDate>Thu, 10 Dec 2026 09:42:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA ZIUA , PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279665</link>
-    <guid isPermaLink="false">CAS-0279665</guid>
-    <pubDate>Thu, 10 Dec 2026 09:41:49 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Sunt 2 căței care nu au stăpân, nu a mai fost acasă stăpânul de 3 săptămâni, apartamentul este deschis. Am vorbit cu poliția locală, au spus să fac o sesizare aici. Vă rog să ne ajutați în acest sens!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279664</link>
-    <guid isPermaLink="false">CAS-0279664</guid>
-    <pubDate>Thu, 10 Dec 2026 09:41:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>

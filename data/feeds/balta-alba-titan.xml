@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279726</link>
+    <guid isPermaLink="false">CAS-0279726</guid>
+    <pubDate>Thu, 10 Dec 2026 14:50:50 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>A fost trotuar, se parcau autoturisme. 
+Acum s-a renunțat la trotuar, se parchează autoturisme. 
+Vin cu rugămintea locatarilor să se delimiteze locuri de parcare. 
+Pietonii sunt puși în pericol din cauza circulației autoturismelor, se poate observa și în foto.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279722</link>
     <guid isPermaLink="false">CAS-0279722</guid>
@@ -117,7 +128,7 @@ V-am trimis si dovada plății într-o solicitare anterioară!
 Mulțumesc!</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279660</link>
     <guid isPermaLink="false">CAS-0279660</guid>
     <pubDate>Thu, 10 Dec 2026 09:31:20 GMT</pubDate>
@@ -129,7 +140,9 @@ Revin la sesizarea de ieri privind grupele de așa ziși &apos;colindatori&apos;
 Ieri și zis că nu i-ați găsit, daca veniți acum doar ce au ieșit din careul blocului I26!!!
 
 Faceți ceva. 
-Mulțumesc!</description>
+Mulțumesc!
+
+Răspuns: Potrivit geolocației, pe str. Cozla nr.3 nu există Blocul I26. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -564,16 +577,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
 În bulevard și în apropiere sunt locuri de parcare B libere.
 
 Răspuns: au fost ridicate autoturismele depistate in locatie. Trotuarul a fost eliberat</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279366</link>
-    <guid isPermaLink="false">CAS-0279366</guid>
-    <pubDate>Wed, 09 Dec 2026 01:09:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS3 nr 346/20222. Ulterior identificarii proprietarului autovehiculului i se va aplica sanctiunea prevazuta de actul normativ .</description>
   </item>
 </channel>
 </rss>
