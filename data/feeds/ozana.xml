@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279642</link>
+    <guid isPermaLink="false">CAS-0279642</guid>
+    <pubDate>Thu, 10 Dec 2026 08:27:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279637</link>
     <guid isPermaLink="false">CAS-0279637</guid>
@@ -593,14 +601,6 @@ Directia Generala de Salubritate Sector 3
     <pubDate>Mon, 07 Dec 2026 10:39:30 GMT</pubDate>
     <category>Taxe şi impozite</category>
     <description>Cerere de scoatere din evidenta fiscala si anulare a debitelor calculate eronat</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278967</link>
-    <guid isPermaLink="false">CAS-0278967</guid>
-    <pubDate>Mon, 07 Dec 2026 09:42:40 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Pe strada Drumul Gura Siriului nr 45-49 deseurile blochează complet trotuarul și obligă pietonii să meargă pe carosabil</description>
   </item>
 </channel>
 </rss>
