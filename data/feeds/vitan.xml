@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279595</link>
+    <guid isPermaLink="false">CAS-0279595</guid>
+    <pubDate>Thu, 10 Dec 2026 05:40:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-9, precum și pentru zonele A-10,B-10,B-8,</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279531</link>
     <guid isPermaLink="false">CAS-0279531</guid>
@@ -561,14 +569,6 @@ Răspuns: au fost luate masurile legale</description>
     <pubDate>Fri, 04 Dec 2026 06:25:27 GMT</pubDate>
     <category>Străzi</category>
     <description>Groapa</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278364</link>
-    <guid isPermaLink="false">CAS-0278364</guid>
-    <pubDate>Fri, 04 Dec 2026 06:24:30 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapă in asfalt</description>
   </item>
 </channel>
 </rss>
