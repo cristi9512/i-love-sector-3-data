@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T12:01:07.824Z",
-  "lastChange": "2026-12-10T12:01:07.824Z",
+  "lastRun": "2026-12-10T12:15:40.162Z",
+  "lastChange": "2026-12-10T12:15:40.162Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2232,
-    "added": 2,
-    "updated": 18,
+    "fetched": 2362,
+    "added": 1,
+    "updated": 9,
     "removed": 0,
-    "changes": 54
+    "changes": 27
   },
   "totals": {
-    "incidents": 50275,
-    "open": 1938,
+    "incidents": 50276,
+    "open": 1930,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T12:01:07.824Z",
+    "asOf": "2026-12-10T12:15:40.162Z",
     "days": 30,
-    "open": 1938,
+    "open": 1930,
     "total": 245,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 163,
+        "open": 162,
         "n": 14
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 107,
+        "open": 106,
         "n": 13
       },
       "7": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 330,
+        "open": 328,
         "n": 51
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 20,
+        "open": 18,
         "n": 2
       },
       "13": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 520,
+        "open": 518,
         "n": 2
       },
       "32": {

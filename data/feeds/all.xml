@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279697</link>
+    <guid isPermaLink="false">CAS-0279697</guid>
+    <pubDate>Thu, 10 Dec 2026 12:11:05 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Vă salut! Nu este normal să avem diferite lucruri depozitate în fața blocului. Este vorba despre scara 3. Vă rog să luați măsurile necesare pentru eliberarea spațiului verde! Mulțumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279696</link>
     <guid isPermaLink="false">CAS-0279696</guid>
@@ -545,14 +553,6 @@ Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA S
     <pubDate>Thu, 10 Dec 2026 08:11:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>staționare pe trotuar</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279636</link>
-    <guid isPermaLink="false">CAS-0279636</guid>
-    <pubDate>Thu, 10 Dec 2026 08:08:50 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Buna ziua am si eu o problema cu o amenda. Am achitat suma minima de plata in termen de 15 zile si imi apare ca trebuie sa achit toata suma va atasez amenda si dovada plati de pe ghiseul. Ro ca am platit amenda in 7 zile va multumesc</description>
   </item>
 </channel>
 </rss>
