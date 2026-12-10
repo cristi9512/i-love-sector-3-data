@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279679</link>
+    <guid isPermaLink="false">CAS-0279679</guid>
+    <pubDate>Thu, 10 Dec 2026 10:48:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Zilnic se parcheaza in acest mod aici. Va sugerez sa montati stalpisori, cum este normal. Daca bunul simt al oamenilor nu exista</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279677</link>
+    <guid isPermaLink="false">CAS-0279677</guid>
+    <pubDate>Thu, 10 Dec 2026 10:46:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279672</link>
     <guid isPermaLink="false">CAS-0279672</guid>
@@ -571,28 +587,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.30
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.
 </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279015</link>
-    <guid isPermaLink="false">CAS-0279015</guid>
-    <pubDate>Mon, 07 Dec 2026 14:25:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 16.40 autovehiculul la care faceți referire fiind depistat în locație. Conducătorul auto a fost identificat și legitimat împotriva sa fiind luate măsurile legale ce se impun în astfel de situații. Locul de parcare a fost eliberat.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279010</link>
-    <guid isPermaLink="false">CAS-0279010</guid>
-    <pubDate>Mon, 07 Dec 2026 13:43:29 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună ziua ,
-Vă rog să îmi spuneți dacă pentru cele 3 mașini (pentru cea roșie și gri știu ca este același proprietar )dar dacă și pentru cea albă este același . Scopul este ca această persoană ocupă 3 locuri de parcare (stăm în același bloc ) și deși eu am loc c7 nu mai găsesc niciodată liber .nu mi se pare normal ca o singură persoană (doar el conduce și. Familie și face uber cu mașinile) să ocupe 3 locuri într-o parcare . Aș dori să știu dacă există posibilitatea de a obține un loc nominal ,sunt singura cu 2 copiii și îmi e
- Greu să vin mereu acasă și să găsesc locul ocupat (până acum noi ne păstrăm locurile ,dar acest individ cum și-a luat un loc c7,a parcat unde parcam eu inițial , acum a luat un alt c7 și parchează iar unde parcăm eu apoi ).Mașinile,mai ales cea gri fiind în proporție de 90% ținută doar în parcare . 
-Totodată ,a se verifica și dc el se are înregistrare ca regim de uber .
-Mulțumesc</description>
   </item>
 </channel>
 </rss>

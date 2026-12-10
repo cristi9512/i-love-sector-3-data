@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279676</link>
+    <guid isPermaLink="false">CAS-0279676</guid>
+    <pubDate>Thu, 10 Dec 2026 10:46:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279656</link>
     <guid isPermaLink="false">CAS-0279656</guid>
@@ -656,16 +664,6 @@ De asemenea, vă aducem la cunoștință că actele de vandalism sunt încadrate
 În situația când luați la cunoștiință de acte și fapte care produc disconfort cetățenilor, puteți sesiza operativ Sistemul Național Unic pentru Situații de Urgență 112 sau Dispeceratul Direcției Generale de Poliție Locală Sector 3 la telefon 021/9543, iar un echipaj se va deplasa la fața locului și va dispune măsurile legale ce se impun, împotriva persoanelor responsabile pentru săvârșirea de fapte antisociale.
 Cu stimă, 
  </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278398</link>
-    <guid isPermaLink="false">CAS-0278398</guid>
-    <pubDate>Fri, 04 Dec 2026 08:43:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .PENTRU  AUTOTURISMUUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
 </channel>
 </rss>

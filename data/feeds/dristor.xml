@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279682</link>
+    <guid isPermaLink="false">CAS-0279682</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua , am făcut o sesizare  pe 09.12 2026 cu privire la un loc de parcare nenominal (B8), ocupat de o mașină care nu a achitat tarif orar , două ore mai târziu poliția locală a venit și l-a amendat , până aici este ok , numai ca acest șofer și-a ridicat amenda din geam și și-a pus o prelata pe mașina , în continuare locul este ocupat abuziv, adresa este  str laborator nr 125-127 in spatele blocului</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279663</link>
     <guid isPermaLink="false">CAS-0279663</guid>
@@ -600,14 +608,6 @@ Răspuns: Trimis raspuns trimis raspuns pe e-mail Raspunsul a fost trimis prin e
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278914</link>
-    <guid isPermaLink="false">CAS-0278914</guid>
-    <pubDate>Sun, 06 Dec 2026 20:28:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe trotuar</description>
   </item>
 </channel>
 </rss>
