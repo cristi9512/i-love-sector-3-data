@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T05:45:37.788Z",
-  "lastChange": "2026-12-10T05:45:37.788Z",
+  "lastRun": "2026-12-10T06:01:00.768Z",
+  "lastChange": "2026-12-10T06:01:00.768Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2425,
-    "added": 4,
-    "updated": 0,
+    "fetched": 2140,
+    "added": 7,
+    "updated": 8,
     "removed": 0,
-    "changes": 0
+    "changes": 24
   },
   "totals": {
-    "incidents": 50176,
-    "open": 1917,
+    "incidents": 50183,
+    "open": 1916,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T05:45:37.788Z",
+    "asOf": "2026-12-10T06:01:00.768Z",
     "days": 30,
-    "open": 1917,
+    "open": 1916,
     "total": 242,
     "byCategory": {
       "2": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 153,
+        "open": 152,
         "n": 1
       },
       "15": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "18": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 27,
+        "open": 28,
         "n": 0
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 500,
+        "open": 498,
         "n": 2
       },
       "32": {
