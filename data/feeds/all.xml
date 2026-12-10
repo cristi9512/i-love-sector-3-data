@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Ozana</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279785</link>
+    <guid isPermaLink="false">CAS-0279785</guid>
+    <pubDate>Thu, 10 Dec 2026 18:56:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocare cale de acces in imobil</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279784</link>
+    <guid isPermaLink="false">CAS-0279784</guid>
+    <pubDate>Thu, 10 Dec 2026 18:49:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279783</link>
+    <guid isPermaLink="false">CAS-0279783</guid>
+    <pubDate>Thu, 10 Dec 2026 18:47:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Acest autoturism parcheaza in fiecare seara pe acest spatiu de la intrare in bloc. Spatiul este marcat cu X si estw desrinat ambulantei sau pompierilor. Va rog sa luati masurile care se impun.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279782</link>
     <guid isPermaLink="false">CAS-0279782</guid>
     <pubDate>Thu, 10 Dec 2026 18:45:45 GMT</pubDate>
@@ -44,12 +68,14 @@ Este in coltul blocului H6, sc. A, Aleea Rotunda
 Multumesc</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279779</link>
     <guid isPermaLink="false">CAS-0279779</guid>
     <pubDate>Thu, 10 Dec 2026 18:38:20 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
@@ -69,12 +95,14 @@ Multumesc</description>
 astăzi 10 /12/2026 in jurul orei 17.00 efectiv o doamna mergea cu copilul de mana pe carosabil fiindcă nu mai se poate circula pe trotuar .noroc ca am putut evita sa nu dau peste ei.va rog luați masuri cei care lucrează la trotuar nu ii interesează ca pune in pericol pietonii</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279776</link>
     <guid isPermaLink="false">CAS-0279776</guid>
     <pubDate>Thu, 10 Dec 2026 18:24:59 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -124,12 +152,14 @@ bineinteles, la siguranta pietonilor nici nu v-ati gandit, ca atata va duce mint
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:15, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279770</link>
     <guid isPermaLink="false">CAS-0279770</guid>
     <pubDate>Thu, 10 Dec 2026 17:41:13 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
@@ -553,41 +583,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora  17:40 , îns
 Acum s-a renunțat la trotuar, se parchează autoturisme. 
 Vin cu rugămintea locatarilor să se delimiteze locuri de parcare. 
 Pietonii sunt puși în pericol din cauza circulației autoturismelor, se poate observa și în foto.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279725</link>
-    <guid isPermaLink="false">CAS-0279725</guid>
-    <pubDate>Thu, 10 Dec 2026 14:47:18 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua
-
-Va rog sa plantati un alt copac in locul trunchiului ramas, asigura umbra la locul de joaca. 
-
-Loc de joaca Parc Panait Cerna</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279724</link>
-    <guid isPermaLink="false">CAS-0279724</guid>
-    <pubDate>Thu, 10 Dec 2026 14:45:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe spatiul verde
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 17:34 însă, autoturismul în cauză nu a mai fost identificat în locație.
-</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279723</link>
-    <guid isPermaLink="false">CAS-0279723</guid>
-    <pubDate>Thu, 10 Dec 2026 14:44:24 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua
-
-Va rog sa plantati un alt copac aici in  colt, asigura umbra la locul de joaca.
-
-Adresa: locul de joaca parc Panait Cerna</description>
   </item>
 </channel>
 </rss>
