@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279696</link>
+    <guid isPermaLink="false">CAS-0279696</guid>
+    <pubDate>Thu, 10 Dec 2026 11:57:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Spații verzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279695</link>
+    <guid isPermaLink="false">CAS-0279695</guid>
+    <pubDate>Thu, 10 Dec 2026 11:52:41 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Buna ziua! In cadrul unor lucrari de remediere a unor avarii, cei de la Radet au scos un copac din radacini. Va rog sa verificati situatia si sa le aduceti la cunostinta ca acest gen de defrisari se fac doar cu autorizatie de la PMB. Rog si sa le spuneti sa aduca la starea initiala sau sa planteze alt copac dupa terminarea lucrarilor.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279694</link>
     <guid isPermaLink="false">CAS-0279694</guid>
@@ -103,12 +119,14 @@ Mașini/ pietoni</description>
     <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279682</link>
     <guid isPermaLink="false">CAS-0279682</guid>
     <pubDate>Thu, 10 Dec 2026 11:00:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Bună ziua , am făcut o sesizare  pe 09.12 2026 cu privire la un loc de parcare nenominal (B8), ocupat de o mașină care nu a achitat tarif orar , două ore mai târziu poliția locală a venit și l-a amendat , până aici este ok , numai ca acest șofer și-a ridicat amenda din geam și și-a pus o prelata pe mașina , în continuare locul este ocupat abuziv, adresa este  str laborator nr 125-127 in spatele blocului</description>
+    <description>Bună ziua , am făcut o sesizare  pe 09.12 2026 cu privire la un loc de parcare nenominal (B8), ocupat de o mașină care nu a achitat tarif orar , două ore mai târziu poliția locală a venit și l-a amendat , până aici este ok , numai ca acest șofer și-a ridicat amenda din geam și și-a pus o prelata pe mașina , în continuare locul este ocupat abuziv, adresa este  str laborator nr 125-127 in spatele blocului
+
+Răspuns: ASPECTELE SESIZATE SE CONFIRMA, AUTOTURISMUL IN CAUZA NU DETINE AUTORIZATIE PENTRU LOC DE PARCARE NENOMINAL SI NU A ACHITAT TARIFUL ORAR AFERENT, MOTIV PENTRU CARE A FOST INTOCMITA DOCUMENTATIA CONFORM HCLS 346/2022 IN VEDEREA SANCTIONARII.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
@@ -535,24 +553,6 @@ Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA S
     <pubDate>Thu, 10 Dec 2026 08:08:50 GMT</pubDate>
     <category>Taxe şi impozite</category>
     <description>Buna ziua am si eu o problema cu o amenda. Am achitat suma minima de plata in termen de 15 zile si imi apare ca trebuie sa achit toata suma va atasez amenda si dovada plati de pe ghiseul. Ro ca am platit amenda in 7 zile va multumesc</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279635</link>
-    <guid isPermaLink="false">CAS-0279635</guid>
-    <pubDate>Thu, 10 Dec 2026 08:08:21 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna ziua,
-Umbla o ceata de urători cu tobe in zona 1 dec -becatei-radu ghe</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279634</link>
-    <guid isPermaLink="false">CAS-0279634</guid>
-    <pubDate>Thu, 10 Dec 2026 08:06:37 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Am primit astazi un SMS pe nr de telefon 0761180318 . Atasez o pază cu mesajul primit și as dori să-mi spuneți la ce nr de autorizație faceți referire și la ce nr de mașină.
-Mulțumesc frumos.</description>
   </item>
 </channel>
 </rss>

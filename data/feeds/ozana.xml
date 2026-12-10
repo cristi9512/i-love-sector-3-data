@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279696</link>
+    <guid isPermaLink="false">CAS-0279696</guid>
+    <pubDate>Thu, 10 Dec 2026 11:57:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279685</link>
     <guid isPermaLink="false">CAS-0279685</guid>
@@ -578,14 +586,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 18.30
     <pubDate>Mon, 07 Dec 2026 15:14:23 GMT</pubDate>
     <category>Parcuri</category>
     <description>Sezutul leaganului de bebelusi a gost vandalizat. Astept inlocuire</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279022</link>
-    <guid isPermaLink="false">CAS-0279022</guid>
-    <pubDate>Mon, 07 Dec 2026 15:12:40 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Toate luminile din parc nu functioneaza 5-6 bucati.</description>
   </item>
 </channel>
 </rss>
