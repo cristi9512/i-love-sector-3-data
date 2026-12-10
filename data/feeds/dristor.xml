@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279702</link>
+    <guid isPermaLink="false">CAS-0279702</guid>
+    <pubDate>Thu, 10 Dec 2026 12:42:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279701</link>
+    <guid isPermaLink="false">CAS-0279701</guid>
+    <pubDate>Thu, 10 Dec 2026 12:40:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279682</link>
     <guid isPermaLink="false">CAS-0279682</guid>
@@ -589,27 +605,6 @@ Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre
     <description>copac abia plantat a cazut pe gard
 
 Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278954</link>
-    <guid isPermaLink="false">CAS-0278954</guid>
-    <pubDate>Mon, 07 Dec 2026 07:25:45 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Am facut solicitare de parcare pe loc nenominal si am primit raspuns ca nu mai sunt locuri. Ce facem pana atunci?  Ni se ridica masinile? Pe strada racari sunt locuri b8 goale. De ce nu dati autorizatii??
-
-Răspuns: Trimis raspuns trimis raspuns pe e-mail Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278920</link>
-    <guid isPermaLink="false">CAS-0278920</guid>
-    <pubDate>Sun, 06 Dec 2026 21:14:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
