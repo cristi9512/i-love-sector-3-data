@@ -6,7 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Timpuri Noi</title>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279719</link>
+    <guid isPermaLink="false">CAS-0279719</guid>
+    <pubDate>Thu, 10 Dec 2026 14:28:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279718</link>
+    <guid isPermaLink="false">CAS-0279718</guid>
+    <pubDate>Thu, 10 Dec 2026 14:28:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Loc de parcare nominal ocupat. Fără număr în parbriz.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279717</link>
+    <guid isPermaLink="false">CAS-0279717</guid>
+    <pubDate>Thu, 10 Dec 2026 14:21:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașină stationată neregulamentar.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279716</link>
+    <guid isPermaLink="false">CAS-0279716</guid>
+    <pubDate>Thu, 10 Dec 2026 14:17:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 12.12.2026 18:00.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279715</link>
     <guid isPermaLink="false">CAS-0279715</guid>
     <pubDate>Thu, 10 Dec 2026 14:14:45 GMT</pubDate>
@@ -514,45 +546,6 @@ Mulțumesc!</description>
     <pubDate>Thu, 10 Dec 2026 09:29:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata pe trotuar (B 882 DDI)</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279658</link>
-    <guid isPermaLink="false">CAS-0279658</guid>
-    <pubDate>Thu, 10 Dec 2026 09:26:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>In continuare in gradina blocului nostru M38 se parcheaza ca la balamuc, chiar si pe coltul blocului, neavand vizibilitate sa iesim de la bloc. 
-Gradina noastra e un dezastru, lasata de primarie de izbeliste. A devenit parcare gratis. Cei de la termoenergetica ne au anuntat ca inndata de 17.11.2026 ei au terminat lucrarile in zona verde a blocului
-M38. Ce mai asteptati oare? 
-Sa mai treaca 4 ani cu gradina asta in dezastru? Unde sunt gospodarii cu care ne laudam la sector 3, cel verde? Astept sa ii vad ca ne pun si pe noi in randul lumii. Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279657</link>
-    <guid isPermaLink="false">CAS-0279657</guid>
-    <pubDate>Thu, 10 Dec 2026 09:24:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE MAI AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279656</link>
-    <guid isPermaLink="false">CAS-0279656</guid>
-    <pubDate>Thu, 10 Dec 2026 09:24:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR, AUTOTURISMUL LA CARE FACETI REFERIRE, NU OCUPA UN LOC DE PARCARE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279655</link>
-    <guid isPermaLink="false">CAS-0279655</guid>
-    <pubDate>Thu, 10 Dec 2026 09:23:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar vis-a-vis de kta market</description>
   </item>
 </channel>
 </rss>

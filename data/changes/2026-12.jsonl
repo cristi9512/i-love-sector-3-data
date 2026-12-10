@@ -6806,3 +6806,4 @@
 {"at":"2026-12-10T14:15:41.158Z","ticket":"CAS-0279657","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T14:15:41.158Z","ticket":"CAS-0279657","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-10T14:15:41.158Z","ticket":"CAS-0279657","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE MAI AFLA IN LOCATIE"}
+{"at":"2026-12-10T14:30:56.266Z","ticket":"CAS-0279715","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
