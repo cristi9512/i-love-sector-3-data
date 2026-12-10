@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-10T10:01:05.785Z",
-  "lastChange": "2026-12-10T10:01:05.785Z",
+  "lastRun": "2026-12-10T10:15:40.849Z",
+  "lastChange": "2026-12-10T10:15:40.849Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2483,
-    "added": 4,
-    "updated": 1,
+    "fetched": 2538,
+    "added": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 50250,
-    "open": 1946,
+    "incidents": 50252,
+    "open": 1948,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-10T10:01:05.785Z",
+    "asOf": "2026-12-10T10:15:40.849Z",
     "days": 30,
-    "open": 1946,
-    "total": 244,
+    "open": 1948,
+    "total": 245,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -44,7 +44,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 165,
-        "n": 13
+        "n": 14
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 330,
+        "open": 331,
         "n": 51
       },
       "11": {
@@ -148,7 +148,7 @@
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 14,
+        "open": 15,
         "n": 1
       }
     }
