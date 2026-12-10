@@ -6287,3 +6287,9 @@
 {"at":"2026-12-10T00:45:38.733Z","ticket":"CAS-0279428","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T00:45:38.733Z","ticket":"CAS-0279428","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-10T00:45:38.733Z","ticket":"CAS-0279428","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale"}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279105","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279105","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279105","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279103","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279103","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-10T01:01:11.415Z","ticket":"CAS-0279103","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
