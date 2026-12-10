@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279806</link>
+    <guid isPermaLink="false">CAS-0279806</guid>
+    <pubDate>Thu, 10 Dec 2026 21:23:56 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Seara de seară parcaheaza pe loc de Moto</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279805</link>
     <guid isPermaLink="false">CAS-0279805</guid>
@@ -461,12 +469,14 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVEN
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279756</link>
     <guid isPermaLink="false">CAS-0279756</guid>
     <pubDate>Thu, 10 Dec 2026 16:41:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.La momentul verificarii ,auto reclamat nu se mai afla in locatie.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -580,14 +590,6 @@ Vă rog să înregistrați solicitarea și să îmi transmiteți un răspuns scr
 Va rugam sa introduceti strada Drumetului intr-un program de salubrizare recurent. Strada este plina de gunoaie si vegetatie uscata ( buruieni si frunze uscate). Am mai sesizat acest aspect in trecut, nu se face curatenie pe aceasta strada. 
 Va rugam sa asigurati curatenia.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279746</link>
-    <guid isPermaLink="false">CAS-0279746</guid>
-    <pubDate>Thu, 10 Dec 2026 16:09:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza vizibilitatea, parcat pe zona hasuratat</description>
   </item>
 </channel>
 </rss>
