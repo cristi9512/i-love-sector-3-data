@@ -7085,3 +7085,9 @@
 {"at":"2026-12-10T23:15:42.676Z","ticket":"CAS-0279797","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T23:15:42.676Z","ticket":"CAS-0279797","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-10T23:15:42.676Z","ticket":"CAS-0279797","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279757","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279757","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279757","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră, autovehiculul reclamat nu se mai afla în locația indicată . "}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279758","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279758","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-10T23:30:51.205Z","ticket":"CAS-0279758","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră, autovehiculul reclamat nu se mai afla în locația indicată."}
