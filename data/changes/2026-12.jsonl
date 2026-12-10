@@ -6439,3 +6439,10 @@
 {"at":"2026-12-10T10:01:05.785Z","ticket":"CAS-0279351","field":"status","from":"O","to":"C"}
 {"at":"2026-12-10T10:01:05.785Z","ticket":"CAS-0279351","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Declinat competenţa"}
 {"at":"2026-12-10T10:01:05.785Z","ticket":"CAS-0279351","field":"reply","from":"","to":"Declinat competenta trimis email Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279672","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279654","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279654","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279654","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, S-AU LUAT MASURILE LEGALE"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279651","field":"status","from":"O","to":"C"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279651","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-10T10:30:56.181Z","ticket":"CAS-0279651","field":"reply","from":"","to":"Nespecificat Registratura AUTO A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE"}
