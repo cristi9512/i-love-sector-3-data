@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279650</link>
+    <guid isPermaLink="false">CAS-0279650</guid>
+    <pubDate>Thu, 10 Dec 2026 09:18:06 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Gunoiul este blocat, nu se poate arunca in el</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279649</link>
     <guid isPermaLink="false">CAS-0279649</guid>
     <pubDate>Thu, 10 Dec 2026 09:15:12 GMT</pubDate>
@@ -658,18 +666,6 @@ Răspuns: auto a parasit locatia </description>
     <description>Parcat pe A8 pt ca locul nominal e ocupat de cealalta masina pe care dl o detine. Nu are autorizatie sa parcheze pe nenominal
 
 Răspuns: CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE LA MOMENTUL VERIFICARII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278601</link>
-    <guid isPermaLink="false">CAS-0278601</guid>
-    <pubDate>Sat, 05 Dec 2026 08:44:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 15
-
-Răspuns: BUNĂ ZIUA!
-PENTRU A PRELUA SESIZAREA DUMNEAVOASTRĂ
-ESTE NECESAR SĂ TRIMITEȚI O FOTOGRAFIE.</description>
   </item>
 </channel>
 </rss>
