@@ -6,7 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <title>Toaletare/Tăiere arbori · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279684</link>
+    <guid isPermaLink="false">CAS-0279684</guid>
+    <pubDate>Thu, 10 Dec 2026 11:12:29 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Copaci esenta moale frenzy forte Uscata foarte lungi , trunchi sectional - risc major de cădere Crengi/copac pe
+Mașini/ pietoni</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279683</link>
+    <guid isPermaLink="false">CAS-0279683</guid>
+    <pubDate>Thu, 10 Dec 2026 11:03:49 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279682</link>
     <guid isPermaLink="false">CAS-0279682</guid>
     <pubDate>Thu, 10 Dec 2026 11:00:41 GMT</pubDate>
@@ -146,12 +163,14 @@ V-am trimis si dovada plății într-o solicitare anterioară!
 Mulțumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279666</link>
     <guid isPermaLink="false">CAS-0279666</guid>
     <pubDate>Thu, 10 Dec 2026 09:42:03 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA ZIUA , PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
@@ -536,30 +555,6 @@ Răspuns: Trimis raspuns Buna ziua,
 Sesizarea dumneavoastra  a fost transmisă echipelor din teren pentru verificarea situației și efectuarea operațiunilor de salubrizare necesare în zona coșului stradal.
 Cu consideratie,
 Directia Generala de Salubritate Sector 3. </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279624</link>
-    <guid isPermaLink="false">CAS-0279624</guid>
-    <pubDate>Thu, 10 Dec 2026 07:19:33 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua, 
-
-In toata zona, luminile sunt pornite ziua si seara e intuneric bezna. Pozele sunt de la 9 dimineata. Va rog sa rezolvati iluminatul in zona.
-
-Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279623</link>
-    <guid isPermaLink="false">CAS-0279623</guid>
-    <pubDate>Thu, 10 Dec 2026 07:18:28 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Lucrare de amenajare nefinalizata sau cu imposibilitatea de a intra in garajul proprietate din cauza bordurii inalte
-
-La alte blocuri s-a efectuat. La noi nu
-Locatia: str. scarlat mares 14
-Atasat poza</description>
   </item>
 </channel>
 </rss>
