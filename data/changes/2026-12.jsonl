@@ -7747,3 +7747,7 @@
 {"at":"2026-12-11T16:01:03.106Z","ticket":"CAS-0279920","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T16:01:03.106Z","ticket":"CAS-0279920","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-11T16:01:03.106Z","ticket":"CAS-0279920","field":"reply","from":"","to":"Nespecificat Registratura ÎN URMA VERIFICĂRILOR EFECTUATE, AUTOTURISMUL LA CARE FACEȚI REFERIRE NU A MAI FOST GĂSIT  ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ."}
+{"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279954","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279930","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279930","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279930","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE."}

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279959</link>
+    <guid isPermaLink="false">CAS-0279959</guid>
+    <pubDate>Fri, 11 Dec 2026 16:15:11 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoutilitara cu numărul B679 FCB  staționează voluntar neregulamentar pe strada pătulului nr 2 a în fața blocului 27 scara 2 blocând traficul în zonă</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279904</link>
     <guid isPermaLink="false">CAS-0279904</guid>
@@ -614,18 +622,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.20
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279311</link>
-    <guid isPermaLink="false">CAS-0279311</guid>
-    <pubDate>Tue, 08 Dec 2026 18:30:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara! Vă sesizez faptul că mai multe autoturisme sunt staționate neregulamentar pe strada indicată, îngreunând considerabil accesul auto. Din cauza acestora, nu dispun de suficient spațiu pentru a intra pe stradă în condiții de siguranță.
-
-Vă rog să trimiteți un echipaj al Poliției Locale pentru verificarea situației, eliberarea căii de acces și sancționarea conducătorilor auto care nu respectă regulile de staționare.
-
-Atașez fotografii relevante. Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>
