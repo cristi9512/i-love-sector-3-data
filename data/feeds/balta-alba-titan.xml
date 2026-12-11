@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279991</link>
+    <guid isPermaLink="false">CAS-0279991</guid>
+    <pubDate>Fri, 11 Dec 2026 18:06:47 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>revenire CAS 0262636
+nici pana acum nu s-a trasat locul de parcare lasat &quot;strategic&quot; pentru &quot;cineva&quot;.
+Solicit trasare loc parcare langa loc 23 cod parcare 722</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279980</link>
     <guid isPermaLink="false">CAS-0279980</guid>
@@ -14,12 +24,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279977</link>
     <guid isPermaLink="false">CAS-0279977</guid>
     <pubDate>Fri, 11 Dec 2026 17:38:31 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC NENOMINAL, ESTE PARCAT PE LOCUL NR 30 NOMINAL SI ARE NR DE TELEFON LA LOC VIZIBIL.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -568,16 +580,6 @@ Sa mai treaca 4 ani cu gradina asta in dezastru? Unde sunt gospodarii cu care ne
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279638</link>
-    <guid isPermaLink="false">CAS-0279638</guid>
-    <pubDate>Thu, 10 Dec 2026 08:13:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABIALA.</description>
   </item>
 </channel>
 </rss>
