@@ -6,9 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280025</link>
+    <guid isPermaLink="false">CAS-0280025</guid>
+    <pubDate>Fri, 11 Dec 2026 22:11:00 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280024</link>
+    <guid isPermaLink="false">CAS-0280024</guid>
+    <pubDate>Fri, 11 Dec 2026 22:10:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto Volkswagen Passat parcat de câteva zile pe stationarea interzisă.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280023</link>
-    <guid isPermaLink="false">CAS-0280023</guid>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280021</link>
+    <guid isPermaLink="false">CAS-0280021</guid>
     <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
@@ -23,8 +39,8 @@
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280021</link>
-    <guid isPermaLink="false">CAS-0280021</guid>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280023</link>
+    <guid isPermaLink="false">CAS-0280023</guid>
     <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
@@ -546,24 +562,6 @@ Vă mulțumesc!</description>
     <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279965</link>
-    <guid isPermaLink="false">CAS-0279965</guid>
-    <pubDate>Fri, 11 Dec 2026 16:50:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul F........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO ESTE PARCAT PE UN LOC REZERVAT UNUTATII DE INVATAMANT DIN ZONA. ARE NR DE TELEFON LA LOC VIZIBIL.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279964</link>
-    <guid isPermaLink="false">CAS-0279964</guid>
-    <pubDate>Fri, 11 Dec 2026 16:45:25 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 135 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15 .</description>
   </item>
 </channel>
 </rss>
