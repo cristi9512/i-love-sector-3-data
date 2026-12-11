@@ -7272,3 +7272,7 @@
 {"at":"2026-12-11T11:01:06.800Z","ticket":"CAS-0279209","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T11:01:06.800Z","ticket":"CAS-0279209","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-11T11:01:06.800Z","ticket":"CAS-0279209","field":"reply","from":"","to":"Trimis raspuns Bună ziua,\nVă informăm că aspectele semnalate au fost transmise echipelor din teren, în vederea efectuării operațiunilor de salubrizare și îndepărtării deșeurilor abandonate în zona indicată.\nTotodată, precizăm că situația referitoare la persoanele fără adăpost este cunoscută Poliției Locale, instituție competentă să gestioneze aceste aspecte.\nCu consideratie,\nDirectia Generala de Salubritate Sector 3. "}
+{"at":"2026-12-11T11:15:41.915Z","ticket":"CAS-0279893","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-11T11:15:41.915Z","ticket":"CAS-0279882","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T11:15:41.915Z","ticket":"CAS-0279882","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T11:15:41.915Z","ticket":"CAS-0279882","field":"reply","from":"","to":"Nespecificat Registratura AM INCHEIAT DOCUMENTATIA CF. HCGMB 124/2008 SI HCLS3 346/2022,M12"}

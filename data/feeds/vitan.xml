@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279895</link>
+    <guid isPermaLink="false">CAS-0279895</guid>
+    <pubDate>Fri, 11 Dec 2026 11:10:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279851</link>
     <guid isPermaLink="false">CAS-0279851</guid>
@@ -567,16 +575,6 @@ Răspuns: AUTO LA CARE SE FACE REFERIRE A FOST DEPISTAT IN LOCATIE,AU FOST APLIC
     <pubDate>Sat, 05 Dec 2026 15:17:18 GMT</pubDate>
     <category>Străzi</category>
     <description>Nu merge iluminatul stradal</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278668</link>
-    <guid isPermaLink="false">CAS-0278668</guid>
-    <pubDate>Sat, 05 Dec 2026 14:52:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM REVENITI CU SESIZARE PRECIZAND ADRESA EXACTA CU AUTO RECLAMAT.VA MULTUMIM</description>
   </item>
 </channel>
 </rss>
