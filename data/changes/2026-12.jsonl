@@ -7217,3 +7217,6 @@
 {"at":"2026-12-11T09:01:06.331Z","ticket":"CAS-0279848","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T09:01:06.331Z","ticket":"CAS-0279848","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-11T09:01:06.331Z","ticket":"CAS-0279848","field":"reply","from":"","to":"Nespecificat Registratura Auto nuse mai afla in locatie"}
+{"at":"2026-12-11T09:15:41.164Z","ticket":"CAS-0279818","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T09:15:41.164Z","ticket":"CAS-0279818","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-11T09:15:41.164Z","ticket":"CAS-0279818","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
