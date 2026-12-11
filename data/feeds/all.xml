@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279920</link>
+    <guid isPermaLink="false">CAS-0279920</guid>
+    <pubDate>Fri, 11 Dec 2026 13:26:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279919</link>
     <guid isPermaLink="false">CAS-0279919</guid>
@@ -574,14 +582,6 @@ Multumesc!</description>
     <pubDate>Fri, 11 Dec 2026 08:08:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcat in loc nepermis, intrarea in parc</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279860</link>
-    <guid isPermaLink="false">CAS-0279860</guid>
-    <pubDate>Fri, 11 Dec 2026 07:56:20 GMT</pubDate>
-    <category>Altele</category>
-    <description>In data de 11.11.2026 am depus o sesizare (nr. 424660) referitor la sapatura aceasta abandonata si azi sesizarea apare ca si rezolvata ceea ce nu corespunde realitatii din poza anexata</description>
   </item>
 </channel>
 </rss>
