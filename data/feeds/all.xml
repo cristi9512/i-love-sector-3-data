@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280008</link>
+    <guid isPermaLink="false">CAS-0280008</guid>
+    <pubDate>Fri, 11 Dec 2026 19:40:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280007</link>
+    <guid isPermaLink="false">CAS-0280007</guid>
+    <pubDate>Fri, 11 Dec 2026 19:38:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280006</link>
     <guid isPermaLink="false">CAS-0280006</guid>
     <pubDate>Fri, 11 Dec 2026 19:30:54 GMT</pubDate>
@@ -14,7 +30,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcuri · Noua · Malaxa - Faur</title>
+    <title>Parcuri · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280005</link>
     <guid isPermaLink="false">CAS-0280005</guid>
     <pubDate>Fri, 11 Dec 2026 19:30:19 GMT</pubDate>
@@ -535,27 +551,6 @@ La moemntul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <pubDate>Fri, 11 Dec 2026 15:42:19 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>de mai bine de 2 săptămâni se parcheaza neregulamentar paralel cu strada lângă trotuar. obstructionand calea de rulare de la 2 benzi la 1.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279948</link>
-    <guid isPermaLink="false">CAS-0279948</guid>
-    <pubDate>Fri, 11 Dec 2026 15:39:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina aceasta stationeaza/pqrcheaza in fiecare seara in fata intrarii in bloc N22, spatiu marcat cu X. Adresa bd Nicolae Grigorescu 29A
-
-Va rog, lluati masurile care se impun</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279947</link>
-    <guid isPermaLink="false">CAS-0279947</guid>
-    <pubDate>Fri, 11 Dec 2026 15:34:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 20
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
