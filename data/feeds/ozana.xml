@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279943</link>
+    <guid isPermaLink="false">CAS-0279943</guid>
+    <pubDate>Fri, 11 Dec 2026 15:23:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcată pe trotuar,părinții SI copiiI in carucioare trebuie sa ocolească prin STRADĂ...AUDI Q2 B 11 NLM...</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279941</link>
+    <guid isPermaLink="false">CAS-0279941</guid>
+    <pubDate>Fri, 11 Dec 2026 15:18:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279933</link>
     <guid isPermaLink="false">CAS-0279933</guid>
@@ -565,23 +581,6 @@ Răspuns: Din verificarile efectuate, grupul de colindatori nu a mai fost depist
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 17.50, autovehiculul la care faceți referire nemaifiind identificat în locație. Pe locul de parcare evidențiat prin panșa foto - nenominal nmarcat la sol B-12, din bateria 364 sistematizată în bd. 1 Decembrie nr.52, era parcat un alt autoturism cu autorizație valabilă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279216</link>
-    <guid isPermaLink="false">CAS-0279216</guid>
-    <pubDate>Tue, 08 Dec 2026 12:12:09 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>La intersecția dintre aleea Giurgeni 1 și Strada Fetești la coordonatele 44°24&apos;48.67&quot;N 26°10&apos;59.51&quot;E sunt două mașini staționate în zona cu oprire interzisă. Un Duster și un Volkswagen. Din păcate de fiecare dată când selectez în  aplicație adresa corectă, aplicația mi-o muta altundeva automat  . Autoturismele sunt parcate paralel cu un loc de parcare nenominal din zona C6  la câțiva metri de indicatorul oprire interzisă recent montat .</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279203</link>
-    <guid isPermaLink="false">CAS-0279203</guid>
-    <pubDate>Tue, 08 Dec 2026 10:36:05 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>în data de 23.11.2026 am depus cererea pentru declarația fiscală pentru stabilizarea impozitului pe mijloace de transport cu nr 618878. am primit răspuns doar certificatul fiscal, nu și factura avizată de dvs. am nevoie de acest document pentru înmatriculare!
-pe site ul avansisonline nu este disponibil decât certificatul fiscal</description>
   </item>
 </channel>
 </rss>
