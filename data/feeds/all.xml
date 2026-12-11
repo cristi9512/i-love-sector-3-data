@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Parcuri · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279961</link>
+    <guid isPermaLink="false">CAS-0279961</guid>
+    <pubDate>Fri, 11 Dec 2026 16:22:35 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Parculetul de aici, nu are aproape deloc lumina naturala dar nici din becuri. Sunt doar doua becuri schimbate, care lasa o jumatate de parc in bezna totala. Exista un bec vechi, care este si ala ars; puteti sa il schimbati cu unul nou? Poate chiar sa mai adaugati 2 stalpisori cu lumina led, sa fie parcul luminat corect</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279960</link>
+    <guid isPermaLink="false">CAS-0279960</guid>
+    <pubDate>Fri, 11 Dec 2026 16:21:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279959</link>
     <guid isPermaLink="false">CAS-0279959</guid>
     <pubDate>Fri, 11 Dec 2026 16:15:11 GMT</pubDate>
@@ -501,26 +517,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <pubDate>Fri, 11 Dec 2026 11:55:22 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>B110MYT oprit exact in fata trecerii de pietoni pe zona hasurata la intersectia str soldat tanase polosca cu str istriei</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279901</link>
-    <guid isPermaLink="false">CAS-0279901</guid>
-    <pubDate>Fri, 11 Dec 2026 11:54:59 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Pe Intr. Bădeni 6, în fața blocului M9, parcările 1-11 nu au fost spălate niciodată cu soluție de spălare. Doar s-a trecut cu mașinuțele, s-au strâns frunzele si udat puțin. Pe toate celelalte parcari dimprejur s-a intrat cu masina mare și s-a spălat bine.
-Se poate intra cu spatele si spala si aceste parcari. Doar plătim 600 lei/an!!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279900</link>
-    <guid isPermaLink="false">CAS-0279900</guid>
-    <pubDate>Fri, 11 Dec 2026 11:47:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 57
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
 </channel>
 </rss>
