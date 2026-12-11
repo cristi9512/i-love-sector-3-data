@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279964</link>
+    <guid isPermaLink="false">CAS-0279964</guid>
+    <pubDate>Fri, 11 Dec 2026 16:45:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 135 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15 .</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279963</link>
+    <guid isPermaLink="false">CAS-0279963</guid>
+    <pubDate>Fri, 11 Dec 2026 16:39:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279962</link>
+    <guid isPermaLink="false">CAS-0279962</guid>
+    <pubDate>Fri, 11 Dec 2026 16:33:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279961</link>
     <guid isPermaLink="false">CAS-0279961</guid>
@@ -488,35 +512,6 @@ Vă solicit să dispuneți măsurile necesare pentru remedierea acestei situați
     <pubDate>Fri, 11 Dec 2026 12:03:18 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina este parcata neregulamentar, nu se poate ridica gunoiul.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279904</link>
-    <guid isPermaLink="false">CAS-0279904</guid>
-    <pubDate>Fri, 11 Dec 2026 12:02:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-6, precum și pentru zonele B-11,B-5,B-7,C-1,
-
-Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279903</link>
-    <guid isPermaLink="false">CAS-0279903</guid>
-    <pubDate>Fri, 11 Dec 2026 12:00:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 30.12.2026 18:00.
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, autoturismul reclamat detine tarif orar achitat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279902</link>
-    <guid isPermaLink="false">CAS-0279902</guid>
-    <pubDate>Fri, 11 Dec 2026 11:55:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B110MYT oprit exact in fata trecerii de pietoni pe zona hasurata la intersectia str soldat tanase polosca cu str istriei</description>
   </item>
 </channel>
 </rss>
