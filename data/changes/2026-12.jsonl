@@ -7940,3 +7940,16 @@
 {"at":"2026-12-11T19:01:04.116Z","ticket":"CAS-0279963","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T19:01:04.116Z","ticket":"CAS-0279963","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-11T19:01:04.116Z","ticket":"CAS-0279963","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR, AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279981","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279981","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279981","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279985","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279985","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279985","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279998","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279935","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279935","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279935","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISUL CU NUMĂRUL DE ÎNMATRICULARE B 102 DML DEȚINE AUTORIZAȚIE NENOMINALĂ VALABILĂ. DUMNEAVOASTRĂ, LA VERIFICAREA NUMĂRULUI DE ÎNMATRICULARE, AȚI INTRODUS GREȘIT ALT NUMĂR ÎN APLICAȚIE(B 12 DML). VĂ RUGĂM CA PE VIITOR, PENTRU A EVITA SANCȚIONAREA PENTRU APELARE NEJUSTIFICATĂ SĂ VĂ ASIGURAȚI CĂ AȚI INTRODUS CORECT TOATE DATELE."}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"reply","from":"","to":"Nespecificat Registratura Documentul a fost transferat automat la instanta DGITL (639759/11.12.2026) <a href=\"http://192.168.32.203/dgitl3/registratura/detaliu_document.php?An=2026&NrInreg=639759&ro=da\" target=\"_blank\">Detaliu</a>"}

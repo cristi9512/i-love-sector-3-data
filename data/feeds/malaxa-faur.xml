@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279999</link>
+    <guid isPermaLink="false">CAS-0279999</guid>
+    <pubDate>Fri, 11 Dec 2026 19:01:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>La intersecția dintre vasile goldis si bulevardul 1 decembrie 1918 exista o masina care blochează sensul masinilor in cazul in care sunt 2 pe același sens. Practic daca doresti sa intri de pe bulevardul pe vasile goldis este foarte greu daca sunt 2 masini in circulație</description>
+  </item>
+  <item>
     <title>Spații verzi · Rezolvată Parţial · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279816</link>
     <guid isPermaLink="false">CAS-0279816</guid>
@@ -33,12 +41,14 @@ Vă mulțumim pentru sesizare și pentru implicarea în semnalarea problemelor d
     <description>Primesc anumite erori în aplicația Primăria S3 dacă se poate verifica...</description>
   </item>
   <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
+    <title>Altele · Rezolvată intern · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279805</link>
     <guid isPermaLink="false">CAS-0279805</guid>
     <pubDate>Thu, 10 Dec 2026 21:11:04 GMT</pubDate>
     <category>Altele</category>
-    <description>Sesizez lipsa răspuns la sesizarea mea nrCAS-0267271 despre nefubctionalitate automat taxe, deși au trecut aproape 2 luni de la data sesizării...</description>
+    <description>Sesizez lipsa răspuns la sesizarea mea nrCAS-0267271 despre nefubctionalitate automat taxe, deși au trecut aproape 2 luni de la data sesizării...
+
+Răspuns: Documentul a fost transferat automat la instanta DGITL (639759/11.12.2026) &lt;a href=&quot;http://192.168.32.203/dgitl3/registratura/detaliu_document.php?An=2026&amp;NrInreg=639759&amp;ro=da&quot; target=&quot;_blank&quot;&gt;Detaliu&lt;/a&gt;</description>
   </item>
   <item>
     <title>Mediu/Calitatea Aerului · În lucru · Malaxa - Faur</title>
@@ -597,16 +607,6 @@ Consider ca amplasarea arborilor ar fi fost benefica in zona frontala (vedeti po
 Va rog sa dispuneti de urgenta masuri de corectare a situatiei.
 
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278118</link>
-    <guid isPermaLink="false">CAS-0278118</guid>
-    <pubDate>Wed, 02 Dec 2026 20:23:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, auto cu Nr PH13VBP este parcat înafara locului de parcare ocupând trotuarul pentru pietoni.
-Va rog să luați măsurile necesare deoarece nu este pentru prima dată staționat aici... și încurcă trecerea pietonilor
-Intrarea Barsei 2, în lateralul blocului M12</description>
   </item>
 </channel>
 </rss>
