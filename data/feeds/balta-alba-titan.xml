@@ -6,7 +6,16 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279901</link>
+    <guid isPermaLink="false">CAS-0279901</guid>
+    <pubDate>Fri, 11 Dec 2026 11:54:59 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pe Intr. Bădeni 6, în fața blocului M9, parcările 1-11 nu au fost spălate niciodată cu soluție de spălare. Doar s-a trecut cu mașinuțele, s-au strâns frunzele si udat puțin. Pe toate celelalte parcari dimprejur s-a intrat cu masina mare și s-a spălat bine.
+Se poate intra cu spatele si spala si aceste parcari. Doar plătim 600 lei/an!!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279899</link>
     <guid isPermaLink="false">CAS-0279899</guid>
     <pubDate>Fri, 11 Dec 2026 11:44:43 GMT</pubDate>
@@ -567,16 +576,6 @@ Răspuns: Autoturismul in cauza nu incalca prevederile RAOUG 195/2002</descripti
     <pubDate>Thu, 10 Dec 2026 06:11:18 GMT</pubDate>
     <category>Rampe de acces persoane cu dizabilitati</category>
     <description>inca blocheaza accesul pe trotuar, inca nu plateste parcare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279604</link>
-    <guid isPermaLink="false">CAS-0279604</guid>
-    <pubDate>Thu, 10 Dec 2026 06:01:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM INCHEIAT DOCUMENTATIA CF. HCLS3 346/2022,M12 IN VEDEREA SANCTIONARII PRSOANEI RESPONSABILA.</description>
   </item>
 </channel>
 </rss>
