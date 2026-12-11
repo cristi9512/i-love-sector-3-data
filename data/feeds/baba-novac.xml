@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279898</link>
+    <guid isPermaLink="false">CAS-0279898</guid>
+    <pubDate>Fri, 11 Dec 2026 11:26:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar. strada Agricultori nr 140. va multumim.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279897</link>
+    <guid isPermaLink="false">CAS-0279897</guid>
+    <pubDate>Fri, 11 Dec 2026 11:24:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279894</link>
     <guid isPermaLink="false">CAS-0279894</guid>
@@ -580,24 +596,6 @@ Răspuns: In urma analizarii sesizarii am constatat ca numarul autoturismului di
     <description>Parcheaza in mod repetat pe acest loc si nu detine niciun fel de autorizație de parcare sect 3, are tel în geam de ce nu il avertizati? Ok nu e marcat B1 la sol dar e marcat 16 pt nominale
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE OCUPA UN LOC DE PARCARE NEMARCAT CORESPUNZATOR LA SOL , MOTIV PENTRU CARE NU SE POT LUA MASURI LEGALE . VOM INFORMA SERVICIUL PARCARI PENTRU REMEDIEREA SITUATIEI . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279505</link>
-    <guid isPermaLink="false">CAS-0279505</guid>
-    <pubDate>Wed, 09 Dec 2026 15:35:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul a fost identificat fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279502</link>
-    <guid isPermaLink="false">CAS-0279502</guid>
-    <pubDate>Wed, 09 Dec 2026 15:26:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina din imagini sta de doua zile blocand pubelele cat si incurcand circulatia.Nu este prima oara a devenit un obicei.Rog sanctionare si interventie rapida pentru ca maine din ce inteleg se vor face niste lucrari de amenajare pentru a stopa acest fenomen si masinile parcare nu vor permite interventia dupa care vine iar vreme rea.Multumesc</description>
   </item>
 </channel>
 </rss>

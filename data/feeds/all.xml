@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279898</link>
+    <guid isPermaLink="false">CAS-0279898</guid>
+    <pubDate>Fri, 11 Dec 2026 11:26:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar. strada Agricultori nr 140. va multumim.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279897</link>
+    <guid isPermaLink="false">CAS-0279897</guid>
+    <pubDate>Fri, 11 Dec 2026 11:24:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279896</link>
     <guid isPermaLink="false">CAS-0279896</guid>
     <pubDate>Fri, 11 Dec 2026 11:14:50 GMT</pubDate>
@@ -624,23 +640,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA  NU SE  CONFIRMA , AUTO CE FACEA OBIE
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA  NU SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.
 </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279838</link>
-    <guid isPermaLink="false">CAS-0279838</guid>
-    <pubDate>Fri, 11 Dec 2026 06:33:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>nu se poate trece strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279837</link>
-    <guid isPermaLink="false">CAS-0279837</guid>
-    <pubDate>Fri, 11 Dec 2026 06:31:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua, do
-costel i-ar ma incomodeaza la a iesi din curte. Luati atitudine. Risc sa ii accidentez masina. Va multumesc</description>
   </item>
 </channel>
 </rss>
