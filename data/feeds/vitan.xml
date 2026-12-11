@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279974</link>
+    <guid isPermaLink="false">CAS-0279974</guid>
+    <pubDate>Fri, 11 Dec 2026 17:23:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Nu se poate trece de masini in fiecare seara e la fel</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279969</link>
     <guid isPermaLink="false">CAS-0279969</guid>
     <pubDate>Fri, 11 Dec 2026 17:04:41 GMT</pubDate>
@@ -25,12 +33,15 @@ Răspuns: Buna seara,
 La moemntul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279927</link>
     <guid isPermaLink="false">CAS-0279927</guid>
     <pubDate>Fri, 11 Dec 2026 14:12:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -569,14 +580,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <pubDate>Sun, 06 Dec 2026 16:38:40 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Vegetatie necontrolata, extinsa pe trotuar. A acaparat trotuarul si perturba traficul pietonal. Totodata, aduce un aspect inestetic si neingrijit domeniului public. Va rog, toaletati. Multumesc anticipat</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278848</link>
-    <guid isPermaLink="false">CAS-0278848</guid>
-    <pubDate>Sun, 06 Dec 2026 15:34:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai putin de 25m de intersecțieile cu Zizin si Foisoreanu. Solicit sanctionarea tuturor autoturismelor parcate neregulamentar.</description>
   </item>
 </channel>
 </rss>

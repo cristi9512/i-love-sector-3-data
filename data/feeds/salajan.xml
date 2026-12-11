@@ -7,6 +7,18 @@
   <language>ro</language>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279973</link>
+    <guid isPermaLink="false">CAS-0279973</guid>
+    <pubDate>Fri, 11 Dec 2026 17:19:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara,
+Revin la sesizarea transmisă în cursul serii trecute, întrucât nu am primit răspuns, iar situația se repetă.
+Pe strada Plut.Petre D Ionescu nr 51, în dreptul blocului 7 scara 6, autoturismul de culoare albă, este parcat în mod repetat in ultimele zile, în fiecare seară până dimineața, pe locul inscripționat exclusiv pentru motociclete („MOTO”), după cum reiese din fotografia atașată (realizată astăzi, 11.12.2026, ora 19).
+Vă rog să dispuneți deplasarea unui echipaj în intervalul de seară/noapte pentru verificarea situației la fața locului.
+Vă mulțumesc!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279970</link>
     <guid isPermaLink="false">CAS-0279970</guid>
     <pubDate>Fri, 11 Dec 2026 17:06:43 GMT</pubDate>
@@ -22,12 +34,14 @@
     <description>Trotuar este blocat de 3 zile și poliția locală nu face nimic!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279965</link>
     <guid isPermaLink="false">CAS-0279965</guid>
     <pubDate>Fri, 11 Dec 2026 16:50:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul F........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul F........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO ESTE PARCAT PE UN LOC REZERVAT UNUTATII DE INVATAMANT DIN ZONA. ARE NR DE TELEFON LA LOC VIZIBIL.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -597,16 +611,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <pubDate>Tue, 08 Dec 2026 21:33:04 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279352</link>
-    <guid isPermaLink="false">CAS-0279352</guid>
-    <pubDate>Tue, 08 Dec 2026 21:31:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
   </item>
 </channel>
 </rss>
