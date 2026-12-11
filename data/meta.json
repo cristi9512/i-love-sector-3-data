@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-11T01:30:52.647Z",
-  "lastChange": "2026-12-11T01:30:52.647Z",
+  "lastRun": "2026-12-11T02:30:53.086Z",
+  "lastChange": "2026-12-11T02:30:53.086Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2646,
-    "added": 0,
-    "updated": 1,
+    "fetched": 2560,
+    "added": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 50392,
-    "open": 1861,
+    "incidents": 50393,
+    "open": 1862,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-11T01:30:52.647Z",
+    "asOf": "2026-12-11T02:30:53.086Z",
     "days": 30,
-    "open": 1861,
+    "open": 1862,
     "total": 239,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 310,
+        "open": 311,
         "n": 44
       },
       "11": {
