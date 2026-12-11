@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280028</link>
+    <guid isPermaLink="false">CAS-0280028</guid>
+    <pubDate>Fri, 11 Dec 2026 23:06:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașină parcată pe trotuar a 4-a sesizare pentru ea</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280027</link>
     <guid isPermaLink="false">CAS-0280027</guid>
@@ -578,14 +586,6 @@ Vă mulțumesc!</description>
     <pubDate>Fri, 11 Dec 2026 17:04:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai puțin de 25m de intersecțiile cunZizin si Foisoreanu. Intr-ucat masurile luate de politia locala pana acum au fost ineficiente, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279968</link>
-    <guid isPermaLink="false">CAS-0279968</guid>
-    <pubDate>Fri, 11 Dec 2026 17:04:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar este blocat de 3 zile și poliția locală nu face nimic!</description>
   </item>
 </channel>
 </rss>
