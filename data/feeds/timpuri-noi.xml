@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279828</link>
+    <guid isPermaLink="false">CAS-0279828</guid>
+    <pubDate>Fri, 11 Dec 2026 06:12:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 9</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279812</link>
     <guid isPermaLink="false">CAS-0279812</guid>
@@ -662,18 +670,6 @@ Răspuns: BUNA ZIUA,PT. A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM 
 
 Răspuns: BUNĂ ZIUA!
 POZA TRIMISĂ NU ESTE CONCLUDENTĂ PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278800</link>
-    <guid isPermaLink="false">CAS-0278800</guid>
-    <pubDate>Sun, 06 Dec 2026 10:57:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună ziua,
-pentru a prelua și verifica sesizarea dumneavoastră
-este necesară o fotografie elocventă. si adresă completă.</description>
   </item>
 </channel>
 </rss>

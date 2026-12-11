@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279824</link>
+    <guid isPermaLink="false">CAS-0279824</guid>
+    <pubDate>Fri, 11 Dec 2026 06:03:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279803</link>
     <guid isPermaLink="false">CAS-0279803</guid>
@@ -571,14 +579,6 @@ SE AFLĂ PARCAT PE LOC NOMINAL.</description>
     <description>Bună ziua, vă rog să verificați ocuparea locului de parcare nr. 3, bateria 290_2, atribuit mie, și plătit la zi (Burtea Cristian) situat pe Călușarilor. Locul este ocupat de autoturismul cu numărul de înmatriculare B71RPV de câteva zile, deși am lăsat și notificări. Nu este afișat niciun număr de telefon la vedere.
 
 Răspuns: IN URMA DISCUTIEI PURTATE CU DVS. A REIESIT FAPTUL CA LOCUL DE PARCARE A FOST ELIBERAT.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278544</link>
-    <guid isPermaLink="false">CAS-0278544</guid>
-    <pubDate>Fri, 04 Dec 2026 19:05:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar, la mai putin de 25m de intersectiile cu Zizin si Foisoreanu. Solicit sanctionarea tuturor autoturismelor parcate neregulamentar.</description>
   </item>
 </channel>
 </rss>
