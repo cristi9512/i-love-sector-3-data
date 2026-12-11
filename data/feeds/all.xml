@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280012</link>
+    <guid isPermaLink="false">CAS-0280012</guid>
+    <pubDate>Fri, 11 Dec 2026 20:12:56 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280011</link>
     <guid isPermaLink="false">CAS-0280011</guid>
     <pubDate>Fri, 11 Dec 2026 19:59:43 GMT</pubDate>
@@ -539,14 +547,6 @@ Răspuns: Lipsește fotografia necesară verificării și soluționării sesiză
     <pubDate>Fri, 11 Dec 2026 15:56:54 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>lcouri de persoane cu dizabilități ocupate abuziv. rog interventie. parcare kaufland.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279952</link>
-    <guid isPermaLink="false">CAS-0279952</guid>
-    <pubDate>Fri, 11 Dec 2026 15:51:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua Autoturismul cu nr de inmatriculare B 661 DOR este parcat neregulamentar la iesirea din benzinaria Mol Theodor Pallady nr 66 ,nu se poate traversa pe trecere de pietoni deoarece alte masini se pun in fata si in spatele lui si face imposibila iesirea in siguranţă in benzinarie a autocamioanelor si a cisternelor de combustibil necesare pentru o buna desfasurare a activitatii si implicit traversarea pietonilor in sigurbta pe trecerea de pietoni Rog de urgenta rezolvare</description>
   </item>
 </channel>
 </rss>
