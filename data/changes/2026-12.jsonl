@@ -7781,3 +7781,6 @@
 {"at":"2026-12-11T17:30:54.711Z","ticket":"CAS-0279966","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T17:30:54.711Z","ticket":"CAS-0279966","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-11T17:30:54.711Z","ticket":"CAS-0279966","field":"reply","from":"","to":"Nespecificat Registratura LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ."}
+{"at":"2026-12-11T17:45:50.630Z","ticket":"CAS-0279918","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T17:45:50.630Z","ticket":"CAS-0279918","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T17:45:50.630Z","ticket":"CAS-0279918","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
