@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279882</link>
+    <guid isPermaLink="false">CAS-0279882</guid>
+    <pubDate>Fri, 11 Dec 2026 09:53:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279879</link>
     <guid isPermaLink="false">CAS-0279879</guid>
@@ -571,14 +579,6 @@ Răspuns: Trimis raspuns Autoturismul în cauză nu are afișat, la loc vizibil,
     <description>Proprietate nesecurizată care este accesată de către persoane necunoscute. Acestea depozitează gunoaie si adresează injurii celor care îndrăznesc să le atragă atenția.
 
 Răspuns: Trimis raspuns Proprietarul a fost notificat sa dispuna masurile necesare remedierii aspectelor semnalate. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279543</link>
-    <guid isPermaLink="false">CAS-0279543</guid>
-    <pubDate>Wed, 09 Dec 2026 17:37:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>staționare pe trotuar cu pavele</description>
   </item>
 </channel>
 </rss>
