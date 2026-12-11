@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279815</link>
+    <guid isPermaLink="false">CAS-0279815</guid>
+    <pubDate>Fri, 11 Dec 2026 04:15:41 GMT</pubDate>
+    <category>Străzi</category>
+    <description>pe aleea pictor b&apos;arg nu functioneaza iluminatul public de circa  3 - 4 zile. este intuneric noaptea. nu se vede nimic.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279806</link>
     <guid isPermaLink="false">CAS-0279806</guid>
@@ -575,16 +583,6 @@ Răspuns: AM APLICAT MASURILE LEGALE</description>
     <pubDate>Tue, 08 Dec 2026 08:06:10 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare neregulamentară pe trotuarul pietonal. Sunt efectiv cetățeni care nu înțeleg că este interzis, chiar dacă în trecut s-au mai ridicat mașini.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279166</link>
-    <guid isPermaLink="false">CAS-0279166</guid>
-    <pubDate>Tue, 08 Dec 2026 07:08:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, AUTOTURISMUL A FOST IDENTIFICAT LA LOCATIA INDICATA ,IAR CONDUCATORUL AUTO S-A PREZENTAT LA FATA LOCULUI, FIIND IDENTIFICAT SI SANCTIONAT CONTRAVENTIONAL ,CONFORM PREVEDERILOR LEGALE IN VIGOARE. VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
