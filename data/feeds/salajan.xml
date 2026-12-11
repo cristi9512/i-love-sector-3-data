@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280018</link>
+    <guid isPermaLink="false">CAS-0280018</guid>
+    <pubDate>Fri, 11 Dec 2026 20:41:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280016</link>
     <guid isPermaLink="false">CAS-0280016</guid>
@@ -599,16 +607,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intoc
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat,conform HCLS3 nr 346/20222. Ulterior identificarii proprietarului autovehiculului i se va aplica sanctiunea prevazuta de actul normativ .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279359</link>
-    <guid isPermaLink="false">CAS-0279359</guid>
-    <pubDate>Tue, 08 Dec 2026 22:32:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.In urma verificarilor auto reclamat detine autorizatie locuri de parcare nenominale in zona indicata. Va rugam pe viitor verificati corect numerele de inmatriculare, in caz contrar alarmarea nejustificata a fortelor de ordine se sanctioneaza conform legii 61/1991R.</description>
   </item>
 </channel>
 </rss>
