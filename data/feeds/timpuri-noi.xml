@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279917</link>
+    <guid isPermaLink="false">CAS-0279917</guid>
+    <pubDate>Fri, 11 Dec 2026 12:54:20 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua. Pe strada Mugur Mugurel pe sectorul dinspre strada Morilor nu functioneaza iluminatul stradal, niciun bec.</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279916</link>
+    <guid isPermaLink="false">CAS-0279916</guid>
+    <pubDate>Fri, 11 Dec 2026 12:52:00 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Buna ziu. Pe strada Mugur Mugurel imediat in stanga nr. 9 (nu stiu daca este nr. 7) dar si imediat dupa nr. 11 (probabil nr. 13) sunt 2 terenuri pe care sunt depozitate gunoaie si materiale de constructii. Vedeti cateva poze atasat.
+Terenurile sunt ne-igienizate de ani de zile si dau un aspect urat, insalubru, strazii.
+Va rog sa dispuneti masurile necesare pentru igienizarea acestor terenuri.
+Multumesc.
+Lucian Dumitrescu</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279903</link>
     <guid isPermaLink="false">CAS-0279903</guid>
@@ -655,24 +675,6 @@ Administrator, Cristean Ionel</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: ÎN URMA VERIFICĂRILOR EFECTUATE, AUTO NU SE MAI AFLA ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOSTRĂ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278993</link>
-    <guid isPermaLink="false">CAS-0278993</guid>
-    <pubDate>Mon, 07 Dec 2026 12:16:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Multiple masini stationate ilegal zilnic pe strada Ion Minulescu, in proximitatea Biofarm, pe portiunea strazii fara sens unic. Acest lucru face dificila trecerea a doua masini in acelasi timp pe langa ele</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278984</link>
-    <guid isPermaLink="false">CAS-0278984</guid>
-    <pubDate>Mon, 07 Dec 2026 11:59:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA MOMENTUL VERIFICĂRII, AUTO LA CARE FACEȚI REFERIRE NU SE MAI AFLA ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ.</description>
   </item>
 </channel>
 </rss>
