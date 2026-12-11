@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279905</link>
+    <guid isPermaLink="false">CAS-0279905</guid>
+    <pubDate>Fri, 11 Dec 2026 12:03:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina este parcata neregulamentar, nu se poate ridica gunoiul.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279904</link>
+    <guid isPermaLink="false">CAS-0279904</guid>
+    <pubDate>Fri, 11 Dec 2026 12:02:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-6, precum și pentru zonele B-11,B-5,B-7,C-1,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279903</link>
     <guid isPermaLink="false">CAS-0279903</guid>
     <pubDate>Fri, 11 Dec 2026 12:00:15 GMT</pubDate>
@@ -604,27 +620,6 @@ Răspuns: Auto nuse mai afla in locatie</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279845</link>
-    <guid isPermaLink="false">CAS-0279845</guid>
-    <pubDate>Fri, 11 Dec 2026 06:57:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: DIN FOTOGRAFIA ATASATA NU REIESE FAPTUL CA AUTOTURISMUL OCUPA UN LOC DE PARCARE.
-VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE, ATAT ALE AUTOTURISMULUI CAT SI ALE PARCAJULUI LA ACARE FACETI REFERIRE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279844</link>
-    <guid isPermaLink="false">CAS-0279844</guid>
-    <pubDate>Fri, 11 Dec 2026 06:54:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 13
-
-Răspuns: Am preluat si verificat sesizarea dumneavoastra. Ajuns in locatie aspectele reclamate se confirma. Autoturismul in cauza detine autorizatie pe loc de parcare nominal si se afla parcat pe un loc de parcare nenominal. Din verificarile efectuate la fata locului am constatat ca in locatia unde autoturismul reclamat detine autorizatie , se efectueaza lucrari . Conform regulamentului privind regimul parcarilor din Sectorul 3 , autoturismele ce detin autorizatie nominala pot parca pe un loc nenominal pe parcursul desfasurarii lucrarilor edilitare / salubrizare / etc. Va multumim !</description>
   </item>
 </channel>
 </rss>

@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-11T12:01:07.564Z",
-  "lastChange": "2026-12-11T12:01:07.564Z",
+  "lastRun": "2026-12-11T12:15:45.964Z",
+  "lastChange": "2026-12-11T12:15:45.964Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2281,
-    "added": 4,
-    "updated": 24,
+    "fetched": 2355,
+    "added": 2,
+    "updated": 9,
     "removed": 0,
-    "changes": 70
+    "changes": 25
   },
   "totals": {
-    "incidents": 50482,
-    "open": 1884,
+    "incidents": 50484,
+    "open": 1878,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-11T12:01:07.564Z",
+    "asOf": "2026-12-11T12:15:45.964Z",
     "days": 30,
-    "open": 1884,
+    "open": 1878,
     "total": 246,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 40,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 155,
+        "open": 154,
         "n": 15
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 200,
+        "open": 197,
         "n": 23
       },
       "10": {
@@ -78,12 +78,12 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 19,
+        "open": 18,
         "n": 2
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
-        "open": 10,
+        "open": 9,
         "n": 5
       },
       "14": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 11,
+        "open": 10,
         "n": 1
       },
       "22": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 527,
+        "open": 528,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 13,
+        "open": 12,
         "n": 1
       }
     }
