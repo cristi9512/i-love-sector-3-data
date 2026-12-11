@@ -6,7 +6,55 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279972</link>
+    <guid isPermaLink="false">CAS-0279972</guid>
+    <pubDate>Fri, 11 Dec 2026 17:11:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata ilegal de 3 zile pe aleea buchetului 10, sector 3.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279971</link>
+    <guid isPermaLink="false">CAS-0279971</guid>
+    <pubDate>Fri, 11 Dec 2026 17:11:20 GMT</pubDate>
+    <category>Altele</category>
+    <description>strada blocată semnalizată necorespunzator</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279970</link>
+    <guid isPermaLink="false">CAS-0279970</guid>
+    <pubDate>Fri, 11 Dec 2026 17:06:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar este blocat de 3 zile și poliția locală nu face nimic!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279969</link>
+    <guid isPermaLink="false">CAS-0279969</guid>
+    <pubDate>Fri, 11 Dec 2026 17:04:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai puțin de 25m de intersecțiile cunZizin si Foisoreanu. Intr-ucat masurile luate de politia locala pana acum au fost ineficiente, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279968</link>
+    <guid isPermaLink="false">CAS-0279968</guid>
+    <pubDate>Fri, 11 Dec 2026 17:04:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar este blocat de 3 zile și poliția locală nu face nimic!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279967</link>
+    <guid isPermaLink="false">CAS-0279967</guid>
+    <pubDate>Fri, 11 Dec 2026 17:01:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară TL 05 FBY blocând accesul pietonilor pe trotuar în special cei cu cărucioare str.Breaza bloc V15.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279966</link>
     <guid isPermaLink="false">CAS-0279966</guid>
     <pubDate>Fri, 11 Dec 2026 16:59:47 GMT</pubDate>
@@ -54,12 +102,14 @@
     <description>Parculetul de aici, nu are aproape deloc lumina naturala dar nici din becuri. Sunt doar doua becuri schimbate, care lasa o jumatate de parc in bezna totala. Exista un bec vechi, care este si ala ars; puteti sa il schimbati cu unul nou? Poate chiar sa mai adaugati 2 stalpisori cu lumina led, sa fie parcul luminat corect</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279960</link>
     <guid isPermaLink="false">CAS-0279960</guid>
     <pubDate>Fri, 11 Dec 2026 16:21:05 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIE NU DEȚINE AUTORIZAȚIE PENTRU LOC DE PARCARE NENOMINAL ȘI NU ARE ACHITAT TARIFUL ORAR AFERENT, MOTIV PENTRU CARE A FOST ÎNTOCMITA DOCUMENTAȚIA ÎN VEDEREA SANCȚIONĂRII.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -136,12 +186,15 @@
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279950</link>
     <guid isPermaLink="false">CAS-0279950</guid>
     <pubDate>Fri, 11 Dec 2026 15:44:11 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La moemntul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -462,58 +515,6 @@ Lucian Dumitrescu</description>
     <pubDate>Fri, 11 Dec 2026 12:47:39 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masini parcate pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279912</link>
-    <guid isPermaLink="false">CAS-0279912</guid>
-    <pubDate>Fri, 11 Dec 2026 12:47:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279911</link>
-    <guid isPermaLink="false">CAS-0279911</guid>
-    <pubDate>Fri, 11 Dec 2026 12:45:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279910</link>
-    <guid isPermaLink="false">CAS-0279910</guid>
-    <pubDate>Fri, 11 Dec 2026 12:31:54 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>În data de 25 august a fost depusă cerere pentru un copac complet uscat. Am solicitat Avizul de mediu de la PMB care a fost emis cu Nr. 3612A. Până în prezent acesta ne a fost înlăturat fiind un real pericol pentru autoturismul pe care îl dețin și am locul de parcare în dreptul acestui arbore. De mai bine de două luni coaja copacului se curata și cade. Va rog să dispuneți de urgență taiarea acestui arbore.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279909</link>
-    <guid isPermaLink="false">CAS-0279909</guid>
-    <pubDate>Fri, 11 Dec 2026 12:30:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279908</link>
-    <guid isPermaLink="false">CAS-0279908</guid>
-    <pubDate>Fri, 11 Dec 2026 12:27:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>7 masini parcate pe trotuar langa oficiul postal</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279907</link>
-    <guid isPermaLink="false">CAS-0279907</guid>
-    <pubDate>Fri, 11 Dec 2026 12:26:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o problemă privind accesul în parcarea de reședință situată în spatele blocului V51, scările 1 și 2, din Calea Vitan nr. 8.
-
-Pe ambele laturi ale căii de acces în parcare, în zonele marcate prin hașură, sunt staționate în permanență autovehicule, fapt ce reduce aproape în totalitate vizibilitatea conducătorilor auto la ieșirea din parcare, existând un risc ridicat de producere a accidentelor. Totodată, în repetate rânduri, accesul în și din parcare este blocat de autovehiculele staționate neregulamentar.
-
-Vă solicit să dispuneți măsurile necesare pentru remedierea acestei situații, inclusiv prin montarea unor stâlpișori galbeni de delimitare a zonelor hașurate, astfel încât să fie împiedicată staționarea neregulamentară și să fie asigurat accesul în condiții de siguranță în parcarea de reședință.</description>
   </item>
 </channel>
 </rss>

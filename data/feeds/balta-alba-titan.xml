@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279972</link>
+    <guid isPermaLink="false">CAS-0279972</guid>
+    <pubDate>Fri, 11 Dec 2026 17:11:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata ilegal de 3 zile pe aleea buchetului 10, sector 3.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279966</link>
     <guid isPermaLink="false">CAS-0279966</guid>
     <pubDate>Fri, 11 Dec 2026 16:59:47 GMT</pubDate>
@@ -572,14 +580,6 @@ Mulțumesc frumos.</description>
 va rugam sa ne sprijiniti cu asfaltarea macar a uneia dintre aleile cu pavele care face legatura intre trotuarul de sus (din proximitatea strazii odobesti) cu trotuarul de jos (de langa lac) pentru a putea fi tranzitata zona si de femei cu carucioare de bebelusi. in prezent toate aleile din aceasta zona sunr pavate si ingreuneaza accesul cu carucioare.
 precizez ca cea mai scurta dintre ele este cea din zona meselor de sah, pentru care va voi atasa o forografie.
 multumim!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279631</link>
-    <guid isPermaLink="false">CAS-0279631</guid>
-    <pubDate>Thu, 10 Dec 2026 07:37:29 GMT</pubDate>
-    <category>Altele</category>
-    <description>sunt bkocat de o.ora si nu mi pot folosi masina, cine m a bkocat a zis ca imi mai foloswsc masina cand o vrea el</description>
   </item>
 </channel>
 </rss>

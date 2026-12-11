@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279971</link>
+    <guid isPermaLink="false">CAS-0279971</guid>
+    <pubDate>Fri, 11 Dec 2026 17:11:20 GMT</pubDate>
+    <category>Altele</category>
+    <description>strada blocată semnalizată necorespunzator</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279893</link>
     <guid isPermaLink="false">CAS-0279893</guid>
@@ -643,14 +651,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>La șantierul de la adăpostul de câini de pe Luncă Jaristei nu se respectă deloc orele de liniște, chiar și după ce le-am semnalizat asta. La ora asta se taie cu flexul și muncitorii urlă unii la ceilalți
 
 Răspuns: Am preluat și verificat sesizarea dvs. la ora 15:15 însă, la momentul verificării nu sunt incalcate prevederile legale ; La fata locului am luat legatura cu seful de santier , i-am pus in vedere sa pastreze linistea in intervalul de liniste respectiv 22:00/08:00 - 13:00/14:00; locația va rămâne în atenția polițiștilor locali.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277978</link>
-    <guid isPermaLink="false">CAS-0277978</guid>
-    <pubDate>Wed, 02 Dec 2026 10:17:19 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>borduri lipsa, risc de accidentare</description>
   </item>
 </channel>
 </rss>
