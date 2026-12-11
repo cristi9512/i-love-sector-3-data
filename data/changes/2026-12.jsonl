@@ -7953,3 +7953,12 @@
 {"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-11T19:15:43.549Z","ticket":"CAS-0279805","field":"reply","from":"","to":"Nespecificat Registratura Documentul a fost transferat automat la instanta DGITL (639759/11.12.2026) <a href=\"http://192.168.32.203/dgitl3/registratura/detaliu_document.php?An=2026&NrInreg=639759&ro=da\" target=\"_blank\">Detaliu</a>"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0280000","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0280000","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0280000","field":"reply","from":"","to":"Nespecificat Registratura Vă rugăm să retransmiteți sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.Fotografia atasata de dvs este neconcludenta."}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279998","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279998","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279998","field":"reply","from":"","to":"Nespecificat Registratura ASPECTELE SESIZATE SE CONFIRMĂ. A FOST ÎNTOCMITĂ DOCUMENTAȚIA ÎN VEDEREA SANCȚIONĂRII."}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279980","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279980","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T19:30:55.916Z","ticket":"CAS-0279980","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE ESTE PARCAT PE LOCUL NR 40 NOMINAL, ARE NR DE TELEFON LA LOC VIZIBIL."}
