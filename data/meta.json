@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-11T13:30:56.859Z",
-  "lastChange": "2026-12-11T13:30:56.859Z",
+  "lastRun": "2026-12-11T13:45:42.523Z",
+  "lastChange": "2026-12-11T13:45:42.523Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2753,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2767,
+    "added": 5,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 50499,
-    "open": 1779,
+    "incidents": 50504,
+    "open": 1783,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-11T13:30:56.859Z",
+    "asOf": "2026-12-11T13:45:42.523Z",
     "days": 30,
-    "open": 1779,
+    "open": 1783,
     "total": 234,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 149,
+        "open": 150,
         "n": 15
       },
       "5": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 18,
+        "open": 19,
         "n": 2
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 473,
+        "open": 475,
         "n": 2
       },
       "32": {
