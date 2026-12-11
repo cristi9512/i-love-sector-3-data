@@ -7853,3 +7853,9 @@
 {"at":"2026-12-11T18:15:39.037Z","ticket":"CAS-0279940","field":"status","from":"O","to":"C"}
 {"at":"2026-12-11T18:15:39.037Z","ticket":"CAS-0279940","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-11T18:15:39.037Z","ticket":"CAS-0279940","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa moemntul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279990","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279990","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279990","field":"reply","from":"","to":"Nespecificat Registratura Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. Autovehiculul gasit in locatie detine autorizatie pentru locul nenominal pe care il ocupa. Va rugam acordati mai multa atentie cand efectuati o sesizare."}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279944","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279944","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-11T18:30:57.088Z","ticket":"CAS-0279944","field":"reply","from":"","to":"Nespecificat Registratura ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL NU SE MAI AFLĂ ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ."}

@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Taxe şi impozite · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279993</link>
+    <guid isPermaLink="false">CAS-0279993</guid>
+    <pubDate>Fri, 11 Dec 2026 18:24:21 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Buna ziua
+Am depus o declaratie de impunere mijloc de transport pe data de 4.12.2026 cu numarul 1058 si vreau sa stiu cand sa ma astept sa fie aprobata. Este masina noua si sunt nevoit sa o inmatriculez in acest an ( o reglementare UE care ne obliga cu masinile noi). 
+Multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279992</link>
     <guid isPermaLink="false">CAS-0279992</guid>
@@ -85,12 +95,14 @@ Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIE NU DEȚINE AUTORIZAȚIE PENTRU LO
     <description>masiji parcate neregulamentar. va rog eliberati colțul intersecției si veriricati plata parcarii.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279944</link>
     <guid isPermaLink="false">CAS-0279944</guid>
     <pubDate>Fri, 11 Dec 2026 15:31:51 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
+
+Răspuns: ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL NU SE MAI AFLĂ ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -565,17 +577,6 @@ Răspuns: auto nuse mai afla in locatie</description>
     <description>Trotuar ocupat de masini. Zilnic se intampla la fel. Strada Agricultori nr. 148. Va multumim.
 
 Răspuns: La ora verificarilor efectuate in locatie nu au fost depistate auto. Zona ramane in atentie</description>
-  </item>
-  <item>
-    <title>Comerț stradal neautorizat · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279602</link>
-    <guid isPermaLink="false">CAS-0279602</guid>
-    <pubDate>Thu, 10 Dec 2026 05:57:29 GMT</pubDate>
-    <category>Comerț stradal neautorizat</category>
-    <description>Bună ziua,
-Afișele sunt în continuare lipsite acolo
-
-Răspuns: IN URMA VERIFICARILOR NU A PUTUT FI IDENTIFICATA PERSOANA RESPONSABILA</description>
   </item>
 </channel>
 </rss>

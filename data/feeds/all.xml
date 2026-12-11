@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Taxe şi impozite · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279993</link>
+    <guid isPermaLink="false">CAS-0279993</guid>
+    <pubDate>Fri, 11 Dec 2026 18:24:21 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Buna ziua
+Am depus o declaratie de impunere mijloc de transport pe data de 4.12.2026 cu numarul 1058 si vreau sa stiu cand sa ma astept sa fie aprobata. Este masina noua si sunt nevoit sa o inmatriculez in acest an ( o reglementare UE care ne obliga cu masinile noi). 
+Multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279992</link>
     <guid isPermaLink="false">CAS-0279992</guid>
@@ -29,12 +39,14 @@ nici pana acum nu s-a trasat locul de parcare lasat &quot;strategic&quot; pentru
 Solicit trasare loc parcare langa loc 23 cod parcare 722</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279990</link>
     <guid isPermaLink="false">CAS-0279990</guid>
     <pubDate>Fri, 11 Dec 2026 18:02:18 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. Autovehiculul gasit in locatie detine autorizatie pentru locul nenominal pe care il ocupa. Va rugam acordati mai multa atentie cand efectuati o sesizare.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -423,12 +435,14 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <description>amasini staționate neregulamentar pe locurile persoanelor cu dizabilitati, parcarea supermarket mega image dristor, camil ressu 7. va rog sa luati masuri.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279944</link>
     <guid isPermaLink="false">CAS-0279944</guid>
     <pubDate>Fri, 11 Dec 2026 15:31:51 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
+
+Răspuns: ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL NU SE MAI AFLĂ ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -517,14 +531,6 @@ Va rog să apelați la Apa Nova pentru desfundarea.</description>
     <pubDate>Fri, 11 Dec 2026 14:51:18 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Pericol biologic. Multa mizerie si seringi inclusiv pe trotuar pe coltul intre Caloian Judetul si Strada VUlcan Judetul.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279933</link>
-    <guid isPermaLink="false">CAS-0279933</guid>
-    <pubDate>Fri, 11 Dec 2026 14:38:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
