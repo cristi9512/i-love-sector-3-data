@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-11T08:15:45.624Z",
-  "lastChange": "2026-12-11T08:15:45.624Z",
+  "lastRun": "2026-12-11T08:30:55.527Z",
+  "lastChange": "2026-12-11T08:30:55.527Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2483,
-    "added": 1,
+    "fetched": 2609,
+    "added": 2,
     "updated": 4,
     "removed": 0,
     "changes": 12
   },
   "totals": {
-    "incidents": 50440,
-    "open": 1889,
+    "incidents": 50442,
+    "open": 1887,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,19 +26,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-11T08:15:45.624Z",
+    "asOf": "2026-12-11T08:30:55.527Z",
     "days": 30,
-    "open": 1889,
+    "open": 1887,
     "total": 244,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 36,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 36,
+        "open": 35,
         "n": 4
       },
       "4": {
@@ -48,7 +48,7 @@
       },
       "5": {
         "name": "Taxe şi impozite",
-        "open": 134,
+        "open": 135,
         "n": 109
       },
       "6": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "18": {
