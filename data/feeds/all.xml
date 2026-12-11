@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279871</link>
+    <guid isPermaLink="false">CAS-0279871</guid>
+    <pubDate>Fri, 11 Dec 2026 08:56:18 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Iar au venit cu muzică la boxă si nu putem lucra, copiii nu pot face temele din cauza zgomotului</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279870</link>
+    <guid isPermaLink="false">CAS-0279870</guid>
+    <pubDate>Fri, 11 Dec 2026 08:47:51 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Vandalism prin aplicarea unor desene de tip graffiti pe perete exterior al blocului ,str Becatei,Nr 29</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279869</link>
     <guid isPermaLink="false">CAS-0279869</guid>
@@ -237,12 +253,14 @@ cu respect,</description>
     <description>Lucrarile continua.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279848</link>
     <guid isPermaLink="false">CAS-0279848</guid>
     <pubDate>Fri, 11 Dec 2026 07:08:40 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar strada Agricultori nr 148. Zilnic trotuarul este ocupat de masini. va multumin.</description>
+    <description>Masini parcate pe trotuar strada Agricultori nr 148. Zilnic trotuarul este ocupat de masini. va multumin.
+
+Răspuns: Auto nuse mai afla in locatie</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -588,24 +606,6 @@ Vă mulțumim pentru sesizare și pentru implicarea în semnalarea problemelor d
     <pubDate>Thu, 10 Dec 2026 23:26:18 GMT</pubDate>
     <category>Altele</category>
     <description>Iluminat stradal lipsa si nefunctional</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279811</link>
-    <guid isPermaLink="false">CAS-0279811</guid>
-    <pubDate>Thu, 10 Dec 2026 23:23:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aparent ultimele sesizari nu au mai fost luate in calcul, nu am primit pe decembrie nici o rezolvare.
-Va las din nou, poza cu masina stationata pe loc nepermis.
-Daca o tineti tot asa, mai bine hai sa nu mai platim locurile de parcare ca altii parcheaza  pe gratis, incurca circulatia si nu sunt sanctionati.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279810</link>
-    <guid isPermaLink="false">CAS-0279810</guid>
-    <pubDate>Thu, 10 Dec 2026 22:36:19 GMT</pubDate>
-    <category>Altele</category>
-    <description>Primesc anumite erori în aplicația Primăria S3 dacă se poate verifica...</description>
   </item>
 </channel>
 </rss>
