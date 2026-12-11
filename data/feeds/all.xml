@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280023</link>
+    <guid isPermaLink="false">CAS-0280023</guid>
+    <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280022</link>
+    <guid isPermaLink="false">CAS-0280022</guid>
+    <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280021</link>
+    <guid isPermaLink="false">CAS-0280021</guid>
+    <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280020</link>
     <guid isPermaLink="false">CAS-0280020</guid>
@@ -540,34 +564,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO ESTE PARCAT
     <pubDate>Fri, 11 Dec 2026 16:45:25 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Vă sesizez o parcare neregulamentară B 135 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15 .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279963</link>
-    <guid isPermaLink="false">CAS-0279963</guid>
-    <pubDate>Fri, 11 Dec 2026 16:39:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR, AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279962</link>
-    <guid isPermaLink="false">CAS-0279962</guid>
-    <pubDate>Fri, 11 Dec 2026 16:33:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-4, precum și pentru zonele B-11,C-3,C-5,C-7,
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 19:48 însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279961</link>
-    <guid isPermaLink="false">CAS-0279961</guid>
-    <pubDate>Fri, 11 Dec 2026 16:22:35 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Parculetul de aici, nu are aproape deloc lumina naturala dar nici din becuri. Sunt doar doua becuri schimbate, care lasa o jumatate de parc in bezna totala. Exista un bec vechi, care este si ala ars; puteti sa il schimbati cu unul nou? Poate chiar sa mai adaugati 2 stalpisori cu lumina led, sa fie parcul luminat corect</description>
   </item>
 </channel>
 </rss>
