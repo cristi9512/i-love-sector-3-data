@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279857</link>
+    <guid isPermaLink="false">CAS-0279857</guid>
+    <pubDate>Fri, 11 Dec 2026 07:45:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua
+Autoturismul este parcat pe trecere, pe colt si pe trotuar.
+Multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279432</link>
     <guid isPermaLink="false">CAS-0279432</guid>
@@ -593,16 +603,6 @@ Răspuns: La momentul verificarii,auto reclamat,nu se afla in locatie</descripti
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: La momentul verificarii,auto in cauza,nu se afla in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275119</link>
-    <guid isPermaLink="false">CAS-0275119</guid>
-    <pubDate>Wed, 18 Nov 2026 10:10:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe trotuar
-
-Răspuns: auto a parasit locatia </description>
   </item>
 </channel>
 </rss>
