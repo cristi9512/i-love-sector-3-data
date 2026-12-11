@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279868</link>
+    <guid isPermaLink="false">CAS-0279868</guid>
+    <pubDate>Fri, 11 Dec 2026 08:40:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279854</link>
     <guid isPermaLink="false">CAS-0279854</guid>
@@ -663,16 +671,6 @@ Răspuns: LA MOMENTUL VERIFICĂRII, AUTO LA CARE FACEȚI REFERIRE NU SE MAI AFLA
     <description>Stationare neregulamentara - In spatele blocului M47 de pe strada Alexandru Vlahuta 5 masina cu nr B67YKJ stationeaza pe trotuar si pe sectiune de drum cu latimea sub 6m..
 
 Răspuns: AM APLICAT MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278815</link>
-    <guid isPermaLink="false">CAS-0278815</guid>
-    <pubDate>Sun, 06 Dec 2026 12:32:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO RECLAMAT A FOST DEPISTAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
   </item>
 </channel>
 </rss>
