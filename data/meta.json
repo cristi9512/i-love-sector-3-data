@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-11T12:31:01.827Z",
-  "lastChange": "2026-12-11T12:31:01.827Z",
+  "lastRun": "2026-12-11T12:45:41.398Z",
+  "lastChange": "2026-12-11T12:45:41.398Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2677,
-    "added": 4,
-    "updated": 87,
+    "fetched": 2883,
+    "added": 2,
+    "updated": 21,
     "removed": 0,
-    "changes": 261
+    "changes": 61
   },
   "totals": {
-    "incidents": 50488,
-    "open": 1795,
+    "incidents": 50490,
+    "open": 1777,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,25 +26,25 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-11T12:31:01.827Z",
+    "asOf": "2026-12-11T12:45:41.398Z",
     "days": 30,
-    "open": 1795,
-    "total": 246,
+    "open": 1777,
+    "total": 233,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 38,
+        "open": 39,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 37,
-        "n": 4
+        "open": 36,
+        "n": 3
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 152,
-        "n": 15
+        "open": 150,
+        "n": 13
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -63,18 +63,18 @@
       },
       "9": {
         "name": "Altele",
-        "open": 191,
-        "n": 23
+        "open": 187,
+        "n": 20
       },
       "10": {
         "name": "Străzi",
-        "open": 305,
-        "n": 45
+        "open": 297,
+        "n": 40
       },
       "11": {
         "name": "Parcuri",
-        "open": 44,
-        "n": 5
+        "open": 43,
+        "n": 4
       },
       "12": {
         "name": "Trasare parcare",
@@ -83,12 +83,12 @@
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
-        "open": 9,
+        "open": 8,
         "n": 5
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 149,
+        "open": 150,
         "n": 1
       },
       "15": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 2,
+        "open": 1,
         "n": 0
       },
       "18": {
@@ -123,8 +123,8 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 10,
-        "n": 1
+        "open": 8,
+        "n": 0
       },
       "22": {
         "name": "Spații Comerciale",
