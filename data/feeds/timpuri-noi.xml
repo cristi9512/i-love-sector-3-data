@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279890</link>
+    <guid isPermaLink="false">CAS-0279890</guid>
+    <pubDate>Fri, 11 Dec 2026 10:46:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>A parcat pe trecerea de pietoni si a blocat aproape toata rampa de urcare pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279868</link>
     <guid isPermaLink="false">CAS-0279868</guid>
@@ -663,16 +671,6 @@ Răspuns: LA MOMENTUL VERIFICĂRII, AUTO LA CARE FACEȚI REFERIRE NU SE MAI AFLA
     <pubDate>Mon, 07 Dec 2026 09:53:36 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Loc A8 impracticabil din cauza Golfului parcat neregulamentar. Daca parcheaza cineva pe A8, se blocheaza strada. Veniti si probati ca sa va convingeti :)</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278949</link>
-    <guid isPermaLink="false">CAS-0278949</guid>
-    <pubDate>Mon, 07 Dec 2026 06:31:09 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara - In spatele blocului M47 de pe strada Alexandru Vlahuta 5 masina cu nr B67YKJ stationeaza pe trotuar si pe sectiune de drum cu latimea sub 6m..
-
-Răspuns: AM APLICAT MASURILE LEGALE</description>
   </item>
 </channel>
 </rss>
