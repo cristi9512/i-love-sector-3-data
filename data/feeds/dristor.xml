@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279954</link>
+    <guid isPermaLink="false">CAS-0279954</guid>
+    <pubDate>Fri, 11 Dec 2026 16:00:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>staționare neregulamentara spatiu verde. a fost si distrus intre timp :)</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279953</link>
+    <guid isPermaLink="false">CAS-0279953</guid>
+    <pubDate>Fri, 11 Dec 2026 15:56:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>lcouri de persoane cu dizabilități ocupate abuziv. rog interventie. parcare kaufland.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279951</link>
+    <guid isPermaLink="false">CAS-0279951</guid>
+    <pubDate>Fri, 11 Dec 2026 15:45:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279945</link>
     <guid isPermaLink="false">CAS-0279945</guid>
@@ -582,43 +606,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279346</link>
-    <guid isPermaLink="false">CAS-0279346</guid>
-    <pubDate>Tue, 08 Dec 2026 20:45:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturimsului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279345</link>
-    <guid isPermaLink="false">CAS-0279345</guid>
-    <pubDate>Tue, 08 Dec 2026 20:42:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 38
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
-Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279341</link>
-    <guid isPermaLink="false">CAS-0279341</guid>
-    <pubDate>Tue, 08 Dec 2026 20:16:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
-Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
   </item>
 </channel>
 </rss>
