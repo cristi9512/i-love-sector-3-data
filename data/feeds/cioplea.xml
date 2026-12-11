@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279930</link>
+    <guid isPermaLink="false">CAS-0279930</guid>
+    <pubDate>Fri, 11 Dec 2026 14:35:36 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279928</link>
+    <guid isPermaLink="false">CAS-0279928</guid>
+    <pubDate>Fri, 11 Dec 2026 14:33:01 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Locul de parcare pentru care noi avem autorizatie de parcare a fost marcat gresit cu B7 si este mereu ocupat de masini cu autorizatie de parcare pe locuri nenominale. Este vorba despre locul 106, cod parcare 35_5.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279910</link>
     <guid isPermaLink="false">CAS-0279910</guid>
@@ -614,26 +630,6 @@ Răspuns: În urma verificărilor efectuate, auto la care faceți referire nu a 
     <category>Străzi</category>
     <description>Buna seara, este a doua sesizare pe care o fac, strada Soldat Constantin Teodorescu, becul de la numarul 18 nu se mai aprinde, va rog sa urgentati schimbarea lui!!!!
 Multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279033</link>
-    <guid isPermaLink="false">CAS-0279033</guid>
-    <pubDate>Mon, 07 Dec 2026 15:44:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 19.20 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278982</link>
-    <guid isPermaLink="false">CAS-0278982</guid>
-    <pubDate>Mon, 07 Dec 2026 11:46:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO LA CARE FACETI REFERIRE NU A FOST GASIT IN LOCTIA INDICATA DE CATRE DUMNEAVOASTRA.</description>
   </item>
 </channel>
 </rss>
