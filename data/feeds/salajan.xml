@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279860</link>
+    <guid isPermaLink="false">CAS-0279860</guid>
+    <pubDate>Fri, 11 Dec 2026 07:56:20 GMT</pubDate>
+    <category>Altele</category>
+    <description>In data de 11.11.2026 am depus o sesizare (nr. 424660) referitor la sapatura aceasta abandonata si azi sesizarea apare ca si rezolvata ceea ce nu corespunde realitatii din poza anexata</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279842</link>
     <guid isPermaLink="false">CAS-0279842</guid>
@@ -613,16 +621,6 @@ Va multumesc!</description>
     <category>Stationare neregulamentara</category>
     <description>Se parchează iarăși neregulamentar pe Strada Patriotului nr 1, în dreptul scării E și D. Practic nu se poate ieși cu mașina din locurile de parcare.
 Acum este parcat un mini camion care practic blochează accesul în/din locurile de parcare. La telefon nu răspunde, a trebuit să sun vecinul de pe locul de parcare alăturat pentru a muta puțin mașina și a putea iesi din locul de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279236</link>
-    <guid isPermaLink="false">CAS-0279236</guid>
-    <pubDate>Tue, 08 Dec 2026 14:11:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 08.01.2027 18:00.
-
-Răspuns: PENTRU SOLUTIONAREA SESIZARII FACUTE VA RUGAM REVENITI CU FOTO CARE SA CUPRINDA NR DE INMATRICULARE AL AUTO CAT SI TIPUL DE PARCAJ</description>
   </item>
 </channel>
 </rss>
