@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280016</link>
+    <guid isPermaLink="false">CAS-0280016</guid>
+    <pubDate>Fri, 11 Dec 2026 20:28:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>acces blocat pietoni și 2 masini</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280015</link>
+    <guid isPermaLink="false">CAS-0280015</guid>
+    <pubDate>Fri, 11 Dec 2026 20:25:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280014</link>
+    <guid isPermaLink="false">CAS-0280014</guid>
+    <pubDate>Fri, 11 Dec 2026 20:24:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara. Aș vrea să faci sesizare referitoare la o mașină care ocupă abuziv un loc de parcare nominal. Nu știu cum pot lua legătura cu șoferul.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280013</link>
+    <guid isPermaLink="false">CAS-0280013</guid>
+    <pubDate>Fri, 11 Dec 2026 20:21:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-2, precum și pentru zonele B-11,C-1,C-3,D-1,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280012</link>
     <guid isPermaLink="false">CAS-0280012</guid>
@@ -511,42 +543,6 @@ Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIE NU DEȚINE AUTORIZAȚIE PENTRU LO
     <pubDate>Fri, 11 Dec 2026 16:09:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>duba alba B207GLE este parcat pe colt si ingreuneaza accesul auto si vizibilitatea.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279956</link>
-    <guid isPermaLink="false">CAS-0279956</guid>
-    <pubDate>Fri, 11 Dec 2026 16:08:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: IN URMA VERIFICARILOR, AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279955</link>
-    <guid isPermaLink="false">CAS-0279955</guid>
-    <pubDate>Fri, 11 Dec 2026 16:04:08 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 26
-
-Răspuns: Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279954</link>
-    <guid isPermaLink="false">CAS-0279954</guid>
-    <pubDate>Fri, 11 Dec 2026 16:00:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>staționare neregulamentara spatiu verde. a fost si distrus intre timp :)</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279953</link>
-    <guid isPermaLink="false">CAS-0279953</guid>
-    <pubDate>Fri, 11 Dec 2026 15:56:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>lcouri de persoane cu dizabilități ocupate abuziv. rog interventie. parcare kaufland.</description>
   </item>
 </channel>
 </rss>

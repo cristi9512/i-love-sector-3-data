@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280014</link>
+    <guid isPermaLink="false">CAS-0280014</guid>
+    <pubDate>Fri, 11 Dec 2026 20:24:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara. Aș vrea să faci sesizare referitoare la o mașină care ocupă abuziv un loc de parcare nominal. Nu știu cum pot lua legătura cu șoferul.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279984</link>
     <guid isPermaLink="false">CAS-0279984</guid>
@@ -625,15 +633,6 @@ Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279085</link>
-    <guid isPermaLink="false">CAS-0279085</guid>
-    <pubDate>Mon, 07 Dec 2026 18:23:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism staționat neregulamentar (oprit de peste 5 minute) în intersecția aferentă străzii Panait Cerna, numărul 10. La rugămintea de a parca pe un loc de parcare marcat și semnalizat, nu în stradă, acesta a intrat pe locul de parcare al mașinii din față, vehicul luat în evidență ca vehicul asociat unei persoane cu handicap, în condițiile în care tocmai respectivul vehicul urma să fie pus în mișcare.
-Numar de înmatriculare: B504BEB</description>
   </item>
 </channel>
 </rss>
