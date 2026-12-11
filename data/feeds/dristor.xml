@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279989</link>
+    <guid isPermaLink="false">CAS-0279989</guid>
+    <pubDate>Fri, 11 Dec 2026 17:59:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar B33TKN</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279985</link>
     <guid isPermaLink="false">CAS-0279985</guid>
     <pubDate>Fri, 11 Dec 2026 17:45:28 GMT</pubDate>
@@ -84,7 +92,7 @@ Răspuns: BUNĂ ZIUA!
 LA MOMENTUL VERIFICĂRII,ORA 11:28  PERSOANELE NU AU FOST IDENTIFICATE IN LOCAȚIA INDICATĂ.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279856</link>
     <guid isPermaLink="false">CAS-0279856</guid>
     <pubDate>Fri, 11 Dec 2026 07:42:01 GMT</pubDate>
@@ -93,7 +101,9 @@ LA MOMENTUL VERIFICĂRII,ORA 11:28  PERSOANELE NU AU FOST IDENTIFICATE IN LOCAȚ
 Doresc sa sesizez faptul ca un autoturism este parcat pe Bulevardul Camil Ressu nr 8 pe prima banda de circulatie a bulevardului, blocand accesul si impiedicandu-ma sa ies din parcarea in care aveam autoturismul.
 Mentionez ca proprietarul autoturismului nu a lasat niciun numar de telefon sau alta modalitate de contact, astfel ca nu am avut posibilitatea de a-l contacta pentru a elibera zona. Din aceasta cauza, am fost nevoita sa astept pana cand am reusit sa ies din parcare, situatia ingreunandu-mi deplasarea.
 Va rog sa verificati situatia semnalata si sa dispuneti masurile legale care se impun.
-Va multumesc!</description>
+Va multumesc!
+
+Răspuns: auto a parasit locatia </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -590,18 +600,6 @@ Răspuns: In urma analizarii sesizarii am constatat ca autoturismul la care face
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: În vederea verificării și soluționării sesizării dumneavoastră în mod favorabil, vă rugăm să atașați fotografii concludente de la fața locului, în speță autoturismul la care faceți referire și semnalizarea aferentă locului de parcare nenominal.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279391</link>
-    <guid isPermaLink="false">CAS-0279391</guid>
-    <pubDate>Wed, 09 Dec 2026 07:45:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-Aproape si de zi aceasta masina este parcata in acest loc , masina de gunoi nu se poate pozitiona pt a ridica gunoiul din cauza aceasta.
-Trebuie sa suport mirosul si mizeria din cauza aceasta.
-Rog a se lua masurile necesare.
-Multumesc,</description>
   </item>
 </channel>
 </rss>
