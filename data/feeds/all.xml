@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279966</link>
+    <guid isPermaLink="false">CAS-0279966</guid>
+    <pubDate>Fri, 11 Dec 2026 16:59:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279965</link>
+    <guid isPermaLink="false">CAS-0279965</guid>
+    <pubDate>Fri, 11 Dec 2026 16:50:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul F........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279964</link>
     <guid isPermaLink="false">CAS-0279964</guid>
     <pubDate>Fri, 11 Dec 2026 16:45:25 GMT</pubDate>
@@ -110,12 +126,14 @@
     <description>Buna ziua Autoturismul cu nr de inmatriculare B 661 DOR este parcat neregulamentar la iesirea din benzinaria Mol Theodor Pallady nr 66 ,nu se poate traversa pe trecere de pietoni deoarece alte masini se pun in fata si in spatele lui si face imposibila iesirea in siguranţă in benzinarie a autocamioanelor si a cisternelor de combustibil necesare pentru o buna desfasurare a activitatii si implicit traversarea pietonilor in sigurbta pe trecerea de pietoni Rog de urgenta rezolvare</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279951</link>
     <guid isPermaLink="false">CAS-0279951</guid>
     <pubDate>Fri, 11 Dec 2026 15:45:49 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
@@ -496,22 +514,6 @@ Lucian Dumitrescu</description>
 Pe ambele laturi ale căii de acces în parcare, în zonele marcate prin hașură, sunt staționate în permanență autovehicule, fapt ce reduce aproape în totalitate vizibilitatea conducătorilor auto la ieșirea din parcare, existând un risc ridicat de producere a accidentelor. Totodată, în repetate rânduri, accesul în și din parcare este blocat de autovehiculele staționate neregulamentar.
 
 Vă solicit să dispuneți măsurile necesare pentru remedierea acestei situații, inclusiv prin montarea unor stâlpișori galbeni de delimitare a zonelor hașurate, astfel încât să fie împiedicată staționarea neregulamentară și să fie asigurat accesul în condiții de siguranță în parcarea de reședință.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279906</link>
-    <guid isPermaLink="false">CAS-0279906</guid>
-    <pubDate>Fri, 11 Dec 2026 12:25:28 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 506 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!........................</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279905</link>
-    <guid isPermaLink="false">CAS-0279905</guid>
-    <pubDate>Fri, 11 Dec 2026 12:03:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina este parcata neregulamentar, nu se poate ridica gunoiul.</description>
   </item>
 </channel>
 </rss>

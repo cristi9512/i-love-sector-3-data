@@ -7752,3 +7752,7 @@
 {"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279930","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-11T16:15:50.792Z","ticket":"CAS-0279930","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE."}
 {"at":"2026-12-11T16:31:11.461Z","ticket":"CAS-0279959","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-11T17:01:07.426Z","ticket":"CAS-0279964","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-11T17:01:07.426Z","ticket":"CAS-0279951","field":"status","from":"O","to":"C"}
+{"at":"2026-12-11T17:01:07.426Z","ticket":"CAS-0279951","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-11T17:01:07.426Z","ticket":"CAS-0279951","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII."}
