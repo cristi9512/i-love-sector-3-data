@@ -8184,3 +8184,8 @@
 {"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-12T14:15:43.975Z","ticket":"CAS-0280068","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T14:15:43.975Z","ticket":"CAS-0280068","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T14:15:43.975Z","ticket":"CAS-0280068","field":"reply","from":"","to":"Nespecificat Registratura Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.\n"}
+{"at":"2026-12-12T14:15:43.975Z","ticket":"CAS-0280168","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-12T14:15:43.975Z","ticket":"CAS-0280167","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

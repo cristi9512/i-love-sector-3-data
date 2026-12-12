@@ -6,7 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Terenuri insalubre · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280172</link>
+    <guid isPermaLink="false">CAS-0280172</guid>
+    <pubDate>Sat, 12 Dec 2026 14:13:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280171</link>
+    <guid isPermaLink="false">CAS-0280171</guid>
+    <pubDate>Sat, 12 Dec 2026 14:05:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate neregulamentar langa auditorium pallady</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280170</link>
+    <guid isPermaLink="false">CAS-0280170</guid>
+    <pubDate>Sat, 12 Dec 2026 14:04:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare foarte proasta la biserica catolică. Doamne Ajuta de parcare corectă!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280169</link>
+    <guid isPermaLink="false">CAS-0280169</guid>
+    <pubDate>Sat, 12 Dec 2026 14:04:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280168</link>
     <guid isPermaLink="false">CAS-0280168</guid>
     <pubDate>Sat, 12 Dec 2026 14:00:16 GMT</pubDate>
@@ -14,7 +46,7 @@
     <description>Buna ziua,dacă se poate sa curate cine va ai acest nisip,si de maturat străzile din spatele Bd Camil Ressu 39,nu vine nimeni de 3 luni.negoita spune ca anunță pe cv,cv nu vine.</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280167</link>
     <guid isPermaLink="false">CAS-0280167</guid>
     <pubDate>Sat, 12 Dec 2026 13:59:41 GMT</pubDate>
@@ -482,41 +514,6 @@ Așteptări și solicitări concrete:
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Solicitare ghiveci de beton cu pamant pentru ca masinile sa nu mai blocheze calea de acces a blocului de pe Camil Ressu nr. 66, bl. 2A1, sc A.
 Personal ma voi ocupa de plantarea florilor in respectivul ghiveci.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280112</link>
-    <guid isPermaLink="false">CAS-0280112</guid>
-    <pubDate>Sat, 12 Dec 2026 11:05:45 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Masina fara autorizatie de parcare parcata de 2 saptamani pe loc de parcare de pe strada Panait Cerna nr 1</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280111</link>
-    <guid isPermaLink="false">CAS-0280111</guid>
-    <pubDate>Sat, 12 Dec 2026 10:54:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280110</link>
-    <guid isPermaLink="false">CAS-0280110</guid>
-    <pubDate>Sat, 12 Dec 2026 10:54:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280109</link>
-    <guid isPermaLink="false">CAS-0280109</guid>
-    <pubDate>Sat, 12 Dec 2026 10:52:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
