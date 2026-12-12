@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280047</link>
+    <guid isPermaLink="false">CAS-0280047</guid>
+    <pubDate>Sat, 12 Dec 2026 05:34:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280046</link>
+    <guid isPermaLink="false">CAS-0280046</guid>
+    <pubDate>Sat, 12 Dec 2026 05:31:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280045</link>
     <guid isPermaLink="false">CAS-0280045</guid>
@@ -563,26 +579,6 @@ Răspuns: Există o neconcordanță între numărul de înmatriculare menționat
     <pubDate>Fri, 11 Dec 2026 17:59:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>A blocat accesul in PARCAREA DE RESEDINTA . B115CRL</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279987</link>
-    <guid isPermaLink="false">CAS-0279987</guid>
-    <pubDate>Fri, 11 Dec 2026 17:49:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279986</link>
-    <guid isPermaLink="false">CAS-0279986</guid>
-    <pubDate>Fri, 11 Dec 2026 17:49:14 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
   </item>
 </channel>
 </rss>
