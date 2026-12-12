@@ -8365,3 +8365,12 @@
 {"at":"2026-12-12T19:01:02.716Z","ticket":"CAS-0280197","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T19:01:02.716Z","ticket":"CAS-0280197","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T19:01:02.716Z","ticket":"CAS-0280197","field":"reply","from":"","to":"Nespecificat Registratura AM RUGAMINTEA SA REVENITI CU O ALTA SESIZARE UNSE SA REIASA TIPUL LOCULUI DE PARCARE "}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280223","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280223","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280223","field":"reply","from":"","to":"Nespecificat Registratura LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII . REVENITI CU SESIZAREA ATASAND MINIM O PLANSA FOTO IN CARE SA REIASA NUMARU DE INMATRICULARE CAT SI TIPUL DE PARCAJ DE RESEDINTA."}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280214","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280214","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280214","field":"reply","from":"","to":"Nespecificat Registratura LOCUL DE PARCARE ESTE NOMINAL NU SE CUNOASTE TRASARE CU GALBEN TRASMITEM LA SERVICIUL PARCARI SA VINA SA LE TRASEZE DIN NOU  "}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280213","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280213","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T19:15:36.747Z","ticket":"CAS-0280213","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISMUL LA CARE FACEȚI REFERIRE NU DEȚINE AUTORIZAȚIE PENTRU LOC DE PARCARE NENOMINAL ȘI NU A ACHITAT TARIFUL ORAR AFERENT, FIIND APLICATĂ ÎNȘTIINȚARE ÎN VEDEREA SANCȚIONĂRII."}
