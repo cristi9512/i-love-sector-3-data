@@ -6,6 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280101</link>
+    <guid isPermaLink="false">CAS-0280101</guid>
+    <pubDate>Sat, 12 Dec 2026 10:26:23 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Auto abandonat de peste 3 luni. Chiar daca este sigulata de politie nu se poate reloca?</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280100</link>
+    <guid isPermaLink="false">CAS-0280100</guid>
+    <pubDate>Sat, 12 Dec 2026 10:25:40 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună ziua. Când se face curat în parcare nu se face și la spațiul dintre 2 locuri? Se pare ca nu. La containere colectare selectivă este jale. Strada Lotrioara nr. 3 Bloc V30 scara C. Rog intervenție și curățenie. Ca tot plătim. Mulțumesc</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280099</link>
+    <guid isPermaLink="false">CAS-0280099</guid>
+    <pubDate>Sat, 12 Dec 2026 10:23:21 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Auto nemiscat de peste 3 saptamani. Blocheaza un loc A9 pe care il poate folosi altcineva</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280098</link>
+    <guid isPermaLink="false">CAS-0280098</guid>
+    <pubDate>Sat, 12 Dec 2026 10:15:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar
+blocheaza vizibilitatea la iesirea de pe strada adiacentq</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280097</link>
     <guid isPermaLink="false">CAS-0280097</guid>
@@ -30,12 +63,14 @@
     <description>Masinile cu numerele GL 04 VVI si B 29 KAL stationeaza meregulamentar, facand imposibila circularea masinilor pe strada. Rog sa se ia masurile legale pentru rezolvarea situatiei.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280094</link>
     <guid isPermaLink="false">CAS-0280094</guid>
     <pubDate>Sat, 12 Dec 2026 10:02:25 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 12.25 constatându-se faptul că autototurismul evidențiat prin planșa foto deține autorizație de parcare valabilă pentru locuri nenominale în zona C-2 și zonele vecine B-11, C-1, C-3, D-1, fiind parcat regulamentar. Ați transcris greșit numărul de înmatriculare în momentul verificării prin aplicație. Nu sunt necesare măsuri administrative.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -515,46 +550,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
     <pubDate>Sat, 12 Dec 2026 05:15:01 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat neregulamentar, blocheaza drumul</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280041</link>
-    <guid isPermaLink="false">CAS-0280041</guid>
-    <pubDate>Sat, 12 Dec 2026 04:37:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280040</link>
-    <guid isPermaLink="false">CAS-0280040</guid>
-    <pubDate>Sat, 12 Dec 2026 04:35:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 4
-
-Răspuns: AUTO A FOST GASIT IN LOCATIE S A APLICAT INSTIINTARE URMAND A  FI SANCTIONAT CONTRAVENTIONAL CONDUCATORUL AUTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280039</link>
-    <guid isPermaLink="false">CAS-0280039</guid>
-    <pubDate>Sat, 12 Dec 2026 04:33:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-3, precum și pentru zonele C-10,C-2,C-4,C-5,D-2,
-
-Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280038</link>
-    <guid isPermaLink="false">CAS-0280038</guid>
-    <pubDate>Sat, 12 Dec 2026 04:33:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-3, precum și pentru zonele C-10,C-2,C-4,C-5,D-2,
-
-Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
   </item>
 </channel>
 </rss>
