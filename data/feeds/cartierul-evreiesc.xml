@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280202</link>
+    <guid isPermaLink="false">CAS-0280202</guid>
+    <pubDate>Sat, 12 Dec 2026 16:48:21 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>In parcarea de pe stada Vasile Adamache se afla o masina argintie marca Mazda fara numere de înmatriculare. Este abandonată de mai bine de 2 luni. Precizez ca este pe loc de parcare nenominal</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280054</link>
     <guid isPermaLink="false">CAS-0280054</guid>
@@ -593,14 +601,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA  SE CONFIRMA , AUTO CE FACEA OBIECTUL
     <description>Masina care blocheaza intrarea in bloc
 
 Răspuns: a fost aplicata instiintare informativa </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275225</link>
-    <guid isPermaLink="false">CAS-0275225</guid>
-    <pubDate>Wed, 18 Nov 2026 18:09:32 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Odata cu modernizarea trotuarului s-a astupat o gura de canalizare si nu mai putem face desfundarea, totodata s-a facut o gaura in trotuar in dreptul genei si scoatem cu greu tomberoanele</description>
   </item>
 </channel>
 </rss>
