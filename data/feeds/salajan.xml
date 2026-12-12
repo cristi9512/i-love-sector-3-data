@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280145</link>
+    <guid isPermaLink="false">CAS-0280145</guid>
+    <pubDate>Sat, 12 Dec 2026 12:49:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Insistent zi de zi se parchează aici cineva, mai ales mașina aceasta mare care deranjează la viraje. Accidente făcute din cauza staționării neregulamentare aici.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280128</link>
     <guid isPermaLink="false">CAS-0280128</guid>
@@ -572,16 +580,6 @@ Am intocmit proces-verbal de constatare si aplicat instiintare conform HCGMB 124
     <description>instalatie craciun defecta
 
 Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279546</link>
-    <guid isPermaLink="false">CAS-0279546</guid>
-    <pubDate>Wed, 09 Dec 2026 17:46:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:06, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>

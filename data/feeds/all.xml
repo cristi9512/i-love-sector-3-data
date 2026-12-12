@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280147</link>
+    <guid isPermaLink="false">CAS-0280147</guid>
+    <pubDate>Sat, 12 Dec 2026 12:56:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B200WRE</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280146</link>
+    <guid isPermaLink="false">CAS-0280146</guid>
+    <pubDate>Sat, 12 Dec 2026 12:55:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280145</link>
+    <guid isPermaLink="false">CAS-0280145</guid>
+    <pubDate>Sat, 12 Dec 2026 12:49:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Insistent zi de zi se parchează aici cineva, mai ales mașina aceasta mare care deranjează la viraje. Accidente făcute din cauza staționării neregulamentare aici.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280144</link>
     <guid isPermaLink="false">CAS-0280144</guid>
@@ -26,12 +50,14 @@ poate reușiți să îi găsiți, sa ii sancționați cumva pe noua lege a ordin
 Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține abonament valabil de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280142</link>
     <guid isPermaLink="false">CAS-0280142</guid>
     <pubDate>Sat, 12 Dec 2026 12:31:02 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul K........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul K........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține abonament valabil de parcare.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -493,32 +519,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <pubDate>Sat, 12 Dec 2026 09:41:52 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280087</link>
-    <guid isPermaLink="false">CAS-0280087</guid>
-    <pubDate>Sat, 12 Dec 2026 09:41:49 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Nu e curățat drumul de către muncitori, este plin de noroi, drumul este aproape impracticabil. Având in vedere ca și pe Gură Garlitei sunt lucrări și e la fel, rog rezolvare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280086</link>
-    <guid isPermaLink="false">CAS-0280086</guid>
-    <pubDate>Sat, 12 Dec 2026 09:25:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Str Cultul patriei parcare pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280085</link>
-    <guid isPermaLink="false">CAS-0280085</guid>
-    <pubDate>Sat, 12 Dec 2026 09:24:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>In continuare sunt masini parcate pe trotuare pe strada Slanic. Cum este posibil asa ceva in centrul unei capitale europe? Va rog luați masuri astazi!
-
-va mulțumesc</description>
   </item>
 </channel>
 </rss>
