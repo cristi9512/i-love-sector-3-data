@@ -8331,3 +8331,15 @@
 {"at":"2026-12-12T18:15:39.103Z","ticket":"CAS-0280205","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T18:15:39.103Z","ticket":"CAS-0280205","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T18:15:39.103Z","ticket":"CAS-0280205","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, auto reclamat detine tarif orar achitat."}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280212","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280212","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280212","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dvs. la ora 20:25 însă, la momentul verificării nu au fost constatate aspectele reclamate. Locatia va ramane in atentia politistilor locali din cadrul Serviciului 4 Ordine Publica si Control."}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280138","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280138","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280138","field":"reply","from":"","to":"Nespecificat Registratura OCUPANTUL LOCULUI DE PARCARE A FOST IDENTIFICAT SI SANCTIONAT CF.PREVEDERILOR LEGALE , LOCUL A FOST ELIBERAT."}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280193","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280193","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280193","field":"reply","from":"","to":"Nespecificat Registratura AUTO NU A MAI FOST GASIT IN LOCATIE "}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280194","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280194","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T18:31:00.522Z","ticket":"CAS-0280194","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA SE CONFIRMA SA INTOCMIT DOCUMENTATIA PENTRU A FI SANCTIONAT "}

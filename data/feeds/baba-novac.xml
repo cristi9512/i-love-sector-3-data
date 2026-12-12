@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Comerț stradal neautorizat · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280218</link>
+    <guid isPermaLink="false">CAS-0280218</guid>
+    <pubDate>Sat, 12 Dec 2026 18:27:24 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>va fac cunoscut ca pe bd.Decebal nr 13 functioneaza un spatiu comercial care se numeste ,,SAMRAH  CHOCO ATELIER&apos;&apos;. Persoana care isi desfasoara activitatea acolo ,blocheaza circulatia pietonilor (batrani, copii, mame cu carucioare) pe langa bloc scotand zilnic afara pe trotuar mese cu scaune,trepied cu reclame chiar si cand afara temperatura este cu minus .Nu ar fi o problema dar nimeni nu foloseste masa sau scaun afara.Va rog sa ne ajutati cu eliberarea trotuarului public.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280213</link>
     <guid isPermaLink="false">CAS-0280213</guid>
@@ -30,12 +38,14 @@
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280194</link>
     <guid isPermaLink="false">CAS-0280194</guid>
     <pubDate>Sat, 12 Dec 2026 16:13:22 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA SE CONFIRMA SA INTOCMIT DOCUMENTATIA PENTRU A FI SANCTIONAT </description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -555,16 +565,6 @@ Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIE NU DEȚINE AUTORIZAȚIE PENTRU LO
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICĂRII, AUTOTURISMUL LA CARE FACEȚI REFERIRE NU SE MAI AFLA ÎN LOCAȚIA INDICATĂ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279894</link>
-    <guid isPermaLink="false">CAS-0279894</guid>
-    <pubDate>Fri, 11 Dec 2026 11:05:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45
-
-Răspuns: ÎN URMA VERIFICĂRILOR EFECTUATE, AUTOTURISMUL NU SE MAI AFLĂ ÎN LOCAȚIA INDICATĂ.</description>
   </item>
 </channel>
 </rss>
