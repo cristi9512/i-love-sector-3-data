@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280032</link>
+    <guid isPermaLink="false">CAS-0280032</guid>
+    <pubDate>Sat, 12 Dec 2026 00:36:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280031</link>
     <guid isPermaLink="false">CAS-0280031</guid>
@@ -570,7 +578,7 @@ Răspuns: AM PRELUAT SESIZAREA DUMNEVOASTRA ,ORELE 23.10.IN URMA VERIFICARILOR E
     <description>Nu se poate trece de masini in fiecare seara e la fel</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279973</link>
     <guid isPermaLink="false">CAS-0279973</guid>
     <pubDate>Fri, 11 Dec 2026 17:19:28 GMT</pubDate>
@@ -579,15 +587,9 @@ Răspuns: AM PRELUAT SESIZAREA DUMNEVOASTRA ,ORELE 23.10.IN URMA VERIFICARILOR E
 Revin la sesizarea transmisă în cursul serii trecute, întrucât nu am primit răspuns, iar situația se repetă.
 Pe strada Plut.Petre D Ionescu nr 51, în dreptul blocului 7 scara 6, autoturismul de culoare albă, este parcat în mod repetat in ultimele zile, în fiecare seară până dimineața, pe locul inscripționat exclusiv pentru motociclete („MOTO”), după cum reiese din fotografia atașată (realizată astăzi, 11.12.2026, ora 19).
 Vă rog să dispuneți deplasarea unui echipaj în intervalul de seară/noapte pentru verificarea situației la fața locului.
-Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279972</link>
-    <guid isPermaLink="false">CAS-0279972</guid>
-    <pubDate>Fri, 11 Dec 2026 17:11:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata ilegal de 3 zile pe aleea buchetului 10, sector 3.</description>
+Vă mulțumesc!
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
