@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280048</link>
+    <guid isPermaLink="false">CAS-0280048</guid>
+    <pubDate>Sat, 12 Dec 2026 06:28:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280047</link>
     <guid isPermaLink="false">CAS-0280047</guid>
@@ -575,14 +583,6 @@ Răspuns: Există o neconcordanță între numărul de înmatriculare menționat
     <pubDate>Fri, 11 Dec 2026 17:59:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe trotuar B33TKN</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279988</link>
-    <guid isPermaLink="false">CAS-0279988</guid>
-    <pubDate>Fri, 11 Dec 2026 17:59:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>A blocat accesul in PARCAREA DE RESEDINTA . B115CRL</description>
   </item>
 </channel>
 </rss>
