@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280216</link>
+    <guid isPermaLink="false">CAS-0280216</guid>
+    <pubDate>Sat, 12 Dec 2026 18:09:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Iluminat stradal absent la trecerea de pietoni de pe Ramnicul Sarat inainte de rond de mai bine de o luna.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280189</link>
     <guid isPermaLink="false">CAS-0280189</guid>
@@ -620,16 +628,6 @@ Răspuns: Consiliere petent.</description>
     <pubDate>Tue, 08 Dec 2026 06:37:28 GMT</pubDate>
     <category>Străzi</category>
     <description>Capac de canal nesecurizat, am mai facut o sesizare si s-a precizat ca nu s-a observat nici un defect la nici un capac. Este intrarea pe Aleea Fizicienilor, de pe strada Fizicienilor.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279144</link>
-    <guid isPermaLink="false">CAS-0279144</guid>
-    <pubDate>Tue, 08 Dec 2026 06:20:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa
-
-Răspuns: auto nu se mai afla in loctie</description>
   </item>
 </channel>
 </rss>

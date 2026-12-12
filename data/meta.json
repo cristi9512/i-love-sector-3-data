@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-12T18:01:03.978Z",
-  "lastChange": "2026-12-12T18:01:03.978Z",
+  "lastRun": "2026-12-12T18:15:39.103Z",
+  "lastChange": "2026-12-12T18:15:39.103Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2459,
-    "added": 4,
-    "updated": 20,
+    "fetched": 2362,
+    "added": 2,
+    "updated": 2,
     "removed": 0,
-    "changes": 56
+    "changes": 6
   },
   "totals": {
-    "incidents": 50794,
+    "incidents": 50796,
     "open": 1880,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T18:01:03.978Z",
+    "asOf": "2026-12-12T18:15:39.103Z",
     "days": 30,
     "open": 1880,
     "total": 241,
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 297,
+        "open": 298,
         "n": 39
       },
       "11": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 12,
+        "open": 11,
         "n": 4
       },
       "20": {
