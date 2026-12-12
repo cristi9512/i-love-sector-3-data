@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280188</link>
+    <guid isPermaLink="false">CAS-0280188</guid>
+    <pubDate>Sat, 12 Dec 2026 15:43:48 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Lipsa iluminat stradal</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280187</link>
+    <guid isPermaLink="false">CAS-0280187</guid>
+    <pubDate>Sat, 12 Dec 2026 15:37:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280186</link>
     <guid isPermaLink="false">CAS-0280186</guid>
@@ -124,12 +140,14 @@ Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost l
 Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280172</link>
     <guid isPermaLink="false">CAS-0280172</guid>
     <pubDate>Sat, 12 Dec 2026 14:13:53 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: DIN FOTOGRAFIA ATASATA NU REIESE FAPTUL CA AUTOTURISMUL SE AFLA PE UN LOC DE PARCARE. VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE SI SA VA ASIGURATI CA AUTOTURISMUL SE AFLA PE UN LOC DE PARCARE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
@@ -429,12 +447,14 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280137</link>
     <guid isPermaLink="false">CAS-0280137</guid>
     <pubDate>Sat, 12 Dec 2026 12:13:09 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Aici in zona asta de spatiu verde, foarte des sunt parcate masini pe iarba, nu stiu care sunt motivele dar nu mi se pare normal sa parchezi pe spatiul verde.</description>
+    <description>Aici in zona asta de spatiu verde, foarte des sunt parcate masini pe iarba, nu stiu care sunt motivele dar nu mi se pare normal sa parchezi pe spatiul verde.
+
+Răspuns: AM ANALIZAT SESIZAREA DUMNEAVOASTRA SI AM OBSERVAT CA NU AU FOST ATASATE FOTOGRAFII. IN CAZUL IN CARE VA REFERITI LA O SITUATIE PUNCTUALA VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
@@ -515,25 +535,6 @@ Așteptări și solicitări concrete:
     <pubDate>Sat, 12 Dec 2026 11:46:24 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina par</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280128</link>
-    <guid isPermaLink="false">CAS-0280128</guid>
-    <pubDate>Sat, 12 Dec 2026 11:45:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Parcajul a fost verificat la ora 16:34, iar vehiculul la care faceți referire a fost identificat ca fiind parcat pe un loc de parcare nominal, respectiv locul nr. 17, aferent bateriei 94_1
-Potrivit prevederilor art. 37 alin. (1) din Regulamentul aprobat prin HCLS3 nr. 346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona, cu condiția afișării, într-un loc vizibil, a unui număr de telefon la care aceasta poate fi contactată. Totodată, în termen de maximum 5 minute de la momentul contactării de către titularul locului de parcare, persoana care ocupă temporar locul are obligația de a-l elibera.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280127</link>
-    <guid isPermaLink="false">CAS-0280127</guid>
-    <pubDate>Sat, 12 Dec 2026 11:42:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aceasta sectiune din strada Gradinarilor este cu dublu sens dar nu se poate circula din cauza masinilor parcate stamga dreapta ! Acum cateva zile a fost lovit un copil poate faceti ceva soferilor sa nu mai parcheze si poate putem dupa circula in ambele sensuri nu are rost sa pun poze stie tot cartierul de aceasta strada</description>
   </item>
 </channel>
 </rss>
