@@ -8257,3 +8257,6 @@
 {"at":"2026-12-12T17:01:05.211Z","ticket":"CAS-0280199","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T17:01:05.211Z","ticket":"CAS-0280199","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T17:01:05.211Z","ticket":"CAS-0280199","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR EFECUATE NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII."}
+{"at":"2026-12-12T17:15:40.792Z","ticket":"CAS-0280200","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T17:15:40.792Z","ticket":"CAS-0280200","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T17:15:40.792Z","ticket":"CAS-0280200","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
