@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280051</link>
+    <guid isPermaLink="false">CAS-0280051</guid>
+    <pubDate>Sat, 12 Dec 2026 06:45:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280050</link>
+    <guid isPermaLink="false">CAS-0280050</guid>
+    <pubDate>Sat, 12 Dec 2026 06:44:16 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua. A blocat total accesul pe strada. Dvs puteti trece in situatia aceasta ? Va rugam sa luati masuri ca pe viitor sa numai avem probleme cu parcarea masinilor in parcarea de resedinta.  B115 CRL . A parcat si a blocat accesul pe strada</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280049</link>
+    <guid isPermaLink="false">CAS-0280049</guid>
+    <pubDate>Sat, 12 Dec 2026 06:33:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280048</link>
     <guid isPermaLink="false">CAS-0280048</guid>
@@ -555,34 +579,6 @@ Chiar nu inteleg. Sunteti in slujba noastra sau nu?
 Va rog sa le ridicati masinile. Altfel nu se invata minte. A fost o perioada cand s-au ridicat si a fost ok. Acum au venit altii. 
 
 Multumesc</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279991</link>
-    <guid isPermaLink="false">CAS-0279991</guid>
-    <pubDate>Fri, 11 Dec 2026 18:06:47 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>revenire CAS 0262636
-nici pana acum nu s-a trasat locul de parcare lasat &quot;strategic&quot; pentru &quot;cineva&quot;.
-Solicit trasare loc parcare langa loc 23 cod parcare 722</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279990</link>
-    <guid isPermaLink="false">CAS-0279990</guid>
-    <pubDate>Fri, 11 Dec 2026 18:02:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. Autovehiculul gasit in locatie detine autorizatie pentru locul nenominal pe care il ocupa. Va rugam acordati mai multa atentie cand efectuati o sesizare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279989</link>
-    <guid isPermaLink="false">CAS-0279989</guid>
-    <pubDate>Fri, 11 Dec 2026 17:59:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar B33TKN</description>
   </item>
 </channel>
 </rss>

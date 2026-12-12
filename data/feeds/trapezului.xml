@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280049</link>
+    <guid isPermaLink="false">CAS-0280049</guid>
+    <pubDate>Sat, 12 Dec 2026 06:33:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0279971</link>
     <guid isPermaLink="false">CAS-0279971</guid>
@@ -645,16 +653,6 @@ Răspuns: Auto a parasit locatia.</description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277988</link>
-    <guid isPermaLink="false">CAS-0277988</guid>
-    <pubDate>Wed, 02 Dec 2026 11:43:28 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>La șantierul de la adăpostul de câini de pe Luncă Jaristei nu se respectă deloc orele de liniște, chiar și după ce le-am semnalizat asta. La ora asta se taie cu flexul și muncitorii urlă unii la ceilalți
-
-Răspuns: Am preluat și verificat sesizarea dvs. la ora 15:15 însă, la momentul verificării nu sunt incalcate prevederile legale ; La fata locului am luat legatura cu seful de santier , i-am pus in vedere sa pastreze linistea in intervalul de liniste respectiv 22:00/08:00 - 13:00/14:00; locația va rămâne în atenția polițiștilor locali.</description>
   </item>
 </channel>
 </rss>
