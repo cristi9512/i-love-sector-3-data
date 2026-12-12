@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T21:01:02.895Z",
-  "lastChange": "2026-12-12T21:01:02.895Z",
+  "lastRun": "2026-12-12T21:15:42.062Z",
+  "lastChange": "2026-12-12T21:15:42.062Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2594,
-    "added": 1,
-    "updated": 1,
+    "fetched": 2778,
+    "added": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 50812,
-    "open": 1877,
+    "incidents": 50814,
+    "open": 1879,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T21:01:02.895Z",
+    "asOf": "2026-12-12T21:15:42.062Z",
     "days": 30,
-    "open": 1877,
+    "open": 1879,
     "total": 245,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 150,
+        "open": 151,
         "n": 15
       },
       "5": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "16": {
