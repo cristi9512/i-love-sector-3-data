@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280111</link>
+    <guid isPermaLink="false">CAS-0280111</guid>
+    <pubDate>Sat, 12 Dec 2026 10:54:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280110</link>
+    <guid isPermaLink="false">CAS-0280110</guid>
+    <pubDate>Sat, 12 Dec 2026 10:54:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280101</link>
     <guid isPermaLink="false">CAS-0280101</guid>
@@ -551,24 +567,6 @@ securizarea și îngrădirea corespunzătoare a imobilului pentru a preveni noi 
 igienizarea perimetrului.
 
 Răspuns: Trimis raspuns În urma sancționării contravenționale și a notificării comunicate de instituția noastră, proprietarul a procedat la demararea lucrărilor de salubrizare și de asigurare a imobilului </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279070</link>
-    <guid isPermaLink="false">CAS-0279070</guid>
-    <pubDate>Mon, 07 Dec 2026 17:37:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto staționate neregulamentar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279041</link>
-    <guid isPermaLink="false">CAS-0279041</guid>
-    <pubDate>Mon, 07 Dec 2026 16:30:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: În urma verificărilor efectuate, autoturismul la care faceți referire nu a mai fost găsit în locația indicată.</description>
   </item>
 </channel>
 </rss>

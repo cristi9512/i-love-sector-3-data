@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280108</link>
+    <guid isPermaLink="false">CAS-0280108</guid>
+    <pubDate>Sat, 12 Dec 2026 10:51:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280107</link>
+    <guid isPermaLink="false">CAS-0280107</guid>
+    <pubDate>Sat, 12 Dec 2026 10:48:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280106</link>
+    <guid isPermaLink="false">CAS-0280106</guid>
+    <pubDate>Sat, 12 Dec 2026 10:46:28 GMT</pubDate>
+    <category>Altele</category>
+    <description>Am parcat masina pe un loc nenominal pe strada burdujeni nr 8, achitand un abonament lunar valabil pana in data de 06.01.2027 la ora 18:00. Insa in data de 11.12.2026 la ora 22:34 am primit o amenda de parcare cu motivul ca nu am platit parcarea.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280104</link>
     <guid isPermaLink="false">CAS-0280104</guid>
@@ -538,36 +562,6 @@ Răspuns: - sesizarea nu se confirma  - la fata locului  am patrulat pedestru si
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU  MAI FOST GASIT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279761</link>
-    <guid isPermaLink="false">CAS-0279761</guid>
-    <pubDate>Thu, 10 Dec 2026 17:06:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU AUTO RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279756</link>
-    <guid isPermaLink="false">CAS-0279756</guid>
-    <pubDate>Thu, 10 Dec 2026 16:41:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.La momentul verificarii ,auto reclamat nu se mai afla in locatie.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279755</link>
-    <guid isPermaLink="false">CAS-0279755</guid>
-    <pubDate>Thu, 10 Dec 2026 16:37:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA, INSA EXISTA NECONCORDANTA CU NR DE INMATRICULARE DIN SESIZARE CU CEL DIN FOTOGRAFIA ATASATA. AUTO CU NR CORECT DETINE AUTORIZATIE PENTRU LOC NENOMINAL.</description>
   </item>
 </channel>
 </rss>
