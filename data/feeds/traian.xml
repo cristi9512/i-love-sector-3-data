@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280081</link>
+    <guid isPermaLink="false">CAS-0280081</guid>
+    <pubDate>Sat, 12 Dec 2026 09:14:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua
+Masinile sunt parcate pe trotuar, acesta e complet refacut cu pavele de numai cateva zile!
+Multumesc</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280067</link>
     <guid isPermaLink="false">CAS-0280067</guid>
@@ -646,16 +656,6 @@ La intersecția dintre Calea Călărașilor și Popa Nan se află mai mulți st�
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZARE NECONFORMA, LIPSA FOTO.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278485</link>
-    <guid isPermaLink="false">CAS-0278485</guid>
-    <pubDate>Fri, 04 Dec 2026 15:37:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: CELE SESIZATE SE CONFIRMA. A FOST APLICATA INSTIINTARE CONFORM HCLS3 346/2022</description>
   </item>
 </channel>
 </rss>

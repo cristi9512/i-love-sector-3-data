@@ -6,7 +6,27 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280081</link>
+    <guid isPermaLink="false">CAS-0280081</guid>
+    <pubDate>Sat, 12 Dec 2026 09:14:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua
+Masinile sunt parcate pe trotuar, acesta e complet refacut cu pavele de numai cateva zile!
+Multumesc</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280080</link>
+    <guid isPermaLink="false">CAS-0280080</guid>
+    <pubDate>Sat, 12 Dec 2026 09:04:33 GMT</pubDate>
+    <category>Altele</category>
+    <description>Cadura
+Cand vom. avea caldura ? 
+str Cpt Nicolae Licaret 6 bl PM43</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280079</link>
     <guid isPermaLink="false">CAS-0280079</guid>
     <pubDate>Sat, 12 Dec 2026 08:59:52 GMT</pubDate>
@@ -232,12 +252,15 @@ Multumesc.</description>
     <description>Bună ziua, capacul de canal face un zgomot foarte puternic când masinile trec cu viteză peste el si noaptea ne trezim din somn sau. Ne chinuim să adormim.. Se poate face ceva in legătură cu asta? Poate merge o fâșie de cauciuc băgată între capac..  Mulțumesc anticipat</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280053</link>
     <guid isPermaLink="false">CAS-0280053</guid>
     <pubDate>Sat, 12 Dec 2026 07:24:51 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ ZIUA, LA MOMENTUL VERIFICĂRILOR AUTOTURISMUL LA ARE FACEȚI REFERIRE NU SE AFLA ÎN LOCAȚIA INDICATĂ.
+AM ATAȘAT FOTO PREZENTEI SESIZĂRI.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
@@ -540,26 +563,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 00.30,MENTIONAM 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 00.30,MENTIONAM FAPTUL CA PROPRIETARUL AUTOTURISMULUI CARE OCUPA LOCUL DE PARCARE  LA CARE FACETI REFERIRE, ARE NUMAR DE TELEFON AFISAT IN PARBRIZ LA LOC VIZIBIL,DREPT PT.CARE CONFORM HCL S3 NR,346/2022,NU SE POT APLICA MASURILE LEGALE.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280023</link>
-    <guid isPermaLink="false">CAS-0280023</guid>
-    <pubDate>Fri, 11 Dec 2026 21:52:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 00.30,MENTIONAM FAPTUL CA PROPRIETARUL AUTOTURISMULUI CARE OCUPA LOCUL DE PARCARE  LA CARE FACETI REFERIRE, ARE NUMAR DE TELEFON AFISAT IN PARBRIZ LA LOC VIZIBIL,DREPT PT.CARE CONFORM HCL S3 NR,346/2022,NU SE POT APLICA MASURILE LEGALE.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280020</link>
-    <guid isPermaLink="false">CAS-0280020</guid>
-    <pubDate>Fri, 11 Dec 2026 21:12:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 23.20 ,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
   </item>
 </channel>
 </rss>
