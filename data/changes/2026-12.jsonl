@@ -8026,3 +8026,6 @@
 {"at":"2026-12-12T00:01:13.159Z","ticket":"CAS-0278848","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T00:01:13.159Z","ticket":"CAS-0278848","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-12T00:01:13.159Z","ticket":"CAS-0278848","field":"reply","from":"","to":"Nespecificat Registratura au fost aplicate trei instiintari informative in locatie "}
+{"at":"2026-12-12T00:15:53.154Z","ticket":"CAS-0277008","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T00:15:53.154Z","ticket":"CAS-0277008","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-12T00:15:53.154Z","ticket":"CAS-0277008","field":"reply","from":"","to":"Clasat la sesizarea 446588/2026-la care petentul a primit răspuns la data de 08.12.2026"}

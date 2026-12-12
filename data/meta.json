@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T00:01:13.159Z",
-  "lastChange": "2026-12-12T00:01:13.159Z",
+  "lastRun": "2026-12-12T00:15:53.154Z",
+  "lastChange": "2026-12-12T00:15:53.154Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2272,
+    "fetched": 2173,
     "added": 0,
-    "updated": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
     "incidents": 50607,
-    "open": 1789,
+    "open": 1788,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T00:01:13.159Z",
+    "asOf": "2026-12-12T00:15:53.154Z",
     "days": 30,
-    "open": 1789,
+    "open": 1788,
     "total": 226,
     "byCategory": {
       "2": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 34,
+        "open": 33,
         "n": 4
       },
       "9": {
