@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T07:30:54.974Z",
-  "lastChange": "2026-12-12T07:30:54.974Z",
+  "lastRun": "2026-12-12T07:43:26.841Z",
+  "lastChange": "2026-12-12T07:43:26.841Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2689,
+    "fetched": 2693,
     "added": 4,
-    "updated": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 50634,
-    "open": 1789,
+    "incidents": 50638,
+    "open": 1792,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T07:30:54.974Z",
+    "asOf": "2026-12-12T07:43:26.841Z",
     "days": 30,
-    "open": 1789,
+    "open": 1792,
     "total": 227,
     "byCategory": {
       "2": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 103,
+        "open": 104,
         "n": 13
       },
       "7": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 290,
+        "open": 291,
         "n": 36
       },
       "11": {
@@ -138,7 +138,7 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 8,
+        "open": 9,
         "n": 1
       },
       "27": {
