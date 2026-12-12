@@ -8266,3 +8266,6 @@
 {"at":"2026-12-12T17:30:53.400Z","ticket":"CAS-0280159","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T17:30:53.400Z","ticket":"CAS-0280159","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T17:30:53.400Z","ticket":"CAS-0280159","field":"reply","from":"","to":"Nespecificat Registratura LOCUL DE PARCARE ESTE NOMINAL "}
+{"at":"2026-12-12T17:45:43.723Z","ticket":"CAS-0280162","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T17:45:43.723Z","ticket":"CAS-0280162","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T17:45:43.723Z","ticket":"CAS-0280162","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE "}
