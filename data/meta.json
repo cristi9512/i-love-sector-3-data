@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T11:45:47.412Z",
-  "lastChange": "2026-12-12T11:45:47.412Z",
+  "lastRun": "2026-12-12T12:01:00.136Z",
+  "lastChange": "2026-12-12T12:01:00.136Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2571,
+    "fetched": 2378,
     "added": 6,
-    "updated": 1,
+    "updated": 2,
     "removed": 0,
-    "changes": 3
+    "changes": 4
   },
   "totals": {
-    "incidents": 50707,
-    "open": 1848,
+    "incidents": 50713,
+    "open": 1853,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T11:45:47.412Z",
+    "asOf": "2026-12-12T12:01:00.136Z",
     "days": 30,
-    "open": 1848,
+    "open": 1853,
     "total": 230,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 40,
         "n": 7
       },
       "3": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 294,
+        "open": 295,
         "n": 37
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 22,
+        "open": 23,
         "n": 2
       },
       "13": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 1,
+        "open": 2,
         "n": 0
       },
       "16": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 517,
+        "open": 518,
         "n": 2
       },
       "32": {
