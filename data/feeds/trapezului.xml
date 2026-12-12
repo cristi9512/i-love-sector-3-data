@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280183</link>
+    <guid isPermaLink="false">CAS-0280183</guid>
+    <pubDate>Sat, 12 Dec 2026 15:07:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280171</link>
     <guid isPermaLink="false">CAS-0280171</guid>
@@ -643,14 +651,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278088</link>
-    <guid isPermaLink="false">CAS-0278088</guid>
-    <pubDate>Wed, 02 Dec 2026 18:05:07 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua. Acum un an v-am mai scris pentru că aici era să mă calce o mașină. Astăzi era din nou să fiu lovită de o mașină fix în acelasi loc din lipsă de trotuare, limitatoare de viteză și a mașinilor mari oprite în zonă. Îmi doresc să mă întorc liniștită acasă, să nu mai trăiesc cu spaima că poate fi ultimul meu drum. Cu stimă!</description>
   </item>
 </channel>
 </rss>

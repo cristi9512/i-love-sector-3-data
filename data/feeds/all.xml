@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Ozana</title>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280183</link>
+    <guid isPermaLink="false">CAS-0280183</guid>
+    <pubDate>Sat, 12 Dec 2026 15:07:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280182</link>
+    <guid isPermaLink="false">CAS-0280182</guid>
+    <pubDate>Sat, 12 Dec 2026 15:04:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280181</link>
     <guid isPermaLink="false">CAS-0280181</guid>
     <pubDate>Sat, 12 Dec 2026 15:00:10 GMT</pubDate>
@@ -512,22 +528,6 @@ Potrivit prevederilor art. 37 alin. (1) din Regulamentul aprobat prin HCLS3 nr. 
     <pubDate>Sat, 12 Dec 2026 11:37:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai putin de 25m de intersecțiile cu Zizin si Foisoreanu. Intr-ucat masurile politiei locale de pana acum nu au avut efect, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280123</link>
-    <guid isPermaLink="false">CAS-0280123</guid>
-    <pubDate>Sat, 12 Dec 2026 11:36:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Sunt masini parcate pe trotuar si stanga si dreapta , nu poti circula corespunzator , saptamana trecuta a fost cu accident , a fost calcat cainele unui vecin din cauza vizibilitatii reduse . Au fost acum 2 zile ridicate masinile , tot aici se afla si acum</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280122</link>
-    <guid isPermaLink="false">CAS-0280122</guid>
-    <pubDate>Sat, 12 Dec 2026 11:25:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 135 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15  Au mai fost sesizări în acest sens.</description>
   </item>
 </channel>
 </rss>
