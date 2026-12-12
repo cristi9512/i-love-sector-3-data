@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280097</link>
+    <guid isPermaLink="false">CAS-0280097</guid>
+    <pubDate>Sat, 12 Dec 2026 10:06:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280094</link>
+    <guid isPermaLink="false">CAS-0280094</guid>
+    <pubDate>Sat, 12 Dec 2026 10:02:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280093</link>
+    <guid isPermaLink="false">CAS-0280093</guid>
+    <pubDate>Sat, 12 Dec 2026 10:02:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare zona hașurată IF53TTT în mod repetat.</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280091</link>
     <guid isPermaLink="false">CAS-0280091</guid>
@@ -567,42 +591,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:20, însă
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORA 17.00 , INSA AUTOTURISMUL IN CAUZA NU A MAI FOST IDENTIFICAT IN LOCATIE.
 VA MULTUMIM !</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279478</link>
-    <guid isPermaLink="false">CAS-0279478</guid>
-    <pubDate>Wed, 09 Dec 2026 13:55:21 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>“Vă informăm că documentul depus de dumneavoastră, înregistrat cu numărul 410437, a fost soluționat și se regăsește în atasament”.
-Răspunsul meu:
-“Bună ziua,
-Nu la direcția parcări și infrastructura am transmis sesizarea  ci la “lucari edilitare alei/trotuare” referitoare la o buturugă aflată în mislocul trotuarului conform fotografiilor atașate în solicitarea din aplicație!
-Mulțumesc!”
-Bună ziua,
-Revenire la petiția/solicitarea cu nr 410437/01.11.2026, pe care NU am depus-o la Directia Parcări și Infrastructură Rutieră, ci la “Lucrări edilitare alei/trotuare”;
-Dacă tot am primit azi e-mail cum că solicitarea mea a fost soluționată favorabil, reiterez încă odată rugămintea de a ne ajuta cu extragerea rădăcinii de copac din mislocul trotuarului, aflată în spatele stației de metrou Nicolae Grigorescu, între blocurile PM 26 și PM 31!
-Știu ca e iarnă, dar ….🤷‍♂️!
-Față de cele relatate rog reanalizați și dispuneți!
-Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279454</link>
-    <guid isPermaLink="false">CAS-0279454</guid>
-    <pubDate>Wed, 09 Dec 2026 13:03:03 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Vă rog să luați măsuri în privința grupurilor de colindători care bat cu violență în tobe și urlă printre blocurile din Sectorul 3, tulburând ordinea și liniștea publică.  Una este să respecți tradițiile de sărbători și alta este să deranjezi constant locuitorii.
-
-Răspuns: AM PRELUAT SI VERIFICAT SEISZAREA DUMNEAVOASTRA ,ORELE 18.00.PERSOANELE LA CARE FACETI REFERIRE NU AU MAI FOST IDENTICATE IN LOCATIE.ZONA VA RAMANE IN ATENTIA POLITISTILOR LOCALI DIN CADRUL DIRECTIEI ORDINE PUBLICA SI CONTROL.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279402</link>
-    <guid isPermaLink="false">CAS-0279402</guid>
-    <pubDate>Wed, 09 Dec 2026 08:59:57 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>In lateralul blocului pot fi trasate locuri de parcare nenominale pentru ca avem foarte putine in zona,sunt masini parcate cu lunile aici si nu se face curat sub ele sau pe langa,e plin de gunoaie..se poate face si sens unic.</description>
   </item>
 </channel>
 </rss>

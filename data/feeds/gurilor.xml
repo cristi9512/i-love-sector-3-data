@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Gurilor</title>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280096</link>
+    <guid isPermaLink="false">CAS-0280096</guid>
+    <pubDate>Sat, 12 Dec 2026 10:02:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Multe auto parcate neregulamentar, strada foarte îngustă datorită lor</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280090</link>
     <guid isPermaLink="false">CAS-0280090</guid>
     <pubDate>Sat, 12 Dec 2026 09:44:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Gurilor</title>
@@ -747,16 +757,6 @@ Răspuns: Sesizarea nu se confirma, nu au fost depistate auto stationate neregul
 Dorim să fie strânse,lângă sunt un bloc de locatari.
 
 Răspuns: Trimis raspuns Urmare a sesizării dumneavoastră vă comunicăm faptul că au fost efectuate verificări în locația indicată. A fost anunțat operatorul de salubritate pentru a ridica deșeurile de pe acostamentul drumului. Locația urmează să fie monitorizată iar persoanele depistate că încalcă prevederile legale vor fi sancționate contravențioanal. Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276454</link>
-    <guid isPermaLink="false">CAS-0276454</guid>
-    <pubDate>Tue, 24 Nov 2026 07:15:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina staționează deși are indicator de  oprirea interzisă și de asemenea blochează accesul mașinii de gunoi la ghenele îngropate
-
-Răspuns: Sesizarea nu se confirma, auto reclamat nu a fost gasit in locatie.</description>
   </item>
 </channel>
 </rss>
