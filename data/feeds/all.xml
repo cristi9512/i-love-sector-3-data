@@ -6,6 +6,34 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280144</link>
+    <guid isPermaLink="false">CAS-0280144</guid>
+    <pubDate>Sat, 12 Dec 2026 12:42:47 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>și astăzi avem &apos;colindatori&apos; cu boxa aici, în careul blocului I26. 
+
+poate reușiți să îi găsiți, sa ii sancționați cumva pe noua lege a ordinii și liniștii publice, sau nici azi nu aveți echipaj?</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280143</link>
+    <guid isPermaLink="false">CAS-0280143</guid>
+    <pubDate>Sat, 12 Dec 2026 12:31:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul K........ a achitat tarif orar de parcare până la 12.01.2027 18:00.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține abonament valabil de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280142</link>
+    <guid isPermaLink="false">CAS-0280142</guid>
+    <pubDate>Sat, 12 Dec 2026 12:31:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul K........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280141</link>
     <guid isPermaLink="false">CAS-0280141</guid>
@@ -54,12 +82,14 @@
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280135</link>
     <guid isPermaLink="false">CAS-0280135</guid>
     <pubDate>Sat, 12 Dec 2026 12:12:14 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține autorizație de parcare.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -489,30 +519,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <description>In continuare sunt masini parcate pe trotuare pe strada Slanic. Cum este posibil asa ceva in centrul unei capitale europe? Va rog luați masuri astazi!
 
 va mulțumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280084</link>
-    <guid isPermaLink="false">CAS-0280084</guid>
-    <pubDate>Sat, 12 Dec 2026 09:22:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Calea Dudesti in dreptul trecerii de la service autosoft</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280083</link>
-    <guid isPermaLink="false">CAS-0280083</guid>
-    <pubDate>Sat, 12 Dec 2026 09:21:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto B04ZUM stationat neregulamentar pe str Vitioara nr 118 blocand strada. Rog soluționare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280082</link>
-    <guid isPermaLink="false">CAS-0280082</guid>
-    <pubDate>Sat, 12 Dec 2026 09:16:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate la intrare in parc</description>
   </item>
 </channel>
 </rss>
