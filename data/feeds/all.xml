@@ -6,6 +6,62 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280179</link>
+    <guid isPermaLink="false">CAS-0280179</guid>
+    <pubDate>Sat, 12 Dec 2026 14:44:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280178</link>
+    <guid isPermaLink="false">CAS-0280178</guid>
+    <pubDate>Sat, 12 Dec 2026 14:37:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe Strada Regizor Ion Sahighian sunt masini parcate care ocupa o banda de circulat! Politia locala sect 2 spune ca toata strada aparține de sectorul 3. Deci, de cine rezolva problema?</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280177</link>
+    <guid isPermaLink="false">CAS-0280177</guid>
+    <pubDate>Sat, 12 Dec 2026 14:36:58 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280176</link>
+    <guid isPermaLink="false">CAS-0280176</guid>
+    <pubDate>Sat, 12 Dec 2026 14:35:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280175</link>
+    <guid isPermaLink="false">CAS-0280175</guid>
+    <pubDate>Sat, 12 Dec 2026 14:34:49 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Parculet centrala Aleea Fetesti 5. Insalubru ,noaptea stau diversi oameni suspecti ,boschetari si cu comportament dubios. Au lasat mizerie si 2 cutite infipte in tartan. Totusi e un loc pt copii</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280174</link>
+    <guid isPermaLink="false">CAS-0280174</guid>
+    <pubDate>Sat, 12 Dec 2026 14:34:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280173</link>
+    <guid isPermaLink="false">CAS-0280173</guid>
+    <pubDate>Sat, 12 Dec 2026 14:32:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280172</link>
     <guid isPermaLink="false">CAS-0280172</guid>
@@ -387,12 +443,15 @@ Așteptări și solicitări concrete:
     <description>Masina par</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280128</link>
     <guid isPermaLink="false">CAS-0280128</guid>
     <pubDate>Sat, 12 Dec 2026 11:45:15 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Parcajul a fost verificat la ora 16:34, iar vehiculul la care faceți referire a fost identificat ca fiind parcat pe un loc de parcare nominal, respectiv locul nr. 17, aferent bateriei 94_1
+Potrivit prevederilor art. 37 alin. (1) din Regulamentul aprobat prin HCLS3 nr. 346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona, cu condiția afișării, într-un loc vizibil, a unui număr de telefon la care aceasta poate fi contactată. Totodată, în termen de maximum 5 minute de la momentul contactării de către titularul locului de parcare, persoana care ocupă temporar locul are obligația de a-l elibera.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -457,63 +516,6 @@ Așteptări și solicitări concrete:
     <pubDate>Sat, 12 Dec 2026 11:25:34 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Solicit ca o echipa de curatenie sa intervina pe strada Popa Soare incepand cu nr 1 pana la intersectia cu sector 2, respectiv strada Popa Soare nr. 14. Toata zona este nematurata de frunze (frunze care pot bloca scurgerea apei in canal), vegetatia a crescut, iar copacii nu au mai fost ingrijiti. Atasez imagini pentru probarea descrierii.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280119</link>
-    <guid isPermaLink="false">CAS-0280119</guid>
-    <pubDate>Sat, 12 Dec 2026 11:25:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Audi din poza a blocat accesul. Nu s poate intra pe strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280118</link>
-    <guid isPermaLink="false">CAS-0280118</guid>
-    <pubDate>Sat, 12 Dec 2026 11:23:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară TL 05 FBY blocând accesul pietonilor pe trotuar în special cei cu cărucioare str.Breaza bloc V15  Au mai fost sesizări în acest sens.</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280117</link>
-    <guid isPermaLink="false">CAS-0280117</guid>
-    <pubDate>Sat, 12 Dec 2026 11:23:23 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Va rog sa verificati legalitatea lucrarilor din parcul de joaca corespondent blocului Y1B. Aerul este insuportabil</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280116</link>
-    <guid isPermaLink="false">CAS-0280116</guid>
-    <pubDate>Sat, 12 Dec 2026 11:22:03 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Aleea florin ciungan 3 in fata blocului 67 nu funcționează stalpul de iluminat.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280115</link>
-    <guid isPermaLink="false">CAS-0280115</guid>
-    <pubDate>Sat, 12 Dec 2026 11:21:20 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Invartitoarea de la locul de joaca pt copii este rupta, toboganul nu au barele de siguranță. necesita reparatie/inlocuire!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280114</link>
-    <guid isPermaLink="false">CAS-0280114</guid>
-    <pubDate>Sat, 12 Dec 2026 11:16:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare in curba</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280113</link>
-    <guid isPermaLink="false">CAS-0280113</guid>
-    <pubDate>Sat, 12 Dec 2026 11:07:06 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Solicitare ghiveci de beton cu pamant pentru ca masinile sa nu mai blocheze calea de acces a blocului de pe Camil Ressu nr. 66, bl. 2A1, sc A.
-Personal ma voi ocupa de plantarea florilor in respectivul ghiveci.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280178</link>
+    <guid isPermaLink="false">CAS-0280178</guid>
+    <pubDate>Sat, 12 Dec 2026 14:37:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe Strada Regizor Ion Sahighian sunt masini parcate care ocupa o banda de circulat! Politia locala sect 2 spune ca toata strada aparține de sectorul 3. Deci, de cine rezolva problema?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280169</link>
     <guid isPermaLink="false">CAS-0280169</guid>
@@ -30,12 +38,15 @@
     <description>Insistent zi de zi se parchează aici cineva, mai ales mașina aceasta mare care deranjează la viraje. Accidente făcute din cauza staționării neregulamentare aici.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280128</link>
     <guid isPermaLink="false">CAS-0280128</guid>
     <pubDate>Sat, 12 Dec 2026 11:45:15 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Parcajul a fost verificat la ora 16:34, iar vehiculul la care faceți referire a fost identificat ca fiind parcat pe un loc de parcare nominal, respectiv locul nr. 17, aferent bateriei 94_1
+Potrivit prevederilor art. 37 alin. (1) din Regulamentul aprobat prin HCLS3 nr. 346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona, cu condiția afișării, într-un loc vizibil, a unui număr de telefon la care aceasta poate fi contactată. Totodată, în termen de maximum 5 minute de la momentul contactării de către titularul locului de parcare, persoana care ocupă temporar locul are obligația de a-l elibera.</description>
   </item>
   <item>
     <title>Parcuri · În lucru · Sălăjan</title>
@@ -570,14 +581,6 @@ Am intocmit proces-verbal de constatare si aplicat instiintare conform HCGMB 124
     <pubDate>Wed, 09 Dec 2026 19:59:18 GMT</pubDate>
     <category>Verificări construcții/Lucrări neautorizate</category>
     <description>pe strada Chitarei se executa lucrari  de constructii care nu au panou de o .s.!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279570</link>
-    <guid isPermaLink="false">CAS-0279570</guid>
-    <pubDate>Wed, 09 Dec 2026 19:30:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B27WIN parcare zona hașurată.</description>
   </item>
 </channel>
 </rss>
