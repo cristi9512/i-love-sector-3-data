@@ -8393,3 +8393,6 @@
 {"at":"2026-12-12T21:30:52.869Z","ticket":"CAS-0280153","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T21:30:52.869Z","ticket":"CAS-0280153","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T21:30:52.869Z","ticket":"CAS-0280153","field":"reply","from":"","to":"Nespecificat Registratura PARCAJUL A FOST VERIFICAT LA ORE 22.30, CONSTATANDU SE FAPTUL CA, VEHICULUL LA CARE FACETI REFERIRE IN SESIZARE  NU ESTE PARCAT PE UN LOC DE PARCARE SISTEMATIZATA CA FIIND PARCAJ DE RESEDINTA."}
+{"at":"2026-12-12T21:45:47.122Z","ticket":"CAS-0280133","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T21:45:47.122Z","ticket":"CAS-0280133","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T21:45:47.122Z","ticket":"CAS-0280133","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR, NU AU FOST DEPISTATE PERSOANELE LA CARE FACETI REFERIRE IN SESIZARE. LOCATIA VA RAMANE IN ATENTIA POLITIEI LOCALE"}

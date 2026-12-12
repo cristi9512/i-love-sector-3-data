@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280238</link>
+    <guid isPermaLink="false">CAS-0280238</guid>
+    <pubDate>Sat, 12 Dec 2026 21:44:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280237</link>
     <guid isPermaLink="false">CAS-0280237</guid>
@@ -580,14 +588,6 @@ Răspuns: Buna seara,
 Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
 Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.
 Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280178</link>
-    <guid isPermaLink="false">CAS-0280178</guid>
-    <pubDate>Sat, 12 Dec 2026 14:37:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe Strada Regizor Ion Sahighian sunt masini parcate care ocupa o banda de circulat! Politia locala sect 2 spune ca toata strada aparține de sectorul 3. Deci, de cine rezolva problema?</description>
   </item>
 </channel>
 </rss>
