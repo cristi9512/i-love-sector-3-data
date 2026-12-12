@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280121</link>
+    <guid isPermaLink="false">CAS-0280121</guid>
+    <pubDate>Sat, 12 Dec 2026 11:25:45 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>pentru reamenajarea parcului de joaca de langa bloc se da foc la un butoi iar fumul face aerul nerespirabil</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280117</link>
+    <guid isPermaLink="false">CAS-0280117</guid>
+    <pubDate>Sat, 12 Dec 2026 11:23:23 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Va rog sa verificati legalitatea lucrarilor din parcul de joaca corespondent blocului Y1B. Aerul este insuportabil</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280108</link>
     <guid isPermaLink="false">CAS-0280108</guid>
@@ -542,26 +558,6 @@ Va rog sa treceti sa sanctionati soferul parcat pe trotuar si care blocheaza tre
 Este in coltul blocului H6, sc. A, Aleea Rotunda
 
 Multumesc</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279765</link>
-    <guid isPermaLink="false">CAS-0279765</guid>
-    <pubDate>Thu, 10 Dec 2026 17:25:52 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>un grup de copii care dau cu petarde de stadion fix pe langa oamenii care se plimba prin parc
-
-Răspuns: - sesizarea nu se confirma  - la fata locului  am patrulat pedestru si supravegheat zona indicata in sesizare , fara a depista persoane al caror comportament sa faca obiectul reclamatiei .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279764</link>
-    <guid isPermaLink="false">CAS-0279764</guid>
-    <pubDate>Thu, 10 Dec 2026 17:20:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU  MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>

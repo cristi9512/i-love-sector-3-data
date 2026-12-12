@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280116</link>
+    <guid isPermaLink="false">CAS-0280116</guid>
+    <pubDate>Sat, 12 Dec 2026 11:22:03 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe strada Aleea florin ciungan 3 in fata blocului 67 nu funcționează stalpul de iluminat.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280105</link>
     <guid isPermaLink="false">CAS-0280105</guid>
@@ -604,14 +612,6 @@ Spre argumentare, atașez situația de fapt la zi!</description>
 
 Răspuns: bună seara,
 am luat măsurile legale cu privire la autoturismul reclamat.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279466</link>
-    <guid isPermaLink="false">CAS-0279466</guid>
-    <pubDate>Wed, 09 Dec 2026 13:42:35 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua, avem rugamintea sa mutati aceste doua containere de pe coltul strazii pt ca obtureaza vizibilitatea la iesirea de pe strada și riscam sa facem accident, daca nu se ia nici o masura voi face reclamație si la Brigada de Politie Rutiera București!</description>
   </item>
 </channel>
 </rss>
