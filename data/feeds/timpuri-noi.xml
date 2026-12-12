@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280136</link>
+    <guid isPermaLink="false">CAS-0280136</guid>
+    <pubDate>Sat, 12 Dec 2026 12:13:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280112</link>
     <guid isPermaLink="false">CAS-0280112</guid>
@@ -623,16 +631,6 @@ Răspuns: au fost aplicate instiintar</description>
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismul reclamat deține plata efectuată.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279158</link>
-    <guid isPermaLink="false">CAS-0279158</guid>
-    <pubDate>Tue, 08 Dec 2026 06:49:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul a fost ridicat așa cum ați văzut în locație.</description>
   </item>
 </channel>
 </rss>

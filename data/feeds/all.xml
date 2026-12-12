@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280137</link>
+    <guid isPermaLink="false">CAS-0280137</guid>
+    <pubDate>Sat, 12 Dec 2026 12:13:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aici in zona asta de spatiu verde, foarte des sunt parcate masini pe iarba, nu stiu care sunt motivele dar nu mi se pare normal sa parchezi pe spatiul verde.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280136</link>
+    <guid isPermaLink="false">CAS-0280136</guid>
+    <pubDate>Sat, 12 Dec 2026 12:13:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280135</link>
+    <guid isPermaLink="false">CAS-0280135</guid>
+    <pubDate>Sat, 12 Dec 2026 12:12:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280134</link>
     <guid isPermaLink="false">CAS-0280134</guid>
@@ -493,38 +517,6 @@ str Cpt Nicolae Licaret 6 bl PM43</description>
     <pubDate>Sat, 12 Dec 2026 08:54:47 GMT</pubDate>
     <category>Străzi</category>
     <description>Nu era corect sa se intre puțin in interior ptr amplasarea containerelor și sa nu se construiască insula aceea in sosea?</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280077</link>
-    <guid isPermaLink="false">CAS-0280077</guid>
-    <pubDate>Sat, 12 Dec 2026 08:53:21 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Bună ziua!
-Dețin un loc de parcare conform autorizației de parcare nr. 401059/an 2024 cod parcare C1065, locul ocupat de mașina albă din poza atașată.
-Vă adresez respectuos rugămintea să analizați posibilitatea marcării locului cu un indicator de parcare de reședință ca în poză, pentru a evita pe cît posibil ocuparea locului de alte autoturisme. La intervențiile poliției locale pentru eliberarea locului ocupat de alte autoturisme, an primit observația că nu este bine marcat locul.
-Vă mulțumesc anticipat</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280076</link>
-    <guid isPermaLink="false">CAS-0280076</guid>
-    <pubDate>Sat, 12 Dec 2026 08:51:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022
-
-
-</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280075</link>
-    <guid isPermaLink="false">CAS-0280075</guid>
-    <pubDate>Sat, 12 Dec 2026 08:46:01 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Rog finalizarea lucrarilor din parcul de la biserica si repararea cosului de gunoi. Bucatile de pavaj scoase sunt un real pericol pentru copii.</description>
   </item>
 </channel>
 </rss>
