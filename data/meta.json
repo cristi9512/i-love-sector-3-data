@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T09:30:50.465Z",
-  "lastChange": "2026-12-12T09:30:50.465Z",
+  "lastRun": "2026-12-12T09:45:47.001Z",
+  "lastChange": "2026-12-12T09:45:47.001Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2447,
+    "fetched": 2423,
     "added": 5,
     "updated": 2,
     "removed": 0,
-    "changes": 4
+    "changes": 6
   },
   "totals": {
-    "incidents": 50665,
-    "open": 1815,
+    "incidents": 50670,
+    "open": 1818,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,19 +26,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T09:30:50.465Z",
+    "asOf": "2026-12-12T09:45:47.001Z",
     "days": 30,
-    "open": 1815,
+    "open": 1818,
     "total": 229,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 35,
+        "open": 36,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 35,
+        "open": 36,
         "n": 2
       },
       "4": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 292,
+        "open": 293,
         "n": 37
       },
       "11": {
