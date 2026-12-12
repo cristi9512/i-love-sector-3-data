@@ -6,7 +6,50 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Toaletare/Tăiere arbori · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280079</link>
+    <guid isPermaLink="false">CAS-0280079</guid>
+    <pubDate>Sat, 12 Dec 2026 08:59:52 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Pe strada Aleea Fuiorului, nr.6, in fața intrarii profesorilor de la liceul Dante Alighieri, in urma unui nefericit accident cu mașina, vecina a dat peste un copac care obtureaza intrarea la liceu. Mașinile care vor sa între pe bariera liceului risca sa își zgârie mașinile. Va rog sa luați masurile necesare pentru îndepărtarea copacului.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280078</link>
+    <guid isPermaLink="false">CAS-0280078</guid>
+    <pubDate>Sat, 12 Dec 2026 08:54:47 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu era corect sa se intre puțin in interior ptr amplasarea containerelor și sa nu se construiască insula aceea in sosea?</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280077</link>
+    <guid isPermaLink="false">CAS-0280077</guid>
+    <pubDate>Sat, 12 Dec 2026 08:53:21 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua!
+Dețin un loc de parcare conform autorizației de parcare nr. 401059/an 2024 cod parcare C1065, locul ocupat de mașina albă din poza atașată.
+Vă adresez respectuos rugămintea să analizați posibilitatea marcării locului cu un indicator de parcare de reședință ca în poză, pentru a evita pe cît posibil ocuparea locului de alte autoturisme. La intervențiile poliției locale pentru eliberarea locului ocupat de alte autoturisme, an primit observația că nu este bine marcat locul.
+Vă mulțumesc anticipat</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280076</link>
+    <guid isPermaLink="false">CAS-0280076</guid>
+    <pubDate>Sat, 12 Dec 2026 08:51:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280075</link>
+    <guid isPermaLink="false">CAS-0280075</guid>
+    <pubDate>Sat, 12 Dec 2026 08:46:01 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Rog finalizarea lucrarilor din parcul de la biserica si repararea cosului de gunoi. Bucatile de pavaj scoase sunt un real pericol pentru copii.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280074</link>
     <guid isPermaLink="false">CAS-0280074</guid>
     <pubDate>Sat, 12 Dec 2026 08:45:08 GMT</pubDate>
@@ -71,12 +114,14 @@ Vă rog să luați măsuri.</description>
     <description>De zile întregi stăm cu gunoiul în fața blc .Va rugam ridicați și măturați gunoiul .Focar de infectie</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280066</link>
     <guid isPermaLink="false">CAS-0280066</guid>
     <pubDate>Sat, 12 Dec 2026 08:18:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA NU SE MAI AFLA IN ZONĂ.MENTIONAM FAPTUL CA LOCUL DE PARCARE DIN SESIZARE NU ESTE LOC DE PARCARE PENTRU CARE SE ACHITA TARIF ORAR,FIIND LOC NOMINAL.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
@@ -515,55 +560,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 00.30,MENTIONAM 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 23.20 ,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280019</link>
-    <guid isPermaLink="false">CAS-0280019</guid>
-    <pubDate>Fri, 11 Dec 2026 20:49:04 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Bună seara! 
-În Parcul Teilor, chiar acum, este un grup de copii care dau cu pocnitori și bate în lacul din mijlocul parcului.
-
-Răspuns: AM PRELUAT SI VERIFICAT  SESIZAREA DUMNEAVOASTRA LA ORA 22:55 , INSA ASPECTELE SESIZATE NU SE CONFIRMA. MENTIONAM FAPTUL CA S-A PATRULAT APROXIMATIV 20 DE MINUTE INSA,IN LOCATIE NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII. LOCATIA VA RAMANE IN ATENTIA POLITISTILOR LOCALI DIN CADRUL DIRECTIEI DE ORDINE PUBLICA SI CONTROL.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280018</link>
-    <guid isPermaLink="false">CAS-0280018</guid>
-    <pubDate>Fri, 11 Dec 2026 20:41:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280017</link>
-    <guid isPermaLink="false">CAS-0280017</guid>
-    <pubDate>Fri, 11 Dec 2026 20:40:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: - sesizarea nu se confirma  / la ora verificarii in teren a seszarii , auto in speta nu se mai afla in locatia indicata de catre petent .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280016</link>
-    <guid isPermaLink="false">CAS-0280016</guid>
-    <pubDate>Fri, 11 Dec 2026 20:28:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>acces blocat pietoni și 2 masini</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280015</link>
-    <guid isPermaLink="false">CAS-0280015</guid>
-    <pubDate>Fri, 11 Dec 2026 20:25:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: -  auto se aflqa parcat pe un loc de parcare nominal moto / imposibilitate luare masuri legale in lipsa reclamatiei titularului autorizatiei loc parcare nominal moto .</description>
   </item>
 </channel>
 </rss>

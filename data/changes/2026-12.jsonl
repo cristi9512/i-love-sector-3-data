@@ -8117,3 +8117,7 @@
 {"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"reply","from":"","to":"Trimis raspuns Am identificat un BMW alb parcat pe locul nominal 26 din bateria 2008_2 (pentru persoane cu dizabilități) având autorizație valabilă. "}
+{"at":"2026-12-12T09:01:05.784Z","ticket":"CAS-0280066","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T09:01:05.784Z","ticket":"CAS-0280066","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T09:01:05.784Z","ticket":"CAS-0280066","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA NU SE MAI AFLA IN ZONĂ.MENTIONAM FAPTUL CA LOCUL DE PARCARE DIN SESIZARE NU ESTE LOC DE PARCARE PENTRU CARE SE ACHITA TARIF ORAR,FIIND LOC NOMINAL."}
+{"at":"2026-12-12T09:01:05.784Z","ticket":"CAS-0280074","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

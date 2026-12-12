@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280075</link>
+    <guid isPermaLink="false">CAS-0280075</guid>
+    <pubDate>Sat, 12 Dec 2026 08:46:01 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Rog finalizarea lucrarilor din parcul de la biserica si repararea cosului de gunoi. Bucatile de pavaj scoase sunt un real pericol pentru copii.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280064</link>
     <guid isPermaLink="false">CAS-0280064</guid>
@@ -580,14 +588,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autovehiculul recla
     <pubDate>Thu, 10 Dec 2026 16:09:17 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza vizibilitatea, parcat pe zona hasuratat</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279744</link>
-    <guid isPermaLink="false">CAS-0279744</guid>
-    <pubDate>Thu, 10 Dec 2026 16:05:36 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza vizibilitatea</description>
   </item>
 </channel>
 </rss>

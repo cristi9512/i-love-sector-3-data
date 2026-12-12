@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280078</link>
+    <guid isPermaLink="false">CAS-0280078</guid>
+    <pubDate>Sat, 12 Dec 2026 08:54:47 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu era corect sa se intre puțin in interior ptr amplasarea containerelor și sa nu se construiască insula aceea in sosea?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280074</link>
     <guid isPermaLink="false">CAS-0280074</guid>
     <pubDate>Sat, 12 Dec 2026 08:45:08 GMT</pubDate>
@@ -22,12 +30,14 @@
     <description>Mașini parcate pe trotuar. Vă rog să luați măsuri.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280066</link>
     <guid isPermaLink="false">CAS-0280066</guid>
     <pubDate>Sat, 12 Dec 2026 08:18:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA NU SE MAI AFLA IN ZONĂ.MENTIONAM FAPTUL CA LOCUL DE PARCARE DIN SESIZARE NU ESTE LOC DE PARCARE PENTRU CARE SE ACHITA TARIF ORAR,FIIND LOC NOMINAL.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
@@ -562,17 +572,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FAC
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE , URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279726</link>
-    <guid isPermaLink="false">CAS-0279726</guid>
-    <pubDate>Thu, 10 Dec 2026 14:50:50 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>A fost trotuar, se parcau autoturisme. 
-Acum s-a renunțat la trotuar, se parchează autoturisme. 
-Vin cu rugămintea locatarilor să se delimiteze locuri de parcare. 
-Pietonii sunt puși în pericol din cauza circulației autoturismelor, se poate observa și în foto.</description>
   </item>
 </channel>
 </rss>

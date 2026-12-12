@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280077</link>
+    <guid isPermaLink="false">CAS-0280077</guid>
+    <pubDate>Sat, 12 Dec 2026 08:53:21 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua!
+Dețin un loc de parcare conform autorizației de parcare nr. 401059/an 2024 cod parcare C1065, locul ocupat de mașina albă din poza atașată.
+Vă adresez respectuos rugămintea să analizați posibilitatea marcării locului cu un indicator de parcare de reședință ca în poză, pentru a evita pe cît posibil ocuparea locului de alte autoturisme. La intervențiile poliției locale pentru eliberarea locului ocupat de alte autoturisme, an primit observația că nu este bine marcat locul.
+Vă mulțumesc anticipat</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280030</link>
     <guid isPermaLink="false">CAS-0280030</guid>
@@ -603,16 +614,6 @@ am luat măsurile legale cu privire la autoturismul reclamat.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZARE NECONFORMA. LIPSA FOTO.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279453</link>
-    <guid isPermaLink="false">CAS-0279453</guid>
-    <pubDate>Wed, 09 Dec 2026 13:02:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,
-
-Răspuns: In urma analizarii sesizarii am constatat ca autoturismul la care faceti referire detine autorizatie valabila nenominala.</description>
   </item>
 </channel>
 </rss>
