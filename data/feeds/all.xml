@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280036</link>
+    <guid isPermaLink="false">CAS-0280036</guid>
+    <pubDate>Sat, 12 Dec 2026 02:28:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280035</link>
     <guid isPermaLink="false">CAS-0280035</guid>
@@ -588,16 +596,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU ESTE PARCAT PE UN LOC NENOMINAL, ESTE PARCAT PE LOCUL NR 30 NOMINAL SI ARE NR DE TELEFON LA LOC VIZIBIL.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279976</link>
-    <guid isPermaLink="false">CAS-0279976</guid>
-    <pubDate>Fri, 11 Dec 2026 17:34:04 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Muzica foarte tare de la targul de Craciun parcul IOR zona Globul Pamantesc, se aude la blocurile de vis a vi, DORIM LINISTE!
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEVOASTRA ,ORELE 23.10.IN URMA VERIFICARILOR EFECTUATE IN LOCATIE NU S-AU MAI CONFIRMAT CELE RECLAMATE ,RESPECTIV TULBURAREA LINISTIIAM PUBLICE.ZONA VA RAMANE IN ATENTIA POITISTILOR LOCALI DIN CADRUL DIRECTIEI ORDINE PUBLICA SI CONTROL.</description>
   </item>
 </channel>
 </rss>
