@@ -8174,3 +8174,7 @@
 {"at":"2026-12-12T13:30:53.043Z","ticket":"CAS-0280111","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T13:30:53.043Z","ticket":"CAS-0280111","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-12T13:30:53.043Z","ticket":"CAS-0280111","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
+{"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280158","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține autorizație"}
