@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280243</link>
+    <guid isPermaLink="false">CAS-0280243</guid>
+    <pubDate>Sat, 12 Dec 2026 22:24:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280242</link>
     <guid isPermaLink="false">CAS-0280242</guid>
@@ -574,14 +582,6 @@ Răspuns: A FOST APLICATA SOMATIA CU NR .0160593</description>
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-12, precum și pentru zonele B-11,B-13,B-14,B-5,C-7,
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate  am constatat faptul că acesta deține autorizație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280183</link>
-    <guid isPermaLink="false">CAS-0280183</guid>
-    <pubDate>Sat, 12 Dec 2026 15:07:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
