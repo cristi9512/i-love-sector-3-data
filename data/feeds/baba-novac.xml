@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280245</link>
+    <guid isPermaLink="false">CAS-0280245</guid>
+    <pubDate>Sat, 12 Dec 2026 23:45:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280225</link>
     <guid isPermaLink="false">CAS-0280225</guid>
@@ -301,12 +309,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE
     <description>Deseuri pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280044</link>
     <guid isPermaLink="false">CAS-0280044</guid>
     <pubDate>Sat, 12 Dec 2026 05:23:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza coborarea de pe trotuar</description>
+    <description>Auto blocheaza coborarea de pe trotuar
+
+Răspuns: Verificare constatare sesizarea nu se mai confirmă,au fost efectuate planse foto.</description>
   </item>
   <item>
     <title>Altele · În lucru · Baba Novac</title>
@@ -581,14 +591,6 @@ Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIE NU DEȚINE AUTORIZAȚIE PENTRU LO
     <pubDate>Fri, 11 Dec 2026 12:30:35 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279908</link>
-    <guid isPermaLink="false">CAS-0279908</guid>
-    <pubDate>Fri, 11 Dec 2026 12:27:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>7 masini parcate pe trotuar langa oficiul postal</description>
   </item>
 </channel>
 </rss>

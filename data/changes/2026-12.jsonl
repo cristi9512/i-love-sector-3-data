@@ -8430,3 +8430,12 @@
 {"at":"2026-12-12T23:30:52.541Z","ticket":"CAS-0280082","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T23:30:52.541Z","ticket":"CAS-0280082","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-12T23:30:52.541Z","ticket":"CAS-0280082","field":"reply","from":"","to":"Nespecificat Registratura Vetificare,constatare,auto nu se mai află în locatie,au fost efectuate planse foto."}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280183","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280183","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280183","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE."}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280086","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280086","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280086","field":"reply","from":"","to":"Nespecificat Registratura Verificare constatare trotuarul a fost depistat gol în momentul verificării și efectuate planșe foto."}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280044","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280044","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-12T23:45:39.171Z","ticket":"CAS-0280044","field":"reply","from":"","to":"Nespecificat Registratura Verificare constatare sesizarea nu se mai confirmă,au fost efectuate planse foto."}
