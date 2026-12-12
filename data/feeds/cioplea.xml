@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280226</link>
+    <guid isPermaLink="false">CAS-0280226</guid>
+    <pubDate>Sat, 12 Dec 2026 19:36:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul ocupa un loc nenominal fara a detine abonament.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280216</link>
     <guid isPermaLink="false">CAS-0280216</guid>
@@ -620,14 +628,6 @@ Răspuns: Consiliere petent.</description>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Iluminat deficitar in fata Blocului D3B, Scara A.
 3 stalpi nu mai functioneaza</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279148</link>
-    <guid isPermaLink="false">CAS-0279148</guid>
-    <pubDate>Tue, 08 Dec 2026 06:37:28 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Capac de canal nesecurizat, am mai facut o sesizare si s-a precizat ca nu s-a observat nici un defect la nici un capac. Este intrarea pe Aleea Fizicienilor, de pe strada Fizicienilor.</description>
   </item>
 </channel>
 </rss>

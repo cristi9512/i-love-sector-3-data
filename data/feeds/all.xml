@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280227</link>
+    <guid isPermaLink="false">CAS-0280227</guid>
+    <pubDate>Sat, 12 Dec 2026 19:45:04 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,
+Rog reabilitarea limitatorul de viteza de pe strada Drumul Murgului, in dreptul numărului 1, bl.S33 (cum ma uit la bloc, este in stanga). Acesta s-a uzat/deformat si mașinile circula cu viteza mare generând un risc pentru locuitori
+
+o zi buna</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280226</link>
+    <guid isPermaLink="false">CAS-0280226</guid>
+    <pubDate>Sat, 12 Dec 2026 19:36:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul ocupa un loc nenominal fara a detine abonament.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280225</link>
     <guid isPermaLink="false">CAS-0280225</guid>
@@ -52,12 +71,14 @@ Vă rog să dispuneți măsuri pentru întreaga perioadă de desfășurare a tâ
 Susțin organizarea evenimentelor comunitare, însă acestea nu trebuie să se desfășoare în detrimentul liniștii și odihnei locatarilor din zonă.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280221</link>
     <guid isPermaLink="false">CAS-0280221</guid>
     <pubDate>Sat, 12 Dec 2026 18:39:57 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL LA CARE FACEȚI REFERIRE ESTE PARCAT PE LOC DE PARCARE NOMINAL(DE REȘEDINȚĂ) ȘI ARE NUMĂR DE TELEFON AFIȘAT LA LOC VIZIBIL. ÎNTRUCÂT DUMNEAVOASTRĂ NU SUNTEȚI DEȚINĂTORUL AUTORIZAȚIEI DE PARCARE PENTRU LOCUL RESPECTIV, NU SE POT LUA MĂSURILE LEGALE ÎN VEDEREA SANCȚIONĂRII. PE VIITOR VĂ RUGĂM SĂ VĂ ASIGURAȚI CĂ SESIZAREA DUMNEAVOASTRĂ ÎNTRUNEȘTE TOATE CONDIȚIILE PENTRU APLICAREA MĂSURILOR LEGALE LA FAȚA LOCULUI, PENTRU A EVITA SANCȚIONAREA PENTRU APELARE NEJUSTIFICATĂ.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Baba Novac</title>
@@ -574,22 +595,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 16:44, însă
     <pubDate>Sat, 12 Dec 2026 14:00:16 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Buna ziua,dacă se poate sa curate cine va ai acest nisip,si de maturat străzile din spatele Bd Camil Ressu 39,nu vine nimeni de 3 luni.negoita spune ca anunță pe cv,cv nu vine.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280167</link>
-    <guid isPermaLink="false">CAS-0280167</guid>
-    <pubDate>Sat, 12 Dec 2026 13:59:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280166</link>
-    <guid isPermaLink="false">CAS-0280166</guid>
-    <pubDate>Sat, 12 Dec 2026 13:56:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
