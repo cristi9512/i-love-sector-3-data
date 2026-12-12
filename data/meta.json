@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T15:45:42.133Z",
-  "lastChange": "2026-12-12T15:45:42.133Z",
+  "lastRun": "2026-12-12T16:01:03.046Z",
+  "lastChange": "2026-12-12T16:01:03.046Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2520,
+    "fetched": 2482,
     "added": 2,
-    "updated": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 50767,
-    "open": 1888,
+    "incidents": 50769,
+    "open": 1889,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T15:45:42.133Z",
+    "asOf": "2026-12-12T16:01:03.046Z",
     "days": 30,
-    "open": 1888,
-    "total": 234,
+    "open": 1889,
+    "total": 235,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -74,7 +74,7 @@
       "11": {
         "name": "Parcuri",
         "open": 49,
-        "n": 7
+        "n": 8
       },
       "12": {
         "name": "Trasare parcare",
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 10,
+        "open": 11,
         "n": 4
       },
       "20": {

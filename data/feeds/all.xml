@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280190</link>
+    <guid isPermaLink="false">CAS-0280190</guid>
+    <pubDate>Sat, 12 Dec 2026 15:51:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280189</link>
+    <guid isPermaLink="false">CAS-0280189</guid>
+    <pubDate>Sat, 12 Dec 2026 15:50:00 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Am văzut un om înalt cu masca neagră la față care încerca să scoată stalpisorul de metal din trotuar :/ A reușit doar parțial, acum stalpisorul se clatină. Va rog sa aveți în vedere zona, e posibil sa se întoarcă la noapte sau în zilele următoare sa îl scoată de tot. De asemenea, voi atașa poze....</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280188</link>
     <guid isPermaLink="false">CAS-0280188</guid>
@@ -72,12 +88,15 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280180</link>
     <guid isPermaLink="false">CAS-0280180</guid>
     <pubDate>Sat, 12 Dec 2026 14:49:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
@@ -519,22 +538,6 @@ Așteptări și solicitări concrete:
     <pubDate>Sat, 12 Dec 2026 11:49:03 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata cu 2 roti pe trotuar care imi ocupa si spatiul locului meu de parcare platit nominal</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280130</link>
-    <guid isPermaLink="false">CAS-0280130</guid>
-    <pubDate>Sat, 12 Dec 2026 11:47:10 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Parcarile nu au fost trasate de aproape 2 saptamani de la finalizarea lucrarilor in zona.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280129</link>
-    <guid isPermaLink="false">CAS-0280129</guid>
-    <pubDate>Sat, 12 Dec 2026 11:46:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina par</description>
   </item>
 </channel>
 </rss>
