@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-12T08:15:40.957Z",
-  "lastChange": "2026-12-12T08:15:40.957Z",
+  "lastRun": "2026-12-12T08:30:51.737Z",
+  "lastChange": "2026-12-12T08:30:51.737Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2455,
-    "added": 2,
+    "fetched": 2519,
+    "added": 5,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 50641,
-    "open": 1794,
+    "incidents": 50646,
+    "open": 1799,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-12T08:15:40.957Z",
+    "asOf": "2026-12-12T08:30:51.737Z",
     "days": 30,
-    "open": 1794,
+    "open": 1799,
     "total": 227,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 33,
+        "open": 35,
         "n": 7
       },
       "3": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 104,
+        "open": 105,
         "n": 13
       },
       "7": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 152,
+        "open": 153,
         "n": 1
       },
       "15": {
@@ -148,7 +148,7 @@
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 13,
+        "open": 14,
         "n": 1
       }
     }
