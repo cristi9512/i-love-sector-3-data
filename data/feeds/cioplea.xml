@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280055</link>
+    <guid isPermaLink="false">CAS-0280055</guid>
+    <pubDate>Sat, 12 Dec 2026 07:27:55 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,
+Gura de canal deplasata, necesita reparatie deoarece se deplaseaza din nou cand trece o masina peste ea.
+Multumesc.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280053</link>
+    <guid isPermaLink="false">CAS-0280053</guid>
+    <pubDate>Sat, 12 Dec 2026 07:24:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280037</link>
     <guid isPermaLink="false">CAS-0280037</guid>
@@ -625,26 +643,6 @@ Răspuns: Autoturismul avut în vedere nu poate fi depistat fără menționarea 
     <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: În urma verificărilor efectuate, auto la care faceți referire nu deține autorizație/abonament pentru loc de parcare nenominal, motiv pentru care a fost întocmită documentația în vederea sancționării.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279074</link>
-    <guid isPermaLink="false">CAS-0279074</guid>
-    <pubDate>Mon, 07 Dec 2026 17:41:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pentru a putea da curs sesizării dumneavoastră în mod eficient, vă rugăm ca, pe viitor, să ne furnizați fotografii concludente vizând elementele de individualizare ale locului de parcare marcat corespunzător la sol.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279065</link>
-    <guid isPermaLink="false">CAS-0279065</guid>
-    <pubDate>Mon, 07 Dec 2026 17:31:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: În urma verificărilor efectuate aspectele sesizate se confirmă, auto la care faceți referire fiind în afara intervalului orar, motiv pentru care a fost întocmită documentația specifică în vederea sancționării.</description>
   </item>
 </channel>
 </rss>
