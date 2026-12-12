@@ -8096,3 +8096,5 @@
 {"at":"2026-12-12T06:01:00.925Z","ticket":"CAS-0280039","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T06:01:00.925Z","ticket":"CAS-0280039","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-12T06:01:00.925Z","ticket":"CAS-0280039","field":"reply","from":"","to":"Nespecificat Registratura Lipsă fotografie necesară verificării și soluționării sesizării; reveniți cu sesizarea atașând minim o fotografie cu vehiculul reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul de parcaj de reședință."}
+{"at":"2026-12-12T07:01:02.585Z","ticket":"CAS-0280050","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-12T07:01:02.585Z","ticket":"CAS-0280051","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
