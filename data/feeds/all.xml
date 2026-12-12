@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280031</link>
+    <guid isPermaLink="false">CAS-0280031</guid>
+    <pubDate>Sat, 12 Dec 2026 00:25:48 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pe strada Jieneasca iluminatul stradal nu funcționează de mai bine de doua luni.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280030</link>
+    <guid isPermaLink="false">CAS-0280030</guid>
+    <pubDate>Sat, 12 Dec 2026 00:19:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280029</link>
+    <guid isPermaLink="false">CAS-0280029</guid>
+    <pubDate>Sat, 12 Dec 2026 00:17:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280028</link>
     <guid isPermaLink="false">CAS-0280028</guid>
@@ -564,30 +588,6 @@ Vă mulțumesc!</description>
     <pubDate>Fri, 11 Dec 2026 17:11:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata ilegal de 3 zile pe aleea buchetului 10, sector 3.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279971</link>
-    <guid isPermaLink="false">CAS-0279971</guid>
-    <pubDate>Fri, 11 Dec 2026 17:11:20 GMT</pubDate>
-    <category>Altele</category>
-    <description>strada blocată semnalizată necorespunzator</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279970</link>
-    <guid isPermaLink="false">CAS-0279970</guid>
-    <pubDate>Fri, 11 Dec 2026 17:06:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar este blocat de 3 zile și poliția locală nu face nimic!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279969</link>
-    <guid isPermaLink="false">CAS-0279969</guid>
-    <pubDate>Fri, 11 Dec 2026 17:04:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai puțin de 25m de intersecțiile cunZizin si Foisoreanu. Intr-ucat masurile luate de politia locala pana acum au fost ineficiente, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
   </item>
 </channel>
 </rss>
