@@ -8178,3 +8178,9 @@
 {"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-12T13:45:44.376Z","ticket":"CAS-0280157","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține autorizație"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280156","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280156","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280156","field":"reply","from":"","to":"Nespecificat Registratura Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. AUTOVEHICULUL DIN PLANSA FOTO DETINE AUTORIZATIE . ACORDATI MAI MULTA ATENTIE CAND EFECTUATI O SESIZARE , INTRUCAT SUNTETI PASIBIL DE SANCTIUNE CONTRAVENTIONALA PENTRU ALARMARE NEJUSTIFICATA.\n"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T14:01:00.392Z","ticket":"CAS-0280136","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}

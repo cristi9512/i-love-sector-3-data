@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280164</link>
+    <guid isPermaLink="false">CAS-0280164</guid>
+    <pubDate>Sat, 12 Dec 2026 13:54:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280163</link>
+    <guid isPermaLink="false">CAS-0280163</guid>
+    <pubDate>Sat, 12 Dec 2026 13:54:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze. Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280157</link>
     <guid isPermaLink="false">CAS-0280157</guid>
@@ -16,12 +32,15 @@
 Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține autorizație</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280156</link>
     <guid isPermaLink="false">CAS-0280156</guid>
     <pubDate>Sat, 12 Dec 2026 13:28:32 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. AUTOVEHICULUL DIN PLANSA FOTO DETINE AUTORIZATIE . ACORDATI MAI MULTA ATENTIE CAND EFECTUATI O SESIZARE , INTRUCAT SUNTETI PASIBIL DE SANCTIUNE CONTRAVENTIONALA PENTRU ALARMARE NEJUSTIFICATA.
+</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -554,24 +573,6 @@ Răspuns: La fata locului s-a prezentat conducatorul auto . Acesta a fost legiti
     <pubDate>Wed, 09 Dec 2026 10:14:35 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Aceasta masina este stationata neregulamentar intr-un spatiu unde stationarea este interzisă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279417</link>
-    <guid isPermaLink="false">CAS-0279417</guid>
-    <pubDate>Wed, 09 Dec 2026 10:12:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aceasta masina este stationata neregulamentar in fătă easybox-ului, intr-un loc in care stationarea este interzisă. În permanență stationeaza aici masini.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279378</link>
-    <guid isPermaLink="false">CAS-0279378</guid>
-    <pubDate>Wed, 09 Dec 2026 06:20:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina aceasta stă cu lunile pe câte un loc de parcare. A stat cred jumătate de an pe cel de înainte , acum stă pe acesta de nu se mai știe cat. Nu am pretenția să mă parchez în scara blocului dar nici să fie aceleași mașini într-una pe toate locurile nenominale, nemișcate.
-
-Răspuns: Ajunsi la fata locului s-a luat legatura cu proprietarul autoturismului in cauza . I-au fost aduse la cunostinta prevederile legale , acesta precizand ca muta autoturismul pana in 7 zile consecutiv , cu ajutorul unui membru din familie intrucat nu are posibilitate fizic personal. Autoturismul in cauza ramane in atentia Politiei Locale Ordine Publica si Control , privind respectarea regulamentului in vigoare. Va multumim !</description>
   </item>
 </channel>
 </rss>
