@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280141</link>
+    <guid isPermaLink="false">CAS-0280141</guid>
+    <pubDate>Sat, 12 Dec 2026 12:27:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B321DEY a parcat in mijlocul drumului. A 2a zi la rand.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280140</link>
+    <guid isPermaLink="false">CAS-0280140</guid>
+    <pubDate>Sat, 12 Dec 2026 12:23:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar (B 411 ABD, B 555 REY, B 710 GMS)</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280139</link>
+    <guid isPermaLink="false">CAS-0280139</guid>
+    <pubDate>Sat, 12 Dec 2026 12:20:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Desi exista locuri libere de parcare (cu plata pe ora), in aceasta zona mereu sunt masini care blocheaza troduarul si accesul auto. Situatia este pe toata Barajul Bistritei.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280138</link>
+    <guid isPermaLink="false">CAS-0280138</guid>
+    <pubDate>Sat, 12 Dec 2026 12:16:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280137</link>
     <guid isPermaLink="false">CAS-0280137</guid>
@@ -481,42 +513,6 @@ va mulțumesc</description>
     <pubDate>Sat, 12 Dec 2026 09:16:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masini parcate la intrare in parc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280081</link>
-    <guid isPermaLink="false">CAS-0280081</guid>
-    <pubDate>Sat, 12 Dec 2026 09:14:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua
-Masinile sunt parcate pe trotuar, acesta e complet refacut cu pavele de numai cateva zile!
-Multumesc</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280080</link>
-    <guid isPermaLink="false">CAS-0280080</guid>
-    <pubDate>Sat, 12 Dec 2026 09:04:33 GMT</pubDate>
-    <category>Altele</category>
-    <description>Cadura
-Cand vom. avea caldura ? 
-str Cpt Nicolae Licaret 6 bl PM43</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280079</link>
-    <guid isPermaLink="false">CAS-0280079</guid>
-    <pubDate>Sat, 12 Dec 2026 08:59:52 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Pe strada Aleea Fuiorului, nr.6, in fața intrarii profesorilor de la liceul Dante Alighieri, in urma unui nefericit accident cu mașina, vecina a dat peste un copac care obtureaza intrarea la liceu. Mașinile care vor sa între pe bariera liceului risca sa își zgârie mașinile. Va rog sa luați masurile necesare pentru îndepărtarea copacului.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280078</link>
-    <guid isPermaLink="false">CAS-0280078</guid>
-    <pubDate>Sat, 12 Dec 2026 08:54:47 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Nu era corect sa se intre puțin in interior ptr amplasarea containerelor și sa nu se construiască insula aceea in sosea?</description>
   </item>
 </channel>
 </rss>
