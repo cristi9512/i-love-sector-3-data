@@ -8113,3 +8113,7 @@
 {"at":"2026-12-12T07:43:26.841Z","ticket":"CAS-0280048","field":"status","from":"O","to":"C"}
 {"at":"2026-12-12T07:43:26.841Z","ticket":"CAS-0280048","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-12T07:43:26.841Z","ticket":"CAS-0280048","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN ."}
+{"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0280060","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"status","from":"O","to":"C"}
+{"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-12T08:01:02.613Z","ticket":"CAS-0279792","field":"reply","from":"","to":"Trimis raspuns Am identificat un BMW alb parcat pe locul nominal 26 din bateria 2008_2 (pentru persoane cu dizabilități) având autorizație valabilă. "}
