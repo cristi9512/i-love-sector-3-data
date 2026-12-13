@@ -8452,3 +8452,6 @@
 {"at":"2026-12-13T01:15:40.596Z","ticket":"CAS-0280081","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T01:15:40.596Z","ticket":"CAS-0280081","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-13T01:15:40.596Z","ticket":"CAS-0280081","field":"reply","from":"","to":"Nespecificat Registratura Au fost luate măsuri legale aplicate 2 înștiințări."}
+{"at":"2026-12-13T01:30:58.144Z","ticket":"CAS-0280083","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T01:30:58.144Z","ticket":"CAS-0280083","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-13T01:30:58.144Z","ticket":"CAS-0280083","field":"reply","from":"","to":"Nespecificat Registratura Bun verificare constatare sesizarea nu se mai confirmă."}
