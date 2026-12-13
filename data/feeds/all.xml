@@ -6,7 +6,27 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280434</link>
+    <guid isPermaLink="false">CAS-0280434</guid>
+    <pubDate>Sun, 13 Dec 2026 18:49:00 GMT</pubDate>
+    <category>Altele</category>
+    <description>nu exista iluminat public
+exista trecere de pietoni
+nu se vede nimic</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280433</link>
+    <guid isPermaLink="false">CAS-0280433</guid>
+    <pubDate>Sun, 13 Dec 2026 18:46:32 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>nu exista trotuar
+nu avem ochi la spate
+este dublu sens de circulatie auto</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280432</link>
     <guid isPermaLink="false">CAS-0280432</guid>
     <pubDate>Sun, 13 Dec 2026 18:44:26 GMT</pubDate>
@@ -521,23 +541,6 @@ Multumesc!</description>
     <pubDate>Sun, 13 Dec 2026 14:57:32 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>La adresa Aleea Barajul Dunării, nr. 12, Sector 3, București, în apropierea magazinului Optiplus și a Farmaciei Catena, domeniul public și trotuarul sunt ocupate ilegal de deșeuri și structuri improvizate (scaune, placaje de lemn, tarabe improvizate). Ce sunt folosite de comercianții ambulanți neaurorizati, fiind abandonate și stocate pe timpul nopții până dimineața.  Această blocare sistematică a spațiului pietonal persistă, forțând pietonii sa ocolească sa se deplaseze cu greu pe domeniul public. Situația încalcă flagrant art. 33 din OG nr. 43/1997 privind obligația menținerii libere a trotuarelor și Legea nr. 50/1991 privind autorizarea construcțiilor. Solicităm control de urgență, sancționarea celor responsabili și eliberarea imediată a trotuarului prin ridicarea acestor obiecte.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280374</link>
-    <guid isPermaLink="false">CAS-0280374</guid>
-    <pubDate>Sun, 13 Dec 2026 14:56:04 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Se face un an și nu am primit răspuns la sesizarea CAS-0201366.
-Estimați vreun termen când va veți apuca de treabă pe Brățării? Vă rămâne permanent blocat?</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280373</link>
-    <guid isPermaLink="false">CAS-0280373</guid>
-    <pubDate>Sun, 13 Dec 2026 14:54:12 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Gura Caliței de la giratoriu spre Crivatului e ciuruită de canale transversale de racordare la utilități. Dezvoltatorii iși bat joc de toți cei care circulă prin zona, ne rupem mașinile. Părinții cu căruț tot prin stradă trebuie să o ia pt ca și trotuarul e distrus. Treceti cu mașina măcar odată să vedeți aventura… am anunțat primarul și Brigada Rutieră, trebuie niște amenzi grosolane.</description>
   </item>
 </channel>
 </rss>

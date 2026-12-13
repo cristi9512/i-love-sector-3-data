@@ -8692,3 +8692,16 @@
 {"at":"2026-12-13T18:45:39.750Z","ticket":"CAS-0280321","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T18:45:39.750Z","ticket":"CAS-0280321","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-13T18:45:39.750Z","ticket":"CAS-0280321","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022\n"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280288","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280288","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280288","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță între numărul  de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată."}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280432","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280308","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280308","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280308","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA DIN SESIZARE."}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280303","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280303","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280303","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA DIN SESIZARE."}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA DIN SESIZARE."}

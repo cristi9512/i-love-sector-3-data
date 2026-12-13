@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-13T18:45:39.750Z",
-  "lastChange": "2026-12-13T18:45:39.750Z",
+  "lastRun": "2026-12-13T19:01:03.028Z",
+  "lastChange": "2026-12-13T19:01:03.028Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2911,
-    "added": 5,
-    "updated": 2,
+    "fetched": 2771,
+    "added": 2,
+    "updated": 5,
     "removed": 0,
-    "changes": 4
+    "changes": 13
   },
   "totals": {
-    "incidents": 51010,
-    "open": 1981,
+    "incidents": 51012,
+    "open": 1979,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T18:45:39.750Z",
+    "asOf": "2026-12-13T19:01:03.028Z",
     "days": 30,
-    "open": 1981,
+    "open": 1979,
     "total": 255,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 63,
+        "open": 59,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 155,
+        "open": 156,
         "n": 18
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 200,
+        "open": 201,
         "n": 24
       },
       "10": {
