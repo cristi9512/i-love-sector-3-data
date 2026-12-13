@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280265</link>
+    <guid isPermaLink="false">CAS-0280265</guid>
+    <pubDate>Sun, 13 Dec 2026 09:17:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 135 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15. Au mai fost sesizări în acest sens.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280200</link>
     <guid isPermaLink="false">CAS-0280200</guid>
@@ -601,16 +609,6 @@ Răspuns: In curs de rezolvare vă comunicăm că am luat la cunoștință propu
     <pubDate>Wed, 09 Dec 2026 09:29:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>trotuar ocupat de masini</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279409</link>
-    <guid isPermaLink="false">CAS-0279409</guid>
-    <pubDate>Wed, 09 Dec 2026 09:24:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 12
-
-Răspuns: In urma verificarilor in locatie, autoturismul nu a fost identificat.</description>
   </item>
 </channel>
 </rss>

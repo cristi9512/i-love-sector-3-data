@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280266</link>
+    <guid isPermaLink="false">CAS-0280266</guid>
+    <pubDate>Sun, 13 Dec 2026 09:17:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280252</link>
     <guid isPermaLink="false">CAS-0280252</guid>
@@ -617,19 +625,6 @@ Răspuns: Trimis raspuns Urmare a sesizării dumneavoastră înregistrată la Pr
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor in locatie conform coordonatelor GPS oferite, autoturismul in cauza nu a fost identificat.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279243</link>
-    <guid isPermaLink="false">CAS-0279243</guid>
-    <pubDate>Tue, 08 Dec 2026 14:36:50 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna,azi ora 15.30 ne-am bucurat din nou de urlatorii cu boxa.Dupa ce si-au incercat norocul la mall,fara succes,au pornit cu colindatul pe strazile adiacente, str Vlaicu Voda,Rarau,Foisorului... Chiar daca nu se vad se aud de la mare distanta.Au sarit copii din somn.. Poate politia nu va considera acesta circ zgomotos traditie,caci ni se rasucesc stramosii in mormant...La ora asta nu mai sunt,dar cu siguranta ne vom bucura din nou de prezenta lor Multumesc
-
-Răspuns: Buna seara,
-La data si ora efectuarii verificarilor, la adresa indicata, aspectele sesizate nu se confirma, nefiind depistate zgomote or alte actiuni menite sa tulbure linistea locatarilor.
-Pentru o mai buna operativitate, va recomandam sa apelati Serv.Dispecerat al DGPLS3, la numarul 021.9543, disponibil 24/24, atunci cand aspectele sesizate sunt in desfasurare, astfel incat politistii locali sa poata constata cu propriile simturi si sa dispuna masurile legale in consecinta, conform LG.61/1991.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
   </item>
 </channel>
 </rss>
