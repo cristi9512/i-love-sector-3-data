@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-13T18:15:40.422Z",
-  "lastChange": "2026-12-13T18:15:40.422Z",
+  "lastRun": "2026-12-13T18:31:02.316Z",
+  "lastChange": "2026-12-13T18:31:02.316Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2305,
-    "added": 2,
-    "updated": 3,
+    "fetched": 2755,
+    "added": 8,
+    "updated": 5,
     "removed": 0,
-    "changes": 7
+    "changes": 15
   },
   "totals": {
-    "incidents": 50997,
-    "open": 1974,
+    "incidents": 51005,
+    "open": 1977,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T18:15:40.422Z",
+    "asOf": "2026-12-13T18:31:02.316Z",
     "days": 30,
-    "open": 1974,
+    "open": 1977,
     "total": 255,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 59,
+        "open": 61,
         "n": 7
       },
       "3": {
@@ -138,7 +138,7 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 10,
+        "open": 11,
         "n": 1
       },
       "27": {
