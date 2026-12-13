@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280377</link>
+    <guid isPermaLink="false">CAS-0280377</guid>
+    <pubDate>Sun, 13 Dec 2026 15:15:27 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Gunoaiele de la Foisorului 118 sunt pe tot trotuarul. Cum se face ca exista o saltea scoasa in prima strada și nimeni nu primește amenda pentru asa ceva? Este o adevărată bătaie de joc pentru întreaga comunitate.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280376</link>
+    <guid isPermaLink="false">CAS-0280376</guid>
+    <pubDate>Sun, 13 Dec 2026 15:03:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara
+Autoturismele parcheaza sistematic pe un trotuar complet reabilitat de numai cateva zile!
+Multumesc!</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280375</link>
     <guid isPermaLink="false">CAS-0280375</guid>
@@ -255,12 +273,14 @@ Estimați vreun termen când va veți apuca de treabă pe Brățării? Vă răm�
     <description>Mașinile sunt parcate pe ambele benzi de pe strada Mugur Mugurel, abia te poți strecura fără să zgârii mașina.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280344</link>
     <guid isPermaLink="false">CAS-0280344</guid>
     <pubDate>Sun, 13 Dec 2026 13:46:52 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DVS. A FOST VERIFICATA LA ORELE 17.05 , AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA LA FATA LOCULUI.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -510,22 +530,6 @@ Cu stimă,</description>
     <pubDate>Sun, 13 Dec 2026 12:33:11 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>BZ19MAV parcat neregulamentar impreuna cu autoturism rosu din fata, obstructioneaza parcare si strada, virajul la stanga fiind facut cu dificultate</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280316</link>
-    <guid isPermaLink="false">CAS-0280316</guid>
-    <pubDate>Sun, 13 Dec 2026 12:31:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Loc de parcare ocupat abuziv, telefonul posesorului mașinii este închis și nu poate fi contactat, eu nu am unde sa parchez</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280315</link>
-    <guid isPermaLink="false">CAS-0280315</guid>
-    <pubDate>Sun, 13 Dec 2026 12:31:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>IF01TBK parcat neregulamentar obstructionand acces la parcare platita.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280376</link>
+    <guid isPermaLink="false">CAS-0280376</guid>
+    <pubDate>Sun, 13 Dec 2026 15:03:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara
+Autoturismele parcheaza sistematic pe un trotuar complet reabilitat de numai cateva zile!
+Multumesc!</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280335</link>
     <guid isPermaLink="false">CAS-0280335</guid>
@@ -625,16 +635,6 @@ Referitor la aspectele sesizate privind depozitarea deșeurilor pe trotuar și p
 Totodată, precizăm că depozitarea necorespunzătoare a deșeurilor pe domeniul public și identificarea persoanelor responsabile intră în competența organelor abilitate de control, respectiv Poliția Locală Sector 3.
 
 Direcția Generală de Salubritate Sector 3 va asigura intervențiile de curățenie care intră în atribuțiile sale, în vederea menținerii unui mediu curat și a unor condiții corespunzătoare de igienă. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278808</link>
-    <guid isPermaLink="false">CAS-0278808</guid>
-    <pubDate>Sun, 06 Dec 2026 11:36:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentara, in intersecție, pe trecerea de pietoni și in stația de tramvai, la mai puțin de 25 m de intersecție. Mașinile carr sunt nevoite să întoarcă pe calea Călărași nu au vizibilitate nixi asupra pietonilor.
-
-Răspuns: auto a parasit locatia </description>
   </item>
 </channel>
 </rss>
