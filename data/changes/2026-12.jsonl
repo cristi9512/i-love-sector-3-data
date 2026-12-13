@@ -8504,3 +8504,6 @@
 {"at":"2026-12-13T10:00:59.944Z","ticket":"CAS-0280262","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T10:00:59.944Z","ticket":"CAS-0280262","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T10:00:59.944Z","ticket":"CAS-0280262","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT SESIZAREA DUMNEAVOASTRA,NUMARUL DE INMATRICULARE MENTIONAT IN SESIZARE ESTE GRESIT,IAR AUTOTURISMUL ARE AUTORIZATIE DE PARCARE PE LOC NENOMINAL IN ZONA UNDE SE AFLA PARCAT."}
+{"at":"2026-12-13T10:15:45.970Z","ticket":"CAS-0280266","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T10:15:45.970Z","ticket":"CAS-0280266","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-13T10:15:45.970Z","ticket":"CAS-0280266","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN. "}
