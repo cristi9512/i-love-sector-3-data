@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280385</link>
+    <guid isPermaLink="false">CAS-0280385</guid>
+    <pubDate>Sun, 13 Dec 2026 15:39:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Se parcheaza pe strada si este un chin sa mai circuli avand in vedere ca nu e sens unic</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280359</link>
     <guid isPermaLink="false">CAS-0280359</guid>
@@ -558,16 +566,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE F
     <pubDate>Thu, 10 Dec 2026 09:29:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata pe trotuar (B 882 DDI)</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279648</link>
-    <guid isPermaLink="false">CAS-0279648</guid>
-    <pubDate>Thu, 10 Dec 2026 09:13:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 6
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA , IN URMA VERIFICARILOR EFECTUATE AM CONSTATAT FAPTUL CA AUTOTURISMUL RECLAMAT DETINE AUTORIZATIE NOMINALA INTR-O ZONA INDICATA CU ZI DE SALUBRIZARE. CONFORM REGULAMENTULUI AUTOTURISMELE CE DETIN AUTORIZATII NOMINALE ,POT OCUPA UN LOC DE PARCARE NENOMINAL IN PROXIMITATE PE PARCURSUL PROGRAMULUI DE IGIENIZARE. VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>

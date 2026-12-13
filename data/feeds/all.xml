@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280385</link>
+    <guid isPermaLink="false">CAS-0280385</guid>
+    <pubDate>Sun, 13 Dec 2026 15:39:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Se parcheaza pe strada si este un chin sa mai circuli avand in vedere ca nu e sens unic</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280384</link>
     <guid isPermaLink="false">CAS-0280384</guid>
     <pubDate>Sun, 13 Dec 2026 15:29:49 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 13.12.2026 17:46.</description>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 13.12.2026 17:46.
+
+Răspuns: AUTO IN CAUZA ARE ACHITAT TARIF ORAR</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -540,14 +550,6 @@ Va rugam trasati locuri de parcare pentru a putea incasa macar bani la bugetul l
 Daca veti considera ca este legal ca aceste masini sa parcheze aici si nu le veti sanctiona sau ridica (cum nu se intampla de ani buni de zile) macar sa plateasca si sa nu mai existe banda pentru circulatia la stanga.
 
 Multumim pentru ajutor</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280324</link>
-    <guid isPermaLink="false">CAS-0280324</guid>
-    <pubDate>Sun, 13 Dec 2026 12:44:11 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Gardul este desfacut spre trotuar si blocheaza trecerea pietonilor</description>
   </item>
 </channel>
 </rss>
