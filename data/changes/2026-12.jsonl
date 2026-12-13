@@ -8705,3 +8705,6 @@
 {"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T19:01:03.028Z","ticket":"CAS-0280300","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA DIN SESIZARE."}
+{"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"reply","from":"","to":"Nespecificat Registratura la momentul verificarii,auto in cauza,nu se afla in locatie"}
