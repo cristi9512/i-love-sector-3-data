@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280437</link>
+    <guid isPermaLink="false">CAS-0280437</guid>
+    <pubDate>Sun, 13 Dec 2026 19:17:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>nu deține autorizație și nu a plătit locul de parcare</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280436</link>
+    <guid isPermaLink="false">CAS-0280436</guid>
+    <pubDate>Sun, 13 Dec 2026 19:16:03 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>ocupă locul de parcare abuziv fără sa plătească sau sa aibă abonament</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280435</link>
     <guid isPermaLink="false">CAS-0280435</guid>
     <pubDate>Sun, 13 Dec 2026 19:14:36 GMT</pubDate>
@@ -542,22 +558,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-9, precum și pentru zonele A-10,B-10,B-8,
 
 Răspuns: BUNA DIMINEATA,AUTOTURISMUL RECLAMAT DETINE AUTORIZATIE VALABILA.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279531</link>
-    <guid isPermaLink="false">CAS-0279531</guid>
-    <pubDate>Wed, 09 Dec 2026 17:09:07 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Sesizez un Mercedes posibil abandonat, foarte murdar..</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279524</link>
-    <guid isPermaLink="false">CAS-0279524</guid>
-    <pubDate>Wed, 09 Dec 2026 16:51:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>nu ai loc sa treci cu un cărucior pe trotuar</description>
   </item>
 </channel>
 </rss>

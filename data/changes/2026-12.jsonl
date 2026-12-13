@@ -8708,3 +8708,13 @@
 {"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T19:15:42.784Z","ticket":"CAS-0280428","field":"reply","from":"","to":"Nespecificat Registratura la momentul verificarii,auto in cauza,nu se afla in locatie"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280435","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280396","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280396","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280396","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar nu am constatat prezența vreunui deținător de animele de companie în zonă. Pe viitor, pentru o mai bună operativitate, când constatați astfel de aspecte, apelați telefonic Dispeceratul Poliției Locale Sector 3, la telefon 021.9543, iar un echipaj se va deplasa să ia măsurile ce se impun."}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280363","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280363","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280363","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE."}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280388","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280388","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T19:30:55.025Z","ticket":"CAS-0280388","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO B911EPR CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE,ACESTA DETINE AUTORIZATIE NENOMINALA ."}
