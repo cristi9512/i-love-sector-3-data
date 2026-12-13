@@ -6,6 +6,35 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280269</link>
+    <guid isPermaLink="false">CAS-0280269</guid>
+    <pubDate>Sun, 13 Dec 2026 09:43:10 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>cos de gunoi aruncat pe gheata lacului in zona Insulei Câinilor, partea dinspre pod.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280268</link>
+    <guid isPermaLink="false">CAS-0280268</guid>
+    <pubDate>Sun, 13 Dec 2026 09:41:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Este a 10 sesizare pe care o fac. Nu am cum sa ajung acasa cu o autoutilitara de 3.5 t decat daca circul pe interzis. 
+De ce nu va faceți treaba sa monitorizați zona si sa ridicați mașinile stationate neregulamentar pe trotura si pe parte carosabila.Mi- ati trimis mereu raspuns ca monitorizați zona si zilnic e aceeași situatie. 
+Poate faceți un efort si nu doar va faceti ca munciți si puneți doar o hârtie in parbriz si a doua zi e la fel.
+
+Din punctul meu de vedere dupa 10 sesizari nu s- a ridicat niciodată nici o masina. 
+Politia Comunitara nu exista in sectorul 3.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280267</link>
+    <guid isPermaLink="false">CAS-0280267</guid>
+    <pubDate>Sun, 13 Dec 2026 09:33:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini ce parcheaza pe diagonala ocupand cate 2 sau 3 locuri de parcare</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280266</link>
     <guid isPermaLink="false">CAS-0280266</guid>
@@ -568,33 +597,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280209</link>
-    <guid isPermaLink="false">CAS-0280209</guid>
-    <pubDate>Sat, 12 Dec 2026 17:27:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280208</link>
-    <guid isPermaLink="false">CAS-0280208</guid>
-    <pubDate>Sat, 12 Dec 2026 17:26:00 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Mai multe persoane consuma alcool si fac galagie in jurul ghenei din spatele blocului SB1
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, persoanele prezente in locatie nu incalcau normele de convietuire sociala, le-au fost aduse la cunostinta prevderile legale si indrumati catre domiciliu.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280207</link>
-    <guid isPermaLink="false">CAS-0280207</guid>
-    <pubDate>Sat, 12 Dec 2026 17:25:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>În parcarea aferenta blocului de la adresa Blvd. 1 Decembrie 1918 Nr. 8, Bl. M27, Sc. A este o mașină parcata neregulamentar pe un loc ce nu este marcat sau destinat parcării și care încurcă ieșirea din parcarea trasata pentru celelalte mașini care au loc de parcare atribuit de la Primărie.</description>
   </item>
 </channel>
 </rss>
