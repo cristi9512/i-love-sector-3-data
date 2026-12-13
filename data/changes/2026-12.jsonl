@@ -8666,3 +8666,10 @@
 {"at":"2026-12-13T18:01:13.118Z","ticket":"CAS-0278915","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T18:01:13.118Z","ticket":"CAS-0278915","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-13T18:01:13.118Z","ticket":"CAS-0278915","field":"reply","from":"","to":"Nespecificat Registratura au fost aplicate instiintari informative "}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280413","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280413","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280413","field":"reply","from":"","to":"Nespecificat Registratura IN URMA PATRULARII IN ZONA,NU AU FOST DEPISTATE PERSOANE CARE FAC OBIECTUL SESIZARII\nZONA RAMANE IN ATENTIE"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280417","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280339","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280339","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-13T18:15:40.422Z","ticket":"CAS-0280339","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO"}
