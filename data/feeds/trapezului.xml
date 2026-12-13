@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280349</link>
+    <guid isPermaLink="false">CAS-0280349</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:39 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua! Va rog sa aveti in vedere construirea unui trotuar si pe tronsonul de strada din dreptul blocului de pe Aleea Ninsorii 36 A. Momentan trotuarul se termina unde incepe blocul si se regaseste iar abia in dreptul blocului de pe colt cu Aleea Tornadei. Nu este in siguranta sa circulam asa</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280322</link>
     <guid isPermaLink="false">CAS-0280322</guid>
@@ -607,16 +615,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.05 autovehiculul la care faceți referire fiind depistat în locație parcat pe un loc evidențiat în GIS ca nenominal însă nu pot fi luate măsurile administrative deoarece locul nu este marcat la sol cu C-3 ca fiind nenominal ci cu marcajul internațional asociat persoanelor cu dizabilități, în plus fiind instalat în dreptul său și panoul informativ specific. Auto în cauză are afișat la vedere un permis pentru persoane cu dizabilități.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278518</link>
-    <guid isPermaLink="false">CAS-0278518</guid>
-    <pubDate>Fri, 04 Dec 2026 17:39:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoasră a fost preluată la ora 21.25. Am verificat locurile nenominale din bateria 4683 sistematizată în fața blocului G14 din str. Marin Pazon nr.3 dar autoturismul reclamat nu a fost depistat în locație. Am încercat să vă contactăm telefonic pentru a obține mai multe indicii dar nu ați răspuns la apelurile efectuate.</description>
   </item>
 </channel>
 </rss>

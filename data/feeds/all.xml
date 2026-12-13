@@ -6,6 +6,62 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280350</link>
+    <guid isPermaLink="false">CAS-0280350</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentara</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280349</link>
+    <guid isPermaLink="false">CAS-0280349</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:39 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua! Va rog sa aveti in vedere construirea unui trotuar si pe tronsonul de strada din dreptul blocului de pe Aleea Ninsorii 36 A. Momentan trotuarul se termina unde incepe blocul si se regaseste iar abia in dreptul blocului de pe colt cu Aleea Tornadei. Nu este in siguranta sa circulam asa</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280348</link>
+    <guid isPermaLink="false">CAS-0280348</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentara</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280347</link>
+    <guid isPermaLink="false">CAS-0280347</guid>
+    <pubDate>Sun, 13 Dec 2026 13:57:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vehiculul cu numărul B141MTS este staționat neregulamentar pe zona hașurată din dreptul scării de bloc pe strada căpitan Nicolae Licaret nr 1, Bl 33B, scara 6. Este acolo de mai mult de 24 de ore.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280346</link>
+    <guid isPermaLink="false">CAS-0280346</guid>
+    <pubDate>Sun, 13 Dec 2026 13:56:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280345</link>
+    <guid isPermaLink="false">CAS-0280345</guid>
+    <pubDate>Sun, 13 Dec 2026 13:48:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașinile sunt parcate pe ambele benzi de pe strada Mugur Mugurel, abia te poți strecura fără să zgârii mașina.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280344</link>
+    <guid isPermaLink="false">CAS-0280344</guid>
+    <pubDate>Sun, 13 Dec 2026 13:46:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280342</link>
     <guid isPermaLink="false">CAS-0280342</guid>
@@ -443,12 +499,14 @@ Răspuns: FOTO NECLONCLUDENTE</description>
 Răspuns: FARA MASURI</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280292</link>
     <guid isPermaLink="false">CAS-0280292</guid>
     <pubDate>Sun, 13 Dec 2026 11:33:26 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA ZIUA, PENTRU A PUTEA DA CURS SESIZARII DUMNEAVOASTRA IN MOD EFICIENT,VA RUGAM CA ,PE VIITOR ,SA NE FURNIZATI ADRESA SI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE IDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -467,65 +525,6 @@ Răspuns: FARA MASURI</description>
     <description>1. Autoturismul marca Renault, de culoare închisă, cu numărul de înmatriculare B 126 CVD, este staționat neregulamentar parțial pe trotuarul destinat pietonilor și parțial pe aleea de acces auto, încălcând prevederile OUG nr. 195/2002 privind circulația pe drumurile publice (staționarea pe trotuar fără asigurarea spațiului minim pentru pietoni și blocarea accesului).
 2. Pe partea opusă a aceleiași alei înguste este staționată o autoutilitară albă (nr. înmatriculare B 800 WDG), ceea ce reduce drastic lățimea drumului de acces.
 Vă rog să deplasați de urgență un echipaj al Poliției Locale Sector 3 la fața locului pentru constatarea contravențiilor, sancționarea conducătorilor auto și dispunerea măsurii de eliberare a căii de acces și a trotuarului;</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280289</link>
-    <guid isPermaLink="false">CAS-0280289</guid>
-    <pubDate>Sun, 13 Dec 2026 11:32:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280288</link>
-    <guid isPermaLink="false">CAS-0280288</guid>
-    <pubDate>Sun, 13 Dec 2026 11:27:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280287</link>
-    <guid isPermaLink="false">CAS-0280287</guid>
-    <pubDate>Sun, 13 Dec 2026 11:23:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 13:27 Verificare sesizare infocet 464066/13.12.2026 din str Trapezului 7 unde se reclama ca auto, nu detine autorizatie de parcare nenominala, ajunsi la fata locului orele 13:35, auto in cauza nu a mai fost identificat in locatia reclamata conform pinului cu locatia atasata.
-Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280286</link>
-    <guid isPermaLink="false">CAS-0280286</guid>
-    <pubDate>Sun, 13 Dec 2026 11:11:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua. Referitor la sesizarile nr.0244410 si 0251067, facute in vara, cu privire la parcarea in continuarea locurilor trasate sau intre locurile trasate, in dreptul copacului. Revin cu sugestia de a delimita fizic, nu doar prin marcaje, aceasta parcare. Aceleasi masini sunt parcate zilnic, impiedicand accesul la locurile nenominale trasate si platite. In plus, colegii de la locala nu ii pot amenda, justificandu-se ca nu se afla in zona marcata.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280285</link>
-    <guid isPermaLink="false">CAS-0280285</guid>
-    <pubDate>Sun, 13 Dec 2026 11:07:08 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>terasa altfel din parc ior arata parasita si neingrijita zici ca este un restaurant pentru fantome</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280284</link>
-    <guid isPermaLink="false">CAS-0280284</guid>
-    <pubDate>Sun, 13 Dec 2026 11:06:29 GMT</pubDate>
-    <category>Străzi</category>
-    <description>in intersecția de la Republica nu se are in vedere repararea drumului. s-au format gropi in drum și mașinile lovesc cu scutul in gropi. atat iesirea spre bd Basarabia cat si spre Industriilor</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280283</link>
-    <guid isPermaLink="false">CAS-0280283</guid>
-    <pubDate>Sun, 13 Dec 2026 11:05:01 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Nu poți vedea nimic ce vine din stanga cum ieși după stradă. Se pot face o grămadă de accidente. Nici măcar limitatorul de viteză nu mai există e doar o urmă unde a fost din cauza la toate camioanele de trec cu construcții. Măcar o oglindă să se pună să putem vedea când facem stanga sau dreapta ceva ca altfel riști să faci mare accident, și din cauză ca limitatorul nu mai există se circulă cu o viteză extrem de mare. Vizibilitatea nu mai există din cauza șantierului în lucru a gardului pus de ei, dar nu în ultimul rând din cauza unui afiș al unei grădinițe. Vă rog să remediați situația</description>
   </item>
 </channel>
 </rss>
