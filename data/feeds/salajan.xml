@@ -6,12 +6,25 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280290</link>
+    <guid isPermaLink="false">CAS-0280290</guid>
+    <pubDate>Sun, 13 Dec 2026 11:32:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>1. Autoturismul marca Renault, de culoare închisă, cu numărul de înmatriculare B 126 CVD, este staționat neregulamentar parțial pe trotuarul destinat pietonilor și parțial pe aleea de acces auto, încălcând prevederile OUG nr. 195/2002 privind circulația pe drumurile publice (staționarea pe trotuar fără asigurarea spațiului minim pentru pietoni și blocarea accesului).
+2. Pe partea opusă a aceleiași alei înguste este staționată o autoutilitară albă (nr. înmatriculare B 800 WDG), ceea ce reduce drastic lățimea drumului de acces.
+Vă rog să deplasați de urgență un echipaj al Poliției Locale Sector 3 la fața locului pentru constatarea contravențiilor, sancționarea conducătorilor auto și dispunerea măsurii de eliberare a căii de acces și a trotuarului;</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280287</link>
     <guid isPermaLink="false">CAS-0280287</guid>
     <pubDate>Sun, 13 Dec 2026 11:23:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 13:27 Verificare sesizare infocet 464066/13.12.2026 din str Trapezului 7 unde se reclama ca auto, nu detine autorizatie de parcare nenominala, ajunsi la fata locului orele 13:35, auto in cauza nu a mai fost identificat in locatia reclamata conform pinului cu locatia atasata.
+Va multumesc!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -565,16 +578,6 @@ Vă informăm că aspectele semnalate privind îndepărtarea arborelui, obținer
 În acest sens, vă recomandăm să vă adresați direct operatorului care a executat lucrările de remediere a avariei, respectiv RADET/terțul executant, pentru clarificarea situației și dispunerea măsurilor necesare privind refacerea amplasamentului și, după caz, replantarea unui arbore.
 
 Vă mulțumim pentru înțelegere. </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279683</link>
-    <guid isPermaLink="false">CAS-0279683</guid>
-    <pubDate>Thu, 10 Dec 2026 11:03:49 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna,nu stiu daca e ghinionul meu sau al lor,dar ii intalnesc zilnic.Azi de la 12.30 urlatorii s-au dezlantuit pe str Foisorului in dreptul str Rarau si continua sa lase boxa la maxim deja de 45 de minute si nu dau semne de oboseala.A inceput si ora de liniste,de la 13-14.00... Din pacate politia nu trece decat rar prin zona,asa ca intalnirea e greu de realizat..Orele difera dar urlatorii sunt aceiasi si pana la sf Ion,pe 7 ianuarie...nici nu vreau sa ma gandesc..
-
-Răspuns: LA MOMENTUL VERIFICARII,NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII</description>
   </item>
 </channel>
 </rss>
