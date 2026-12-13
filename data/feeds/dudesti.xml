@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280410</link>
+    <guid isPermaLink="false">CAS-0280410</guid>
+    <pubDate>Sun, 13 Dec 2026 17:13:29 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>In spatele blocurilor j5, j4 de pe Lucian Blaga nu se face curat deloc nici la pubele mari de gunoi cât nici în spatele blocurilor unde sunt spații verzi pline de mizerie pungi etc</description>
+  </item>
+  <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280408</link>
+    <guid isPermaLink="false">CAS-0280408</guid>
+    <pubDate>Sun, 13 Dec 2026 17:09:57 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>​Bună ziua! Semnalez că pe trotuar este montată o protecție (canal de cablu), fixată direct pe pavaj de la poartă până la bordură, cel mai probabil pentru încărcarea unei mașini. Ocupă fără drept domeniul public și încurcă pietonii, existând riscul ca oamenii să se împiedice. Vă rog să verificați și să dispuneți demontarea ei. Mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280387</link>
     <guid isPermaLink="false">CAS-0280387</guid>
@@ -559,55 +575,6 @@ Răspuns: In urma verificarilor in locatie, autoturismul nu a fost identificat.<
     <category>Stationare neregulamentara</category>
     <description>parcare pe trotuar.blocheaza cale de acces.
 intrare benzinarie petromB999VFN</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279511</link>
-    <guid isPermaLink="false">CAS-0279511</guid>
-    <pubDate>Wed, 09 Dec 2026 16:12:13 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua,
-
-Revin asupra sesizării formulate în luna iulie 2026 privind montarea limitatoarelor de viteză pe strada Brăilița.
-
-În prezent, există un singur limitator de viteză, la capătul dinspre Calea Vitan. Cel existent anterior la capătul dinspre Calea Dudești a fost îndepărtat și nu a mai fost reinstalat.
-
-Această situație favorizează circulația cu viteză excesivă pe o stradă rezidențială, punând în pericol siguranța pietonilor și a locatarilor.
-
-Vă solicit să analizați reinstalarea limitatorului dinspre Calea Dudești, precum și montarea unuia suplimentar la mijlocul străzii.
-
-Având în vedere că au trecut aproximativ cinci luni, vă rog să îmi comunicați motivele pentru care sesizarea nu a fost soluționată până în prezent și termenul estimat de remediere.
-
-Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279508</link>
-    <guid isPermaLink="false">CAS-0279508</guid>
-    <pubDate>Wed, 09 Dec 2026 16:09:13 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua,
-
-Vă sesizez două probleme existente pe Calea Dudești, pe tronsonul cuprins între Calea Vitan și Șoseaua Mihai Bravu:
-
-1. Lipsa salubrizării carosabilului în urma lucrărilor de modernizare a iluminatului public.
-
-Pe ambele sensuri de circulație, în zona bordurilor și a gurilor de canalizare, se găsesc cantități considerabile de moloz, resturi de construcții, pietriș, crengi și frunze. Acestea nu au fost îndepărtate nici de executanții lucrărilor, nici de serviciile de salubritate, de câteva săptămâni.
-
-Pe lângă riscul de colmatare a gurilor de canalizare, aceste deșeuri afectează siguranța bicicliștilor, obligându-i să se deplaseze mai aproape de centrul benzilor de circulație, expunându-se astfel unui risc suplimentar de accidente.
-
-2. Acumularea excesivă a apei pluviale pe carosabil.
-
-Pe porțiunea cuprinsă între intrarea în depoul Dudești și complexul rezidențial InCity, în dreptul noilor blocuri, există de ani de zile o problemă privind evacuarea apelor pluviale. La fiecare ploaie semnificativă se formează acumulări mari de apă, iar pietonii sunt frecvent stropiți de autovehiculele aflate în trafic.
-
-Vă solicit:
-
-* Salubrizarea integrală a tronsonului menționat, pe ambele sensuri de circulație;
-* Curățarea și decolmatarea gurilor de canalizare;
-* Verificarea posibilității tehnice de instalare a unor guri suplimentare de scurgere a apelor pluviale în zona indicată;
-* Comunicarea unui termen concret de intervenție și remediere a acestor probleme.
-
-Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>

@@ -8597,3 +8597,6 @@
 {"at":"2026-12-13T16:45:38.954Z","ticket":"CAS-0280338","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T16:45:38.954Z","ticket":"CAS-0280338","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T16:45:38.954Z","ticket":"CAS-0280338","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE"}
+{"at":"2026-12-13T17:15:40.438Z","ticket":"CAS-0280346","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T17:15:40.438Z","ticket":"CAS-0280346","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T17:15:40.438Z","ticket":"CAS-0280346","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE"}
