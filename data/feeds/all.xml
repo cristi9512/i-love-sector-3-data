@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280461</link>
+    <guid isPermaLink="false">CAS-0280461</guid>
+    <pubDate>Sun, 13 Dec 2026 21:16:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>oprita pe colt in fata caii de acces pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280460</link>
     <guid isPermaLink="false">CAS-0280460</guid>
@@ -498,16 +506,6 @@ La adresa Intrarea Badeni 9, in curtea Termoenertica sectia Titan, sunt cel puti
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280401</link>
-    <guid isPermaLink="false">CAS-0280401</guid>
-    <pubDate>Sun, 13 Dec 2026 16:41:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AI INTRODUS IN MOD ERONAT NUMARUL DE INMATRICULARE .PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE EXISTA AUTORIZATIE VALABILA. VA RUGAM SA ACORDATI MAI MULTA ATENTIE VIITOARELOR SESIZARI DEOARECE RISCATI SA FITI SANCTIONAT CF. LG. 61/1991 PENTRU SOLICITAEA NEJUSTIFICATA A ORGANELOR DE ORDINE.</description>
   </item>
 </channel>
 </rss>
