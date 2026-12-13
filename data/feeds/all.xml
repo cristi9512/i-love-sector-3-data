@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280288</link>
+    <guid isPermaLink="false">CAS-0280288</guid>
+    <pubDate>Sun, 13 Dec 2026 11:27:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280287</link>
+    <guid isPermaLink="false">CAS-0280287</guid>
+    <pubDate>Sun, 13 Dec 2026 11:23:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280286</link>
     <guid isPermaLink="false">CAS-0280286</guid>
@@ -541,29 +557,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN ZONA.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280228</link>
-    <guid isPermaLink="false">CAS-0280228</guid>
-    <pubDate>Sat, 12 Dec 2026 19:48:21 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-
-De aproximativ o luna nu mai funcționează iluminatul stradal pe strada Drumul Murgului, între Str. Istoriei si Bd.Camil Ressu. Rog o verificare in acest sens si remediere.
-
-Multumesc</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280227</link>
-    <guid isPermaLink="false">CAS-0280227</guid>
-    <pubDate>Sat, 12 Dec 2026 19:45:04 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-Rog reabilitarea limitatorul de viteza de pe strada Drumul Murgului, in dreptul numărului 1, bl.S33 (cum ma uit la bloc, este in stanga). Acesta s-a uzat/deformat si mașinile circula cu viteza mare generând un risc pentru locuitori
-
-o zi buna</description>
   </item>
 </channel>
 </rss>
