@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280317</link>
+    <guid isPermaLink="false">CAS-0280317</guid>
+    <pubDate>Sun, 13 Dec 2026 12:33:11 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>BZ19MAV parcat neregulamentar impreuna cu autoturism rosu din fata, obstructioneaza parcare si strada, virajul la stanga fiind facut cu dificultate</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280315</link>
+    <guid isPermaLink="false">CAS-0280315</guid>
+    <pubDate>Sun, 13 Dec 2026 12:31:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>IF01TBK parcat neregulamentar obstructionand acces la parcare platita.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280297</link>
     <guid isPermaLink="false">CAS-0280297</guid>
@@ -569,26 +585,6 @@ Răspuns: ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL NU SE MAI AFLĂ ÎN L
     <pubDate>Fri, 11 Dec 2026 15:05:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto blocheaza coborarea de pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279937</link>
-    <guid isPermaLink="false">CAS-0279937</guid>
-    <pubDate>Fri, 11 Dec 2026 15:03:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar
-
-Răspuns: AM APLCAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279935</link>
-    <guid isPermaLink="false">CAS-0279935</guid>
-    <pubDate>Fri, 11 Dec 2026 14:58:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISUL CU NUMĂRUL DE ÎNMATRICULARE B 102 DML DEȚINE AUTORIZAȚIE NENOMINALĂ VALABILĂ. DUMNEAVOASTRĂ, LA VERIFICAREA NUMĂRULUI DE ÎNMATRICULARE, AȚI INTRODUS GREȘIT ALT NUMĂR ÎN APLICAȚIE(B 12 DML). VĂ RUGĂM CA PE VIITOR, PENTRU A EVITA SANCȚIONAREA PENTRU APELARE NEJUSTIFICATĂ SĂ VĂ ASIGURAȚI CĂ AȚI INTRODUS CORECT TOATE DATELE.</description>
   </item>
 </channel>
 </rss>

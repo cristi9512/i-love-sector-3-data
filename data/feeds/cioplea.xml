@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280319</link>
+    <guid isPermaLink="false">CAS-0280319</guid>
+    <pubDate>Sun, 13 Dec 2026 12:35:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zona de statioanare interzisa</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280318</link>
+    <guid isPermaLink="false">CAS-0280318</guid>
+    <pubDate>Sun, 13 Dec 2026 12:35:05 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Formulez prezenta sesizare cu privire la un grup format din mai multe persoane (însoțite de capră, instrumente de suflat și tobă) care se deplasează printre blocuri, generând zgomot foarte puternic și folosind petarde în spațiul public, în proximitatea autoturismelor parcate și a imobilelor de locuit.
+Menționez că aspectul sesizat vizează în mod special folosirea petardelor între blocuri, cu impact asupra liniștii locatarilor, a animalelor de companie și a siguranței în zona rezidențială.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280314</link>
     <guid isPermaLink="false">CAS-0280314</guid>
@@ -609,27 +626,6 @@ Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</d
     <description>Buna seara, pe str. Bogdan Gheorghe Tudor nu functioneaza iluminatul stradal. Va rog luati in considerare schimbarea becurilor sau identificarea problemei.
 Va multumesc, 
 Cu stima,</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279292</link>
-    <guid isPermaLink="false">CAS-0279292</guid>
-    <pubDate>Tue, 08 Dec 2026 17:36:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279277</link>
-    <guid isPermaLink="false">CAS-0279277</guid>
-    <pubDate>Tue, 08 Dec 2026 16:26:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor, autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>
 </channel>
 </rss>

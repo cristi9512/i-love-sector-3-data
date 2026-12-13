@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-13T12:30:52.539Z",
-  "lastChange": "2026-12-13T12:30:52.539Z",
+  "lastRun": "2026-12-13T12:45:39.487Z",
+  "lastChange": "2026-12-13T12:45:39.487Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2643,
-    "added": 4,
-    "updated": 1,
+    "fetched": 2804,
+    "added": 10,
+    "updated": 0,
     "removed": 0,
-    "changes": 1
+    "changes": 0
   },
   "totals": {
-    "incidents": 50893,
-    "open": 1915,
+    "incidents": 50903,
+    "open": 1925,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T12:30:52.539Z",
+    "asOf": "2026-12-13T12:45:39.487Z",
     "days": 30,
-    "open": 1915,
-    "total": 252,
+    "open": 1925,
+    "total": 253,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 54,
+        "open": 56,
         "n": 7
       },
       "3": {
@@ -69,7 +69,7 @@
       "10": {
         "name": "Străzi",
         "open": 305,
-        "n": 43
+        "n": 44
       },
       "11": {
         "name": "Parcuri",
@@ -113,12 +113,12 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 23,
+        "open": 24,
         "n": 2
       },
       "21": {
@@ -138,12 +138,12 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 9,
+        "open": 10,
         "n": 1
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 530,
+        "open": 535,
         "n": 2
       },
       "32": {
