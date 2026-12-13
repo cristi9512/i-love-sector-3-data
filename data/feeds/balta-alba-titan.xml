@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280264</link>
+    <guid isPermaLink="false">CAS-0280264</guid>
+    <pubDate>Sun, 13 Dec 2026 09:12:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280262</link>
     <guid isPermaLink="false">CAS-0280262</guid>
     <pubDate>Sun, 13 Dec 2026 09:00:58 GMT</pubDate>
@@ -563,14 +571,6 @@ Răspuns: ANALIZAND ASPECTELE SESIZATE DE CATRE DUMNEAVOASTRA, RESPECTIV FURT , 
     <pubDate>Fri, 11 Dec 2026 09:09:54 GMT</pubDate>
     <category>Spații verzi</category>
     <description>Buna ziua! Având in vedere lucrările de amenajare a aleilor si trotuarului din fata blocului H8 din Aleea Rotunda 2, pentru care va mulțumim, va rugam sa ne aveți in vedere cu refacerea gardului viu aferent blocului H8. De asemenea daca este posibil amenajarea unei parcări de biciclete (10-15 biciclete) pe terenul aferent blocului H8. Va mulțumim! Președinte Bloc H8, Laurentiu Tone!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279872</link>
-    <guid isPermaLink="false">CAS-0279872</guid>
-    <pubDate>Fri, 11 Dec 2026 09:08:35 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Pe Aleea Rotunda ati inceput lucrarile la trotuar dar pe strada Rotunda la numerele 2-4 nu vreti sa faceti nimic. Mereu ne amagiti ca o sa faceti dar de mai bine de 3 ani nu faceti nimic. De ce pe Aleea Rotunda se poate face trotuarul iar pe strada Rotunda 2-4 nu faceti nimic? Copii nostrii merg direct pe strada. Va rugam sa faceti un trotuar!!!</description>
   </item>
 </channel>
 </rss>
