@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280252</link>
+    <guid isPermaLink="false">CAS-0280252</guid>
+    <pubDate>Sun, 13 Dec 2026 07:42:58 GMT</pubDate>
+    <category>Străzi</category>
+    <description>​Vă aduc la cunoștință existența unei gropi periculoase în carosabil pe Strada Răcari, situată în dreptul magazinului Profi.
+​Având în vedere pericolul pe care această defecțiune a carosabilului îl reprezintă pentru participanții la trafic și riscul producerii unor accidente sau avarii, vă solicit să dispuneți intervenția de urgență pentru semnalizarea și remedierea acesteia.
+​Vă mulțumesc și aștept confirmarea înregistrării sesizării și a soluționării problemei.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280244</link>
     <guid isPermaLink="false">CAS-0280244</guid>
@@ -620,16 +630,6 @@ Răspuns: Buna seara,
 La data si ora efectuarii verificarilor, la adresa indicata, aspectele sesizate nu se confirma, nefiind depistate zgomote or alte actiuni menite sa tulbure linistea locatarilor.
 Pentru o mai buna operativitate, va recomandam sa apelati Serv.Dispecerat al DGPLS3, la numarul 021.9543, disponibil 24/24, atunci cand aspectele sesizate sunt in desfasurare, astfel incat politistii locali sa poata constata cu propriile simturi si sa dispuna masurile legale in consecinta, conform LG.61/1991.
 Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279199</link>
-    <guid isPermaLink="false">CAS-0279199</guid>
-    <pubDate>Tue, 08 Dec 2026 10:21:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe loc nenominal si nemutata de peste 30 zile
-
-Răspuns: In urma verificarilor, autoturismul in cauza a fost identificat in locatie, acesta nu prezinta urme de stationare indelungata, detine autorizatie loc nenominal, fapt pentru care nu se pot lua masuri impotriva acestuia.</description>
   </item>
 </channel>
 </rss>

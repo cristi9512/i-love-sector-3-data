@@ -8479,3 +8479,6 @@
 {"at":"2026-12-13T07:15:39.598Z","ticket":"CAS-0280235","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T07:15:39.598Z","ticket":"CAS-0280235","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
 {"at":"2026-12-13T07:15:39.598Z","ticket":"CAS-0280235","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA,LA MOMENTUL VERIFICARII NU AU FOST DEPISTATI CÂINI PE STRADA.AM TRANSMIS ASPECTELE SEMNALATE DE DUMNEAVOASTRA LA DIRECTIA DE SALUBRITATE A SECTORULUI 3 PENTRUA SALUBRIZA STRADA.ZONA VA RAMANE IN ATENTIA POLITIEI LOCALE SECTOR 3."}
+{"at":"2026-12-13T07:45:39.344Z","ticket":"CAS-0280248","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T07:45:39.344Z","ticket":"CAS-0280248","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T07:45:39.344Z","ticket":"CAS-0280248","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA,NUMARUL DE INMATRICULARE MENTIONAT IN SESIZARE ESTE GRESIT,IAR AUTO DETINE AUTORIZATIE DE PARCARE PE LOC NENOMINAL IN ZONA UNDE SE AFLĂ PARCAT."}
