@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280460</link>
+    <guid isPermaLink="false">CAS-0280460</guid>
+    <pubDate>Sun, 13 Dec 2026 21:00:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar CL12HUH</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280459</link>
+    <guid isPermaLink="false">CAS-0280459</guid>
+    <pubDate>Sun, 13 Dec 2026 20:59:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280457</link>
+    <guid isPermaLink="false">CAS-0280457</guid>
+    <pubDate>Sun, 13 Dec 2026 20:55:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280447</link>
     <guid isPermaLink="false">CAS-0280447</guid>
@@ -522,38 +546,6 @@ Strada Cozla , nr 6, bloc a8 , scara 4 , loc de parcare nr 17 si nr 18 !Va mulț
     <pubDate>Sat, 12 Dec 2026 08:16:45 GMT</pubDate>
     <category>Rampe de acces persoane cu dizabilitati</category>
     <description>rampa de acces trotuar blocata</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280060</link>
-    <guid isPermaLink="false">CAS-0280060</guid>
-    <pubDate>Sat, 12 Dec 2026 07:44:31 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>buna ziua , pe aleea Budacu cu str Războieni în parcul Diham la reabilitarea blocului M5 muncitori au împrejmuit o parte din parc și au avut acolo materiale de construcții, blocul s a finalizat și zona a rămas încercuită și plină de resturi de materiale de constructii, gardul parculetului este scos ..nu a mai amenajat cum era după finalizarea lucrărilor. mulțumesc</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280058</link>
-    <guid isPermaLink="false">CAS-0280058</guid>
-    <pubDate>Sat, 12 Dec 2026 07:36:11 GMT</pubDate>
-    <category>Străzi</category>
-    <description>bună ziua!
-de câteva zile, in Aleea Postavarul  nr 4, se lucreaza la trasarea unor trotuare.
-Nu sunt inginer constructor, dar sunt șofer și nu înțeleg de ce a trebuit sa se construiască o &quot; insula ptr containere&quot; in sosea.
-Vizibilitatea , ptr a iesi din alee , va fi obturata de acele containere, când se va face curba spre stânga.
-Înainte ridicați mașinile parcate pe colt,  sau puneati in parbrize înștiințări prin care aduceți la cunoștință ca nu au parcat regulamentar, dar una era înălțimea unui autoturism și alta înălțimea clopoteilor care urmează sa fie amplasati in intersecție.
-Exista avize de construcție ptr aceste modificări?
-Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280032</link>
-    <guid isPermaLink="false">CAS-0280032</guid>
-    <pubDate>Sat, 12 Dec 2026 00:36:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 03.00 ,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
   </item>
 </channel>
 </rss>

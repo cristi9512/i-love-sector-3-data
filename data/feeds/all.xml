@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280460</link>
+    <guid isPermaLink="false">CAS-0280460</guid>
+    <pubDate>Sun, 13 Dec 2026 21:00:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar CL12HUH</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280459</link>
+    <guid isPermaLink="false">CAS-0280459</guid>
+    <pubDate>Sun, 13 Dec 2026 20:59:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280458</link>
+    <guid isPermaLink="false">CAS-0280458</guid>
+    <pubDate>Sun, 13 Dec 2026 20:58:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>IS 18 TPL  ocupa deja de cateva zile un loc de parcare nenominal din parcarea mare dintre blocurile A5/A12 si A16 de pe Anastasie Panu 6</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280457</link>
+    <guid isPermaLink="false">CAS-0280457</guid>
+    <pubDate>Sun, 13 Dec 2026 20:55:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280456</link>
     <guid isPermaLink="false">CAS-0280456</guid>
@@ -476,42 +508,6 @@ Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</descripti
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AI INTRODUS IN MOD ERONAT NUMARUL DE INMATRICULARE .PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE EXISTA AUTORIZATIE VALABILA. VA RUGAM SA ACORDATI MAI MULTA ATENTIE VIITOARELOR SESIZARI DEOARECE RISCATI SA FITI SANCTIONAT CF. LG. 61/1991 PENTRU SOLICITAEA NEJUSTIFICATA A ORGANELOR DE ORDINE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280400</link>
-    <guid isPermaLink="false">CAS-0280400</guid>
-    <pubDate>Sun, 13 Dec 2026 16:38:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze.
-Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280399</link>
-    <guid isPermaLink="false">CAS-0280399</guid>
-    <pubDate>Sun, 13 Dec 2026 16:37:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze.
-Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280398</link>
-    <guid isPermaLink="false">CAS-0280398</guid>
-    <pubDate>Sun, 13 Dec 2026 16:35:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe colțuri. Îngreunează virajele la ieșire/intrare pe adiacente.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280397</link>
-    <guid isPermaLink="false">CAS-0280397</guid>
-    <pubDate>Sun, 13 Dec 2026 16:29:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua. Dl costel iar depoziteaza gunoaie la coltul strazii. Dl locuieste la ceaus radu nr 2, ap 1.
-
-Va multumesc</description>
   </item>
 </channel>
 </rss>
