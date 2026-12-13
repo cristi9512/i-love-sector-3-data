@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280463</link>
+    <guid isPermaLink="false">CAS-0280463</guid>
+    <pubDate>Sun, 13 Dec 2026 22:23:53 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Masina parasita de cel puțin 3-4 luni de zile, fara RCA si fara grija zilelor de curatenie parcari fic intre doua blocuri pe o cale de acces de la parcari.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280453</link>
     <guid isPermaLink="false">CAS-0280453</guid>
@@ -569,16 +577,6 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE
     <pubDate>Sat, 12 Dec 2026 05:24:45 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Deseuri pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280044</link>
-    <guid isPermaLink="false">CAS-0280044</guid>
-    <pubDate>Sat, 12 Dec 2026 05:23:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza coborarea de pe trotuar
-
-Răspuns: Verificare constatare sesizarea nu se mai confirmă,au fost efectuate planse foto.</description>
   </item>
 </channel>
 </rss>

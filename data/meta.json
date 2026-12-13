@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-13T22:15:48.226Z",
-  "lastChange": "2026-12-13T22:15:48.226Z",
+  "lastRun": "2026-12-13T22:30:51.961Z",
+  "lastChange": "2026-12-13T22:30:51.961Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2422,
+    "fetched": 2486,
     "added": 1,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 51040,
-    "open": 2003,
+    "incidents": 51041,
+    "open": 2004,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T22:15:48.226Z",
+    "asOf": "2026-12-13T22:30:51.961Z",
     "days": 30,
-    "open": 2003,
+    "open": 2004,
     "total": 256,
     "byCategory": {
       "2": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 36,
+        "open": 37,
         "n": 0
       },
       "17": {

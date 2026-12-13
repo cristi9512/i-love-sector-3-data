@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280463</link>
+    <guid isPermaLink="false">CAS-0280463</guid>
+    <pubDate>Sun, 13 Dec 2026 22:23:53 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Masina parasita de cel puțin 3-4 luni de zile, fara RCA si fara grija zilelor de curatenie parcari fic intre doua blocuri pe o cale de acces de la parcari.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280462</link>
     <guid isPermaLink="false">CAS-0280462</guid>
@@ -493,17 +501,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFIC
     <pubDate>Sun, 13 Dec 2026 16:53:43 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280403</link>
-    <guid isPermaLink="false">CAS-0280403</guid>
-    <pubDate>Sun, 13 Dec 2026 16:49:34 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>In data de 30.10.2026 am scris o solicitare referitoare de 1 arbore uscat la care am primit raspuns ca a fost trimisa factorilor responsabili dar arborele nu a fost taiat nici pana acum.
-In urma vanturilor puternice din decembrie o creanga s-a rupt si a cazut in parcare.
-Revin cu solicitarea: 
-La adresa Intrarea Badeni 9, in curtea Termoenertica sectia Titan, sunt cel putin 2 arbori complet uscati care risca sa cada la vant peste masinile din parcare. va rog sa luati masuri sa fie taiati.</description>
   </item>
 </channel>
 </rss>
