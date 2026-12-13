@@ -8585,3 +8585,6 @@
 {"at":"2026-12-13T15:45:38.517Z","ticket":"CAS-0280384","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T15:45:38.517Z","ticket":"CAS-0280384","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T15:45:38.517Z","ticket":"CAS-0280384","field":"reply","from":"","to":"Nespecificat Registratura AUTO IN CAUZA ARE ACHITAT TARIF ORAR"}
+{"at":"2026-12-13T16:15:37.596Z","ticket":"CAS-0280336","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T16:15:37.596Z","ticket":"CAS-0280336","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T16:15:37.596Z","ticket":"CAS-0280336","field":"reply","from":"","to":"Nespecificat Registratura La momentul verificarii, autoturismul in cauza, nu se  mai afla in locatie!"}
