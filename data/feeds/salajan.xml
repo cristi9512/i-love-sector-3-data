@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280446</link>
+    <guid isPermaLink="false">CAS-0280446</guid>
+    <pubDate>Sun, 13 Dec 2026 19:45:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar (PH 25 YET, B 500 MPC) (punct de reper intersectia dintre Str. Becaței si Bd. 1 Decembrie 1918)</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280429</link>
     <guid isPermaLink="false">CAS-0280429</guid>
@@ -549,14 +557,6 @@ Răspuns: ASA CUM AM DISCUTAT CU DUMNEAVOASTRA , FIIND VORBA DE ACTE DE VANDALIS
     <description>comert stradal neautorizat
 
 Răspuns: La fata locului a fost depistata o persoana de sex femeiesc ce comercializa produse textile , in cauza au fost luate masurile legale ce se impun .</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279860</link>
-    <guid isPermaLink="false">CAS-0279860</guid>
-    <pubDate>Fri, 11 Dec 2026 07:56:20 GMT</pubDate>
-    <category>Altele</category>
-    <description>In data de 11.11.2026 am depus o sesizare (nr. 424660) referitor la sapatura aceasta abandonata si azi sesizarea apare ca si rezolvata ceea ce nu corespunde realitatii din poza anexata</description>
   </item>
 </channel>
 </rss>

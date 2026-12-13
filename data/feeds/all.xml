@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280446</link>
+    <guid isPermaLink="false">CAS-0280446</guid>
+    <pubDate>Sun, 13 Dec 2026 19:45:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar (PH 25 YET, B 500 MPC) (punct de reper intersectia dintre Str. Becaței si Bd. 1 Decembrie 1918)</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280445</link>
+    <guid isPermaLink="false">CAS-0280445</guid>
+    <pubDate>Sun, 13 Dec 2026 19:42:01 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar (CT 17 UMF)</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280444</link>
     <guid isPermaLink="false">CAS-0280444</guid>
@@ -507,23 +523,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO B911EPR CE FA
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280386</link>
-    <guid isPermaLink="false">CAS-0280386</guid>
-    <pubDate>Sun, 13 Dec 2026 15:48:03 GMT</pubDate>
-    <category>Altele</category>
-    <description>iluminatul public nu funcționează pe strada Balta Arin si Balta Albina din sectorul 3 de aproximativ 10 zile. este complet bezna!
-luați masuri!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280385</link>
-    <guid isPermaLink="false">CAS-0280385</guid>
-    <pubDate>Sun, 13 Dec 2026 15:39:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Se parcheaza pe strada si este un chin sa mai circuli avand in vedere ca nu e sens unic</description>
   </item>
 </channel>
 </rss>
