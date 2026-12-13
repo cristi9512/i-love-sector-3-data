@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280299</link>
+    <guid isPermaLink="false">CAS-0280299</guid>
+    <pubDate>Sun, 13 Dec 2026 11:58:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280290</link>
     <guid isPermaLink="false">CAS-0280290</guid>
@@ -564,20 +572,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora  17:40 , îns
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 17:34 însă, autoturismul în cauză nu a mai fost identificat în locație.
 </description>
-  </item>
-  <item>
-    <title>Spații verzi · Declinat competenţa · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279695</link>
-    <guid isPermaLink="false">CAS-0279695</guid>
-    <pubDate>Thu, 10 Dec 2026 11:52:41 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua! In cadrul unor lucrari de remediere a unor avarii, cei de la Radet au scos un copac din radacini. Va rog sa verificati situatia si sa le aduceti la cunostinta ca acest gen de defrisari se fac doar cu autorizatie de la PMB. Rog si sa le spuneti sa aduca la starea initiala sau sa planteze alt copac dupa terminarea lucrarilor.
-
-Răspuns: Trimis raspuns Bună ziua,
-Vă informăm că aspectele semnalate privind îndepărtarea arborelui, obținerea autorizațiilor necesare pentru efectuarea lucrărilor și refacerea amplasamentului exced competențelor Direcției Generale de Salubritate Sector 3.
-În acest sens, vă recomandăm să vă adresați direct operatorului care a executat lucrările de remediere a avariei, respectiv RADET/terțul executant, pentru clarificarea situației și dispunerea măsurilor necesare privind refacerea amplasamentului și, după caz, replantarea unui arbore.
-
-Vă mulțumim pentru înțelegere. </description>
   </item>
 </channel>
 </rss>
