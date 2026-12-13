@@ -7,11 +7,21 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280248</link>
+    <guid isPermaLink="false">CAS-0280248</guid>
+    <pubDate>Sun, 13 Dec 2026 06:56:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280247</link>
     <guid isPermaLink="false">CAS-0280247</guid>
     <pubDate>Sun, 13 Dec 2026 06:16:44 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -588,14 +598,6 @@ Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, nu a fost depistata persoana cu semnalmentele oferite, locatia va ramane in monitorizare, deasemenea
 am transmis catre serviciul abilitat in vederea remedierii  situatiei.
 </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280188</link>
-    <guid isPermaLink="false">CAS-0280188</guid>
-    <pubDate>Sat, 12 Dec 2026 15:43:48 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Lipsa iluminat stradal</description>
   </item>
 </channel>
 </rss>

@@ -8470,3 +8470,6 @@
 {"at":"2026-12-13T02:45:41.800Z","ticket":"CAS-0280245","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T02:45:41.800Z","ticket":"CAS-0280245","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T02:45:41.800Z","ticket":"CAS-0280245","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR AUTOTURISMUL FIGUREAZA PARCAT PE  UN LOC DE PARCARE NOMINAL-NR 1"}
+{"at":"2026-12-13T07:01:10.109Z","ticket":"CAS-0280247","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T07:01:10.109Z","ticket":"CAS-0280247","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-13T07:01:10.109Z","ticket":"CAS-0280247","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M."}

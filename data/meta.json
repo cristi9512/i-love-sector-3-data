@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-13T06:30:51.651Z",
-  "lastChange": "2026-12-13T06:30:51.651Z",
+  "lastRun": "2026-12-13T07:01:10.109Z",
+  "lastChange": "2026-12-13T07:01:10.109Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2576,
+    "fetched": 2586,
     "added": 1,
-    "updated": 0,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 3
   },
   "totals": {
-    "incidents": 50826,
+    "incidents": 50827,
     "open": 1865,
     "months": [
       "2026-05",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T06:30:51.651Z",
+    "asOf": "2026-12-13T07:01:10.109Z",
     "days": 30,
     "open": 1865,
-    "total": 247,
+    "total": 248,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -49,7 +49,7 @@
       "5": {
         "name": "Taxe şi impozite",
         "open": 136,
-        "n": 109
+        "n": 110
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
