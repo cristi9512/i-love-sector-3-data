@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280450</link>
+    <guid isPermaLink="false">CAS-0280450</guid>
+    <pubDate>Sun, 13 Dec 2026 20:12:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Este un bmw stationat aici în fata trecerii de pietoni, foarte riscant pt pietoni...</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280449</link>
+    <guid isPermaLink="false">CAS-0280449</guid>
+    <pubDate>Sun, 13 Dec 2026 20:10:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280448</link>
     <guid isPermaLink="false">CAS-0280448</guid>
     <pubDate>Sun, 13 Dec 2026 19:59:36 GMT</pubDate>
@@ -503,22 +519,6 @@ Pe strada Motilor 12A in urma lucrarilor de modernizare trotuar, echipa de monta
     <pubDate>Sun, 13 Dec 2026 16:19:41 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280390</link>
-    <guid isPermaLink="false">CAS-0280390</guid>
-    <pubDate>Sun, 13 Dec 2026 16:17:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280389</link>
-    <guid isPermaLink="false">CAS-0280389</guid>
-    <pubDate>Sun, 13 Dec 2026 16:16:56 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara. Domnul costel de la  Ceaus radu nr 2, apartament nr 1, a depozitat 3 saci negrii, incepand cu orele 17:48. Va rog luati atitudine. Va multumesc</description>
   </item>
 </channel>
 </rss>
