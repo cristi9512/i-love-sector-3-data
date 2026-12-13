@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280412</link>
+    <guid isPermaLink="false">CAS-0280412</guid>
+    <pubDate>Sun, 13 Dec 2026 17:25:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280402</link>
     <guid isPermaLink="false">CAS-0280402</guid>
@@ -599,14 +607,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <description>Bună ziua , am făcut o sesizare  pe 09.12 2026 cu privire la un loc de parcare nenominal (B8), ocupat de o mașină care nu a achitat tarif orar , două ore mai târziu poliția locală a venit și l-a amendat , până aici este ok , numai ca acest șofer și-a ridicat amenda din geam și și-a pus o prelata pe mașina , în continuare locul este ocupat abuziv, adresa este  str laborator nr 125-127 in spatele blocului
 
 Răspuns: ASPECTELE SESIZATE SE CONFIRMA, AUTOTURISMUL IN CAUZA NU DETINE AUTORIZATIE PENTRU LOC DE PARCARE NENOMINAL SI NU A ACHITAT TARIFUL ORAR AFERENT, MOTIV PENTRU CARE A FOST INTOCMITA DOCUMENTATIA CONFORM HCLS 346/2022 IN VEDEREA SANCTIONARII.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279663</link>
-    <guid isPermaLink="false">CAS-0279663</guid>
-    <pubDate>Thu, 10 Dec 2026 09:39:55 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua. Reprezint asociatia de proprietari bloc b6 strada Tomis 2. VA rugam sa ne ajutati si sa anuntati sa intervina pentru a repara iluminarea publica de langa blocul nostru. Mai exact doi stalpi nu mai lumineaza si sunt foarte utili pentru parcare si aleea de acces catre bloc. Un stalp este situat in capatul infundat al parcarii si altul se afla pe aleea de langa spatuil verde al blocului care ajuta iluminare pe o zona mare . Va multumim pentru intelegere si colaborare. Cu stima , presedinte Mihailescu Adrian.</description>
   </item>
 </channel>
 </rss>
