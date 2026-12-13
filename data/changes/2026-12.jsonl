@@ -8575,3 +8575,10 @@
 {"at":"2026-12-13T15:15:53.745Z","ticket":"CAS-0280344","field":"status","from":"O","to":"C"}
 {"at":"2026-12-13T15:15:53.745Z","ticket":"CAS-0280344","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-13T15:15:53.745Z","ticket":"CAS-0280344","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DVS. A FOST VERIFICATA LA ORELE 17.05 , AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA LA FATA LOCULUI."}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280377","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280364","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280364","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280364","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280289","field":"status","from":"O","to":"C"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280289","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-13T15:30:52.323Z","ticket":"CAS-0280289","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE"}

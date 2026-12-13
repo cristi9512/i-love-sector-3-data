@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280383</link>
+    <guid isPermaLink="false">CAS-0280383</guid>
+    <pubDate>Sun, 13 Dec 2026 15:29:01 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua,
+
+Vă sesizez faptul că mai multe autoturisme sunt parcate pe carosabil și pe trotuar, îngreunând atât circulația autovehiculelor, cât și deplasarea pietonilor.
+
+Totodată, modul în care sunt parcate aceste autoturisme poate îngreuna accesul autospecialelor de intervenție în caz de urgență.
+
+Vă rog să verificați situația la fața locului, să dispuneți măsurile legale care se impun și să asigurați eliberarea carosabilului și a trotuarului.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280372</link>
     <guid isPermaLink="false">CAS-0280372</guid>
@@ -580,16 +596,6 @@ Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEG
     <description>Muzica foarte tare de la targul de Craciun parcul IOR zona Globul Pamantesc, se aude la blocurile de vis a vi, DORIM LINISTE!
 
 Răspuns: AM PRELUAT SESIZAREA DUMNEVOASTRA ,ORELE 23.10.IN URMA VERIFICARILOR EFECTUATE IN LOCATIE NU S-AU MAI CONFIRMAT CELE RECLAMATE ,RESPECTIV TULBURAREA LINISTIIAM PUBLICE.ZONA VA RAMANE IN ATENTIA POITISTILOR LOCALI DIN CADRUL DIRECTIEI ORDINE PUBLICA SI CONTROL.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279963</link>
-    <guid isPermaLink="false">CAS-0279963</guid>
-    <pubDate>Fri, 11 Dec 2026 16:39:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR, AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</description>
   </item>
 </channel>
 </rss>
