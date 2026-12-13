@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280255</link>
+    <guid isPermaLink="false">CAS-0280255</guid>
+    <pubDate>Sun, 13 Dec 2026 07:52:54 GMT</pubDate>
+    <category>Altele</category>
+    <description>Auto parcat pe loc hașurat</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280233</link>
     <guid isPermaLink="false">CAS-0280233</guid>
@@ -572,14 +580,6 @@ Vă mulțumim!</description>
 
 Răspuns: 05:22 Verificare sesizare infocet nr 460394/10.12.2026, lipsa poza cu auto in cauza, motiv pentru care nu se pot lua masuri de serviciu.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279545</link>
-    <guid isPermaLink="false">CAS-0279545</guid>
-    <pubDate>Wed, 09 Dec 2026 17:45:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Chear daca este o masina mica tot prost este parcata si nu te poti asigura cum trebuie,rog sa luati masurile legale sa nu se mai parcheze in coltul intersectiei si sa putem sa ne asiguram cum trebuie</description>
   </item>
 </channel>
 </rss>
