@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Lipscani</description>
   <language>ro</language>
   <item>
+    <title>Spații Comerciale · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280464</link>
+    <guid isPermaLink="false">CAS-0280464</guid>
+    <pubDate>Sun, 13 Dec 2026 22:49:05 GMT</pubDate>
+    <category>Spații Comerciale</category>
+    <description>Sesizare privind desfășurarea activității fără autorizație de funcționare valabilă
+
+Solicit verificarea situației autorizației de funcționare pentru restaurantul Beirut Deli, administrat de GENERAL PROJECTS EXIM S.R.L. (CUI RO5603452), situat în București, Sectorul 3, strada Covaci nr. 5.
+
+Din informațiile pe care le dețin, autorizația de funcționare a restaurantului a expirat și nu a fost reînnoită, deși activitatea comercială continuă.
+
+Vă rog să verificați valabilitatea autorizației, data expirării acesteia și dacă societatea deține în prezent toate documentele necesare desfășurării activității de alimentație publică.
+
+În cazul în care se confirmă desfășurarea activității fără autorizație valabilă, solicit aplicarea măsurilor legale, inclusiv suspendarea activității, dacă sunt îndeplinite condițiile prevăzute de lege.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Lipscani</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280273</link>
     <guid isPermaLink="false">CAS-0280273</guid>
@@ -842,16 +858,6 @@ Răspuns: Aspectele semnalate au fost luate in considerare. Vom efectua verifica
     <description>Autovehicule si o duba parcate ilegal pe trotuar, ca in fiecare zi si pietonii nu au pe unde circula.
 
 Răspuns: Aspectele semnalate au fost luate in considerare. Vom efectua verificarile necesare si vom dispune masurile corespunzatoare, in functie de cele constatate</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Declinat competenţa · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0268021</link>
-    <guid isPermaLink="false">CAS-0268021</guid>
-    <pubDate>Tue, 20 Oct 2026 04:48:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina abandonata pe domeniul public de peste 9 luni de zile. Rotile desumflate, fara rca valabil. TR 80 ADY. Masina se afla pe calea Mosilor nr.90
-
-Răspuns: Auto  reclamat  se afla  in  zona   administrata  de catre  Primaria Capitalei - Politia Locala a Municipiului Bucuresti -   Parcarea Publica  o administreaza  PLMB au competenta  pe  zona respectiva </description>
   </item>
 </channel>
 </rss>

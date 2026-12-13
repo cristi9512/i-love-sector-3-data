@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Spații Comerciale · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280464</link>
+    <guid isPermaLink="false">CAS-0280464</guid>
+    <pubDate>Sun, 13 Dec 2026 22:49:05 GMT</pubDate>
+    <category>Spații Comerciale</category>
+    <description>Sesizare privind desfășurarea activității fără autorizație de funcționare valabilă
+
+Solicit verificarea situației autorizației de funcționare pentru restaurantul Beirut Deli, administrat de GENERAL PROJECTS EXIM S.R.L. (CUI RO5603452), situat în București, Sectorul 3, strada Covaci nr. 5.
+
+Din informațiile pe care le dețin, autorizația de funcționare a restaurantului a expirat și nu a fost reînnoită, deși activitatea comercială continuă.
+
+Vă rog să verificați valabilitatea autorizației, data expirării acesteia și dacă societatea deține în prezent toate documentele necesare desfășurării activității de alimentație publică.
+
+În cazul în care se confirmă desfășurarea activității fără autorizație valabilă, solicit aplicarea măsurilor legale, inclusiv suspendarea activității, dacă sunt îndeplinite condițiile prevăzute de lege.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280463</link>
     <guid isPermaLink="false">CAS-0280463</guid>
@@ -493,14 +509,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA NU ESTE INSOTITA DE FOTOGRAFII .VA RUGAM SA RE
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280404</link>
-    <guid isPermaLink="false">CAS-0280404</guid>
-    <pubDate>Sun, 13 Dec 2026 16:53:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
