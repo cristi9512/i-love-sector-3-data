@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280277</link>
+    <guid isPermaLink="false">CAS-0280277</guid>
+    <pubDate>Sun, 13 Dec 2026 10:42:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280269</link>
     <guid isPermaLink="false">CAS-0280269</guid>
@@ -14,12 +22,14 @@
     <description>cos de gunoi aruncat pe gheata lacului in zona Insulei Câinilor, partea dinspre pod.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280264</link>
     <guid isPermaLink="false">CAS-0280264</guid>
     <pubDate>Sun, 13 Dec 2026 09:12:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO A FOST GASIT IN LOCATIE ,A FOST SANCTIONAT CONTRAVENTIONAL CONDUCATORUL AUTO</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -565,14 +575,6 @@ Răspuns: ANALIZAND ASPECTELE SESIZATE DE CATRE DUMNEAVOASTRA, RESPECTIV FURT , 
     <pubDate>Fri, 11 Dec 2026 09:11:36 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Strada Rotunda nr 2 ne-ati promis trotuar. V-am scris nenumarate solicitari si am prikit acelasi raspuns ca veti face. Acum ati inceput lucrarile pe partea opusa a blocului la trotuar pe Aleea Rotunda dar nu si la noi. Va rugam sa veniti si pe partea cealalta a blocului si sa faceti trotuarul cu pavele asa cum ati facut peste tot.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279874</link>
-    <guid isPermaLink="false">CAS-0279874</guid>
-    <pubDate>Fri, 11 Dec 2026 09:10:11 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua! Având in vedere lucrările de amenajare a aleilor si trotuarului din fata blocului H8 din Aleea Rotunda 2, pentru care va mulțumim, va rugam sa ne aveți in vedere cu refacerea gardului viu aferent blocului H8. De asemenea daca este posibil amenajarea unei parcări de biciclete (10-15 biciclete) pe terenul aferent blocului H8. Va mulțumim! Președinte Bloc H8, Laurentiu Tone!</description>
   </item>
 </channel>
 </rss>
