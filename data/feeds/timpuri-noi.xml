@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280330</link>
+    <guid isPermaLink="false">CAS-0280330</guid>
+    <pubDate>Sun, 13 Dec 2026 13:15:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280329</link>
+    <guid isPermaLink="false">CAS-0280329</guid>
+    <pubDate>Sun, 13 Dec 2026 13:15:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280298</link>
     <guid isPermaLink="false">CAS-0280298</guid>
@@ -586,27 +602,6 @@ reorientarea ori ecranarea corpurilor de iluminat, astfel încât lumina să nu 
 Anexez două fotografii făcute din balconul apartamentului, pe care se văd stâlpul și poziția lui față de bloc.
 
 Vă mulțumesc pentru atenție și aștept, vă rog, răspunsul dumneavoastră în termenul legal.</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279389</link>
-    <guid isPermaLink="false">CAS-0279389</guid>
-    <pubDate>Wed, 09 Dec 2026 07:31:26 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Morarilor la numarul 4 este un indicator cu parcare de resedinta insa locurile din fata acestuia sunt marcate cu galben cu indicatorul A8.
-
-Imi puteti spune daca pot parca pe aceste locuri in cazul in care am un abonament valabil achizitonat? Daca nu, puteti lamuri va rog situatia? Aceasta creaza confuzie in cazul soferilor. Multumesc
-
-Răspuns: Trimis raspuns E-MAIL Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279386</link>
-    <guid isPermaLink="false">CAS-0279386</guid>
-    <pubDate>Wed, 09 Dec 2026 07:07:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>buna ziua, 
-in fiecare dimineata si seara pe strada Vlaicu voda, tronsonul dintre str. Foisorului si Anqstqsie Panu,se parcheaza ilegal si nu pot trece 2 masini. ori marcati ca locuri de parcare stanga/dreapta si faceti sens unic, ori aplicati amenzi si ridicati masini.</description>
   </item>
 </channel>
 </rss>
