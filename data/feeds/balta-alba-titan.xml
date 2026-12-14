@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280672</link>
+    <guid isPermaLink="false">CAS-0280672</guid>
+    <pubDate>Mon, 14 Dec 2026 18:30:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280671</link>
+    <guid isPermaLink="false">CAS-0280671</guid>
+    <pubDate>Mon, 14 Dec 2026 18:28:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280667</link>
+    <guid isPermaLink="false">CAS-0280667</guid>
+    <pubDate>Mon, 14 Dec 2026 18:19:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280629</link>
     <guid isPermaLink="false">CAS-0280629</guid>
@@ -538,36 +562,6 @@ Susțin organizarea evenimentelor comunitare, însă acestea nu trebuie să se d
     <pubDate>Sat, 12 Dec 2026 16:49:50 GMT</pubDate>
     <category>Mediu/Calitatea Aerului</category>
     <description>Angajatii primariei fac focul in spatiul de joaca pentru copii sa topeasca nu stiu ce materiale si ne baga funingine si fum in case. Avem plamanii plini de fum de mai bine de 4 zile. Priviti in poza cum fumul negru se ridica din zona unde acestia tipesc smoala sau tartan.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280199</link>
-    <guid isPermaLink="false">CAS-0280199</guid>
-    <pubDate>Sat, 12 Dec 2026 16:23:03 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Se arunca cu petarde in parcul IOR, cei cate arunca au coborat pe langa lac, inspre insula pensionarilor
-
-Răspuns: IN URMA VERIFICARILOR EFECUATE NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280177</link>
-    <guid isPermaLink="false">CAS-0280177</guid>
-    <pubDate>Sat, 12 Dec 2026 14:36:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280172</link>
-    <guid isPermaLink="false">CAS-0280172</guid>
-    <pubDate>Sat, 12 Dec 2026 14:13:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: DIN FOTOGRAFIA ATASATA NU REIESE FAPTUL CA AUTOTURISMUL SE AFLA PE UN LOC DE PARCARE. VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE SI SA VA ASIGURATI CA AUTOTURISMUL SE AFLA PE UN LOC DE PARCARE.</description>
   </item>
 </channel>
 </rss>
