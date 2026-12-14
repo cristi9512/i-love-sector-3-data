@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280487</link>
+    <guid isPermaLink="false">CAS-0280487</guid>
+    <pubDate>Mon, 14 Dec 2026 07:14:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>În bateria cu codul 275_2 aflată pe strada Fizicienilor nr. 3, în vecinătatea blocului D3B se obișnuiește să se parcheze pe lângă gardul care înconjoară spațiul verde, pe locuri care nu sunt amenajate ca locuri de parcare. De asemenea, pe latura cu strada, în fața locului 14. Staționarea acestor mașini împiedică efectuarea manevrelor de intrare și ieșire din parcare pentru cei care au locurile plătite. Eu am locul de parcare nr. 10 și, din cauza situațiilor create de diverși cetățeni care aleg să parcheze neregulamentar, uneori nu pot intra și ieși de pe locul meu de parcere. În consecință, vă rog să dispuneți măsurile legale și să montați pe gardul respectiv plăcuțe de avertizare că acele mașini pot fi ridicate. Mulțumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280476</link>
     <guid isPermaLink="false">CAS-0280476</guid>
@@ -623,16 +631,6 @@ Răspuns: LA MOMENTU VERIFICARII,AUTO IN CAUZA,NU SE AFLA  IN LOCATIE</descripti
 Va rugam sa introduceti strada Drumetului intr-un program de salubrizare recurent. Strada este plina de gunoaie si vegetatie uscata ( buruieni si frunze uscate). Am mai sesizat acest aspect in trecut, nu se face curatenie pe aceasta strada. 
 Va rugam sa asigurati curatenia.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279708</link>
-    <guid isPermaLink="false">CAS-0279708</guid>
-    <pubDate>Thu, 10 Dec 2026 13:22:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: POZA NECLONCUDENTA</description>
   </item>
 </channel>
 </rss>
