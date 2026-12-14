@@ -9088,3 +9088,7 @@
 {"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , AUTOTURISMUL LA CARE FACETI REFERIRE, NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
+{"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280587","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , AUTOTURISMUL LA CARE FACETI REFERIRE, NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
