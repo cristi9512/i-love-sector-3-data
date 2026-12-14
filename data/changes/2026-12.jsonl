@@ -9422,3 +9422,7 @@
 {"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DVS , VEHICULUL RECLAMAT A FOST GASIT IN LOCATIE , URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII ."}
+{"at":"2026-12-14T21:01:09.787Z","ticket":"CAS-0280706","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-14T21:01:09.787Z","ticket":"CAS-0280638","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T21:01:09.787Z","ticket":"CAS-0280638","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T21:01:09.787Z","ticket":"CAS-0280638","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 22:57, însă, autoturismul în cauză nu a mai fost identificat în locație."}
