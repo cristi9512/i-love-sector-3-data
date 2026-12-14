@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280685</link>
+    <guid isPermaLink="false">CAS-0280685</guid>
+    <pubDate>Mon, 14 Dec 2026 19:06:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280684</link>
+    <guid isPermaLink="false">CAS-0280684</guid>
+    <pubDate>Mon, 14 Dec 2026 19:04:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280683</link>
+    <guid isPermaLink="false">CAS-0280683</guid>
+    <pubDate>Mon, 14 Dec 2026 19:03:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280681</link>
     <guid isPermaLink="false">CAS-0280681</guid>
     <pubDate>Mon, 14 Dec 2026 19:00:39 GMT</pubDate>
@@ -43,12 +67,14 @@ mi.iordan@yahoo.com
 0721056784</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280618</link>
     <guid isPermaLink="false">CAS-0280618</guid>
     <pubDate>Mon, 14 Dec 2026 16:04:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.</description>
   </item>
   <item>
     <title>Altele · În lucru · Dristor</title>
@@ -561,33 +587,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu 
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279945</link>
-    <guid isPermaLink="false">CAS-0279945</guid>
-    <pubDate>Fri, 11 Dec 2026 15:33:29 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>amasini staționate neregulamentar pe locurile persoanelor cu dizabilitati, parcarea supermarket mega image dristor, camil ressu 7. va rog sa luati masuri.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279939</link>
-    <guid isPermaLink="false">CAS-0279939</guid>
-    <pubDate>Fri, 11 Dec 2026 15:10:03 GMT</pubDate>
-    <category>Străzi</category>
-    <description>La colțul blocului 42, sc.2, în zona garajelor din str.Racari Nr.10A (lângă indicatorul rutier Sens unic), este un canal înfundat cu pământ.
-Va rog să apelați la Apa Nova pentru desfundarea.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279905</link>
-    <guid isPermaLink="false">CAS-0279905</guid>
-    <pubDate>Fri, 11 Dec 2026 12:03:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina este parcata neregulamentar, nu se poate ridica gunoiul.</description>
   </item>
 </channel>
 </rss>
