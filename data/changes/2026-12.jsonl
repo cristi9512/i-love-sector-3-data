@@ -8851,3 +8851,9 @@
 {"at":"2026-12-14T10:30:57.721Z","ticket":"CAS-0280513","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T10:30:57.721Z","ticket":"CAS-0280513","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T10:30:57.721Z","ticket":"CAS-0280513","field":"reply","from":"","to":"Nespecificat Registratura LIPSA FOTO ATASATA SESIZARII."}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280425","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280425","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280425","field":"reply","from":"","to":"Nespecificat Registratura  Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă vehiculul reclamat nu a mai fost găsit în locație."}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280496","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280496","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T10:45:45.386Z","ticket":"CAS-0280496","field":"reply","from":"","to":"Nespecificat Registratura A FOST REDIRETIONAT CATRE SERVICIUL PARCARI, DEOARECE LOCUL LA CARE FACETI REFERIRE ESTE LOC PARCARE NOMINAL, SI APARTINE CELUI CARE IL OCUPA."}

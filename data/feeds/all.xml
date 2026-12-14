@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280546</link>
+    <guid isPermaLink="false">CAS-0280546</guid>
+    <pubDate>Mon, 14 Dec 2026 10:45:21 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua 
+In urma cu 7 zile s-a spart trotuarul in fata porții mele si de câteva zile a devenit  gropa de gunoi 
+Cand se repara?
+Nu putem ieși pe poarta...</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280545</link>
+    <guid isPermaLink="false">CAS-0280545</guid>
+    <pubDate>Mon, 14 Dec 2026 10:40:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280544</link>
     <guid isPermaLink="false">CAS-0280544</guid>
@@ -456,12 +475,14 @@ Administrator Bloc G16</description>
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND IDENTIFICAT IN ZONA,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280496</link>
     <guid isPermaLink="false">CAS-0280496</guid>
     <pubDate>Mon, 14 Dec 2026 08:02:07 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: A FOST REDIRETIONAT CATRE SERVICIUL PARCARI, DEOARECE LOCUL LA CARE FACETI REFERIRE ESTE LOC PARCARE NOMINAL, SI APARTINE CELUI CARE IL OCUPA.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Vitan</title>
@@ -548,22 +569,6 @@ Răspuns: in urma verificarilor in locatie am constatat ca este zii de ridicare 
     <pubDate>Mon, 14 Dec 2026 07:14:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>În bateria cu codul 275_2 aflată pe strada Fizicienilor nr. 3, în vecinătatea blocului D3B se obișnuiește să se parcheze pe lângă gardul care înconjoară spațiul verde, pe locuri care nu sunt amenajate ca locuri de parcare. De asemenea, pe latura cu strada, în fața locului 14. Staționarea acestor mașini împiedică efectuarea manevrelor de intrare și ieșire din parcare pentru cei care au locurile plătite. Eu am locul de parcare nr. 10 și, din cauza situațiilor create de diverși cetățeni care aleg să parcheze neregulamentar, uneori nu pot intra și ieși de pe locul meu de parcere. În consecință, vă rog să dispuneți măsurile legale și să montați pe gardul respectiv plăcuțe de avertizare că acele mașini pot fi ridicate. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280486</link>
-    <guid isPermaLink="false">CAS-0280486</guid>
-    <pubDate>Mon, 14 Dec 2026 07:09:21 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Solicit verificarea și asigurarea iluminatului public pe strada Balta Albina, Sectorul 3. Menționez că există stâlpi de iluminat pe stradă, însă aceștia nu asigură iluminarea acesteia pe timpul nopții. Vă rog să dispuneți măsurile necesare pentru montarea și punerea în funcțiune a corpurilor de iluminat, în vederea creșterii siguranței pietonilor și a locuitorilor din zonă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280485</link>
-    <guid isPermaLink="false">CAS-0280485</guid>
-    <pubDate>Mon, 14 Dec 2026 06:56:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina care blocheaza zilnic pietonii si incurca vizibilitatea auto</description>
   </item>
 </channel>
 </rss>
