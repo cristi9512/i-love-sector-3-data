@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280677</link>
+    <guid isPermaLink="false">CAS-0280677</guid>
+    <pubDate>Mon, 14 Dec 2026 18:42:46 GMT</pubDate>
+    <category>Altele</category>
+    <description>Locul meu de parcare este ocupat nr 25 din bateria 1910. In fiecare seara gasesc locul ocipat si nu are nr de tel in bord.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280676</link>
+    <guid isPermaLink="false">CAS-0280676</guid>
+    <pubDate>Mon, 14 Dec 2026 18:39:36 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua, va rog sa retrasati locurile de parcare din bateria 1910. In fiecare seara gasesc locul meu ocupat care este platit. Loc 26 din bateria 1910 str. Soldat nicolae sebe nr.15. Aceasta masina imi ocupa abuziv locul de parcare si nu a lasat nr de tel in bord.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280672</link>
     <guid isPermaLink="false">CAS-0280672</guid>
     <pubDate>Mon, 14 Dec 2026 18:30:13 GMT</pubDate>
@@ -546,22 +562,6 @@ Solicit intervenția urgentă a Poliției Locale, reducerea volumului muzicii ș
 Vă rog să dispuneți măsuri pentru întreaga perioadă de desfășurare a târgului, nu doar pentru această seară.
 
 Susțin organizarea evenimentelor comunitare, însă acestea nu trebuie să se desfășoare în detrimentul liniștii și odihnei locatarilor din zonă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280204</link>
-    <guid isPermaLink="false">CAS-0280204</guid>
-    <pubDate>Sat, 12 Dec 2026 16:57:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism care blocheaza complet trotuarul</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280203</link>
-    <guid isPermaLink="false">CAS-0280203</guid>
-    <pubDate>Sat, 12 Dec 2026 16:49:50 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Angajatii primariei fac focul in spatiul de joaca pentru copii sa topeasca nu stiu ce materiale si ne baga funingine si fum in case. Avem plamanii plini de fum de mai bine de 4 zile. Priviti in poza cum fumul negru se ridica din zona unde acestia tipesc smoala sau tartan.</description>
   </item>
 </channel>
 </rss>

@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-14T18:31:07.254Z",
-  "lastChange": "2026-12-14T18:31:07.254Z",
+  "lastRun": "2026-12-14T18:45:51.834Z",
+  "lastChange": "2026-12-14T18:45:51.834Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2721,
-    "added": 7,
-    "updated": 20,
+    "fetched": 2964,
+    "added": 4,
+    "updated": 23,
     "removed": 0,
-    "changes": 60
+    "changes": 65
   },
   "totals": {
-    "incidents": 51250,
-    "open": 2033,
+    "incidents": 51254,
+    "open": 2016,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-14T18:31:07.254Z",
+    "asOf": "2026-12-14T18:45:51.834Z",
     "days": 30,
-    "open": 2033,
-    "total": 251,
+    "open": 2016,
+    "total": 234,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 83,
+        "open": 80,
         "n": 7
       },
       "3": {
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 156,
-        "n": 17
+        "open": 152,
+        "n": 13
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 109,
+        "open": 108,
         "n": 17
       },
       "7": {
@@ -63,22 +63,22 @@
       },
       "9": {
         "name": "Altele",
-        "open": 197,
-        "n": 21
+        "open": 195,
+        "n": 17
       },
       "10": {
         "name": "Străzi",
-        "open": 312,
-        "n": 43
+        "open": 304,
+        "n": 35
       },
       "11": {
         "name": "Parcuri",
-        "open": 50,
-        "n": 8
+        "open": 49,
+        "n": 7
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 28,
+        "open": 29,
         "n": 2
       },
       "13": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 575,
+        "open": 576,
         "n": 2
       },
       "32": {
