@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280571</link>
+    <guid isPermaLink="false">CAS-0280571</guid>
+    <pubDate>Mon, 14 Dec 2026 12:33:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul din imagine stationeaza neregulamentar</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280554</link>
     <guid isPermaLink="false">CAS-0280554</guid>
@@ -565,14 +573,6 @@ Multumim!</description>
     <description>Acum vreo 2 luni s-a schimbat gardul in jurul blocului 57 de pe str. Alunelului nr.4. La o saptamana dupa terminare s-a rupt gardul de la aleea de intrare din spatele blocului de la scara 1. vad ca in continuare este rupt si fixat cu niste scai.
 Va rog sa-l reparati.
 Multumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279717</link>
-    <guid isPermaLink="false">CAS-0279717</guid>
-    <pubDate>Thu, 10 Dec 2026 14:21:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașină stationată neregulamentar.</description>
   </item>
 </channel>
 </rss>
