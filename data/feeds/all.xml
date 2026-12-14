@@ -6,6 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280494</link>
+    <guid isPermaLink="false">CAS-0280494</guid>
+    <pubDate>Mon, 14 Dec 2026 07:59:24 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Deseuri pe strada</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280493</link>
+    <guid isPermaLink="false">CAS-0280493</guid>
+    <pubDate>Mon, 14 Dec 2026 07:56:02 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua. Fac a 4a oara aceasta solicitare de toaletare a acestui arbore care se rupe continuu iar atunci cand este inverzit atarna atat de mult ca nu poti sa treci cu masina sub el. Ultimul mesaj din partea voastra a fost ca va fi taiat in timpul iernii, dupa ce cad toate frunzele. Va rog urgentati. E un pericol si sunteti in culpa ca nu luati masuri urgent</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280492</link>
+    <guid isPermaLink="false">CAS-0280492</guid>
+    <pubDate>Mon, 14 Dec 2026 07:51:10 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Buna ziua. In spatele imobilului de pe strada Calarasi 179, bloc 49, persoane necunoscute au abandonat diverse gunoaie, resturi de mobilier, saltele, moloz, etc.
+Va rugam sa ne sprijiniti in degajarea gunoiului si ecologizarea zonei.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280491</link>
     <guid isPermaLink="false">CAS-0280491</guid>
@@ -512,34 +537,6 @@ Cate sesizări sa mai fac sa ia cineva masuri!!!</description>
     <pubDate>Sun, 13 Dec 2026 19:14:36 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280434</link>
-    <guid isPermaLink="false">CAS-0280434</guid>
-    <pubDate>Sun, 13 Dec 2026 18:49:00 GMT</pubDate>
-    <category>Altele</category>
-    <description>nu exista iluminat public
-exista trecere de pietoni
-nu se vede nimic</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280433</link>
-    <guid isPermaLink="false">CAS-0280433</guid>
-    <pubDate>Sun, 13 Dec 2026 18:46:32 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>nu exista trotuar
-nu avem ochi la spate
-este dublu sens de circulatie auto</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280432</link>
-    <guid isPermaLink="false">CAS-0280432</guid>
-    <pubDate>Sun, 13 Dec 2026 18:44:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>tarancutei nr 10</description>
   </item>
 </channel>
 </rss>
