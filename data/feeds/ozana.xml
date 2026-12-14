@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280570</link>
+    <guid isPermaLink="false">CAS-0280570</guid>
+    <pubDate>Mon, 14 Dec 2026 12:29:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina este staționate pe trotuar și dacă proprietarul locului de parcare își parchează masina nu mai e ita spațiu de trecere. Masina este în parcata asa de mai mult de 5 zile</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280551</link>
     <guid isPermaLink="false">CAS-0280551</guid>
@@ -549,16 +557,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:50 , îns�
     <pubDate>Thu, 10 Dec 2026 15:45:05 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>au autorizatie sa depoziteze materialele aici , si sa le insire pe toata strada fara sa stranga in urma lor?</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279736</link>
-    <guid isPermaLink="false">CAS-0279736</guid>
-    <pubDate>Thu, 10 Dec 2026 15:40:34 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Buna seara,
- Se poate ca în parcul după str.Gura Ialomiței să se repare stâlpii de iluminat? 
-nu funcționează nici un stâlp, e o beznă totală de 2 săptămâni.</description>
   </item>
 </channel>
 </rss>
