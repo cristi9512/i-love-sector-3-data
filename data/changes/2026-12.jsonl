@@ -9475,3 +9475,9 @@
 {"at":"2026-12-14T22:45:42.321Z","ticket":"CAS-0280543","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T22:45:42.321Z","ticket":"CAS-0280543","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-14T22:45:42.321Z","ticket":"CAS-0280543","field":"reply","from":"","to":"Nespecificat Registratura SESIZARE DUMNEAVOASTRA NU ESTE DE COMPETENTA POLITIEI LOCALE, SESIZAREA TREBUIE FACUTA LA POLITIA RUTIERA VA RUGAM TRASMITETI SESIZARE CATRE BRIGADA RUTIERA "}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280657","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280657","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280657","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280488","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280488","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T23:15:40.099Z","ticket":"CAS-0280488","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE  NUMARUL AUTO ESTE GRESIT "}
