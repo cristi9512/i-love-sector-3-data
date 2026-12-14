@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-14T09:30:55.875Z",
-  "lastChange": "2026-12-14T09:30:55.875Z",
+  "lastRun": "2026-12-14T09:45:46.065Z",
+  "lastChange": "2026-12-14T09:45:46.065Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2573,
-    "added": 3,
-    "updated": 2,
+    "fetched": 2446,
+    "added": 7,
+    "updated": 0,
     "removed": 0,
-    "changes": 6
+    "changes": 0
   },
   "totals": {
-    "incidents": 51101,
-    "open": 2040,
+    "incidents": 51108,
+    "open": 2047,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-14T09:30:55.875Z",
+    "asOf": "2026-12-14T09:45:46.065Z",
     "days": 30,
-    "open": 2040,
+    "open": 2047,
     "total": 254,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 67,
+        "open": 68,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 158,
+        "open": 159,
         "n": 18
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 114,
+        "open": 116,
         "n": 15
       },
       "7": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 159,
+        "open": 160,
         "n": 1
       },
       "15": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 18,
+        "open": 19,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 591,
+        "open": 592,
         "n": 2
       },
       "32": {
