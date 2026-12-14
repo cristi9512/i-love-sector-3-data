@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280631</link>
+    <guid isPermaLink="false">CAS-0280631</guid>
+    <pubDate>Mon, 14 Dec 2026 16:32:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280630</link>
+    <guid isPermaLink="false">CAS-0280630</guid>
+    <pubDate>Mon, 14 Dec 2026 16:31:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280572</link>
     <guid isPermaLink="false">CAS-0280572</guid>
@@ -68,13 +84,15 @@ De asemeena, in capatul dinspre str. Postavarului s-a strans o cantitate foarte 
 Va rog frumos sa sancționați și să ridicați aceste masini, întrucât este imposibil să circuli pe această stradă fără a exista riscul foarte mare sa se producă un accident de circulație.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280478</link>
     <guid isPermaLink="false">CAS-0280478</guid>
     <pubDate>Mon, 14 Dec 2026 06:22:02 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe strada Ceairului sunt foarte multe masini parcate neregulamentar, blocând efectiv un sens de mers, iar acest lucru face ca autovehiculele să meargă pe contrasens, blocând traficul, creând un risc foarte mare de accidente din circulația pe această stradă. 
-Va rog frumos sa sancționați și să ridicați aceste masini, întrucât este imposibil să circuli pe această stradă fără a exista riscul foarte mare sa se producă un accident de circulație.</description>
+Va rog frumos sa sancționați și să ridicați aceste masini, întrucât este imposibil să circuli pe această stradă fără a exista riscul foarte mare sa se producă un accident de circulație.
+
+Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serviciului de Circulatie pe Drumurile Publice au luat la cunostinta despre aspectele prezentate in cauza facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile O.U.G 195 / 2002 r privind circulatia pe drumurile publice.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -545,24 +563,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <pubDate>Thu, 10 Dec 2026 17:27:49 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Trotuar ne curatat de frunze si gunoi</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279743</link>
-    <guid isPermaLink="false">CAS-0279743</guid>
-    <pubDate>Thu, 10 Dec 2026 15:57:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:50 , însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279742</link>
-    <guid isPermaLink="false">CAS-0279742</guid>
-    <pubDate>Thu, 10 Dec 2026 15:53:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
   </item>
 </channel>
 </rss>
