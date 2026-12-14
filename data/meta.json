@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-14T10:45:45.386Z",
-  "lastChange": "2026-12-14T10:45:45.386Z",
+  "lastRun": "2026-12-14T11:01:10.845Z",
+  "lastChange": "2026-12-14T11:01:10.845Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2518,
-    "added": 2,
+    "fetched": 2621,
+    "added": 4,
     "updated": 2,
     "removed": 0,
-    "changes": 6
+    "changes": 4
   },
   "totals": {
-    "incidents": 51124,
-    "open": 2043,
+    "incidents": 51128,
+    "open": 2046,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-14T10:45:45.386Z",
+    "asOf": "2026-12-14T11:01:10.845Z",
     "days": 30,
-    "open": 2043,
+    "open": 2046,
     "total": 254,
     "byCategory": {
       "2": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 17,
+        "open": 16,
         "n": 2
       },
       "19": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 26,
+        "open": 27,
         "n": 2
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 593,
+        "open": 596,
         "n": 2
       },
       "32": {

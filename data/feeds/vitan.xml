@@ -6,6 +6,21 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280550</link>
+    <guid isPermaLink="false">CAS-0280550</guid>
+    <pubDate>Mon, 14 Dec 2026 10:59:13 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Prin prezenta, doresc să vă aduc la cunoștință o situație deosebit de gravă existentă în zona de sub Pasajull Mihai Bravu, unde mai multe persoane fără adăpost au ocupat în mod abuziv spațiul public, transformând această zonă într-un loc insalubru și periculos pentru cetățeni.
+Situația este îngrijorătoare și presupune următoarele aspecte:
+Persoanele care frecventează și ocupă acest spațiu manifestă un comportament agresiv și intimidant față de persoanele care tranzitează zona.
+Există suspiciuni și situații observate de consum de substanțe interzise, precum și de comercializare a drogurilor.
+Spațiul este utilizat pentru satisfacerea nevoilor fiziologice, fiind transformat într-un focar de insalubritate și un real pericol pentru sănătatea publică.
+Sunt lăsate în urmă deșeuri menajere, ambalaje, resturi alimentare și alte materiale, fără respectarea normelor elementare de igienă.
+Există riscul producerii unor conflicte, acte de violență sau alte incidente care pot afecta siguranța persoanelor care tranzitează zona.
+Prezența acestor persoane și comportamentul manifestat creează un sentiment permanent de nesiguranță în rândul cetățenilor, care ajung să evite traversarea sau utilizarea spațiului respectiv.</description>
+  </item>
+  <item>
     <title>Rampe de acces persoane cu dizabilitati · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280516</link>
     <guid isPermaLink="false">CAS-0280516</guid>
@@ -40,12 +55,16 @@ Vă mulțumim pentru sesizare și pentru implicarea în menținerea curățeniei
 Cu stimă, </description>
   </item>
   <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Vitan</title>
+    <title>Mediu/Calitatea Aerului · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280494</link>
     <guid isPermaLink="false">CAS-0280494</guid>
     <pubDate>Mon, 14 Dec 2026 07:59:24 GMT</pubDate>
     <category>Mediu/Calitatea Aerului</category>
-    <description>Deseuri pe strada</description>
+    <description>Deseuri pe strada
+
+Răspuns: Trimis raspuns Buna ziua,
+Sesizarea a fost transmisă echipelor din teren, în vederea verificării situației semnalate și a efectuării operațiunilor de salubrizare necesare pentru îndepărtarea deșeurilor abandonate de pe domeniul public.
+Cu consideratie, </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Vitan</title>
@@ -553,14 +572,6 @@ Multumesc.</description>
     <pubDate>Thu, 10 Dec 2026 11:30:14 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare in mijlocul intersectiei, zilnica - GL24PAU blocheaza intersectia si vizibilitatea masinilor care ies de pe Aleea Banul Udrea spre Vlaicu Voda, in mod repetat. Deja acesr loc a devenit locul obisnuit de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279691</link>
-    <guid isPermaLink="false">CAS-0279691</guid>
-    <pubDate>Thu, 10 Dec 2026 11:28:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mainputin de 25m de intersecțiile cu Zizin si Foisoreanu. Intr-ucat masurile politiei locale de pana acum nu au avut efect, solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
   </item>
 </channel>
 </rss>
