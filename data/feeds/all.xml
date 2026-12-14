@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280574</link>
+    <guid isPermaLink="false">CAS-0280574</guid>
+    <pubDate>Mon, 14 Dec 2026 12:49:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280573</link>
+    <guid isPermaLink="false">CAS-0280573</guid>
+    <pubDate>Mon, 14 Dec 2026 12:48:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 24</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280572</link>
     <guid isPermaLink="false">CAS-0280572</guid>
@@ -248,12 +264,14 @@ rog trimiteti o echipa de la salubrizare cu masina sa ridice gunoiul. multumesc<
     <description>Bună ziua, pe strada Șoimari, în cartierul 23 August, se fac lucrări de amenajare a trotuarului. Se pare că muncitorii nu vor să respecte ora de liniște între 13:00 și 14:00. Am un copil mic care doarme și este și sub tratament, vă rog să luați măsuri.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280551</link>
     <guid isPermaLink="false">CAS-0280551</guid>
     <pubDate>Mon, 14 Dec 2026 11:30:47 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>depozitare pe spații comune a obiectelor care pot împiedica evacuarea în caz de incendiu sau alta urgență</description>
+    <description>depozitare pe spații comune a obiectelor care pot împiedica evacuarea în caz de incendiu sau alta urgență
+
+Răspuns: Pe viitor, cand sesizați astfel de fapte, indicați cu exactitate locația în conținutul sesizării, în vederea deplasării echipajului și a luării măsurilor ce e impun.</description>
   </item>
   <item>
     <title>Terenuri insalubre · În lucru · Vitan</title>
@@ -578,26 +596,6 @@ In urma cereri nr 452523/03.12.2026 depusa de consiliera Asociatieo de Proprieta
     <pubDate>Mon, 14 Dec 2026 08:53:57 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Pubelele provizorii de pe drumul lunca Mărcușului 41 sunt iarăși pline și mizerie pe jos</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280514</link>
-    <guid isPermaLink="false">CAS-0280514</guid>
-    <pubDate>Mon, 14 Dec 2026 08:53:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE FIIND IDENTIFICAT IN ZONĂ,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280513</link>
-    <guid isPermaLink="false">CAS-0280513</guid>
-    <pubDate>Mon, 14 Dec 2026 08:51:42 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LIPSA FOTO ATASATA SESIZARII.</description>
   </item>
 </channel>
 </rss>
