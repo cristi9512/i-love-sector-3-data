@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280604</link>
+    <guid isPermaLink="false">CAS-0280604</guid>
+    <pubDate>Mon, 14 Dec 2026 15:29:16 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua,
+
+Va adresez aceasta sezizare cu privire la situatia carosabilului din spatele blocului N5, Sc 1, zona: Loc parcare Nr. 19, drumul de acces catre bulevard Camil Ressu, si amplasamentul tomberoanelor de reciclare.
+Respectivul perimetru a fost spart pentru inlocuire teava principala apa calda, iar de mai mult de 6 luni terasamentul a inceput sa se lase, asfaltul crapandu-se si formand, deja, gropi adancite, ce fac circulatia dificila si cu potential de a afecta autovehiculele, sau accidentari ale pietonilor.
+Va rog sa inspectati si sa reparati arealul respectiv.
+
+Va multumesc!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280603</link>
+    <guid isPermaLink="false">CAS-0280603</guid>
+    <pubDate>Mon, 14 Dec 2026 15:24:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280598</link>
     <guid isPermaLink="false">CAS-0280598</guid>
@@ -681,30 +703,6 @@ am luat măsurile legale cu privire la autoturismul reclamat.</description>
     <pubDate>Thu, 10 Dec 2026 22:35:29 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Sesizez o masina tip VW Golf probabil abandonată, este foarte izinită iar pe Aida apare ca Vehicul fără RCA activ, ce e și mai grav este ca pe un loc galben de parcare B10.........</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279793</link>
-    <guid isPermaLink="false">CAS-0279793</guid>
-    <pubDate>Thu, 10 Dec 2026 19:44:36 GMT</pubDate>
-    <category>Altele</category>
-    <description>Nu pot muta mașină pentru curățenia strada . Mașină este fără baterie . Numărul mașinii este B 76 VDX . Adresa este strada intrarea Odobești numărul 2 , în fața blocului V 11. Vă rog să îmi confirmați primirea sesizarii</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279781</link>
-    <guid isPermaLink="false">CAS-0279781</guid>
-    <pubDate>Thu, 10 Dec 2026 18:40:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, 
-
-acest domn parcheaza pe strada noapte de noapte desi e semn cu interzis in dreptul lui.
-
-in orice caz, pare a fi acesta un comportament civilizat?
-
-In spatele blocului 15 de pe str. ramnicu valcea 30
-
-Mulțumesc</description>
   </item>
 </channel>
 </rss>
