@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280711</link>
+    <guid isPermaLink="false">CAS-0280711</guid>
+    <pubDate>Mon, 14 Dec 2026 21:29:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280710</link>
+    <guid isPermaLink="false">CAS-0280710</guid>
+    <pubDate>Mon, 14 Dec 2026 21:18:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280709</link>
     <guid isPermaLink="false">CAS-0280709</guid>
@@ -151,12 +167,14 @@ Atasez fotografii relevante pentru identificarea celor doua autovehicule.
 Va multumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280694</link>
     <guid isPermaLink="false">CAS-0280694</guid>
     <pubDate>Mon, 14 Dec 2026 19:48:01 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -192,12 +210,15 @@ va rog sa ma ajutati cu eliberarea acestuia</description>
     <description>Pe strada Miniș iluminatul stradal este nefuncțional de cel puțin două săptămâni.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280689</link>
     <guid isPermaLink="false">CAS-0280689</guid>
     <pubDate>Mon, 14 Dec 2026 19:26:18 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia indicata.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Traian</title>
@@ -525,22 +546,6 @@ Data: 14.12.2026</description>
     <pubDate>Mon, 14 Dec 2026 17:38:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>IL 15 TAV - audi -  mașină parcată pe trotuar, încurcă circulația pietonilor.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280651</link>
-    <guid isPermaLink="false">CAS-0280651</guid>
-    <pubDate>Mon, 14 Dec 2026 17:33:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza abuziv locul de parcare ,lasa scuterul cu roata in strada uneori deranjand traficul. +40 751 222 547 acesta este nr de tel al proprietarului scuterului ,care mai detine si cateva masini dar nicio autorizatie de parcare. multumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280650</link>
-    <guid isPermaLink="false">CAS-0280650</guid>
-    <pubDate>Mon, 14 Dec 2026 17:32:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
