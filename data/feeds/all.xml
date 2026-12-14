@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280690</link>
+    <guid isPermaLink="false">CAS-0280690</guid>
+    <pubDate>Mon, 14 Dec 2026 19:26:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe strada Miniș iluminatul stradal este nefuncțional de cel puțin două săptămâni.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280689</link>
+    <guid isPermaLink="false">CAS-0280689</guid>
+    <pubDate>Mon, 14 Dec 2026 19:26:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280688</link>
+    <guid isPermaLink="false">CAS-0280688</guid>
+    <pubDate>Mon, 14 Dec 2026 19:17:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280687</link>
     <guid isPermaLink="false">CAS-0280687</guid>
@@ -378,12 +402,14 @@ Data: 14.12.2026</description>
 Răspuns: BUNĂ SEARA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280644</link>
     <guid isPermaLink="false">CAS-0280644</guid>
     <pubDate>Mon, 14 Dec 2026 17:12:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
@@ -497,30 +523,6 @@ La trecerea de pietoni de pe calea vitan 205, nu exista iluminare. Este periculo
     <pubDate>Mon, 14 Dec 2026 16:32:10 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280630</link>
-    <guid isPermaLink="false">CAS-0280630</guid>
-    <pubDate>Mon, 14 Dec 2026 16:31:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 35</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280629</link>
-    <guid isPermaLink="false">CAS-0280629</guid>
-    <pubDate>Mon, 14 Dec 2026 16:30:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>b27svi stationare neregulamentara</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280628</link>
-    <guid isPermaLink="false">CAS-0280628</guid>
-    <pubDate>Mon, 14 Dec 2026 16:27:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>
