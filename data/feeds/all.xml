@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280551</link>
+    <guid isPermaLink="false">CAS-0280551</guid>
+    <pubDate>Mon, 14 Dec 2026 11:30:47 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>depozitare pe spații comune a obiectelor care pot împiedica evacuarea în caz de incendiu sau alta urgență</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280550</link>
     <guid isPermaLink="false">CAS-0280550</guid>
@@ -575,16 +583,6 @@ Cu consideratie, </description>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Buna ziua. In spatele imobilului de pe strada Calarasi 179, bloc 49, persoane necunoscute au abandonat diverse gunoaie, resturi de mobilier, saltele, moloz, etc.
 Va rugam sa ne sprijiniti in degajarea gunoiului si ecologizarea zonei.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280491</link>
-    <guid isPermaLink="false">CAS-0280491</guid>
-    <pubDate>Mon, 14 Dec 2026 07:42:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna dimineata
-Aurltoturismele sunt parcate in zona marcata oprire interzisa, pe trotuar si la coltul intersectiei.
-Va multumesc</description>
   </item>
 </channel>
 </rss>
