@@ -9400,3 +9400,9 @@
 {"at":"2026-12-14T19:30:56.290Z","ticket":"CAS-0280644","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T19:30:56.290Z","ticket":"CAS-0280644","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T19:30:56.290Z","ticket":"CAS-0280644","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!"}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280630","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280630","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280630","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locația indicată. A fost identificat conducătorul auto, au fost luate măsurile ce se impun în astfel de situații, iar locul de parcare a fost eliberat."}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280631","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280631","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T19:45:42.683Z","ticket":"CAS-0280631","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație."}
