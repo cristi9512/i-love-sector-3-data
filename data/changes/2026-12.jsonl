@@ -9084,3 +9084,7 @@
 {"at":"2026-12-14T13:31:13.678Z","ticket":"CAS-0279878","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T13:31:13.678Z","ticket":"CAS-0279878","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-14T13:31:13.678Z","ticket":"CAS-0279878","field":"reply","from":"","to":"Trimis raspuns Buna ziua,\nReferitor la sesizarea dumneavoastră privind abandonarea unor saci cu resturi de origine animală (carne și oase) la intersecția străzilor Gura Bădicului și Drumul Gura Călmățui, vă comunicăm că situația semnalată a fost remediată, deșeurile fiind ridicate, iar zona salubrizată.\nCu consideratie,\nDirectia Generala Sector 3 "}
+{"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280578","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T13:45:42.950Z","ticket":"CAS-0280382","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , AUTOTURISMUL LA CARE FACETI REFERIRE, NU A FOST IDENTIFICAT IN ZONA INDICATA . "}

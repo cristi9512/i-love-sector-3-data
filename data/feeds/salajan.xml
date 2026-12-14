@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280587</link>
+    <guid isPermaLink="false">CAS-0280587</guid>
+    <pubDate>Mon, 14 Dec 2026 13:45:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280523</link>
     <guid isPermaLink="false">CAS-0280523</guid>
@@ -573,14 +581,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 19:48 însă,
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-6, precum și pentru zonele B-11,B-5,B-7,C-1,
 
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279896</link>
-    <guid isPermaLink="false">CAS-0279896</guid>
-    <pubDate>Fri, 11 Dec 2026 11:14:50 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Buna ziua...Va rugam sa trimiteți mașinuțe de curățare pt a putea face curat în parcările unde a rămas foarte mult nisip în urma lucrărilor de amenajare a trotuarelor de pe străzile Trapezului Nr 2 și 3 .  după cum se vede in poze nici marcajele de la parcări nu se vede de la atâta nisip praf etc !!!! Ținând cont că afară sunt temperaturi pe plus ...Mulțumim !!!</description>
   </item>
 </channel>
 </rss>
