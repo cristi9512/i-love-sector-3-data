@@ -6,6 +6,19 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280466</link>
+    <guid isPermaLink="false">CAS-0280466</guid>
+    <pubDate>Mon, 14 Dec 2026 02:49:53 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua.
+
+Aproape de intersectia Dr Lunca Sateasca cu Lunca.Tarnavei, cum vii de pe Lunca Sateasca, in dreptul celor 2 blocuri de pe stanga s au creat efectiv cratere pe carosabil, partea dreapta.
+Riscam sa ne lasam rotile acolo. Rog interventie.
+
+multumim</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280349</link>
     <guid isPermaLink="false">CAS-0280349</guid>
@@ -607,16 +620,6 @@ Răspuns: Pentru vehiculul reclamat există achitat tarif orar la momentul înre
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278529</link>
-    <guid isPermaLink="false">CAS-0278529</guid>
-    <pubDate>Fri, 04 Dec 2026 18:15:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 21.05 autovehiculul la care faceți referire fiind depistat în locație parcat pe un loc evidențiat în GIS ca nenominal însă nu pot fi luate măsurile administrative deoarece locul nu este marcat la sol cu C-3 ca fiind nenominal ci cu marcajul internațional asociat persoanelor cu dizabilități, în plus fiind instalat în dreptul său și panoul informativ specific. Auto în cauză are afișat la vedere un permis pentru persoane cu dizabilități.</description>
   </item>
 </channel>
 </rss>
