@@ -6,6 +6,43 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280598</link>
+    <guid isPermaLink="false">CAS-0280598</guid>
+    <pubDate>Mon, 14 Dec 2026 14:45:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>La 6-7 ore de la prima sesizare mașina încă se află pe locul nepotrivit. 
+Interesul poliției locale pentru centateni este ZERO! 
+
+Oare când se vor lua măsurile necesare ??? 
+
+Aștept cu mare interes rezolvarea problemelor</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280597</link>
+    <guid isPermaLink="false">CAS-0280597</guid>
+    <pubDate>Mon, 14 Dec 2026 14:45:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280596</link>
+    <guid isPermaLink="false">CAS-0280596</guid>
+    <pubDate>Mon, 14 Dec 2026 14:42:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza coborarea de pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280595</link>
+    <guid isPermaLink="false">CAS-0280595</guid>
+    <pubDate>Mon, 14 Dec 2026 14:36:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Din nou este trotuarul total blocat de masini</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280594</link>
     <guid isPermaLink="false">CAS-0280594</guid>
@@ -568,42 +605,6 @@ Pe strada Vulturilor, în fața clădirii Grawe Romania, se află un limitator d
     <description>Bună ziua ! 
 
 Pe Splaiul Unirii, nr. 49, bloc M19 s-au efectuat lucrări de mântuială în jurul unor arbori stradali ce trebuie remediate. Mulțumesc !</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280538</link>
-    <guid isPermaLink="false">CAS-0280538</guid>
-    <pubDate>Mon, 14 Dec 2026 09:54:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentară - gratis</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280537</link>
-    <guid isPermaLink="false">CAS-0280537</guid>
-    <pubDate>Mon, 14 Dec 2026 09:53:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara - gratis</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280536</link>
-    <guid isPermaLink="false">CAS-0280536</guid>
-    <pubDate>Mon, 14 Dec 2026 09:52:40 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua ! 
-
-Indicatorul rutier din fața Petrom Mall Vitan trebuie reparat. Mulțumesc !</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280535</link>
-    <guid isPermaLink="false">CAS-0280535</guid>
-    <pubDate>Mon, 14 Dec 2026 09:51:40 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată.</description>
   </item>
 </channel>
 </rss>
