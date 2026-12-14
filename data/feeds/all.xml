@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280491</link>
+    <guid isPermaLink="false">CAS-0280491</guid>
+    <pubDate>Mon, 14 Dec 2026 07:42:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna dimineata
+Aurltoturismele sunt parcate in zona marcata oprire interzisa, pe trotuar si la coltul intersectiei.
+Va multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280490</link>
     <guid isPermaLink="false">CAS-0280490</guid>
@@ -530,14 +540,6 @@ este dublu sens de circulatie auto</description>
     <pubDate>Sun, 13 Dec 2026 18:44:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>tarancutei nr 10</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280431</link>
-    <guid isPermaLink="false">CAS-0280431</guid>
-    <pubDate>Sun, 13 Dec 2026 18:36:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B112RAI pe loc de motor</description>
   </item>
 </channel>
 </rss>
