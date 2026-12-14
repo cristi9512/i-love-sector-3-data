@@ -9092,3 +9092,6 @@
 {"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T14:01:07.679Z","ticket":"CAS-0280380","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII , AUTOTURISMUL LA CARE FACETI REFERIRE, NU A FOST IDENTIFICAT IN ZONA INDICATA . "}
+{"at":"2026-12-14T14:15:42.579Z","ticket":"CAS-0280587","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T14:15:42.579Z","ticket":"CAS-0280587","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T14:15:42.579Z","ticket":"CAS-0280587","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locația indicată. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto."}
