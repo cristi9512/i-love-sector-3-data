@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280702</link>
+    <guid isPermaLink="false">CAS-0280702</guid>
+    <pubDate>Mon, 14 Dec 2026 20:34:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280635</link>
     <guid isPermaLink="false">CAS-0280635</guid>
@@ -558,25 +566,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 07 30 ,INSA AUTOTURIS
     <description>B94SIC si B302KKK (pentru care ati aplicat pana acum de vreo 10 ori masurile legale pentru aceasta oprire neregulamentara si tot asa opreste) oprite in pe colt in dreptul caii de acces pe trotuar
 
 Răspuns: Sesizarea se confirma, au fost luate masuri legale.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279098</link>
-    <guid isPermaLink="false">CAS-0279098</guid>
-    <pubDate>Mon, 07 Dec 2026 18:55:02 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Buna seara! Acest vehicul ocupa locul de parcare cu o masina nefunctionala de luni de zile are cauciucuri desumflate,nu mai porneste,o ține pe post de “ boxă “ depozitează lucruri in ea. B725SFR
-Nu mi se pare normal sa platesc pentru un loc de parcare la primarie si sa nu am loc cand ajung acasa.
-
-Răspuns: Trimis raspuns Urmare a sesizării dumneavoastră înregistrată la Primăria Sectorului 3 cu nr.456800/07.12.2026, vă comunicăm următoarele:
-
-În data de 14.12.2026, ora 10:20, polițiștii locali din cadrul Serviciului 3 Ordine Publică și Control, au verificat sesizarea dumneavoastră, constatând faptul că autovehiculul la care faceți referire era parcat pe un loc de parcare nenominal.
-
-Totodată, s-a luat legătura cu titularul autorizației de parcare, căruia i-au fost aduse la cunoștință prevederile Art. 39 alin.(2) lit.h) din Regulamentul privind gestionarea locurilor din parcările de reședință de pe raza Sectorului 3, aprobat prin HCLS3 nr.346/2022 cu modificările și completările ulterioare, acesta declarând că se va conforma.
-	
-Vă asigurăm și pe această cale de întreaga noastră disponibilitate, în rezolvarea problemelor ce intră în competența poliției locale. 
- 
-</description>
   </item>
 </channel>
 </rss>

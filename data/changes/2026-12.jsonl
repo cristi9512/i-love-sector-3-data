@@ -9410,3 +9410,15 @@
 {"at":"2026-12-14T20:30:58.167Z","ticket":"CAS-0280404","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T20:30:58.167Z","ticket":"CAS-0280404","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T20:30:58.167Z","ticket":"CAS-0280404","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE "}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280697","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280697","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280697","field":"reply","from":"","to":"Nespecificat Registratura Neconcordanță înter numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată."}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280700","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280700","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280700","field":"reply","from":"","to":"Nespecificat Registratura Buna seara. Sesizarea dvs a fost preluata la ora 22:27. Pentru a putea fi verificata sesizarea trebuie sa contina cel putin o plansa foto din care sa reiasa atat numarul de inmatriculare al autovehiculului reclamat, cat si tipul locului de parcare pe care acesta il ocupa. \nVa multumim. "}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280665","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280665","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280665","field":"reply","from":"","to":"Nespecificat Registratura Buna seara. Sesizarea dvs a fost preluata la ora 22:32. S-a incercat contactarea dvs. telefonica in vederea furnizarii de informatii privind accesul in complexul rezidential de la adresa mentionata, fara succes, insa. Pe viitor, va rugam sa ne comunicati un cod de acces sau un numar de interfon al dvs. pe care sa-l putem apela in vederea permiterii accesului in complexul rezidential. \nVa multumim. "}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T20:45:45.054Z","ticket":"CAS-0280672","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DVS , VEHICULUL RECLAMAT A FOST GASIT IN LOCATIE , URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII ."}

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280705</link>
+    <guid isPermaLink="false">CAS-0280705</guid>
+    <pubDate>Mon, 14 Dec 2026 20:37:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>nu se poate intra in parcare</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280696</link>
     <guid isPermaLink="false">CAS-0280696</guid>
@@ -31,12 +39,14 @@ Am atașat o poză dar acum este și spart. Repet trebuia să fiu înștiințat 
     <description>Buna ziua, va rog sa retrasati locurile de parcare din bateria 1910. In fiecare seara gasesc locul meu ocupat care este platit. Loc 26 din bateria 1910 str. Soldat nicolae sebe nr.15. Aceasta masina imi ocupa abuziv locul de parcare si nu a lasat nr de tel in bord.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280672</link>
     <guid isPermaLink="false">CAS-0280672</guid>
     <pubDate>Mon, 14 Dec 2026 18:30:13 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SESIZAREA DVS , VEHICULUL RECLAMAT A FOST GASIT IN LOCATIE , URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII .</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -541,20 +551,6 @@ Răspuns: Au fost luate măsuri legale.</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280224</link>
-    <guid isPermaLink="false">CAS-0280224</guid>
-    <pubDate>Sat, 12 Dec 2026 19:04:36 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Politia locala, de ce nu va faceti treaba?. Sunt o gramada de sesizari pentru muzica puternica din zona &quot;targului de craciun&quot;. Chiar asa va bateti joc de toti locuitorii cartierului? NU VREM SA AUZIM MUZICA DE LA TARG DIN INTERIOR CASELOR. FACETI CEVA SA NU NE STRICATI DE TOT SARBATORILE. 
-
-Pana la urma încercați sa ne respectați pe noi cetățenii, si apoi respectati legea.
-
-Răspuns: Ca urmare a sesizării dumneavoastră, înregistrată și transmisă către Poliția Locală Sector 3, vă informăm că au fost purtate discuții cu administratorul evenimentului „Urban Christmas”, organizat în Parcul Alexandru Ioan Cuza (IOR).
-
-Cu această ocazie, administratorului evenimentului i-au fost aduse la cunoștință prevederile legale privind respectarea ordinii și liniștii publice, precum și obligația de a lua măsurile necesare pentru prevenirea și combaterea poluării fonice și pentru încadrarea nivelului de zgomot în limitele legale. </description>
   </item>
 </channel>
 </rss>

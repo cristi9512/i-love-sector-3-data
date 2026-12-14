@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280704</link>
+    <guid isPermaLink="false">CAS-0280704</guid>
+    <pubDate>Mon, 14 Dec 2026 20:36:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>nu se mai poate intra in parcare</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280693</link>
     <guid isPermaLink="false">CAS-0280693</guid>
@@ -663,16 +671,6 @@ Răspuns: Trimis spre executare pmb Raspunsul a fost trimis prin email catre cet
     <pubDate>Fri, 11 Dec 2026 16:22:35 GMT</pubDate>
     <category>Parcuri</category>
     <description>Parculetul de aici, nu are aproape deloc lumina naturala dar nici din becuri. Sunt doar doua becuri schimbate, care lasa o jumatate de parc in bezna totala. Exista un bec vechi, care este si ala ars; puteti sa il schimbati cu unul nou? Poate chiar sa mai adaugati 2 stalpisori cu lumina led, sa fie parcul luminat corect</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279930</link>
-    <guid isPermaLink="false">CAS-0279930</guid>
-    <pubDate>Fri, 11 Dec 2026 14:35:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
