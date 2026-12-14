@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280540</link>
+    <guid isPermaLink="false">CAS-0280540</guid>
+    <pubDate>Mon, 14 Dec 2026 10:04:32 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua ! 
+
+Pe strada Vulturilor, în fața clădirii Grawe Romania, se află un limitator de viteză rupt ce necesită înlocuit. Mulțumesc !</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280539</link>
     <guid isPermaLink="false">CAS-0280539</guid>
@@ -42,12 +52,14 @@ Pe Splaiul Unirii, nr. 49, bloc M19 s-au efectuat lucrări de mântuială în ju
 Indicatorul rutier din fața Petrom Mall Vitan trebuie reparat. Mulțumesc !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280535</link>
     <guid isPermaLink="false">CAS-0280535</guid>
     <pubDate>Mon, 14 Dec 2026 09:51:40 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Neconcordanță între numărul de înmatriculare din conținutul sesizării și numărul de înmatriculare al vehiculului din fotografia atașată.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -108,12 +120,14 @@ De asemeena, in capatul dinspre str. Postavarului s-a strans o cantitate foarte 
     <description>Bună ziua! Trimit alăturat cerere privind urgentare lucrări edilitare</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280527</link>
     <guid isPermaLink="false">CAS-0280527</guid>
     <pubDate>Mon, 14 Dec 2026 09:36:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA ZIUA, PENTRU A PUTEA DA CURS SESIZARII DUMNEVOASTRA IN MOD EFICIENT, VA RUGAM , CA PE VIITOR,SA NE FURNIZATI FOTOGRAFII CONCLUDENTE  VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Lipscani</title>
@@ -560,14 +574,6 @@ Vă mulțumesc pentru implicare și pentru sprijinul acordat în menținerea cur
 Va aduc la cunostinta prin aceasta sesizare un autoturism parcat neregulamentar in aria semnului de oprirea interzisa care ingreuneaza circulatia pe trotuar.
 
 Răspuns: Trimis raspuns Zona la care va referiti, in limita resursei umane, politistii locali au actionat si luat masuri de identificare si sanctionare a conducatorilor auto care nu respecta prevederile legale cu privire la oprirea / stationarea pe drumurile publice </description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280480</link>
-    <guid isPermaLink="false">CAS-0280480</guid>
-    <pubDate>Mon, 14 Dec 2026 06:24:44 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Masina abandonata. Va multumesc</description>
   </item>
 </channel>
 </rss>
