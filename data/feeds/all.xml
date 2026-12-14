@@ -6,6 +6,70 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280629</link>
+    <guid isPermaLink="false">CAS-0280629</guid>
+    <pubDate>Mon, 14 Dec 2026 16:30:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>b27svi stationare neregulamentara</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280628</link>
+    <guid isPermaLink="false">CAS-0280628</guid>
+    <pubDate>Mon, 14 Dec 2026 16:27:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280627</link>
+    <guid isPermaLink="false">CAS-0280627</guid>
+    <pubDate>Mon, 14 Dec 2026 16:26:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280626</link>
+    <guid isPermaLink="false">CAS-0280626</guid>
+    <pubDate>Mon, 14 Dec 2026 16:25:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280624</link>
+    <guid isPermaLink="false">CAS-0280624</guid>
+    <pubDate>Mon, 14 Dec 2026 16:24:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280623</link>
+    <guid isPermaLink="false">CAS-0280623</guid>
+    <pubDate>Mon, 14 Dec 2026 16:22:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280622</link>
+    <guid isPermaLink="false">CAS-0280622</guid>
+    <pubDate>Mon, 14 Dec 2026 16:21:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280621</link>
+    <guid isPermaLink="false">CAS-0280621</guid>
+    <pubDate>Mon, 14 Dec 2026 16:21:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280620</link>
     <guid isPermaLink="false">CAS-0280620</guid>
@@ -170,12 +234,14 @@ Va rog sa inspectati si sa reparati arealul respectiv.
 Va multumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280603</link>
     <guid isPermaLink="false">CAS-0280603</guid>
     <pubDate>Mon, 14 Dec 2026 15:24:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
@@ -492,142 +558,6 @@ Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circu
     <pubDate>Mon, 14 Dec 2026 12:28:30 GMT</pubDate>
     <category>Străzi</category>
     <description>Bună ziua, această mașină este parcată jumătate pe parcare jumătate în stradă și încurcă traficul pe această stradă, neputând să circule 2 mașini pe sens ( înainte și la dreapta ).</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280568</link>
-    <guid isPermaLink="false">CAS-0280568</guid>
-    <pubDate>Mon, 14 Dec 2026 12:24:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280567</link>
-    <guid isPermaLink="false">CAS-0280567</guid>
-    <pubDate>Mon, 14 Dec 2026 12:24:49 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Bună ziua! Va solicit comunicarea unei fotocopii a înscrisului/inscrisurilor privind receptionarea imobilului situat în București, Sector 3, Strada Balta Albina, nr 24-26, Sector 3, imobil compus din P+4E+5Er+6Er+7Er, beneficiar SC Codrea  Family Construct SRL.  Doresc comunicarea fotocopie la adresa de e mail stefangabriel_ct@yahoo.ro Mulțumesc</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280566</link>
-    <guid isPermaLink="false">CAS-0280566</guid>
-    <pubDate>Mon, 14 Dec 2026 12:24:23 GMT</pubDate>
-    <category>Străzi</category>
-    <description>lipsa iluminat public pe strada Balta Albina . Nu exista nici un  singur bec pe toata strada .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280565</link>
-    <guid isPermaLink="false">CAS-0280565</guid>
-    <pubDate>Mon, 14 Dec 2026 12:24:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280564</link>
-    <guid isPermaLink="false">CAS-0280564</guid>
-    <pubDate>Mon, 14 Dec 2026 12:23:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM ANALIZAT SESIZAREA DUMNEAVOASTRA SI AM CONSTATAT CA DIN FOTOGRAFIILE ATASATE NU REIESE FAPTUL CA SUNT INCALCATE PREVEDERILE LEGALE. VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII RELEVANTE ATAT ALE AUTOTURISMULUI CAT SI ALE PARCAJULUI LA CARE FACETI REFERIRE.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280563</link>
-    <guid isPermaLink="false">CAS-0280563</guid>
-    <pubDate>Mon, 14 Dec 2026 12:14:39 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Un alt spatiu lasat in paragina dupa ce s-au terminat lucrarile ee reabilitare de la blocul din zona.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280562</link>
-    <guid isPermaLink="false">CAS-0280562</guid>
-    <pubDate>Mon, 14 Dec 2026 12:10:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B321DEY, parcheaza zilnic in mijlocul strazii. Am facut sedizare si vineri, nu s-a intamplat nimic. Mai functioneaza acest serviciu?</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280561</link>
-    <guid isPermaLink="false">CAS-0280561</guid>
-    <pubDate>Mon, 14 Dec 2026 12:09:57 GMT</pubDate>
-    <category>Altele</category>
-    <description>ASOCIAȚIA DE PROPRIETARI BLOC 2A, SCARA 1
-Sediul: București, Calea Vitan nr. 227, Bloc 2A, Scara 1, Sector 3
-CIF: 13239310 | Cod participant: GS3-2026-00093
-E-mail: asbloc2a@gmail.com; alvit_business@yahoo.ro | Tel.: 0721 703 772
-
-Nr. ieșire: 107 / 14.12.2026
-
-CĂTRE:
-PRIMĂRIA SECTORULUI 3 – MUNICIPIUL BUCUREȘTI
-
-CONSILIUL LOCAL AL SECTORULUI 3
-
-În atenția Domnului Primar al Sectorului 3 și a Comisiei de Evaluare și Soluționare a Contestațiilor – Programul „Gospodarii Sectorului 3” – Ediția 2026
-
-E-mail: relatiipublice@primarie3.ro; gospodari@primarie3.ro
-
-OBIECT:
-
-1. EXTINDERE ȘI COMPLETARE A PLÂNGERII PREALABILE NR. 96/27.11.2026 (ÎNREGISTRATĂ LA PRIMĂRIA SECTORULUI 3 SUB NR. 448509/30.11.2026) în temeiul Art. 7 din Legea contenciosului administrativ nr. 554/2004, împotriva Clasamentului Final după contestații publicat la data de 10.12.2026, a soluției implicite/nemotivate de respingere a contestației și a oricăror acte administrative subsecvente de validare a câștigătorilor și acordare a premiilor din fonduri publice;
-
-2. CERERE DE COMUNICARE INFORMAȚII DE INTERES PUBLIC formulată în temeiul Art. 6 și Art. 7 din Legea nr. 544/2001 privind liberul acces la informațiile de interes public;
-
-3. RECLAMAȚIE ADMINISTRATIVĂ ȘI SOLICITARE DE CERCETARE DISCIPLINARĂ în temeiul Art. 21 din Legea nr. 544/2001 și al OUG nr. 57/2019 (Codul Administrativ).
-
-Subscrisa, ASOCIAȚIA DE PROPRIETARI BLOC 2A, SCARA 1, cu sediul în București, Calea Vitan nr. 227, Bloc 2A, Scara 1, Sector 3, CIF 13239310, înscrisă în concursul „Gospodarii Sectorului 3” – Ediția 2026 (aprobat prin HCLS 3 nr. 243/26.08.2026) sub codul de participant GS3-2026-00093, reprezentată legal prin președinte Irimia Octavian (împuternicit conform Hotărârii Adunării Generale a Asociației consemnate în Procesul-Verbal din 26.03.2026), 
-
-formulăm prezenta EXTINDERE A PLÂNGERII PREALABILE, CERERE DE COMUNICARE DOCUMENTE și SESIZARE DISCIPLINARĂ, solicitându-vă:
-
-I. ÎN TEMEIUL ART. 7 DIN LEGEA NR. 554/2004 (PROCEDURA PREALABILĂ):
-1.	Constatarea faptului că Plângerea Prealabilă nr. 96 din 27.11.2026 (înregistrată la PS3 sub nr. 448509/30.11.2026), completată prin adresele nr. 98/05.12.2026, nr. 99/07.12.2026 și nr. 104/11.12.2026, vizează și produce efecte juridice directe și asupra Clasamentului Final după contestații publicat la data de 10.12.2026, precum și asupra oricărei Dispoziții a Primarului Sectorului 3 sau Hotărâri a Consiliului Local Sector 3 prin care se aprobă lista câștigătorilor, repartizarea fondurilor publice și acordarea premiilor;
-2.	Revocarea / anularea parțială a Clasamentului Final din 10.12.2026 (în ceea ce privește menținerea nemotivată a punctajului de 73 de puncte pentru participantul GS3-2026-00093) și a deciziei tacite/nemotivate de respingere a contestației nr. 448509/30.11.2026;
-3.	Reevaluarea efectivă a dosarului asociației noastre prin valorificarea tuturor probelor depuse în termenul regulamentar prin Adresa de informare nr. 90/13.11.2026 (înregistrată la PS3 sub nr. 430314/16.11.2026), rectificarea eventualei erori materiale / confuzii de identificare în teren cu imobilul vecin (Bloc 2, Calea Vitan nr. 225), acordarea punctajului real cuvenit și a premiului aferent din bugetul local.
-
-II. ÎN TEMEIUL ART. 6 ȘI ART. 7 DIN LEGEA NR. 544/2001 (TERMEN LEGAL DE RĂSPUNS: 10 ZILE):
-Solicităm comunicarea în copie certificată / format electronic, în termenul imperativ de 10 zile prevăzut de art. 7 alin. (1) din Legea nr. 544/2001, a următoarelor documente de interes public privind gestionarea și atribuirea fondurilor publice din programul „Gospodarii Sectorului 3” – Ediția 2026 pentru participantul GS3-2026-00093:
-1.	Fișa de arbitraj / evaluare completată pentru Asociația de Proprietari Bloc 2A, Scara 1 (Calea Vitan nr. 227), cu defalcarea punctajului pe fiecare criteriu și subcriteriu din Regulament (Criteriul 1 – 40p, Criteriul 2 – 30p, Criteriul 3 – 30p) și menționarea eventualelor penalizări aplicate conform art. 8;
-2.	Planșele fotografice și procesele-verbale de constatare întocmite de echipele de monitorizare în teren la vizitele din 23.09.2026 și 21.10.2026 pentru imobilul nostru;
-3.	Procesul-verbal al Comisiei de soluționare a contestațiilor în partea referitoare la analiza și respingerea contestației noastre înregistrate sub nr. 448509/30.11.2026 și a completărilor ulterioare.
-
-III. SOLICITARE PRIVIND RĂSPUNDEREA DISCIPLINARĂ (ART. 21 DIN LEGEA NR. 544/2001 ȘI OUG NR. 57/2019):
-În temeiul art. 21 alin. (1) și (2) din Legea nr. 544/2001, coroborat cu dispozițiile Codului Administrativ (OUG nr. 57/2019) privind răspunderea disciplinară a funcționarilor publici și a personalului contractual, solicităm Domnului Primar al Sectorului 3:
-1.	Dispunerea unei cercetări administrative și disciplinare pentru identificarea și sancționarea persoanelor din cadrul aparatului de specialitate / Comisiei de evaluare și soluționare a contestațiilor care se fac vinovate de:
-o	ignorarea documentației oficiale depuse în termen sub nr.430314/16.11.2026;
-o	nesoluționarea motivată a contestației nr. 448509/30.11.2026 și a completărilor ulterioare (nr. 98/05.12.2026, nr. 99/07.12.2026, nr. 104/11.12.2026);
-o	încălcarea obligației legale de transparență și refuzul comunicării informațiilor de interes public privind modul de atribuire a fondurilor din bugetul local.
-2.	Comunicarea măsurilor disciplinare dispuse împotriva persoanelor responsabile, conform prevederilor art. 21 alin. (2) din Legea nr. 544/2001.
-
-IV. MOTIVELE DE NELEGALITATE ȘI NETEMEINICIE:
-Menținem integral toate motivele de fapt și de drept expuse în Plângerea Prealabilă nr. 96/27.11.2026 (nr. PS3 448509/30.11.2026) și în Completarea nr. 98/05.12.2026, la care adăugăm următoarele vicii de nelegalitate ale Clasamentului Final din 10.12.2026:
-1.	Nemotivarea absolută a actului administrativ și încălcarea dreptului la apărare: Publicarea la data de 10.12.2026 a unui tabel sumar în care asociația noastră figurează tot cu 73 de puncte, fără comunicarea vreunei hotărâri motivate asupra contestației înregistrate sub nr. 448509/30.11.2026 și fără acces la fișa de punctaj, contravine obligației constituționale și legale de motivare a actelor administrative emise în procedura de atribuire a fondurilor publice (jurisprudență constantă ÎCCJ). Un act administrativ nemotivat împiedică verificarea legalității și este lovit de nulitate.
-2.	Refuzul nejustificat de soluționare a cererilor și ignorarea probelor administrate în termen: Comisia a ignorat fără nicio justificare lucrările finalizate și dovedite oficial prin adresa nr. 430314/16.11.2026 (desființarea integrală a ghenelor interioare – 40p, igienizarea spațiilor comune – 30p, amenajarea peisagistică executată în perioada oficială 15.09–15.11.2026 – 30p), precum și solicitarea de verificare a posibilei inversări a fișelor de teren cu imobilul lipit (Bloc 2, Calea Vitan nr. 225, evaluat în aceleași zile).
-3.	Încălcarea principiului transparenței și al bunei gestiuni a fondurilor publice (Legea nr. 273/2006 și Legea nr. 544/2001): 
-Premiile acordate în cadrul programului „Gospodarii Sectorului 3” – Ediția 2026 sunt finanțate integral din bugetul local al Sectorului 3, reprezentând fonduri publice. Conform art. 2 și art. 8 din Legea nr. 273/2006 privind finanțele publice locale, coroborate cu dispozițiile art. 2 lit. b) din Legea nr. 544/2001 și art. 31 din Constituția României, autoritatea publică are obligația legală de a asigura transparența totală și trasabilitatea criteriilor prin care sunt distribuite aceste sume. Stabilirea unui clasament și atribuirea unor sume din bugetul public pe baza unor evaluări opace, fără comunicarea fișelor de arbitraj și fără justificarea punctajelor acordate fiecărui participant, transformă o procedură competitivă publică într-un act discreționar, lovit de nulitate pentru exces de putere în sensul art. 2 alin. (1) lit. n) din Legea nr. 554/2004.
-
-V. MENȚIUNI PROCEDURALE:
-Prezenta adresă se depune în interiorul termenului legal de 30 de zile prevăzut de art. 7 alin. (1) și (3) din Legea nr. 554/2004, calculat atât de la data afișării rezultatelor inițiale (27.11.2026), cât și de la data publicării Clasamentului Final (10.12.2026), având totodată valoarea unei plângeri prealabile distincte împotriva Clasamentului Final din 10.12.2026 și a oricăror acte subsecvente de executare.
-
-În situația în care nu vom primi un răspuns motivat și documentele solicitate în termenele legale imperative (10 zile conform Legii nr. 544/2001, respectiv 30 de zile de la înregistrarea plângerii prealabile inițiale nr. 448509/30.11.2026), vom sesiza de îndată instanța de contencios administrativ competentă (Tribunalul București), solicitând anularea parțială a actelor contestate, suspendarea executării acestora în temeiul art. 14 din Legea nr. 554/2004, obligarea la plata daunelor-interese echivalente premiului cuvenit și a cheltuielilor de judecată.
-
-Solicităm comunicarea numărului de înregistrare și a răspunsului oficial atât la sediul asociației, cât și în format electronic la adresele: asbloc2a@gmail.com și alvit_business@yahoo.ro.
-
-Data: 14.12.2026
-
-ASOCIAȚIA DE PROPRIETARI BLOC 2A, SCARA 1
-
-Președinte,
-IRIMIA OCTAVIAN</description>
   </item>
 </channel>
 </rss>

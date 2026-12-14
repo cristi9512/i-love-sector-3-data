@@ -9150,3 +9150,6 @@
 {"at":"2026-12-14T16:15:52.189Z","ticket":"CAS-0280600","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T16:15:52.189Z","ticket":"CAS-0280600","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-14T16:15:52.189Z","ticket":"CAS-0280600","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA."}
+{"at":"2026-12-14T16:30:54.914Z","ticket":"CAS-0280603","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T16:30:54.914Z","ticket":"CAS-0280603","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-14T16:30:54.914Z","ticket":"CAS-0280603","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022"}
