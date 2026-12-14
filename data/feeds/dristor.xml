@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280655</link>
+    <guid isPermaLink="false">CAS-0280655</guid>
+    <pubDate>Mon, 14 Dec 2026 17:54:07 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>În urma refacerii aleii dintre strada Tomis nr.8 și Bd.Camil Ressu, gardul metalic existent nu a fost repus pe poziția inițială ci a fost aruncat în apropiere.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280620</link>
     <guid isPermaLink="false">CAS-0280620</guid>
@@ -51,12 +59,14 @@ mi.iordan@yahoo.com
 0721056784</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280595</link>
     <guid isPermaLink="false">CAS-0280595</guid>
     <pubDate>Mon, 14 Dec 2026 14:36:07 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Din nou este trotuarul total blocat de masini</description>
+    <description>Din nou este trotuarul total blocat de masini
+
+Răspuns: Au fost ridicate 2 auto</description>
   </item>
   <item>
     <title>Altele · În lucru · Dristor</title>
@@ -581,20 +591,6 @@ Va rog să apelați la Apa Nova pentru desfundarea.</description>
 
 Răspuns: BUNĂ ZIUA!
 LA MOMENTUL VERIFICĂRII,ORA 11:28  PERSOANELE NU AU FOST IDENTIFICATE IN LOCAȚIA INDICATĂ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279856</link>
-    <guid isPermaLink="false">CAS-0279856</guid>
-    <pubDate>Fri, 11 Dec 2026 07:42:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-Doresc sa sesizez faptul ca un autoturism este parcat pe Bulevardul Camil Ressu nr 8 pe prima banda de circulatie a bulevardului, blocand accesul si impiedicandu-ma sa ies din parcarea in care aveam autoturismul.
-Mentionez ca proprietarul autoturismului nu a lasat niciun numar de telefon sau alta modalitate de contact, astfel ca nu am avut posibilitatea de a-l contacta pentru a elibera zona. Din aceasta cauza, am fost nevoita sa astept pana cand am reusit sa ies din parcare, situatia ingreunandu-mi deplasarea.
-Va rog sa verificati situatia semnalata si sa dispuneti masurile legale care se impun.
-Va multumesc!
-
-Răspuns: auto a parasit locatia </description>
   </item>
 </channel>
 </rss>

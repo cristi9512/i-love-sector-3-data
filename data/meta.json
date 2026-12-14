@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-14T17:45:45.685Z",
-  "lastChange": "2026-12-14T17:45:45.685Z",
+  "lastRun": "2026-12-14T18:01:08.969Z",
+  "lastChange": "2026-12-14T18:01:08.969Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2764,
-    "added": 5,
-    "updated": 2,
+    "fetched": 2521,
+    "added": 8,
+    "updated": 8,
     "removed": 0,
-    "changes": 6
+    "changes": 24
   },
   "totals": {
-    "incidents": 51230,
+    "incidents": 51238,
     "open": 2046,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-14T17:45:45.685Z",
+    "asOf": "2026-12-14T18:01:08.969Z",
     "days": 30,
     "open": 2046,
     "total": 251,
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 156,
+        "open": 157,
         "n": 17
       },
       "5": {
@@ -53,17 +53,17 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 111,
+        "open": 110,
         "n": 17
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 38,
+        "open": 37,
         "n": 4
       },
       "9": {
         "name": "Altele",
-        "open": 198,
+        "open": 197,
         "n": 21
       },
       "10": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 1,
+        "open": 2,
         "n": 0
       },
       "16": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 585,
+        "open": 586,
         "n": 2
       },
       "32": {

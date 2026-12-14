@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280660</link>
+    <guid isPermaLink="false">CAS-0280660</guid>
+    <pubDate>Mon, 14 Dec 2026 17:58:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>auto staționate neregulamentar pe trotuar.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280634</link>
     <guid isPermaLink="false">CAS-0280634</guid>
     <pubDate>Mon, 14 Dec 2026 16:48:50 GMT</pubDate>
@@ -14,12 +22,14 @@
     <description>gata? s-a facut parcare pe pista de biciclete?</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280602</link>
     <guid isPermaLink="false">CAS-0280602</guid>
     <pubDate>Mon, 14 Dec 2026 15:22:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. În urma verificărilor efectuate, reiese că, autoturismul este în curs de înmatriculare iar numărul care a fost păstrat și pe care îl va avea autoturismul în cauză este eliberată autorizație de parcare pe loc nenominal. De asemenea documentele justificative au fost încărcate în Sistemul Informatic de Gestionare a Parcărilor din Sectorul 3.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
@@ -605,16 +615,6 @@ Răspuns: reveniti cu planse foto </description>
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar nu au fost constatate aspecte de tulburare a liniștii publice. Pe viitor, pentru o mai bună operativitate, când sesizați astfel de fapte, apelați Dispeceratul Poliției Locale Sector 3, la numărul de telefon 021.9543, iar un echipaj se va deplasa să ia măsurile ce se impun.
 Cu stimă,</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278785</link>
-    <guid isPermaLink="false">CAS-0278785</guid>
-    <pubDate>Sun, 06 Dec 2026 10:16:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>iar eu plin trotuarul de masini
-
-Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>
