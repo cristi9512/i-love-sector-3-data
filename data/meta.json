@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-13T23:30:57.218Z",
-  "lastChange": "2026-12-13T23:30:57.218Z",
+  "lastRun": "2026-12-14T00:30:56.247Z",
+  "lastChange": "2026-12-14T00:30:56.247Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2388,
-    "added": 1,
-    "updated": 0,
+    "fetched": 2514,
+    "added": 0,
+    "updated": 2,
     "removed": 0,
-    "changes": 0
+    "changes": 6
   },
   "totals": {
     "incidents": 51043,
-    "open": 2006,
+    "open": 2004,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-13T23:30:57.218Z",
+    "asOf": "2026-12-14T00:30:56.247Z",
     "days": 30,
-    "open": 2006,
+    "open": 2004,
     "total": 256,
     "byCategory": {
       "2": {
@@ -38,12 +38,12 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 36,
+        "open": 35,
         "n": 3
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 156,
+        "open": 155,
         "n": 18
       },
       "5": {
