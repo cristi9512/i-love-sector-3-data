@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280648</link>
+    <guid isPermaLink="false">CAS-0280648</guid>
+    <pubDate>Mon, 14 Dec 2026 17:25:17 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe Matei Basarab la numerele 83-90 nu functioneaza iluminatul stradal, lunina de la 3 stalpi este stinsa total, mai sunt si altii care functioneaza partial.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280619</link>
     <guid isPermaLink="false">CAS-0280619</guid>
@@ -75,12 +83,14 @@ Pe strada Vulturilor, în fața clădirii Grawe Romania, se află un limitator d
     <description>Poze cu domnul costel si dn costel. Ati identificat persoana?</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280520</link>
     <guid isPermaLink="false">CAS-0280520</guid>
     <pubDate>Mon, 14 Dec 2026 09:09:13 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Gunoi abandonat costel ceaus radu nr 2</description>
+    <description>Gunoi abandonat costel ceaus radu nr 2
+
+Răspuns: LA MOMENTUL VERIFICARII NU AM CONSTATAT DEPOZITAREA NECONTROLATA A DESEURILOR PE DOMENIUL PUBLIC . IN CEEA CE PRIVEȘTE APLICAREA UNEI SANCTIUNI CONTRAVENTIONALE , AGENTUL CONSTATATOR TREBUIE SA CONSTATE SAVARSIREA CONTRAVENTIEI PRIN PROPRIILE SIMTURI ASTFEL ÎNCÂT PROCESUL-VERBAL SA POATĂ BENEFICIA DE FORȚĂ PROBANTĂ . </description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
@@ -567,25 +577,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat fiind dispusa ma
     <description>același grup de persoane dubioase consuma alcool in fata scării nr 2 bl L111A str Matei Basarab
 
 Răspuns: In urma verificarilor in locatie nu am identificat persoane care sa faca obiectul sesizarii.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279423</link>
-    <guid isPermaLink="false">CAS-0279423</guid>
-    <pubDate>Wed, 09 Dec 2026 10:55:03 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua! Revin cu o noua sesizare pentru ridicarea gunoiului menajer, la adresa Vulturilor 75. Va atasez o fotografie dupa contract, pentru ca la sesizarea anterioara am primit raspuns ca nu am avea contract. 
-
-Multumesc,
-Simona Dan
-Tel. 0745988767
-
-Răspuns: Trimis raspuns Buna ziua,
-
-Ziua de colectare pentru fractia umeda este Lunea.
-
-Cu consideratie,
-Directia Generala de Salubritate Sector 3 </description>
   </item>
 </channel>
 </rss>
