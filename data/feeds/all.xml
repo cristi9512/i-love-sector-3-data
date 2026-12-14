@@ -6,7 +6,50 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mașini abandonate · Noua · Traian</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280666</link>
+    <guid isPermaLink="false">CAS-0280666</guid>
+    <pubDate>Mon, 14 Dec 2026 18:13:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280665</link>
+    <guid isPermaLink="false">CAS-0280665</guid>
+    <pubDate>Mon, 14 Dec 2026 18:11:54 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>copilul din apartamentul 01, bloc 22A, din gura ialomitei 22...imi imaginez ca pana la ora 22 mai sunt permise si &quot; normale&quot; urlete si alergaturi in casa care dau sonoritate pana la următorul etaj...</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280664</link>
+    <guid isPermaLink="false">CAS-0280664</guid>
+    <pubDate>Mon, 14 Dec 2026 18:10:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280663</link>
+    <guid isPermaLink="false">CAS-0280663</guid>
+    <pubDate>Mon, 14 Dec 2026 18:04:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280662</link>
+    <guid isPermaLink="false">CAS-0280662</guid>
+    <pubDate>Mon, 14 Dec 2026 18:02:37 GMT</pubDate>
+    <category>Altele</category>
+    <description>Art. 39 alin. (1) lit. o) îl obligă pe titular să parcheze exclusiv autoturismul pentru care a fost emisă autorizația.
+Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălcării acestei obligații. 
+
+Am parcat pe acest loc de parcare și am fost sunat de &quot; proprietar &quot; să mut mașina, dar când am verificat dacă are autorizație pentru acel loc, reieșea ca nu are. L-am întrebat și a zis ca nu îl interesează, ca e locul lui.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280661</link>
     <guid isPermaLink="false">CAS-0280661</guid>
     <pubDate>Mon, 14 Dec 2026 18:00:05 GMT</pubDate>
@@ -472,20 +515,24 @@ Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA S
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 19.32 , AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280608</link>
     <guid isPermaLink="false">CAS-0280608</guid>
     <pubDate>Mon, 14 Dec 2026 15:34:37 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280607</link>
     <guid isPermaLink="false">CAS-0280607</guid>
     <pubDate>Mon, 14 Dec 2026 15:33:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,
+
+Răspuns: SESIZAREA A FOST VERIFICATA LA ORELE 19.43, AUTOTURISMUL NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
@@ -494,71 +541,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 19.32 , AUTOTURISMU
     <pubDate>Mon, 14 Dec 2026 15:32:46 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280605</link>
-    <guid isPermaLink="false">CAS-0280605</guid>
-    <pubDate>Mon, 14 Dec 2026 15:31:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, CONDUCATORUL AUTOTURISMULUI A FOST IDENTIFICAT SI AVERTIZAT VERBAL CF. PREVEDERILOR LEGALE.A ELIBERAT LOCUL DE PARCARE.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280604</link>
-    <guid isPermaLink="false">CAS-0280604</guid>
-    <pubDate>Mon, 14 Dec 2026 15:29:16 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-
-Va adresez aceasta sezizare cu privire la situatia carosabilului din spatele blocului N5, Sc 1, zona: Loc parcare Nr. 19, drumul de acces catre bulevard Camil Ressu, si amplasamentul tomberoanelor de reciclare.
-Respectivul perimetru a fost spart pentru inlocuire teava principala apa calda, iar de mai mult de 6 luni terasamentul a inceput sa se lase, asfaltul crapandu-se si formand, deja, gropi adancite, ce fac circulatia dificila si cu potential de a afecta autovehiculele, sau accidentari ale pietonilor.
-Va rog sa inspectati si sa reparati arealul respectiv.
-
-Va multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280603</link>
-    <guid isPermaLink="false">CAS-0280603</guid>
-    <pubDate>Mon, 14 Dec 2026 15:24:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280602</link>
-    <guid isPermaLink="false">CAS-0280602</guid>
-    <pubDate>Mon, 14 Dec 2026 15:22:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. În urma verificărilor efectuate, reiese că, autoturismul este în curs de înmatriculare iar numărul care a fost păstrat și pe care îl va avea autoturismul în cauză este eliberată autorizație de parcare pe loc nenominal. De asemenea documentele justificative au fost încărcate în Sistemul Informatic de Gestionare a Parcărilor din Sectorul 3.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280601</link>
-    <guid isPermaLink="false">CAS-0280601</guid>
-    <pubDate>Mon, 14 Dec 2026 15:19:56 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Către: Primăria Sectorului 3
-Subiect: Solicitare privind montarea unui gărduleț în jurul blocului H8, Aleea Rotundă nr. 2
-
-Prin prezenta, avem rugămintea ca în cadrul lucrărilor de reabilitare a aleilor și trotuarelor din jurul blocului H8 din Aleea Rotundă nr. 2, Sectorul 3, București, care se desfășoară in acest moment, sa înlocuiți gardul de plasa vechi cu unul nou la fel ca cel montat la scara 4 a blocului H8. De asemenea, vă rugăm să aveți în vedere portițe de acces in grădinița blocului la fiecare scara și daca este posibil montarea de gărduleț si in spatele blocului.  
-Considerăm că montarea gărdulețului ar contribui la protejarea spațiului din jurul blocului atât pentru  păstrarea amenajărilor realizate în urma lucrărilor cât si pentru siguranța locatarilor.
-Vă mulțumim pentru atenție și sprijin.
-
-Cu stimă,
-
-Locatarii blocului H8
-Aleea Rotundă nr. 2, Sectorul 3, București
-
-Data: _14/12/2026___
-Nume și semnătură: _Președinte Laurențiu Țone_______</description>
   </item>
 </channel>
 </rss>

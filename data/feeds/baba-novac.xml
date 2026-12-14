@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280666</link>
+    <guid isPermaLink="false">CAS-0280666</guid>
+    <pubDate>Mon, 14 Dec 2026 18:13:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280653</link>
     <guid isPermaLink="false">CAS-0280653</guid>
@@ -67,12 +75,15 @@ Răspuns: Auto a parasit locatia</description>
 cand aveti de gand sa faceti ceva ????</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280590</link>
     <guid isPermaLink="false">CAS-0280590</guid>
     <pubDate>Mon, 14 Dec 2026 13:54:28 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIA INDICATA . PENTRU OCUPAREA , FARA DREPT , A LOCURILOR DE PARCARE NOMINALE VA RUGAM SA FACETI SESIZAREA LA NR. DE TELEFON 021/9543 PENTRU A PUTEA BENEFICIA DE URGENTAREA VERIFICARII . 
+</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -548,24 +559,6 @@ Răspuns: IN URMA VERIFICARILOR AUTOTURISMUL FIGUREAZA PARCAT PE  UN LOC DE PARC
     <pubDate>Sat, 12 Dec 2026 19:07:18 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>este trecut de 9 seara si muzica este in blana cu bass puternic va mai faceti si voit treaba?</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280220</link>
-    <guid isPermaLink="false">CAS-0280220</guid>
-    <pubDate>Sat, 12 Dec 2026 18:38:50 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Sesizare privind zgomotul – Târgul de Crăciun din Parcul IOR
-
-Locuiesc în blocul G13, Bd. Baba Novac nr. 17, la etajul 10, la aproximativ 500 m de târg.
-
-Știu ce înseamnă orele de liniște și că acestea încep la 22:00. Însă nu mi se pare normal și nici uman să fiu nevoit să suport ore întregi un „bum-bum” continuu, provenit de la un târg modest, fără spectacole live.
-
-Am mai avut asemnea sesizări in trecut și au fost sesizare favorabil 
-
-Nu este vară, am ferestrele închise, dar în apartament se aude permanent un huruit, însoțit de pulsații de bass extrem de deranjante.
-
-Vă solicit să verificați respectarea condițiilor de autorizare și să interveniți pentru reducerea sonorizării, în special a bassului, astfel încât locuitorii din zonă să își poată petrece serile în liniște.</description>
   </item>
 </channel>
 </rss>

@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-14T18:01:08.969Z",
-  "lastChange": "2026-12-14T18:01:08.969Z",
+  "lastRun": "2026-12-14T18:15:40.163Z",
+  "lastChange": "2026-12-14T18:15:40.163Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2521,
-    "added": 8,
-    "updated": 8,
+    "fetched": 2338,
+    "added": 5,
+    "updated": 6,
     "removed": 0,
-    "changes": 24
+    "changes": 16
   },
   "totals": {
-    "incidents": 51238,
+    "incidents": 51243,
     "open": 2046,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-14T18:01:08.969Z",
+    "asOf": "2026-12-14T18:15:40.163Z",
     "days": 30,
     "open": 2046,
     "total": 251,
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 110,
+        "open": 109,
         "n": 17
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 197,
+        "open": 198,
         "n": 21
       },
       "10": {
