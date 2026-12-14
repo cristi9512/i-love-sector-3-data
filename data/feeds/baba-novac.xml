@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Spații verzi · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280563</link>
+    <guid isPermaLink="false">CAS-0280563</guid>
+    <pubDate>Mon, 14 Dec 2026 12:14:39 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Un alt spatiu lasat in paragina dupa ce s-au terminat lucrarile ee reabilitare de la blocul din zona.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280562</link>
+    <guid isPermaLink="false">CAS-0280562</guid>
+    <pubDate>Mon, 14 Dec 2026 12:10:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B321DEY, parcheaza zilnic in mijlocul strazii. Am facut sedizare si vineri, nu s-a intamplat nimic. Mai functioneaza acest serviciu?</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280558</link>
     <guid isPermaLink="false">CAS-0280558</guid>
@@ -564,26 +580,6 @@ Așteptări și solicitări concrete:
 În lipsa unei soluții reale şi a unor rezultate vizibile, voi escalada situația prin alte mijloace civice pentru a ne face auzite doleanțele în Primărie.
 
 Răspuns: IN URMA VERIFICARILOR, NU AU FOST DEPISTATE PERSOANELE LA CARE FACETI REFERIRE IN SESIZARE. LOCATIA VA RAMANE IN ATENTIA POLITIEI LOCALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280109</link>
-    <guid isPermaLink="false">CAS-0280109</guid>
-    <pubDate>Sat, 12 Dec 2026 10:52:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: ASPECTELE SESIZATE NU SE CONFIRMĂ. AUTOTURISMUL LA CARE FACEȚI REFERIRE ESTE PARCAT PE LOC DE PARCARE NOMINAL(DE REȘEDINȚĂ) ȘI ARE NUMĂR DE TELEFON AFIȘAT LA LOC VIZIBIL. ÎNTRUCÂT DUMNEAVOASTRĂ NU SUNTEȚI DEȚINĂTORUL AUTORIZAȚIEI DE PARCARE PENTRU LOCUL RESPECTIV, NU SE POT LUA MĂSURILE LEGALE ÎN VEDEREA SANCȚIONĂRII. PE VIITOR VĂ RUGĂM SĂ VĂ ASIGURAȚI CĂ SESIZAREA DUMNEAVOASTRĂ ÎNTRUNEȘTE TOATE CONDIȚIILE PENTRU APLICAREA MĂSURILOR LEGALE LA FAȚA LOCULUI, PENTRU A EVITA SANCȚIONAREA PENTRU APELARE NEJUSTIFICATĂ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280103</link>
-    <guid isPermaLink="false">CAS-0280103</guid>
-    <pubDate>Sat, 12 Dec 2026 10:33:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIRE NU DEȚTINE AUTORIZAȚIE PENTRU LOC DE PARCARE NENOMINAL ȘI NU A ACHITAT TARIFUL ORAR AFERENT, MOTIV PENTRU CARE A FOST ÎNTOCMITĂ DOCUMENTAȚIA ÎN VEDEREA SANCȚIONĂRII.</description>
   </item>
 </channel>
 </rss>
