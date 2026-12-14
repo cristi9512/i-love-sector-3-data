@@ -9115,3 +9115,12 @@
 {"at":"2026-12-14T15:01:10.142Z","ticket":"CAS-0280507","field":"status","from":"O","to":"C"}
 {"at":"2026-12-14T15:01:10.142Z","ticket":"CAS-0280507","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-14T15:01:10.142Z","ticket":"CAS-0280507","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280596","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280596","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280596","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280411","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280411","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280411","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII PENTRU  AUTOTURISMUL LA CARE FACETI REFERIRE ESTE ACHITAT TARIFUL ORAR . "}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280597","field":"status","from":"O","to":"C"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280597","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-14T15:15:49.881Z","ticket":"CAS-0280597","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia"}
