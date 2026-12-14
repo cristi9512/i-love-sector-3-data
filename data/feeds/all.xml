@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280523</link>
+    <guid isPermaLink="false">CAS-0280523</guid>
+    <pubDate>Mon, 14 Dec 2026 09:28:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280522</link>
+    <guid isPermaLink="false">CAS-0280522</guid>
+    <pubDate>Mon, 14 Dec 2026 09:26:14 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Pentru a ieși de pe aleea Râmnicu Vâlcea 16-18 în intersecția cu Strada Râmnicu  Vâlcea nu există vizibilitatea necesară pentru a intra  cu mașina în siguranță în intersecție și există risc de accident datorită locurilor de parcare trasate ce blochează orice unghi de vizibilitate din sens opus . Atașez poze cu parcarea goală  pentru a identifica numerele acestora ( cat se curăță parcările ) . Când sunt mașini parcate unghiul de vizibilitate este 0 și ești obligat să ieși cu toată mașina pe banda din sens opus fără să te poți asigura corect dacă vine vreo altă mașină iar situațiile limita de accident sunt la ordinea zilei</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280521</link>
+    <guid isPermaLink="false">CAS-0280521</guid>
+    <pubDate>Mon, 14 Dec 2026 09:25:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceasi problema si in plina zi . Camd se intalnesc 2 masini s-a blocat tot</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280520</link>
     <guid isPermaLink="false">CAS-0280520</guid>
@@ -570,30 +594,6 @@ Din informațiile pe care le dețin, autorizația de funcționare a restaurantul
 Vă rog să verificați valabilitatea autorizației, data expirării acesteia și dacă societatea deține în prezent toate documentele necesare desfășurării activității de alimentație publică.
 
 În cazul în care se confirmă desfășurarea activității fără autorizație valabilă, solicit aplicarea măsurilor legale, inclusiv suspendarea activității, dacă sunt îndeplinite condițiile prevăzute de lege.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280463</link>
-    <guid isPermaLink="false">CAS-0280463</guid>
-    <pubDate>Sun, 13 Dec 2026 22:23:53 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Masina parasita de cel puțin 3-4 luni de zile, fara RCA si fara grija zilelor de curatenie parcari fic intre doua blocuri pe o cale de acces de la parcari.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280462</link>
-    <guid isPermaLink="false">CAS-0280462</guid>
-    <pubDate>Sun, 13 Dec 2026 22:04:09 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate neregulamentar blocând circulația</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280461</link>
-    <guid isPermaLink="false">CAS-0280461</guid>
-    <pubDate>Sun, 13 Dec 2026 21:16:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>oprita pe colt in fata caii de acces pe trotuar</description>
   </item>
 </channel>
 </rss>
