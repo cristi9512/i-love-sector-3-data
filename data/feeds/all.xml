@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280714</link>
+    <guid isPermaLink="false">CAS-0280714</guid>
+    <pubDate>Mon, 14 Dec 2026 22:18:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280713</link>
     <guid isPermaLink="false">CAS-0280713</guid>
@@ -42,20 +50,24 @@ Răspuns: Buna seara. Sesizarea dvs a fost preluata si verificata la ora 23:38. 
 Va multumim. </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280709</link>
     <guid isPermaLink="false">CAS-0280709</guid>
     <pubDate>Mon, 14 Dec 2026 21:12:38 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform HCLS3 nr 346/2022.Ulterioar identificarii proprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280708</link>
     <guid isPermaLink="false">CAS-0280708</guid>
     <pubDate>Mon, 14 Dec 2026 21:11:15 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform HCLS3 nr 346/2022.Ulterioar identificarii proprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -545,28 +557,6 @@ Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălc
     <pubDate>Mon, 14 Dec 2026 17:54:07 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>În urma refacerii aleii dintre strada Tomis nr.8 și Bd.Camil Ressu, gardul metalic existent nu a fost repus pe poziția inițială ci a fost aruncat în apropiere.</description>
-  </item>
-  <item>
-    <title>Animale de companie · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280654</link>
-    <guid isPermaLink="false">CAS-0280654</guid>
-    <pubDate>Mon, 14 Dec 2026 17:47:37 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>CĂTRE: POLIȚIA LOCALĂ BUCUREȘTI
-
-Subiect: Sesizare privind deteriorarea autoturismului de către animalele unei locatare
-
-Prin prezenta, vă sesizez faptul că o locatară de la parterul blocului Tea Residence 1, situat pe strada Fetești nr. 42, apartamentul 3, deține aproximativ 7-8 pisici care urcă în mod repetat pe autoturismul meu parcat în zona imobilului, provocând zgârieturi asupra caroseriei acestuia.
-
-Vă solicit verificarea situației, identificarea persoanei responsabile și dispunerea măsurilor legale necesare pentru prevenirea repetării incidentelor și a producerii unor noi pagube materiale.
-
-Solicit, totodată, înregistrarea sesizării și comunicarea unui răspuns oficial privind măsurile întreprinse.
-
-Vă mulțumesc!
-
-Nume și prenume: Carcea Robert-Mihail
-Telefon: 0741233787
-Data: 14.12.2026</description>
   </item>
 </channel>
 </rss>
