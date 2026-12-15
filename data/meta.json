@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T11:31:02.918Z",
-  "lastChange": "2026-12-15T11:31:02.918Z",
+  "lastRun": "2026-12-15T11:45:40.347Z",
+  "lastChange": "2026-12-15T11:45:40.347Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2520,
-    "added": 4,
-    "updated": 3,
+    "fetched": 2656,
+    "added": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 7
+    "changes": 3
   },
   "totals": {
-    "incidents": 51365,
-    "open": 1994,
+    "incidents": 51367,
+    "open": 1995,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T11:31:02.918Z",
+    "asOf": "2026-12-15T11:45:40.347Z",
     "days": 30,
-    "open": 1994,
+    "open": 1995,
     "total": 226,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 305,
+        "open": 304,
         "n": 33
       },
       "11": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 39,
+        "open": 40,
         "n": 0
       },
       "17": {
@@ -148,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 596,
+        "open": 597,
         "n": 2
       },
       "32": {
