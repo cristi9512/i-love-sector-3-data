@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280919</link>
+    <guid isPermaLink="false">CAS-0280919</guid>
+    <pubDate>Tue, 15 Dec 2026 19:26:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul 7........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280918</link>
+    <guid isPermaLink="false">CAS-0280918</guid>
+    <pubDate>Tue, 15 Dec 2026 19:25:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280917</link>
     <guid isPermaLink="false">CAS-0280917</guid>
@@ -569,24 +585,6 @@ Cu stimă,
 Catalin Andrei Ivan
 0762739178
 catalinandreiivan@gmail.com</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280859</link>
-    <guid isPermaLink="false">CAS-0280859</guid>
-    <pubDate>Tue, 15 Dec 2026 15:54:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-3, precum și pentru zonele B-19,B-2,
-
-Răspuns: AUTO A FOST VERIFICAT SI DETINE AUTORIZATIE PTR LOC NENOMINAL IN ZONA UNDE ESTE PARCAT</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280858</link>
-    <guid isPermaLink="false">CAS-0280858</guid>
-    <pubDate>Tue, 15 Dec 2026 15:52:04 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>masina abandonata pe un loc nenominal</description>
   </item>
 </channel>
 </rss>
