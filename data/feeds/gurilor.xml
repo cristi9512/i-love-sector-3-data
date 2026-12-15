@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280883</link>
+    <guid isPermaLink="false">CAS-0280883</guid>
+    <pubDate>Tue, 15 Dec 2026 17:08:26 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Iluminatul stradal nu functioneaza.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280817</link>
     <guid isPermaLink="false">CAS-0280817</guid>
@@ -714,16 +722,6 @@ Rog verificare zona.
 Mulțumesc !
 
 Răspuns: Trimis raspuns Având în vedere caracterul urgent al situației privind mirosul, vă recomandăm să apelați SNUAU 112 </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276780</link>
-    <guid isPermaLink="false">CAS-0276780</guid>
-    <pubDate>Wed, 25 Nov 2026 17:31:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara, până acum ceva timp nu aveam trotuar și ne plângeam de mașinile care erau parcate tot neregulamentar, de data aceasta avem și trotuar însă se pare ca unii doresc să îl blocheze complet,vă rog să luați măsurile necesare pentru a nu mai fi blocat trotuarul.mulțumesc
-
-Răspuns: In locatie  au  fost  dispuse  masurile  legale  conform OUG 195/2002 r </description>
   </item>
 </channel>
 </rss>
