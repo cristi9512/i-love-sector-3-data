@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T18:30:55.287Z",
-  "lastChange": "2026-12-15T18:30:55.287Z",
+  "lastRun": "2026-12-15T18:45:42.470Z",
+  "lastChange": "2026-12-15T18:45:42.470Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2706,
-    "added": 4,
-    "updated": 25,
+    "fetched": 2951,
+    "added": 6,
+    "updated": 8,
     "removed": 0,
-    "changes": 73
+    "changes": 24
   },
   "totals": {
-    "incidents": 51483,
-    "open": 1940,
+    "incidents": 51489,
+    "open": 1936,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T18:30:55.287Z",
+    "asOf": "2026-12-15T18:45:42.470Z",
     "days": 30,
-    "open": 1940,
-    "total": 215,
+    "open": 1936,
+    "total": 212,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -68,13 +68,13 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 301,
-        "n": 32
+        "open": 298,
+        "n": 31
       },
       "11": {
         "name": "Parcuri",
-        "open": 42,
-        "n": 5
+        "open": 41,
+        "n": 4
       },
       "12": {
         "name": "Trasare parcare",
@@ -118,8 +118,8 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 28,
-        "n": 2
+        "open": 27,
+        "n": 1
       },
       "21": {
         "name": "Reabilitare blocuri",
@@ -148,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 584,
+        "open": 585,
         "n": 2
       },
       "32": {
