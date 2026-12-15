@@ -10398,3 +10398,16 @@
 {"at":"2026-12-15T22:45:50.615Z","ticket":"CAS-0280942","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T22:45:50.615Z","ticket":"CAS-0280942","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-15T22:45:50.615Z","ticket":"CAS-0280942","field":"reply","from":"","to":"Nespecificat Registratura BUNA SEARA,AU FOST LUATE MASURILE LEGALE CARE SE IMPUN "}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280917","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280917","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280917","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar, pe locul de parcare la care faceți referire, este parcat un autoturism pentru care este eliberată autorizație de parcare pe loc nenominal."}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280914","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280914","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280914","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , PERSOANELE CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE.\n"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280832","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280832","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280832","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , PERSOANELE CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE.\n"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280945","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280803","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280803","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T23:01:08.217Z","ticket":"CAS-0280803","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , PERSOANELE CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE."}
