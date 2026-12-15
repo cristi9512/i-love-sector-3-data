@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280874</link>
+    <guid isPermaLink="false">CAS-0280874</guid>
+    <pubDate>Tue, 15 Dec 2026 16:41:55 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu functioneaza iluminatul stradal la 2 stalpi pe strada Prevederii nr.8 in dreptul blocului D3</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280860</link>
     <guid isPermaLink="false">CAS-0280860</guid>
@@ -603,15 +611,6 @@ Vă rog să deplasați de urgență un echipaj al Poliției Locale Sector 3 la f
 
 Răspuns: 13:27 Verificare sesizare infocet 464066/13.12.2026 din str Trapezului 7 unde se reclama ca auto, nu detine autorizatie de parcare nenominala, ajunsi la fata locului orele 13:35, auto in cauza nu a mai fost identificat in locatia reclamata conform pinului cu locatia atasata.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280271</link>
-    <guid isPermaLink="false">CAS-0280271</guid>
-    <pubDate>Sun, 13 Dec 2026 09:49:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Strada blocata de 2 masini.
-Nu se mai poate accesa strada pe partea asta pr ca s-a transformat in parcare iar politia trece fara nicio problema pe langa.</description>
   </item>
 </channel>
 </rss>
