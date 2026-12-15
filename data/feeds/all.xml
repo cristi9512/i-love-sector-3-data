@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280845</link>
+    <guid isPermaLink="false">CAS-0280845</guid>
+    <pubDate>Tue, 15 Dec 2026 15:09:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 52</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280844</link>
+    <guid isPermaLink="false">CAS-0280844</guid>
+    <pubDate>Tue, 15 Dec 2026 15:07:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Iosif Hodos nr2</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280843</link>
+    <guid isPermaLink="false">CAS-0280843</guid>
+    <pubDate>Tue, 15 Dec 2026 15:03:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat de masini</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280842</link>
+    <guid isPermaLink="false">CAS-0280842</guid>
+    <pubDate>Tue, 15 Dec 2026 15:01:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280841</link>
     <guid isPermaLink="false">CAS-0280841</guid>
@@ -78,12 +110,14 @@ Va multumesc.</description>
 Răspuns: SESIZAREA A FOST VERIFICATA AUTO RECLAMAT NU SE AFLA IN LOCATIE</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280835</link>
     <guid isPermaLink="false">CAS-0280835</guid>
     <pubDate>Tue, 15 Dec 2026 14:25:38 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: VĂ RUGĂM REVENITI CU O NOUĂ SESIZARE ,LA CARE SĂ ATAȘAȚI MINIM O FOTOGRAFIE,DIN CARE SĂ SE VADĂ TIPUL DE PARCAJ ,CAT SI NUMARUL DE INMATRICULARE AL AUTOTURISMULUI CARE IL OCUPĂ.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
@@ -358,12 +392,14 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEP
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280805</link>
     <guid isPermaLink="false">CAS-0280805</guid>
     <pubDate>Tue, 15 Dec 2026 12:40:40 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Locurile de parcare ptr persoane cu dizabilitati ocupate de auto fara card de parcare handicap</description>
+    <description>Locurile de parcare ptr persoane cu dizabilitati ocupate de auto fara card de parcare handicap
+
+Răspuns: Zonaeste in atentia echipajelor de Politie Locala</description>
   </item>
   <item>
     <title>Străzi · În lucru · Trapezului</title>
@@ -546,42 +582,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEP
     <pubDate>Tue, 15 Dec 2026 11:20:46 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280785</link>
-    <guid isPermaLink="false">CAS-0280785</guid>
-    <pubDate>Tue, 15 Dec 2026 11:16:01 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Vă rog să aduceți la nivelul carosabilului această gură de vizitare a canalului</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată intern · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280784</link>
-    <guid isPermaLink="false">CAS-0280784</guid>
-    <pubDate>Tue, 15 Dec 2026 11:15:12 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Test
-
-Răspuns: Fara raspuns test</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280783</link>
-    <guid isPermaLink="false">CAS-0280783</guid>
-    <pubDate>Tue, 15 Dec 2026 11:12:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-1, precum și pentru zonele A-5,B-2,B-4,
-
-Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE DE PARCARE PE LOC NOMINAL IN ZONA B-1 SI ZONELE ADIACENTE . </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280782</link>
-    <guid isPermaLink="false">CAS-0280782</guid>
-    <pubDate>Tue, 15 Dec 2026 11:11:53 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Acum 5 minute a venit mașina de salubritate cu Nr B-525-SDZ și a golit pubelele de gunoi menajer. Iar le-a lăsat unde nu trebuie. Blocat calea de acces în bloc, blocat locurile de parcare adiacente. Am strigat la el să le lase de unde le-a luat, m-a ignorat. Aceeași persoană care a spus de data trecută că le va lăsa unde vrea el. Și asta a făcut. Chiar nu se poate face nimic în privința asta? Ce scrie în fișa postului lui?</description>
   </item>
 </channel>
 </rss>

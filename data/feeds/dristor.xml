@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280843</link>
+    <guid isPermaLink="false">CAS-0280843</guid>
+    <pubDate>Tue, 15 Dec 2026 15:03:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat de masini</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280831</link>
     <guid isPermaLink="false">CAS-0280831</guid>
@@ -38,12 +46,14 @@
     <description>Locurile de parcare pentru persoane cu dizabilitati ocupate de auto fara card parcare handicap</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280805</link>
     <guid isPermaLink="false">CAS-0280805</guid>
     <pubDate>Tue, 15 Dec 2026 12:40:40 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Locurile de parcare ptr persoane cu dizabilitati ocupate de auto fara card de parcare handicap</description>
+    <description>Locurile de parcare ptr persoane cu dizabilitati ocupate de auto fara card de parcare handicap
+
+Răspuns: Zonaeste in atentia echipajelor de Politie Locala</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
@@ -589,14 +599,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <pubDate>Fri, 11 Dec 2026 18:46:21 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Pe trotuarul din fata blocului S35A e o mizerie mereu de nedescris,fie vara ,fie iarna...Cei doi care matura,un el,si o ea,de etnie roma,mi au zis ca ei matur doar parcare,si pe trotuar doar ia gunoiul din cosirile de gunoi...,ca seful vine la servici pe Rm Valcea,spre Olimpia,si vede doar parcarea,trotuarul fiind mai sus!!!Si ca nu sunt oameni...Trotuarul e sus si mi au zis ca atunci cand ploua tare,sau bate vantul tare ,se mai duc mizeriile,chistoacele,sau frunzele...ca masinuta trebuia sa mature,dar sunt multi pomi,nu intra,e apa statuta cand ploua,ca nu are unde sa se scurga...si...asta e...!I am intrebat daca in ultimii 2 ani,au matirat trotuarul vreodata...,au zis ca nu ,doar pe la cosurile de gunoi,daca i gunoiul mare...Tupeu mare,ca mi venea sa l...Sectorul 3...bani aruncati alei deformate de c...,garduri...ca in fata blocului de cad copiii de 4,5 ani,pe capotele masinilor...s a intamplat..niste fiare trase...ala nu i gardulet...,si mizerie cat cuprinde...,cu raspunsuri de neimaginat....</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279989</link>
-    <guid isPermaLink="false">CAS-0279989</guid>
-    <pubDate>Fri, 11 Dec 2026 17:59:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar B33TKN</description>
   </item>
 </channel>
 </rss>

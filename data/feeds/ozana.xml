@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280845</link>
+    <guid isPermaLink="false">CAS-0280845</guid>
+    <pubDate>Tue, 15 Dec 2026 15:09:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 52</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280844</link>
+    <guid isPermaLink="false">CAS-0280844</guid>
+    <pubDate>Tue, 15 Dec 2026 15:07:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Iosif Hodos nr2</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280801</link>
     <guid isPermaLink="false">CAS-0280801</guid>
@@ -561,24 +577,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
     <description>Audi din poza a blocat accesul. Nu s poate intra pe strada
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280050</link>
-    <guid isPermaLink="false">CAS-0280050</guid>
-    <pubDate>Sat, 12 Dec 2026 06:44:16 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua. A blocat total accesul pe strada. Dvs puteti trece in situatia aceasta ? Va rugam sa luati masuri ca pe viitor sa numai avem probleme cu parcarea masinilor in parcarea de resedinta.  B115 CRL . A parcat si a blocat accesul pe strada</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279990</link>
-    <guid isPermaLink="false">CAS-0279990</guid>
-    <pubDate>Fri, 11 Dec 2026 18:02:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Există o neconcordanță între numărul de înmatriculare menționat în sesizare și cel vizibil în planșa foto atașată. Autovehiculul gasit in locatie detine autorizatie pentru locul nenominal pe care il ocupa. Va rugam acordati mai multa atentie cand efectuati o sesizare.</description>
   </item>
 </channel>
 </rss>
