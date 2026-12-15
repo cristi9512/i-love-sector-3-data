@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280748</link>
+    <guid isPermaLink="false">CAS-0280748</guid>
+    <pubDate>Tue, 15 Dec 2026 07:31:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar blocat</description>
+  </item>
+  <item>
     <title>Unități de Învățământ(probleme administrative) · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280732</link>
     <guid isPermaLink="false">CAS-0280732</guid>
@@ -19,12 +27,20 @@ Si ar fi indicat sa mai trimiteți și echipe de politie dimineața pentru a lua
 Multumesc</description>
   </item>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280730</link>
     <guid isPermaLink="false">CAS-0280730</guid>
     <pubDate>Tue, 15 Dec 2026 06:05:30 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>loc dr parcare ocupat mereu cu gunoi. bateria 804, loc 14</description>
+    <description>loc dr parcare ocupat mereu cu gunoi. bateria 804, loc 14
+
+Răspuns: Trimis raspuns Bună ziua,
+
+Referitor la sesizarea dumneavoastră privind depozitarea repetată a deșeurilor în locul de parcare nr. 14, aferent bateriei 804, vă comunicăm că aspectele semnalate au fost transmise echipelor operative din teren, în vederea verificării situației și efectuării operațiunilor de salubrizare necesare.
+
+Direcția Generală de Salubritate Sector 3 desfășoară activități de curățenie pe domeniul public, urmărind menținerea unui mediu curat și a unor condiții corespunzătoare de igienă.
+Cu consideratie,
+Directia Generala de Salubritate Sector 3. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -541,16 +557,6 @@ Răspuns: AUTO A FOST GASIT IN LOCATIE ,A FOST SANCTIONAT CONTRAVENTIONAL CONDUC
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM VERIFICAT SESIZAREA DUMNEAVOASTRA,NUMARUL DE INMATRICULARE MENTIONAT IN SESIZARE ESTE GRESIT,IAR AUTOTURISMUL ARE AUTORIZATIE DE PARCARE PE LOC NENOMINAL IN ZONA UNDE SE AFLA PARCAT.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280256</link>
-    <guid isPermaLink="false">CAS-0280256</guid>
-    <pubDate>Sun, 13 Dec 2026 07:57:24 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Bună ziua,
-Pentru ca ne este restricționat accesul la ghena blocului (deși ati marcat cu parcare interzisă) va rugam sa ne ajutati cu montarea a doi stâlpi. 
-Multumesc</description>
   </item>
 </channel>
 </rss>
