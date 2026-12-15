@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280759</link>
+    <guid isPermaLink="false">CAS-0280759</guid>
+    <pubDate>Tue, 15 Dec 2026 08:44:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocheaza sensul de circulatie.</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280750</link>
     <guid isPermaLink="false">CAS-0280750</guid>
@@ -576,14 +584,6 @@ Multumesc</description>
     <pubDate>Sun, 13 Dec 2026 12:33:11 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>BZ19MAV parcat neregulamentar impreuna cu autoturism rosu din fata, obstructioneaza parcare si strada, virajul la stanga fiind facut cu dificultate</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280315</link>
-    <guid isPermaLink="false">CAS-0280315</guid>
-    <pubDate>Sun, 13 Dec 2026 12:31:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>IF01TBK parcat neregulamentar obstructionand acces la parcare platita.</description>
   </item>
 </channel>
 </rss>
