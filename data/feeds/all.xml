@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280718</link>
+    <guid isPermaLink="false">CAS-0280718</guid>
+    <pubDate>Tue, 15 Dec 2026 03:50:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe loc nenominal</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280717</link>
     <guid isPermaLink="false">CAS-0280717</guid>
@@ -61,12 +69,14 @@ Mulțumesc</description>
     <description>Aleea Lipanesti 1, in dreptul blocului M1, sc A. Se vede dupa frunzele de la roti si rugina de pe discuri ca masina sta de luni de zile parcata acolo.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280711</link>
     <guid isPermaLink="false">CAS-0280711</guid>
     <pubDate>Mon, 14 Dec 2026 21:29:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.
+
+Răspuns: Au fost luate maduri legale aplicata înstiintare.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
@@ -590,14 +600,6 @@ Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălc
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280658</link>
-    <guid isPermaLink="false">CAS-0280658</guid>
-    <pubDate>Mon, 14 Dec 2026 17:56:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentara pe trotuar. Aproape în fiecare dupamiaza-seara...   blochează sau parchează pe trotuar.</description>
   </item>
 </channel>
 </rss>

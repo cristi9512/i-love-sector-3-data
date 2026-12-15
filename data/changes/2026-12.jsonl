@@ -9586,3 +9586,6 @@
 {"at":"2026-12-15T03:30:58.676Z","ticket":"CAS-0280716","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T03:30:58.676Z","ticket":"CAS-0280716","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-15T03:30:58.676Z","ticket":"CAS-0280716","field":"reply","from":"","to":"Nespecificat Registratura un reprezentant al unitatii de invatamant a venit in locatie si a remediat problema."}
+{"at":"2026-12-15T04:01:08.111Z","ticket":"CAS-0280711","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T04:01:08.111Z","ticket":"CAS-0280711","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T04:01:08.111Z","ticket":"CAS-0280711","field":"reply","from":"","to":"Nespecificat Registratura Au fost luate maduri legale aplicata înstiintare."}

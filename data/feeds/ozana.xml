@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280718</link>
+    <guid isPermaLink="false">CAS-0280718</guid>
+    <pubDate>Tue, 15 Dec 2026 03:50:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe loc nenominal</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280712</link>
     <guid isPermaLink="false">CAS-0280712</guid>
@@ -565,16 +573,6 @@ Răspuns: Lipsește fotografia necesară verificării și soluționării sesiză
     <pubDate>Fri, 11 Dec 2026 15:23:05 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcată pe trotuar,părinții SI copiiI in carucioare trebuie sa ocolească prin STRADĂ...AUDI Q2 B 11 NLM...</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279941</link>
-    <guid isPermaLink="false">CAS-0279941</guid>
-    <pubDate>Fri, 11 Dec 2026 15:18:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:10 însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>
