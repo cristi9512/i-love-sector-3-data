@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280720</link>
+    <guid isPermaLink="false">CAS-0280720</guid>
+    <pubDate>Tue, 15 Dec 2026 04:28:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280719</link>
     <guid isPermaLink="false">CAS-0280719</guid>
@@ -589,14 +597,6 @@ Am parcat pe acest loc de parcare și am fost sunat de &quot; proprietar &quot; 
 
 Art. 39 alin. (1) lit. o) îl obligă pe titular să parcheze exclusiv autoturismul pentru care a fost emisă autorizația.
 Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălcării acestei obligații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280660</link>
-    <guid isPermaLink="false">CAS-0280660</guid>
-    <pubDate>Mon, 14 Dec 2026 17:58:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>auto staționate neregulamentar pe trotuar.</description>
   </item>
 </channel>
 </rss>
