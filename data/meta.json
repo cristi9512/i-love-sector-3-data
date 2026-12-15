@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-15T10:30:56.311Z",
-  "lastChange": "2026-12-15T10:30:56.311Z",
+  "lastRun": "2026-12-15T10:45:41.492Z",
+  "lastChange": "2026-12-15T10:45:41.492Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2622,
-    "added": 0,
-    "updated": 2,
+    "fetched": 2549,
+    "added": 1,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 51350,
+    "incidents": 51351,
     "open": 1987,
     "months": [
       "2026-05",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T10:30:56.311Z",
+    "asOf": "2026-12-15T10:45:41.492Z",
     "days": 30,
     "open": 1987,
-    "total": 227,
+    "total": 226,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 192,
+        "open": 193,
         "n": 12
       },
       "10": {
@@ -83,8 +83,8 @@
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
-        "open": 9,
-        "n": 5
+        "open": 8,
+        "n": 4
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
