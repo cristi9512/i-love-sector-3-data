@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280739</link>
+    <guid isPermaLink="false">CAS-0280739</guid>
+    <pubDate>Tue, 15 Dec 2026 06:39:21 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua, copacul este marcat de cateva zile bune, cat mai dureaza pana este taiat? Sau asteptam sa pice peste cineva?</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280715</link>
     <guid isPermaLink="false">CAS-0280715</guid>
@@ -579,16 +587,6 @@ Răspuns: AUTO A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</des
     <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 10.12.2026 11:18.
 
 Răspuns: IN URMA DISCUTIEI TELEFONICE AVUTA CU DVS, NE-ATI COMUNICAT FAPTUL CA SESIZAREA ESTE FACUTA DIN GRESALA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279608</link>
-    <guid isPermaLink="false">CAS-0279608</guid>
-    <pubDate>Thu, 10 Dec 2026 06:12:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
 </channel>
 </rss>

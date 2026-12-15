@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280738</link>
+    <guid isPermaLink="false">CAS-0280738</guid>
+    <pubDate>Tue, 15 Dec 2026 06:36:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280737</link>
+    <guid isPermaLink="false">CAS-0280737</guid>
+    <pubDate>Tue, 15 Dec 2026 06:35:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280717</link>
     <guid isPermaLink="false">CAS-0280717</guid>
@@ -561,26 +577,6 @@ Răspuns: A FOST APLICATA INSTIINTRE SI EFECTUATE FOTO</description>
 Va rog sa plantati un alt copac in locul trunchiului ramas, asigura umbra la locul de joaca. 
 
 Loc de joaca Parc Panait Cerna</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279723</link>
-    <guid isPermaLink="false">CAS-0279723</guid>
-    <pubDate>Thu, 10 Dec 2026 14:44:24 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua
-
-Va rog sa plantati un alt copac aici in  colt, asigura umbra la locul de joaca.
-
-Adresa: locul de joaca parc Panait Cerna</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279715</link>
-    <guid isPermaLink="false">CAS-0279715</guid>
-    <pubDate>Thu, 10 Dec 2026 14:14:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism parcat ilegal, pe trotuar.</description>
   </item>
 </channel>
 </rss>

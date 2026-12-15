@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280739</link>
+    <guid isPermaLink="false">CAS-0280739</guid>
+    <pubDate>Tue, 15 Dec 2026 06:39:21 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua, copacul este marcat de cateva zile bune, cat mai dureaza pana este taiat? Sau asteptam sa pice peste cineva?</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280738</link>
+    <guid isPermaLink="false">CAS-0280738</guid>
+    <pubDate>Tue, 15 Dec 2026 06:36:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280737</link>
+    <guid isPermaLink="false">CAS-0280737</guid>
+    <pubDate>Tue, 15 Dec 2026 06:35:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280736</link>
     <guid isPermaLink="false">CAS-0280736</guid>
@@ -555,30 +579,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <pubDate>Mon, 14 Dec 2026 18:59:53 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>capac de canal spart pe trotuar</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280679</link>
-    <guid isPermaLink="false">CAS-0280679</guid>
-    <pubDate>Mon, 14 Dec 2026 18:59:02 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>gunoi lângă pubele</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280678</link>
-    <guid isPermaLink="false">CAS-0280678</guid>
-    <pubDate>Mon, 14 Dec 2026 18:58:36 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Gunoi lângă pubele</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280677</link>
-    <guid isPermaLink="false">CAS-0280677</guid>
-    <pubDate>Mon, 14 Dec 2026 18:42:46 GMT</pubDate>
-    <category>Altele</category>
-    <description>Locul meu de parcare este ocupat nr 25 din bateria 1910. In fiecare seara gasesc locul ocipat si nu are nr de tel in bord.</description>
   </item>
 </channel>
 </rss>
