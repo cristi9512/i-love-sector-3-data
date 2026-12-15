@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T19:01:07.309Z",
-  "lastChange": "2026-12-15T19:01:07.309Z",
+  "lastRun": "2026-12-15T19:15:38.894Z",
+  "lastChange": "2026-12-15T19:15:38.894Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 3003,
-    "added": 2,
-    "updated": 10,
+    "fetched": 2511,
+    "added": 3,
+    "updated": 5,
     "removed": 0,
-    "changes": 30
+    "changes": 13
   },
   "totals": {
-    "incidents": 51491,
-    "open": 1928,
+    "incidents": 51494,
+    "open": 1927,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T19:01:07.309Z",
+    "asOf": "2026-12-15T19:15:38.894Z",
     "days": 30,
-    "open": 1928,
-    "total": 209,
+    "open": 1927,
+    "total": 210,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -69,7 +69,7 @@
       "10": {
         "name": "Străzi",
         "open": 298,
-        "n": 31
+        "n": 32
       },
       "11": {
         "name": "Parcuri",
@@ -129,11 +129,6 @@
       "22": {
         "name": "Spații Comerciale",
         "open": 6,
-        "n": 0
-      },
-      "24": {
-        "name": "Fond Funciar și Registrul Agricol",
-        "open": 1,
         "n": 0
       },
       "25": {
