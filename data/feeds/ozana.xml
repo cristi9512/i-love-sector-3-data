@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280747</link>
+    <guid isPermaLink="false">CAS-0280747</guid>
+    <pubDate>Tue, 15 Dec 2026 07:25:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280745</link>
+    <guid isPermaLink="false">CAS-0280745</guid>
+    <pubDate>Tue, 15 Dec 2026 07:24:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze.
+Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280718</link>
     <guid isPermaLink="false">CAS-0280718</guid>
@@ -559,22 +576,6 @@ Răspuns: Există o neconcordanță între numărul de înmatriculare menționat
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 26
 
 Răspuns: Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279949</link>
-    <guid isPermaLink="false">CAS-0279949</guid>
-    <pubDate>Fri, 11 Dec 2026 15:42:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>de mai bine de 2 săptămâni se parcheaza neregulamentar paralel cu strada lângă trotuar. obstructionand calea de rulare de la 2 benzi la 1.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279943</link>
-    <guid isPermaLink="false">CAS-0279943</guid>
-    <pubDate>Fri, 11 Dec 2026 15:23:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcată pe trotuar,părinții SI copiiI in carucioare trebuie sa ocolească prin STRADĂ...AUDI Q2 B 11 NLM...</description>
   </item>
 </channel>
 </rss>
