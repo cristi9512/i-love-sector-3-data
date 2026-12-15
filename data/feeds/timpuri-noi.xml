@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Terenuri insalubre · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280941</link>
+    <guid isPermaLink="false">CAS-0280941</guid>
+    <pubDate>Tue, 15 Dec 2026 21:23:54 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>De foarte multe luni acest teren este locul unde diversi indivizi arunca tot felul de obiecte. Va rog luati masuri pentru ca deja este un focar de infectie</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280940</link>
     <guid isPermaLink="false">CAS-0280940</guid>
     <pubDate>Tue, 15 Dec 2026 21:14:42 GMT</pubDate>
@@ -563,17 +571,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279940</link>
-    <guid isPermaLink="false">CAS-0279940</guid>
-    <pubDate>Fri, 11 Dec 2026 15:13:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La moemntul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
