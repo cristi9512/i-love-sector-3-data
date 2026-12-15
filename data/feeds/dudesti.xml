@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280725</link>
+    <guid isPermaLink="false">CAS-0280725</guid>
+    <pubDate>Tue, 15 Dec 2026 05:44:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 130 SLF blocând accesul pietonilor pe trotuar în special cei cu cărucioare intr.Trubadurului vis-a-vis de imobil 9B.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280722</link>
+    <guid isPermaLink="false">CAS-0280722</guid>
+    <pubDate>Tue, 15 Dec 2026 05:36:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280711</link>
     <guid isPermaLink="false">CAS-0280711</guid>
@@ -562,26 +578,6 @@ Răspuns: AUTO NU SE MAI AFLA IN LOCATIE</description>
     <pubDate>Fri, 11 Dec 2026 05:47:34 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Vă sesizez o parcare neregulamentară IF 27 SKT blocând accesul pietonilor pe trotuar în special cei cu cărucioare intr.Trubadurului nr.2-2a</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279818</link>
-    <guid isPermaLink="false">CAS-0279818</guid>
-    <pubDate>Fri, 11 Dec 2026 05:46:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 235 KMI pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.
-
-Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279799</link>
-    <guid isPermaLink="false">CAS-0279799</guid>
-    <pubDate>Thu, 10 Dec 2026 20:19:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră, autovehiculul reclamat a fost identificat în locația indicată fapt pentru care a fost întocmită documentația în vederea sancționări.</description>
   </item>
 </channel>
 </rss>
