@@ -9517,3 +9517,12 @@
 {"at":"2026-12-15T00:15:41.618Z","ticket":"CAS-0280683","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T00:15:41.618Z","ticket":"CAS-0280683","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-15T00:15:41.618Z","ticket":"CAS-0280683","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280622","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280622","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280622","field":"reply","from":"","to":"Nespecificat Registratura  AUTO LA CARE SE FACE REFERIRE NU MAI ESTE IN LOCATIE"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280627","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280627","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280627","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE SE FACE REFERIRE A FOST GASIT IN LOCATIE S-A INTOCMIT DOCUMENTATIA PENTRU A FI SANCTIONAT "}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280628","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280628","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T00:31:01.067Z","ticket":"CAS-0280628","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE SE FACE REFERIRE NU MAI ESTE IN LOCATIE "}
