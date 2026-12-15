@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280865</link>
+    <guid isPermaLink="false">CAS-0280865</guid>
+    <pubDate>Tue, 15 Dec 2026 16:14:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-2, precum și pentru zonele B-1,B-3,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280864</link>
+    <guid isPermaLink="false">CAS-0280864</guid>
+    <pubDate>Tue, 15 Dec 2026 16:13:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280862</link>
+    <guid isPermaLink="false">CAS-0280862</guid>
+    <pubDate>Tue, 15 Dec 2026 16:12:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>POATE FACE CEVA UN ECHIPAJ</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280842</link>
     <guid isPermaLink="false">CAS-0280842</guid>
@@ -558,34 +582,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
 
 
 </description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280062</link>
-    <guid isPermaLink="false">CAS-0280062</guid>
-    <pubDate>Sat, 12 Dec 2026 08:13:22 GMT</pubDate>
-    <category>Altele</category>
-    <description>. Va solicit un loc nominal de parcare ( am abonament anual nenominal ) in parcarea blocului unde locuiesc,inteleg ca este unul liber (pozitia 2)in urma vânzării apartamentului dar curios de ce nu apare pe aplicație liber sa il putem revendica ? Vad ca parcheaza acum alt vecin care are deja un loc nominal in aceiasi parcare. Altii au cate 2 locuri si altii se plimba prin tot sectorul pentru un loc nenominal? Va rog sa imi alocati pozitia 2 din parcarea blocului deoarece este libera , aveti datele mele actualizate, sunt cu toate taxele la zi in fiecare an si nu am avut niciodata loc nominal in parcarea de reședință, sunt proprietar pe apartament si masina asa ca nu vad de ce nu pot sa primesc acel loc eliberat.. Multumesc
-
-Răspuns: Trimis raspuns RASPUNS TRIMIS Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280059</link>
-    <guid isPermaLink="false">CAS-0280059</guid>
-    <pubDate>Sat, 12 Dec 2026 07:37:18 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Peste 12 ore au trecut nimic nu s a intamplat!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280051</link>
-    <guid isPermaLink="false">CAS-0280051</guid>
-    <pubDate>Sat, 12 Dec 2026 06:45:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA ZIUA ,PENTRU A PUTEA DA CURS SESIZARII DUMNEAVOASTRA IN MOD EFICIENT ,VA RUGAM CA ,PE VIITOR ,SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZIND ELEMENTELE DE IDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.</description>
   </item>
 </channel>
 </rss>
