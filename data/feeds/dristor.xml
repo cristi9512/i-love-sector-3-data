@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280807</link>
+    <guid isPermaLink="false">CAS-0280807</guid>
+    <pubDate>Tue, 15 Dec 2026 12:42:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Locurile de parcare pentru persoane cu dizabilitati ocupate de auto fara card parcare handicap</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280805</link>
+    <guid isPermaLink="false">CAS-0280805</guid>
+    <pubDate>Tue, 15 Dec 2026 12:40:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Locurile de parcare ptr persoane cu dizabilitati ocupate de auto fara card de parcare handicap</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280685</link>
     <guid isPermaLink="false">CAS-0280685</guid>
@@ -585,24 +601,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu 
     <pubDate>Fri, 11 Dec 2026 16:00:16 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>staționare neregulamentara spatiu verde. a fost si distrus intre timp :)</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279953</link>
-    <guid isPermaLink="false">CAS-0279953</guid>
-    <pubDate>Fri, 11 Dec 2026 15:56:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>lcouri de persoane cu dizabilități ocupate abuziv. rog interventie. parcare kaufland.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279951</link>
-    <guid isPermaLink="false">CAS-0279951</guid>
-    <pubDate>Fri, 11 Dec 2026 15:45:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>

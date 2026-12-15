@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-15T12:31:03.778Z",
-  "lastChange": "2026-12-15T12:31:03.778Z",
+  "lastRun": "2026-12-15T12:45:42.161Z",
+  "lastChange": "2026-12-15T12:45:42.161Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2602,
-    "added": 4,
-    "updated": 27,
+    "fetched": 2848,
+    "added": 7,
+    "updated": 7,
     "removed": 0,
-    "changes": 79
+    "changes": 21
   },
   "totals": {
-    "incidents": 51379,
+    "incidents": 51386,
     "open": 1963,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T12:31:03.778Z",
+    "asOf": "2026-12-15T12:45:42.161Z",
     "days": 30,
     "open": 1963,
-    "total": 227,
+    "total": 226,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 46,
         "n": 7
       },
       "3": {
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 150,
-        "n": 14
+        "open": 148,
+        "n": 13
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 191,
+        "open": 190,
         "n": 12
       },
       "10": {
         "name": "Străzi",
-        "open": 302,
+        "open": 301,
         "n": 34
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 30,
+        "open": 29,
         "n": 2
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 154,
+        "open": 153,
         "n": 1
       },
       "15": {
@@ -148,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 588,
+        "open": 591,
         "n": 2
       },
       "32": {
