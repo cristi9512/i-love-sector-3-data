@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T13:15:43.658Z",
-  "lastChange": "2026-12-15T13:15:43.658Z",
+  "lastRun": "2026-12-15T13:30:56.919Z",
+  "lastChange": "2026-12-15T13:30:56.919Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2410,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2632,
+    "added": 4,
+    "updated": 7,
     "removed": 0,
-    "changes": 6
+    "changes": 21
   },
   "totals": {
-    "incidents": 51393,
-    "open": 1956,
+    "incidents": 51397,
+    "open": 1953,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,24 +26,24 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T13:15:43.658Z",
+    "asOf": "2026-12-15T13:30:56.919Z",
     "days": 30,
-    "open": 1956,
-    "total": 215,
+    "open": 1953,
+    "total": 214,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 49,
+        "open": 47,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 36,
+        "open": 37,
         "n": 3
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 148,
+        "open": 149,
         "n": 13
       },
       "5": {
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 96,
-        "n": 11
+        "open": 95,
+        "n": 10
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 298,
+        "open": 299,
         "n": 31
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 29,
+        "open": 26,
         "n": 2
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 153,
+        "open": 154,
         "n": 1
       },
       "15": {
@@ -148,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 593,
+        "open": 592,
         "n": 2
       },
       "32": {
