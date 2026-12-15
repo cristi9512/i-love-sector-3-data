@@ -10003,3 +10003,19 @@
 {"at":"2026-12-15T14:30:57.385Z","ticket":"CAS-0280801","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-15T14:30:57.385Z","ticket":"CAS-0280801","field":"reply","from":"","to":"Nespecificat Registratura 16:15 Verificare sesizare infocet nr 467402/15.12.2026, fara poza cu auto reclamat, motiv pentru care in cauza nu de pot lua masuri.\nVa multumesc1"}
 {"at":"2026-12-15T14:30:57.385Z","ticket":"CAS-0280832","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280836","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280836","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280836","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA AUTO RECLAMAT NU SE AFLA IN LOCATIE"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280826","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280826","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280826","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280825","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280825","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280825","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280721","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280721","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280721","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie. Zona ramane in atentie"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280837","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
