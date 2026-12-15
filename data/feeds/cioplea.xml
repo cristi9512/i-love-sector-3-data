@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280756</link>
+    <guid isPermaLink="false">CAS-0280756</guid>
+    <pubDate>Tue, 15 Dec 2026 07:49:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280755</link>
+    <guid isPermaLink="false">CAS-0280755</guid>
+    <pubDate>Tue, 15 Dec 2026 07:47:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto bmw cu nr B818MAX a parcat pe prima banda lasand masina in drum si ounand oamenii la risc, in fata la ICPE.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280752</link>
     <guid isPermaLink="false">CAS-0280752</guid>
@@ -651,27 +667,6 @@ Răspuns: DIN FOTOGRAFIA ATASATA NU REIESE FAPTUL CA AUTOTURISMUL LA CARE FACETI
 Vă rog să luați măsuri.
 
 Răspuns: Verificare,constatare,sesizarea nu se mai confirmă.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280055</link>
-    <guid isPermaLink="false">CAS-0280055</guid>
-    <pubDate>Sat, 12 Dec 2026 07:27:55 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-Gura de canal deplasata, necesita reparatie deoarece se deplaseaza din nou cand trece o masina peste ea.
-Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280053</link>
-    <guid isPermaLink="false">CAS-0280053</guid>
-    <pubDate>Sat, 12 Dec 2026 07:24:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ ZIUA, LA MOMENTUL VERIFICĂRILOR AUTOTURISMUL LA ARE FACEȚI REFERIRE NU SE AFLA ÎN LOCAȚIA INDICATĂ.
-AM ATAȘAT FOTO PREZENTEI SESIZĂRI.</description>
   </item>
 </channel>
 </rss>
