@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280849</link>
+    <guid isPermaLink="false">CAS-0280849</guid>
+    <pubDate>Tue, 15 Dec 2026 15:24:11 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>este parcata in mijlocul parcarii.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280848</link>
+    <guid isPermaLink="false">CAS-0280848</guid>
+    <pubDate>Tue, 15 Dec 2026 15:21:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280847</link>
+    <guid isPermaLink="false">CAS-0280847</guid>
+    <pubDate>Tue, 15 Dec 2026 15:20:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280846</link>
+    <guid isPermaLink="false">CAS-0280846</guid>
+    <pubDate>Tue, 15 Dec 2026 15:17:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280845</link>
     <guid isPermaLink="false">CAS-0280845</guid>
@@ -546,42 +578,6 @@ Răspuns: LOCATIA MENTIONATĂ DE DUMNEAVOASTRA A FOST VERIFICATĂ,NU AU FOST DEP
     <pubDate>Tue, 15 Dec 2026 11:36:03 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Mașina abandonata de cel puțin un an si jumatate. In degradare continua</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280789</link>
-    <guid isPermaLink="false">CAS-0280789</guid>
-    <pubDate>Tue, 15 Dec 2026 11:34:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Hiunday de culoare gri sedan parcat pe un loc nenominal ,desii are loc nominal. tind sa cred ca nici nu plateste cei 5 ron pe ora. Va rog verificati daca plateste acest loc nenominal,eu am verificat pe primaria sector 3 si apare doar platit loc nominal. multunesc!
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280788</link>
-    <guid isPermaLink="false">CAS-0280788</guid>
-    <pubDate>Tue, 15 Dec 2026 11:28:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 2
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Animale de companie · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280787</link>
-    <guid isPermaLink="false">CAS-0280787</guid>
-    <pubDate>Tue, 15 Dec 2026 11:22:12 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Test</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280786</link>
-    <guid isPermaLink="false">CAS-0280786</guid>
-    <pubDate>Tue, 15 Dec 2026 11:20:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
   </item>
 </channel>
 </rss>
