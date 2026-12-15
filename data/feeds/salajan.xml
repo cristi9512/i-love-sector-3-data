@@ -6,6 +6,18 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280903</link>
+    <guid isPermaLink="false">CAS-0280903</guid>
+    <pubDate>Tue, 15 Dec 2026 18:16:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara!
+Pe strada Plut.Petre D.Ionescu, nr. 51, în dreptul blocului 7, vis a vis de scara 6, locul de parcare marcat „MOTO” este ocupat frecvent de diverse mașini.
+Am tot făcut sesizări la Poliția Locală, dar de fiecare dată parchează altcineva, iar verificarea punctuala nu rezolva situatia. Soferii ignora zilnic marcajul de pe asfalt.
+Ca să nu mai ajungem în situația asta, vă rog să aveti in vedere o situatie permanenta, cum ar fi stâlpișori de delimitare astfel încât să poată intra doar motocicletele, nu și mașinile.
+Atașez poze de la fața locului, astazi la ora 19.30. Rog verificarea în aceasta seara a situatiei din teren, intrucat de cele mai multe ori dimineata soferii elibereaza spatiul. Va mulțumesc.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280897</link>
     <guid isPermaLink="false">CAS-0280897</guid>
@@ -14,12 +26,14 @@
     <description>din capitolul &quot;noi muncim, nu gandim&quot;, pe str. Ilioara, in spatele blocurilor Pm28 si pm29, ati trasat locuri de parcare fara sa mai lasati spatiu pentru pietoni pentru a trece de pe un trotuar pe altul. cum se face ca primaria nu ia niciodata in seama pietonii? cum ar trebui sa traversam acolo? iesim in fata masinilor in str. ilioara? asta cand nu parcheaza cineva ca cel cu masina de Arges.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280891</link>
     <guid isPermaLink="false">CAS-0280891</guid>
     <pubDate>Tue, 15 Dec 2026 17:38:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>parcare pe trecere</description>
+    <description>parcare pe trecere
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
@@ -81,12 +95,14 @@ Catalin Andrei Ivan
 catalinandreiivan@gmail.com</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280849</link>
     <guid isPermaLink="false">CAS-0280849</guid>
     <pubDate>Tue, 15 Dec 2026 15:24:11 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>este parcata in mijlocul parcarii.</description>
+    <description>este parcata in mijlocul parcarii.
+
+Răspuns: Auto nu se mai afla in locatie</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -602,14 +618,6 @@ Vă mulțumesc anticipat! va las numarul meu pentru detalii legate de locatie: 0
     <pubDate>Sun, 13 Dec 2026 14:14:02 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcare pe trecere</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280341</link>
-    <guid isPermaLink="false">CAS-0280341</guid>
-    <pubDate>Sun, 13 Dec 2026 13:30:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina blocheaza strada si distruge bordura</description>
   </item>
 </channel>
 </rss>
