@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T14:01:19.935Z",
-  "lastChange": "2026-12-15T14:01:19.935Z",
+  "lastRun": "2026-12-15T14:15:45.935Z",
+  "lastChange": "2026-12-15T14:15:45.935Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2598,
-    "added": 8,
-    "updated": 5,
+    "fetched": 2695,
+    "added": 2,
+    "updated": 2,
     "removed": 0,
-    "changes": 15
+    "changes": 4
   },
   "totals": {
-    "incidents": 51407,
-    "open": 1956,
+    "incidents": 51409,
+    "open": 1957,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T14:01:19.935Z",
+    "asOf": "2026-12-15T14:15:45.935Z",
     "days": 30,
-    "open": 1956,
+    "open": 1957,
     "total": 214,
     "byCategory": {
       "2": {
@@ -48,7 +48,7 @@
       },
       "5": {
         "name": "Taxe şi impozite",
-        "open": 138,
+        "open": 139,
         "n": 110
       },
       "6": {

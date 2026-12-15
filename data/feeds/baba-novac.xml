@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280832</link>
+    <guid isPermaLink="false">CAS-0280832</guid>
+    <pubDate>Tue, 15 Dec 2026 14:15:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280828</link>
     <guid isPermaLink="false">CAS-0280828</guid>
@@ -588,16 +596,6 @@ Răspuns: AUTO LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE </description>
     <pubDate>Sun, 13 Dec 2026 16:17:16 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280388</link>
-    <guid isPermaLink="false">CAS-0280388</guid>
-    <pubDate>Sun, 13 Dec 2026 16:05:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO B911EPR CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE,ACESTA DETINE AUTORIZATIE NENOMINALA .</description>
   </item>
 </channel>
 </rss>

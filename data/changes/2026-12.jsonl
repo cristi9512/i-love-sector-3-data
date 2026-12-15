@@ -9995,3 +9995,7 @@
 {"at":"2026-12-15T14:01:19.935Z","ticket":"CAS-0280056","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T14:01:19.935Z","ticket":"CAS-0280056","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-15T14:01:19.935Z","ticket":"CAS-0280056","field":"reply","from":"","to":"Trimis raspuns polițistii locali din cadrul serviciului s-au deplasat în locație ca urmare a sesizării voicemail. La momentul respectiv sesizarea nu se confirmă. Petentul a fost apelat telefonic, dar nu a răspuns.  "}
+{"at":"2026-12-15T14:15:45.935Z","ticket":"CAS-0280830","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-15T14:15:45.935Z","ticket":"CAS-0280814","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T14:15:45.935Z","ticket":"CAS-0280814","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T14:15:45.935Z","ticket":"CAS-0280814","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . "}

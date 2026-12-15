@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280832</link>
+    <guid isPermaLink="false">CAS-0280832</guid>
+    <pubDate>Tue, 15 Dec 2026 14:15:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Taxe şi impozite · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280831</link>
+    <guid isPermaLink="false">CAS-0280831</guid>
+    <pubDate>Tue, 15 Dec 2026 14:05:18 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Scoaterea din evidentele fiscale a unui imobil</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280830</link>
     <guid isPermaLink="false">CAS-0280830</guid>
     <pubDate>Tue, 15 Dec 2026 13:59:40 GMT</pubDate>
@@ -159,12 +175,14 @@ Str. Voroneț nr. 3, bl. D4, Sector 3, București</description>
     <description>A parcat langa trecerea de pietoni. Nu este vreun semn de parcare acolo</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280814</link>
     <guid isPermaLink="false">CAS-0280814</guid>
     <pubDate>Tue, 15 Dec 2026 12:57:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -658,27 +676,6 @@ Administrator - 0728800140</description>
     <pubDate>Tue, 15 Dec 2026 10:12:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masini parcate in spic la intersectia str caloian judetul cu str traian popovici. din cauza lor nu exista vizibilitate cand intri de pe str caloian judetul in intersectie, aceasta fiind Strada cu cedeaza si cu atat mai mult trebuie sa ai.vizibilitate pentru a vedea daca vin masini de pe str traian popovici carora trebuie sa le acorzi prioritate</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280772</link>
-    <guid isPermaLink="false">CAS-0280772</guid>
-    <pubDate>Tue, 15 Dec 2026 10:09:05 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Va rog sa trasati locurile de parcare din bateria B6 zona strada Rotunda si gradinita 241. Zona a fost asfaltata dupa ce s-au refacut trotuarele.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280771</link>
-    <guid isPermaLink="false">CAS-0280771</guid>
-    <pubDate>Tue, 15 Dec 2026 10:06:29 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-
-Se poate avea in vedere largirea slla 2 benzi pe sens si trotuare late a strazii Gura Badicului intre Drumul Intre Tarlale si Str. Drumul Gura Fagetului?
-Astfel in viitor sa poata permita largirea infrastructurii de metrou in zona precum in poza atasata.  Similar cum se face in prezent largirea Magistralei M3 in zona Militari Residence. De asemenea poate primaria S3 transmite către metrorex propuneri de extindere a retelei de metrou in zona gurilor, pentru a exista un transport in comun mai eficient?
-
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
