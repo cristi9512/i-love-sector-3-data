@@ -10019,3 +10019,9 @@
 {"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-15T14:45:44.949Z","ticket":"CAS-0280775","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280798","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280798","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280798","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie.Zona ramane in atentie"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280728","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280728","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-15T15:01:15.797Z","ticket":"CAS-0280728","field":"reply","from":"","to":"Nespecificat Registratura AUTO NU SE MAI AFLA IN LOCATIE"}
