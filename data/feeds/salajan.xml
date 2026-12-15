@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280772</link>
+    <guid isPermaLink="false">CAS-0280772</guid>
+    <pubDate>Tue, 15 Dec 2026 10:09:05 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Va rog sa trasati locurile de parcare din bateria B6 zona strada Rotunda si gradinita 241. Zona a fost asfaltata dupa ce s-au refacut trotuarele.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280768</link>
     <guid isPermaLink="false">CAS-0280768</guid>
@@ -588,17 +596,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
     <pubDate>Sat, 12 Dec 2026 14:37:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe Strada Regizor Ion Sahighian sunt masini parcate care ocupa o banda de circulat! Politia locala sect 2 spune ca toata strada aparține de sectorul 3. Deci, de cine rezolva problema?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280169</link>
-    <guid isPermaLink="false">CAS-0280169</guid>
-    <pubDate>Sat, 12 Dec 2026 14:04:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 16:44, însă, autoturismul în cauză nu a mai fost identificat în locație.
-</description>
   </item>
 </channel>
 </rss>
