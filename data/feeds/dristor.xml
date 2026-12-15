@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280866</link>
+    <guid isPermaLink="false">CAS-0280866</guid>
+    <pubDate>Tue, 15 Dec 2026 16:16:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul stationeaza de cateva zile.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280854</link>
     <guid isPermaLink="false">CAS-0280854</guid>
@@ -590,14 +598,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280001</link>
-    <guid isPermaLink="false">CAS-0280001</guid>
-    <pubDate>Fri, 11 Dec 2026 19:04:11 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>In fata blocului S35 A de pe strada Ramnicu Valcea,sunt 2 arbori uscati de 2,3 ani...,astai a 5 a sesizare...si asa trotuarul e de c....Face ti ceva,sau trebuie sa vin la primarie...?!</description>
   </item>
 </channel>
 </rss>

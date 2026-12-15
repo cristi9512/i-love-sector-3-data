@@ -10058,3 +10058,4 @@
 {"at":"2026-12-15T16:15:42.658Z","ticket":"CAS-0280859","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T16:15:42.658Z","ticket":"CAS-0280859","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-15T16:15:42.658Z","ticket":"CAS-0280859","field":"reply","from":"","to":"Nespecificat Registratura AUTO A FOST VERIFICAT SI DETINE AUTORIZATIE PTR LOC NENOMINAL IN ZONA UNDE ESTE PARCAT"}
+{"at":"2026-12-15T16:30:55.413Z","ticket":"CAS-0280865","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

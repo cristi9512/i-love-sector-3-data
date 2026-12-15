@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280868</link>
+    <guid isPermaLink="false">CAS-0280868</guid>
+    <pubDate>Tue, 15 Dec 2026 16:18:27 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Locatarii ap. 179, et. 8 (Bl. 2, sc. 3, Str. Codrii Neamțului nr. 11), situat direct deasupra apartamentului meu, nr. 173 (et. 7), folosesc zilnic, de luni de zile, între 22:00 și 24:00, televizorul la volum foarte mare. Sunetul se aude cuvânt cu cuvânt în sufrageria mea, unde dorm, și uneori pe hol până la lift, pe casa scării. Nu dețin televizor, deci sunetul nu provine din locuința mea. Mă trezesc zilnic pt. serviciu la 05:30 și pot adormi doar cu căștile pe urechi. Apelurile anterioare la 112 au rezolvat problema doar pentru scurt timp. Solicit verificări în intervalul 22:00–24:00 la ap. 179 și sancționarea conform Legii 61/1991.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280867</link>
+    <guid isPermaLink="false">CAS-0280867</guid>
+    <pubDate>Tue, 15 Dec 2026 16:18:21 GMT</pubDate>
+    <category>Străzi</category>
+    <description>La adresa: Strada Ozana,nr1 sunt 2 becuri arse va rugam sa ne ajutati! multumim🙏</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280866</link>
+    <guid isPermaLink="false">CAS-0280866</guid>
+    <pubDate>Tue, 15 Dec 2026 16:16:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul stationeaza de cateva zile.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280865</link>
     <guid isPermaLink="false">CAS-0280865</guid>
     <pubDate>Tue, 15 Dec 2026 16:14:35 GMT</pubDate>
@@ -551,34 +575,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <pubDate>Tue, 15 Dec 2026 12:44:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Locurile de parcare pentru persoane cu dizabilitati ocupate de auto fara card parcare handicap</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280808</link>
-    <guid isPermaLink="false">CAS-0280808</guid>
-    <pubDate>Tue, 15 Dec 2026 12:43:06 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280807</link>
-    <guid isPermaLink="false">CAS-0280807</guid>
-    <pubDate>Tue, 15 Dec 2026 12:42:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Locurile de parcare pentru persoane cu dizabilitati ocupate de auto fara card parcare handicap</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280806</link>
-    <guid isPermaLink="false">CAS-0280806</guid>
-    <pubDate>Tue, 15 Dec 2026 12:40:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
 </channel>
 </rss>
