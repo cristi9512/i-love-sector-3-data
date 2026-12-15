@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280900</link>
+    <guid isPermaLink="false">CAS-0280900</guid>
+    <pubDate>Tue, 15 Dec 2026 18:04:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata in zona hasurata, interzisa staționarii, limitand vizibilitatea in zona trecereii de pietoni. zona parcul teilor, strada gura siriului, prima trecere dinspre Brățării</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280886</link>
     <guid isPermaLink="false">CAS-0280886</guid>
@@ -675,16 +683,6 @@ De asemenea, discutati si atrageti atentia celor de la salubrizare ca sa nu mai 
 Eventual luati in conaiderare mutarea oglinzii astfel incat sa poata ramane utila si in acelasi timp sa nu mai fie lovita de masinile pt gunoi.
 
 Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276655</link>
-    <guid isPermaLink="false">CAS-0276655</guid>
-    <pubDate>Wed, 25 Nov 2026 06:45:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 10.00 autovehiculul la care faceți referire nemaifiind depistat în locație - bateria 2561 sistematizată pe strada Buhuși.</description>
   </item>
 </channel>
 </rss>

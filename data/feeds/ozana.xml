@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280901</link>
+    <guid isPermaLink="false">CAS-0280901</guid>
+    <pubDate>Tue, 15 Dec 2026 18:11:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Chear in fiecare seara se gaseste cate un smecher care nu are parcare sau care nu are chef sa plateasca pt parcare si parcheaza pe coltul strazii si fin cauza lor nu putem sa ne asiguram si riscam un accident,dar se pare ca nimeni nu este interesat sa fie sanctionati.In fiecare zi daca treceti pe acolo gasiti masini parcate pe coltul strazii de aici si problema ca nu te poti asigura in siguranta</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280899</link>
+    <guid isPermaLink="false">CAS-0280899</guid>
+    <pubDate>Tue, 15 Dec 2026 18:04:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280872</link>
     <guid isPermaLink="false">CAS-0280872</guid>
@@ -565,26 +581,6 @@ Răspuns: Există o neconcordanță între numărul de înmatriculare menționat
     <description>Buna ziua, va rog luati masuri, nu se mai poate circula pe strada ceairului si laturalnice. Sunt masini parcata pur si simplu in strada.
 
 Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serviciului de Circulatie pe Drumurile Publice au luat la cunostinta despre aspectele prezentate in cauza facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile O.U.G 195 / 2002 r privind circulatia pe drumurile publice.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280147</link>
-    <guid isPermaLink="false">CAS-0280147</guid>
-    <pubDate>Sat, 12 Dec 2026 12:56:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B200WRE
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI S-A PREZENTAT UTILIZATORUL AUTOTURISMULUI SI AU FOST APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280143</link>
-    <guid isPermaLink="false">CAS-0280143</guid>
-    <pubDate>Sat, 12 Dec 2026 12:31:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul K........ a achitat tarif orar de parcare până la 12.01.2027 18:00.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține abonament valabil de parcare.</description>
   </item>
 </channel>
 </rss>
