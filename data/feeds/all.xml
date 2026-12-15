@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280798</link>
+    <guid isPermaLink="false">CAS-0280798</guid>
+    <pubDate>Tue, 15 Dec 2026 12:14:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280797</link>
     <guid isPermaLink="false">CAS-0280797</guid>
@@ -658,16 +666,6 @@ Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</descr
     <pubDate>Tue, 15 Dec 2026 06:39:21 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Buna ziua, copacul este marcat de cateva zile bune, cat mai dureaza pana este taiat? Sau asteptam sa pice peste cineva?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280738</link>
-    <guid isPermaLink="false">CAS-0280738</guid>
-    <pubDate>Tue, 15 Dec 2026 06:36:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul reclamat nu este în locație. </description>
   </item>
 </channel>
 </rss>
