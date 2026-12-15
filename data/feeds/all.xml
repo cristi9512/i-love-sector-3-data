@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280740</link>
+    <guid isPermaLink="false">CAS-0280740</guid>
+    <pubDate>Tue, 15 Dec 2026 07:08:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina Audi de culoare neagra e parcata de 3 zile pe drum de acces si blocheaza trecerea masinilor</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280739</link>
     <guid isPermaLink="false">CAS-0280739</guid>
@@ -571,14 +579,6 @@ La momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra aut
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280680</link>
-    <guid isPermaLink="false">CAS-0280680</guid>
-    <pubDate>Mon, 14 Dec 2026 18:59:53 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>capac de canal spart pe trotuar</description>
   </item>
 </channel>
 </rss>
