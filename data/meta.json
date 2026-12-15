@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T09:30:55.892Z",
-  "lastChange": "2026-12-15T09:30:55.892Z",
+  "lastRun": "2026-12-15T09:45:41.772Z",
+  "lastChange": "2026-12-15T09:45:41.772Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2563,
-    "added": 0,
-    "updated": 2,
+    "fetched": 2465,
+    "added": 1,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 51338,
-    "open": 1984,
+    "incidents": 51339,
+    "open": 1982,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T09:30:55.892Z",
+    "asOf": "2026-12-15T09:45:41.772Z",
     "days": 30,
-    "open": 1984,
+    "open": 1982,
     "total": 226,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 38,
+        "open": 37,
         "n": 7
       },
       "3": {
@@ -73,7 +73,7 @@
       },
       "11": {
         "name": "Parcuri",
-        "open": 46,
+        "open": 45,
         "n": 5
       },
       "12": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 159,
+        "open": 160,
         "n": 1
       },
       "15": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 16,
+        "open": 15,
         "n": 4
       },
       "20": {

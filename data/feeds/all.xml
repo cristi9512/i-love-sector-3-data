@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280762</link>
+    <guid isPermaLink="false">CAS-0280762</guid>
+    <pubDate>Tue, 15 Dec 2026 09:43:58 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Doresc sa sesizez ca sunt 3 crengi mari si groase rupte si ramase in copac,copacul se afla fix in fata blocului pe langa trotuar unde parcam masinile si eventual iesim din scara cu copii,trotuar circulat,barajul bistritei nr 7 bl Z5 scara 3</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280761</link>
     <guid isPermaLink="false">CAS-0280761</guid>
@@ -48,12 +56,14 @@ Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ,ORELE 11.15,MENTIONAM FAPTUL CA NU
     <description>Nu va merge serverul!!!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280756</link>
     <guid isPermaLink="false">CAS-0280756</guid>
     <pubDate>Tue, 15 Dec 2026 07:49:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 11.35,MENTIONAM FAPTUL AUTO LA CARE FACETI REFERIRE ARE AFISAT LA LOC VIZIBIL ,IN PARBRIZ,O LEGITIMATIE CARE ATESTA FAPTUL CA ESTE O PERSOANA CU DIZABILITATE,IAR CONFORM REGULAMENTULUI HCLS 3 NR.346/2022 ARE DREPTUL SA OCUPE UN LOC DE PARCARE NENOMINAL,GRATUIT,CU CONDITIA SA TRANZITEZE  ZONA.VA MULTUMIM.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -536,16 +546,6 @@ Sunt proprietar în blocul L1 din Estoria, strada Victor Brauner 30. La parterul
     <category>Stationare neregulamentara</category>
     <description>Bună seara, auto parcat neregulamentar. Obstructioneaza accesul în parcare + operațiune ridicare deșeuri clopoței stradali. Rog a se lua măsuri. 
 Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280702</link>
-    <guid isPermaLink="false">CAS-0280702</guid>
-    <pubDate>Mon, 14 Dec 2026 20:34:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform HCLS3 nr 346/2022.Ulterioar identificarii prprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
 </channel>
 </rss>
