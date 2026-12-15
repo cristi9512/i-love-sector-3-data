@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280891</link>
+    <guid isPermaLink="false">CAS-0280891</guid>
+    <pubDate>Tue, 15 Dec 2026 17:38:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280880</link>
     <guid isPermaLink="false">CAS-0280880</guid>
     <pubDate>Tue, 15 Dec 2026 16:56:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona C-5, precum și pentru zonele C-10,C-3,C-4,C-6,D-3,</description>
+    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona C-5, precum și pentru zonele C-10,C-3,C-4,C-6,D-3,
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORELE 19:20,AUTOTURISMUL RECLAMAT FIIND IDENTIFICAT IN LOCATIE. CONDUCATORUL AUTO A FOST IDENTIFICAT SI LEGITIMAT ,IMPOTRIVA SA FIIND LUATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.LOCUL DE PARCARE A FOST ELIBERAT. VA MULTUMIM!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
@@ -600,14 +610,6 @@ Vă mulțumesc anticipat! va las numarul meu pentru detalii legate de locatie: 0
     <pubDate>Sun, 13 Dec 2026 13:13:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Doua masini, una parcata pe trotuar si alta langa ghena, unde nu e trasat loc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280313</link>
-    <guid isPermaLink="false">CAS-0280313</guid>
-    <pubDate>Sun, 13 Dec 2026 12:21:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina merge parcată ilegal în intersecție și ocupă și o bandă.</description>
   </item>
 </channel>
 </rss>
