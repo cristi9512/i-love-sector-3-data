@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280945</link>
+    <guid isPermaLink="false">CAS-0280945</guid>
+    <pubDate>Tue, 15 Dec 2026 22:44:54 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Semaforul intermitent la dreapta (spre Traian Popovici) din rond baba novac nu merge</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280937</link>
     <guid isPermaLink="false">CAS-0280937</guid>
@@ -600,16 +608,6 @@ este dublu sens de circulatie auto</description>
     <pubDate>Sun, 13 Dec 2026 18:44:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>tarancutei nr 10</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280430</link>
-    <guid isPermaLink="false">CAS-0280430</guid>
-    <pubDate>Sun, 13 Dec 2026 18:34:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE , CONFORM FOTOGRAFIEI ATASATE , ARE UN ALT NR. DE INMATRICULARE DECAT CEL VERIFICAT IN MOD ERONAT DE DUMNEAVOASTRA SI DETINE AUTORIZATIE DE PARCARE VALABILA. </description>
   </item>
 </channel>
 </rss>
