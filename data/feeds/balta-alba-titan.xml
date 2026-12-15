@@ -6,15 +6,25 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280775</link>
+    <guid isPermaLink="false">CAS-0280775</guid>
+    <pubDate>Tue, 15 Dec 2026 10:49:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe loc de moto blochează accesul în scara blocului.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280770</link>
     <guid isPermaLink="false">CAS-0280770</guid>
     <pubDate>Tue, 15 Dec 2026 10:03:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ORELE 12.30.V-AM COMUNICAT TELEFONIC CARE SUNT PROCEDURILE DE OCUPARE LOC DE PARCARE NOMINAL.VA MULTUMIM.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280766</link>
     <guid isPermaLink="false">CAS-0280766</guid>
     <pubDate>Tue, 15 Dec 2026 09:54:36 GMT</pubDate>
@@ -23,7 +33,9 @@
 Proprietarul nu răspunde la numărul de telefon afișat în parbriz, sau dacă răspunde amână mutarea mașinii cu orele și uneori o lasă parcată pe parcursul mai multor zile. 
 Am adăugat 3 poze la aceasta sesizare 
 Nr telefon contact 0744864991
-Vă mulțumesc!</description>
+Vă mulțumesc!
+
+Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ORELE 12.30.V-AM COMUNICAT TELEFONIC CARE SUNT PROCEDURILE DE OCUPARE LOC DE PARCARE NOMINAL.VA MULTUMIM.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -572,16 +584,6 @@ Răspuns: Trimis raspuns Ca urmare a sesizării dumneavoastră privind tulburare
 În acest sens, au fost purtate discuții cu administratorul târgului, căruia i-au fost aduse la cunoștință prevederile legale privind respectarea normelor referitoare la ordinea și liniștea publică, precum și obligația de a lua măsurile necesare pentru prevenirea producerii unor astfel de situații.
 
 Totodată, acestuia i s-a pus în vedere necesitatea respectării orelor de liniște și evitării difuzării muzicii la un nivel sonor care să deranjeze locuitorii din vecinătate. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Parţial · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280278</link>
-    <guid isPermaLink="false">CAS-0280278</guid>
-    <pubDate>Sun, 13 Dec 2026 10:46:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ocupa spatiu de parcare
-
-Răspuns: LOCATIA A FOST VERIFICATA,LOCUL DE PARCARE TREBUIE RETRASAT DEOARECE MARCAJUL LA SOL PENTRU LOC NENOMINAL ESTE STERS.A FOST TRANSMISA SESIZAREA DUMNEAVOASTRA CATRE SERVICIUL TRASARI DIN CADRUL PS3 PENTRU A REMEDIA ACESTE ASPECTE.</description>
   </item>
 </channel>
 </rss>
