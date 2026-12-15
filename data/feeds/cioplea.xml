@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280881</link>
+    <guid isPermaLink="false">CAS-0280881</guid>
+    <pubDate>Tue, 15 Dec 2026 16:59:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentară si a ocupat si din locul de parcare , zilnic !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280879</link>
+    <guid isPermaLink="false">CAS-0280879</guid>
+    <pubDate>Tue, 15 Dec 2026 16:54:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar, acces pietoni. va multumim</description>
+  </item>
+  <item>
     <title>Reabilitare blocuri · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280840</link>
     <guid isPermaLink="false">CAS-0280840</guid>
@@ -60,12 +76,14 @@ Va multumesc,
 Timofte Emilian</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280793</link>
     <guid isPermaLink="false">CAS-0280793</guid>
     <pubDate>Tue, 15 Dec 2026 11:49:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Mașina staționează pe loc care nu este de parcare, are scurgeri de ulei direct pe asfalt.</description>
+    <description>Mașina staționează pe loc care nu este de parcare, are scurgeri de ulei direct pe asfalt.
+
+Răspuns: A ost aplicata instiintare</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
@@ -774,24 +792,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <pubDate>Sat, 12 Dec 2026 21:10:26 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Nu există lumini pe străzile Aleea Suraia de la nr 3 la nr 8 , se fură oglinzile mașinilor noaptea , în curând o să se spargă și mașini pentru ca e întuneric beznă și e perfect pentru infracțiuni! Aici se vrea să se ajungă ?!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280226</link>
-    <guid isPermaLink="false">CAS-0280226</guid>
-    <pubDate>Sat, 12 Dec 2026 19:36:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturismul ocupa un loc nenominal fara a detine abonament.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280216</link>
-    <guid isPermaLink="false">CAS-0280216</guid>
-    <pubDate>Sat, 12 Dec 2026 18:09:09 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Iluminat stradal absent la trecerea de pietoni de pe Ramnicul Sarat inainte de rond de mai bine de o luna.</description>
   </item>
 </channel>
 </rss>

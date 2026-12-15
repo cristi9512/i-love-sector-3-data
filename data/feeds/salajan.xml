@@ -6,6 +6,32 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280880</link>
+    <guid isPermaLink="false">CAS-0280880</guid>
+    <pubDate>Tue, 15 Dec 2026 16:56:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Deține autorizație nenominala de parcare pentru  zona C-5, precum și pentru zonele C-10,C-3,C-4,C-6,D-3,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280878</link>
+    <guid isPermaLink="false">CAS-0280878</guid>
+    <pubDate>Tue, 15 Dec 2026 16:51:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280877</link>
+    <guid isPermaLink="false">CAS-0280877</guid>
+    <pubDate>Tue, 15 Dec 2026 16:51:00 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, 
+
+Doresc sa semnalez o parcare neregulamentara a unui autoturism pe trotuar care ingreuneaza circulatia.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280874</link>
     <guid isPermaLink="false">CAS-0280874</guid>
@@ -580,37 +606,6 @@ Vă mulțumesc anticipat! va las numarul meu pentru detalii legate de locatie: 0
     <pubDate>Sun, 13 Dec 2026 12:21:37 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Mașina merge parcată ilegal în intersecție și ocupă și o bandă.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280299</link>
-    <guid isPermaLink="false">CAS-0280299</guid>
-    <pubDate>Sun, 13 Dec 2026 11:58:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 11:35, însă vehiculul reclamat nu a mai fost găsit în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280290</link>
-    <guid isPermaLink="false">CAS-0280290</guid>
-    <pubDate>Sun, 13 Dec 2026 11:32:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>1. Autoturismul marca Renault, de culoare închisă, cu numărul de înmatriculare B 126 CVD, este staționat neregulamentar parțial pe trotuarul destinat pietonilor și parțial pe aleea de acces auto, încălcând prevederile OUG nr. 195/2002 privind circulația pe drumurile publice (staționarea pe trotuar fără asigurarea spațiului minim pentru pietoni și blocarea accesului).
-2. Pe partea opusă a aceleiași alei înguste este staționată o autoutilitară albă (nr. înmatriculare B 800 WDG), ceea ce reduce drastic lățimea drumului de acces.
-Vă rog să deplasați de urgență un echipaj al Poliției Locale Sector 3 la fața locului pentru constatarea contravențiilor, sancționarea conducătorilor auto și dispunerea măsurii de eliberare a căii de acces și a trotuarului;</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280287</link>
-    <guid isPermaLink="false">CAS-0280287</guid>
-    <pubDate>Sun, 13 Dec 2026 11:23:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 13:27 Verificare sesizare infocet 464066/13.12.2026 din str Trapezului 7 unde se reclama ca auto, nu detine autorizatie de parcare nenominala, ajunsi la fata locului orele 13:35, auto in cauza nu a mai fost identificat in locatia reclamata conform pinului cu locatia atasata.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
