@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T11:01:07.488Z",
-  "lastChange": "2026-12-15T11:01:07.488Z",
+  "lastRun": "2026-12-15T11:15:50.045Z",
+  "lastChange": "2026-12-15T11:15:50.045Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2611,
-    "added": 3,
-    "updated": 3,
+    "fetched": 2438,
+    "added": 7,
+    "updated": 2,
     "removed": 0,
-    "changes": 9
+    "changes": 6
   },
   "totals": {
-    "incidents": 51354,
-    "open": 1987,
+    "incidents": 51361,
+    "open": 1992,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T11:01:07.488Z",
+    "asOf": "2026-12-15T11:15:50.045Z",
     "days": 30,
-    "open": 1987,
+    "open": 1992,
     "total": 226,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 37,
+        "open": 39,
         "n": 7
       },
       "3": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 110,
+        "open": 111,
         "n": 18
       },
       "7": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 303,
+        "open": 304,
         "n": 33
       },
       "11": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 38,
+        "open": 39,
         "n": 0
       },
       "17": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 13,
+        "open": 12,
         "n": 4
       },
       "20": {
@@ -148,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 594,
+        "open": 595,
         "n": 2
       },
       "32": {

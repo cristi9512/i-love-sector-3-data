@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280784</link>
+    <guid isPermaLink="false">CAS-0280784</guid>
+    <pubDate>Tue, 15 Dec 2026 11:15:12 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Test</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280779</link>
+    <guid isPermaLink="false">CAS-0280779</guid>
+    <pubDate>Tue, 15 Dec 2026 11:06:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 2</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280762</link>
     <guid isPermaLink="false">CAS-0280762</guid>
@@ -541,22 +557,6 @@ Vă mulțumesc anticipat pentru sprijin și pentru răspuns! Contact: 0720364696
     <pubDate>Tue, 08 Dec 2026 18:46:55 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masini parcate pe trotuarul de langa liftul de la gura de metrou costin Georgian</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279245</link>
-    <guid isPermaLink="false">CAS-0279245</guid>
-    <pubDate>Tue, 08 Dec 2026 14:46:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Revin cu aceeasi sesizare ca acum cateva saptamani, si anume parcarea neregulamentara care incurca circulatia in aceasta zona.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279212</link>
-    <guid isPermaLink="false">CAS-0279212</guid>
-    <pubDate>Tue, 08 Dec 2026 11:56:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar in fata sifa fast food si a magazinelor auto, inclusiv exact in statia stb</description>
   </item>
 </channel>
 </rss>

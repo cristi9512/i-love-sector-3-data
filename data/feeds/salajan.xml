@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280782</link>
+    <guid isPermaLink="false">CAS-0280782</guid>
+    <pubDate>Tue, 15 Dec 2026 11:11:53 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Acum 5 minute a venit mașina de salubritate cu Nr B-525-SDZ și a golit pubelele de gunoi menajer. Iar le-a lăsat unde nu trebuie. Blocat calea de acces în bloc, blocat locurile de parcare adiacente. Am strigat la el să le lase de unde le-a luat, m-a ignorat. Aceeași persoană care a spus de data trecută că le va lăsa unde vrea el. Și asta a făcut. Chiar nu se poate face nimic în privința asta? Ce scrie în fișa postului lui?</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280781</link>
+    <guid isPermaLink="false">CAS-0280781</guid>
+    <pubDate>Tue, 15 Dec 2026 11:08:17 GMT</pubDate>
+    <category>Altele</category>
+    <description>Parcare ocupata,lipsa numărul de telefon</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280772</link>
     <guid isPermaLink="false">CAS-0280772</guid>
@@ -22,12 +38,14 @@
     <description>parcare ocupata</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280767</link>
     <guid isPermaLink="false">CAS-0280767</guid>
     <pubDate>Tue, 15 Dec 2026 09:58:54 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Mobilier depozitat pe holul blocului G1 nr. 1A, Stelian N Mihale la etajul 10.</description>
+    <description>Mobilier depozitat pe holul blocului G1 nr. 1A, Stelian N Mihale la etajul 10.
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, ASPECTELE RECLAMATE SE CONFIRMA. SE MENTIONEAZA FAPTUL CA PERSOANA RASPUNZATOARE DE DEPOZITAREA MOBILIERULUI A TRANSMIS CONDUCERII BLOCULUI SI CU ACCEPTUL ACESTORA A DEPOZITATE PIESELE DE MOBILIER PE SPATIUL COMUN PENTRU O PERIOADA DETERMINATA FIIND TOTODATA INREGISTRATA SOLICITARE DE EVACUARE SI COLECTARE A ACESTORA. VA MULTUMIM!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -578,24 +596,6 @@ Răspuns: Am preluat și verificat sesizarea dvs. la ora 20:25 însă, la moment
     <pubDate>Sat, 12 Dec 2026 16:18:21 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>ditamai hardighia parcata jumatate pe trotuar si jumatate pe oprirea interzisa</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280184</link>
-    <guid isPermaLink="false">CAS-0280184</guid>
-    <pubDate>Sat, 12 Dec 2026 15:18:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-12, precum și pentru zonele B-11,B-13,B-14,B-5,C-7,
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate  am constatat faptul că acesta deține autorizație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280178</link>
-    <guid isPermaLink="false">CAS-0280178</guid>
-    <pubDate>Sat, 12 Dec 2026 14:37:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe Strada Regizor Ion Sahighian sunt masini parcate care ocupa o banda de circulat! Politia locala sect 2 spune ca toata strada aparține de sectorul 3. Deci, de cine rezolva problema?</description>
   </item>
 </channel>
 </rss>
