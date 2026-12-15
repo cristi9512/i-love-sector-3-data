@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280826</link>
+    <guid isPermaLink="false">CAS-0280826</guid>
+    <pubDate>Tue, 15 Dec 2026 13:54:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>BT16TER Aleea Banul Udrea, la parc, fara tarif achitar conform foto pe A9</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280825</link>
+    <guid isPermaLink="false">CAS-0280825</guid>
+    <pubDate>Tue, 15 Dec 2026 13:53:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280824</link>
+    <guid isPermaLink="false">CAS-0280824</guid>
+    <pubDate>Tue, 15 Dec 2026 13:52:44 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua. Referitor la sesizarile nr.0244410 si 0251067, facute in vara, cu privire la parcarea in continuarea locurilor trasate sau intre locurile trasate, in dreptul copacului. Revin cu sugestia de a delimita fizic, nu doar prin marcaje, aceasta parcare. Aceleasi masini sunt parcate zilnic, impiedicand accesul la locurile nenominale trasate si platite. In plus, colegii de la locala nu ii pot amenda, justificandu-se ca nu se afla in zona marcata.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280754</link>
     <guid isPermaLink="false">CAS-0280754</guid>
@@ -558,32 +582,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
     <pubDate>Sat, 12 Dec 2026 00:25:48 GMT</pubDate>
     <category>Altele</category>
     <description>Pe strada Jieneasca iluminatul stradal nu funcționează de mai bine de doua luni.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280025</link>
-    <guid isPermaLink="false">CAS-0280025</guid>
-    <pubDate>Fri, 11 Dec 2026 22:11:00 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280008</link>
-    <guid isPermaLink="false">CAS-0280008</guid>
-    <pubDate>Fri, 11 Dec 2026 19:40:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO. PE VIITOR TRANSMITETI SESIZAREA DIN LOCATIE NU DIN DOMICILIU</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279974</link>
-    <guid isPermaLink="false">CAS-0279974</guid>
-    <pubDate>Fri, 11 Dec 2026 17:23:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Nu se poate trece de masini in fiecare seara e la fel</description>
   </item>
 </channel>
 </rss>
