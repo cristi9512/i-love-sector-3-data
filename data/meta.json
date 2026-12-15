@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-15T09:45:41.772Z",
-  "lastChange": "2026-12-15T09:45:41.772Z",
+  "lastRun": "2026-12-15T10:01:14.874Z",
+  "lastChange": "2026-12-15T10:01:14.874Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2465,
-    "added": 1,
-    "updated": 3,
+    "fetched": 2403,
+    "added": 6,
+    "updated": 2,
     "removed": 0,
-    "changes": 9
+    "changes": 6
   },
   "totals": {
-    "incidents": 51339,
-    "open": 1982,
+    "incidents": 51345,
+    "open": 1986,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-15T09:45:41.772Z",
+    "asOf": "2026-12-15T10:01:14.874Z",
     "days": 30,
-    "open": 1982,
+    "open": 1986,
     "total": 226,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 153,
+        "open": 154,
         "n": 14
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 191,
+        "open": 192,
         "n": 12
       },
       "10": {
@@ -131,6 +131,11 @@
         "open": 6,
         "n": 0
       },
+      "24": {
+        "name": "Fond Funciar și Registrul Agricol",
+        "open": 1,
+        "n": 0
+      },
       "25": {
         "name": "Aviz evenimente sportive/culturale",
         "open": 1,
@@ -143,7 +148,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 592,
+        "open": 593,
         "n": 2
       },
       "32": {

@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280768</link>
+    <guid isPermaLink="false">CAS-0280768</guid>
+    <pubDate>Tue, 15 Dec 2026 09:59:06 GMT</pubDate>
+    <category>Altele</category>
+    <description>parcare ocupata</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280767</link>
+    <guid isPermaLink="false">CAS-0280767</guid>
+    <pubDate>Tue, 15 Dec 2026 09:58:54 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Mobilier depozitat pe holul blocului G1 nr. 1A, Stelian N Mihale la etajul 10.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280753</link>
     <guid isPermaLink="false">CAS-0280753</guid>
@@ -78,12 +94,14 @@ Răspuns: AM APLICAT MASURILE LEGALE</description>
     <description>Semafor nefuncțional de 2 zile</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280723</link>
     <guid isPermaLink="false">CAS-0280723</guid>
     <pubDate>Tue, 15 Dec 2026 05:37:19 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Buna ziua! Pe aleea calnau ce leaga nr.10/16 de 20 sunt numai masini stationate neregulamentar care tot ambaleaza motorul fac zgomote, emit noxe chiar sub geamul meu - NU MA POT ODIHNI! am mai sesizat acest aspect dar nu faceti nimic! un logan, un mercedes si o duba cu nr de IL, TOATE avand acelasi proprietar.</description>
+    <description>Buna ziua! Pe aleea calnau ce leaga nr.10/16 de 20 sunt numai masini stationate neregulamentar care tot ambaleaza motorul fac zgomote, emit noxe chiar sub geamul meu - NU MA POT ODIHNI! am mai sesizat acest aspect dar nu faceti nimic! un logan, un mercedes si o duba cu nr de IL, TOATE avand acelasi proprietar.
+
+Răspuns: pentru tulburarea ordini si linisti publice adresativa SERV ORDINE SI LINISTE PUBLICA </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -581,22 +599,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 16:44, însă, autoturismul în cauză nu a mai fost identificat în locație.
 </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280151</link>
-    <guid isPermaLink="false">CAS-0280151</guid>
-    <pubDate>Sat, 12 Dec 2026 13:05:38 GMT</pubDate>
-    <category>Altele</category>
-    <description>Cablu electric căzut pe strada.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280145</link>
-    <guid isPermaLink="false">CAS-0280145</guid>
-    <pubDate>Sat, 12 Dec 2026 12:49:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Insistent zi de zi se parchează aici cineva, mai ales mașina aceasta mare care deranjează la viraje. Accidente făcute din cauza staționării neregulamentare aici.</description>
   </item>
 </channel>
 </rss>
