@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Rezolvată intern · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280923</link>
+    <guid isPermaLink="false">CAS-0280923</guid>
+    <pubDate>Tue, 15 Dec 2026 19:48:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: CONEXAT LA SESIZAREA 467951/2026 - SE VA FORMULA UN SINGUR RĂSPUNS</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280922</link>
+    <guid isPermaLink="false">CAS-0280922</guid>
+    <pubDate>Tue, 15 Dec 2026 19:47:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280921</link>
     <guid isPermaLink="false">CAS-0280921</guid>
@@ -563,24 +581,6 @@ Răspuns: Am preluat și verificat sesizarea dvs. la ora 18:30 însă, la moment
     <pubDate>Sat, 12 Dec 2026 15:00:10 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280175</link>
-    <guid isPermaLink="false">CAS-0280175</guid>
-    <pubDate>Sat, 12 Dec 2026 14:34:49 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Parculet centrala Aleea Fetesti 5. Insalubru ,noaptea stau diversi oameni suspecti ,boschetari si cu comportament dubios. Au lasat mizerie si 2 cutite infipte in tartan. Totusi e un loc pt copii</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280164</link>
-    <guid isPermaLink="false">CAS-0280164</guid>
-    <pubDate>Sat, 12 Dec 2026 13:54:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>

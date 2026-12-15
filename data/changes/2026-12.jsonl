@@ -10349,3 +10349,6 @@
 {"at":"2026-12-15T19:45:43.735Z","ticket":"CAS-0280870","field":"status","from":"O","to":"C"}
 {"at":"2026-12-15T19:45:43.735Z","ticket":"CAS-0280870","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-15T19:45:43.735Z","ticket":"CAS-0280870","field":"reply","from":"","to":"Nespecificat Registratura 21:23 Verificare sesizare infocet nr 467832/15.12.2026 din al Mizil nr 6 unde se reclama ca auto cu nr.IF09YMZ nu detine autorizatie de parcare nenominala, in momentul verificarilor \nauto in cauza nu a mai fost identificat in locatia reclamata, locul de parcare fiind eliberat.\nVa multumesc!"}
+{"at":"2026-12-15T20:01:16.956Z","ticket":"CAS-0280787","field":"status","from":"O","to":"C"}
+{"at":"2026-12-15T20:01:16.956Z","ticket":"CAS-0280787","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-15T20:01:16.956Z","ticket":"CAS-0280787","field":"reply","from":"","to":"Nespecificat Registratura SESIZARE TEST"}
