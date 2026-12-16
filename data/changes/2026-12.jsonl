@@ -10487,3 +10487,10 @@
 {"at":"2026-12-16T08:30:59.838Z","ticket":"CAS-0280963","field":"status","from":"O","to":"C"}
 {"at":"2026-12-16T08:30:59.838Z","ticket":"CAS-0280963","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-16T08:30:59.838Z","ticket":"CAS-0280963","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA SOMATIE "}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0281001","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0281001","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0281001","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR EFECTUATE SI A DISCUTIILOR TELEFONICE PURTATE CU PETENTUL, ACEASTA SUSTINE CA NU A INTENTIONAT INREGISTRAREA PREZENTEI SESIZARI."}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0281002","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0280962","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0280962","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T08:45:38.355Z","ticket":"CAS-0280962","field":"reply","from":"","to":"Nespecificat Registratura a fost demarata procedura de identificare si sanctionare a cond. auto ."}

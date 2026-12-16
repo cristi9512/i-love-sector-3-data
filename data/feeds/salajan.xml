@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281003</link>
+    <guid isPermaLink="false">CAS-0281003</guid>
+    <pubDate>Wed, 16 Dec 2026 08:32:35 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Auto cu nr. B86UMU, are loc de parcare in zona B11, bateria 12-1, locul 22, str.Becatei nr. 6a, bl. V7, nu are rca valabil conform regulamentului, dar in schimb are loc de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280961</link>
     <guid isPermaLink="false">CAS-0280961</guid>
@@ -599,16 +607,6 @@ Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă 
     <pubDate>Sun, 13 Dec 2026 18:26:46 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă vehiculul reclamat nu a mai fost găsit în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280421</link>
-    <guid isPermaLink="false">CAS-0280421</guid>
-    <pubDate>Sun, 13 Dec 2026 18:25:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă vehiculul reclamat nu a mai fost găsit în locație.</description>
   </item>
