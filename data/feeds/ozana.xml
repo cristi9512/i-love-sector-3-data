@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281023</link>
+    <guid isPermaLink="false">CAS-0281023</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281022</link>
+    <guid isPermaLink="false">CAS-0281022</guid>
+    <pubDate>Wed, 16 Dec 2026 09:56:00 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pubelele blochează trotuarul, de-asemenea nu poți ieși în siguranță cu mașina deoarece nu ai vizibilitate. 
+Trebuiesc mutate !!
+Pietoni sunt obligați să meargă în partea carosabilă pt a le ocoli.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281013</link>
     <guid isPermaLink="false">CAS-0281013</guid>
@@ -93,12 +111,14 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DET
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280990</link>
     <guid isPermaLink="false">CAS-0280990</guid>
     <pubDate>Wed, 16 Dec 2026 08:08:24 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -588,23 +608,6 @@ Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serv
     <description>B112RAI pe loc de motor
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. A fost identificat conducătorul, au fost luate măsutilr ce se impun în astfel de soituații, iar locul a fost eliberat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280417</link>
-    <guid isPermaLink="false">CAS-0280417</guid>
-    <pubDate>Sun, 13 Dec 2026 17:59:29 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Dacia logan culoare albastru, numere de TR parcat pe loc nenominal c6 / moto 6 fara plata vreunei taxe de parcare in sector 3, bateria 2016_1 in pin harta.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280400</link>
-    <guid isPermaLink="false">CAS-0280400</guid>
-    <pubDate>Sun, 13 Dec 2026 16:38:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze.
-Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
   </item>
 </channel>
 </rss>
