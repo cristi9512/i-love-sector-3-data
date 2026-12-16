@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280957</link>
+    <guid isPermaLink="false">CAS-0280957</guid>
+    <pubDate>Wed, 16 Dec 2026 05:58:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280920</link>
     <guid isPermaLink="false">CAS-0280920</guid>
@@ -604,16 +612,6 @@ Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:30, însă 
 
 Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 11:00.  În momentul verificarilor, auto in cauza a fost identificat in locatia din str Patulului nr 8, parcat fara drept pe locul de parcare nominal 31.
 A fost întocmit proces verbal de constatare și s-a aplicat îstiintare conform HCGMB nr.124/2008.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280391</link>
-    <guid isPermaLink="false">CAS-0280391</guid>
-    <pubDate>Sun, 13 Dec 2026 16:19:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:55, însă vehiculul reclamat nu a mai fost găsit în locație.</description>
   </item>
 </channel>
 </rss>

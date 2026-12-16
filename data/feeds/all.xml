@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280957</link>
+    <guid isPermaLink="false">CAS-0280957</guid>
+    <pubDate>Wed, 16 Dec 2026 05:58:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280956</link>
     <guid isPermaLink="false">CAS-0280956</guid>
     <pubDate>Wed, 16 Dec 2026 05:44:29 GMT</pubDate>
@@ -581,16 +589,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <pubDate>Tue, 15 Dec 2026 17:56:43 GMT</pubDate>
     <category>Altele</category>
     <description>din capitolul &quot;noi muncim, nu gandim&quot;, pe str. Ilioara, in spatele blocurilor Pm28 si pm29, ati trasat locuri de parcare fara sa mai lasati spatiu pentru pietoni pentru a trece de pe un trotuar pe altul. cum se face ca primaria nu ia niciodata in seama pietonii? cum ar trebui sa traversam acolo? iesim in fata masinilor in str. ilioara? asta cand nu parcheaza cineva ca cel cu masina de Arges.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280896</link>
-    <guid isPermaLink="false">CAS-0280896</guid>
-    <pubDate>Tue, 15 Dec 2026 17:55:14 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>inca o seara in care un grup de adolescenti vin de la 6 si dau cu petarde
-
-Răspuns: Ajunsi la fata locului am patrulat pedestru pe intreaga arie a parcului timp de aproximativ 20 minute, insa persoanele in cauza nu au putut fi depistate. Parcul ramane in atentia noastra.</description>
   </item>
 </channel>
 </rss>
