@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Rampe de acces persoane cu dizabilitati · Noua · Timpuri Noi</title>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281055</link>
+    <guid isPermaLink="false">CAS-0281055</guid>
+    <pubDate>Wed, 16 Dec 2026 11:23:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Loc parcare nominal nr 17 din Mircea vodă 47 ocupat de auto din poza.</description>
+  </item>
+  <item>
+    <title>Rampe de acces persoane cu dizabilitati · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281054</link>
     <guid isPermaLink="false">CAS-0281054</guid>
     <pubDate>Wed, 16 Dec 2026 11:14:55 GMT</pubDate>
@@ -563,16 +571,6 @@ Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU SE AFLA IN LOCA
     <pubDate>Wed, 16 Dec 2026 08:13:21 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masini care blocheaza accesul pe trotuar. Mereu. Se pot monta stalpisori?</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280993</link>
-    <guid isPermaLink="false">CAS-0280993</guid>
-    <pubDate>Wed, 16 Dec 2026 08:11:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-
-Constant pe trotuar în Traian 85 găsim parcare mașini pe trotuar! Suntem spațiu comercial cu activitate . Ne este obstructionat accesul atât la aprovizionare cât și al clienților. Vă rugăm să luați măsuri încât să ne desfășurăm și noi activitatea!</description>
   </item>
 </channel>
 </rss>
