@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280950</link>
+    <guid isPermaLink="false">CAS-0280950</guid>
+    <pubDate>Wed, 16 Dec 2026 03:27:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, 
+
+Mașina este parcată de ieri pe marcajul rutier de interzicere.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280943</link>
     <guid isPermaLink="false">CAS-0280943</guid>
@@ -600,14 +610,6 @@ Răspuns: Buna seara,
 Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
 Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.
 Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280116</link>
-    <guid isPermaLink="false">CAS-0280116</guid>
-    <pubDate>Sat, 12 Dec 2026 11:22:03 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Aleea florin ciungan 3 in fata blocului 67 nu funcționează stalpul de iluminat.</description>
   </item>
 </channel>
 </rss>

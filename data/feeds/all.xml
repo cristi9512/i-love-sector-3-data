@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280950</link>
+    <guid isPermaLink="false">CAS-0280950</guid>
+    <pubDate>Wed, 16 Dec 2026 03:27:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, 
+
+Mașina este parcată de ieri pe marcajul rutier de interzicere.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280949</link>
     <guid isPermaLink="false">CAS-0280949</guid>
@@ -591,16 +601,6 @@ B-178-TEV și B-336-SCE
 Multumesc!
 
 Răspuns: Nu am putut  identifica locatia. Unde este pinul pus sunt locuri de parcare. Va rugam sa ne comunicati o adresa exacta</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280889</link>
-    <guid isPermaLink="false">CAS-0280889</guid>
-    <pubDate>Tue, 15 Dec 2026 17:33:36 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
