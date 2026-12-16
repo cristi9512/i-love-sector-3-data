@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281090</link>
+    <guid isPermaLink="false">CAS-0281090</guid>
+    <pubDate>Wed, 16 Dec 2026 15:13:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 40</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281088</link>
+    <guid isPermaLink="false">CAS-0281088</guid>
+    <pubDate>Wed, 16 Dec 2026 15:09:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281079</link>
     <guid isPermaLink="false">CAS-0281079</guid>
@@ -598,24 +614,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <description>masina este staționate pe trotuar și dacă proprietarul locului de parcare își parchează masina nu mai e ita spațiu de trecere. Masina este în parcata asa de mai mult de 5 zile
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280551</link>
-    <guid isPermaLink="false">CAS-0280551</guid>
-    <pubDate>Mon, 14 Dec 2026 11:30:47 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>depozitare pe spații comune a obiectelor care pot împiedica evacuarea în caz de incendiu sau alta urgență
-
-Răspuns: Pe viitor, cand sesizați astfel de fapte, indicați cu exactitate locația în conținutul sesizării, în vederea deplasării echipajului și a luării măsurilor ce e impun.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280547</link>
-    <guid isPermaLink="false">CAS-0280547</guid>
-    <pubDate>Mon, 14 Dec 2026 10:52:00 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini păcate neregulamentar in zona cu oprire interzisă pe Aleea Giurgeni 2 în dreptul blocului F7 și 2 autoturisme staționate la intersecția dintre aleea Giurgeni și strada Fetești.</description>
   </item>
 </channel>
 </rss>
