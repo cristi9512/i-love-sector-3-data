@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281097</link>
+    <guid isPermaLink="false">CAS-0281097</guid>
+    <pubDate>Wed, 16 Dec 2026 15:34:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281094</link>
     <guid isPermaLink="false">CAS-0281094</guid>
     <pubDate>Wed, 16 Dec 2026 15:29:27 GMT</pubDate>
@@ -570,16 +578,6 @@ Răspuns: AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
     <description>Autovehiculul cu numarul N........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LOCATIA A FOST VERIFICATA,VA RUGAM SA REVENITI CU  NOUĂ SESIZARE LA CARE SA ATASATI SI UN NUMAR DE TELEFON VALID,PENTRU A PUTEA FI CONTACTAT DE ECHIPAJUL CARE SE PREZINTA LA SESIZARE SI PENTRU A PREZENTA DOCUMENTELE(AUTORIZATIA) LOCULUI DE PARCARE,DEOARECE ACESTA ESTE UN LOC DE PARCARE NOMINAL,IAR TITULARUL LOCULUI DE PARCARE ARE OBLIGATIA DE A PREZENTA ACESTE DOCUMENTE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280447</link>
-    <guid isPermaLink="false">CAS-0280447</guid>
-    <pubDate>Sun, 13 Dec 2026 19:48:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE NU SE MAI AFLA IN LOCATIE.</description>
   </item>
 </channel>
 </rss>

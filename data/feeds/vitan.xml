@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281096</link>
+    <guid isPermaLink="false">CAS-0281096</guid>
+    <pubDate>Wed, 16 Dec 2026 15:32:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281095</link>
     <guid isPermaLink="false">CAS-0281095</guid>
     <pubDate>Wed, 16 Dec 2026 15:30:16 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281093</link>
     <guid isPermaLink="false">CAS-0281093</guid>
     <pubDate>Wed, 16 Dec 2026 15:29:25 GMT</pubDate>
@@ -586,14 +594,6 @@ Răspuns: A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO</description>
     <pubDate>Sun, 13 Dec 2026 12:44:11 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Gardul este desfacut spre trotuar si blocheaza trecerea pietonilor</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280286</link>
-    <guid isPermaLink="false">CAS-0280286</guid>
-    <pubDate>Sun, 13 Dec 2026 11:11:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua. Referitor la sesizarile nr.0244410 si 0251067, facute in vara, cu privire la parcarea in continuarea locurilor trasate sau intre locurile trasate, in dreptul copacului. Revin cu sugestia de a delimita fizic, nu doar prin marcaje, aceasta parcare. Aceleasi masini sunt parcate zilnic, impiedicand accesul la locurile nenominale trasate si platite. In plus, colegii de la locala nu ii pot amenda, justificandu-se ca nu se afla in zona marcata.</description>
   </item>
 </channel>
 </rss>
