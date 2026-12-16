@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281062</link>
+    <guid isPermaLink="false">CAS-0281062</guid>
+    <pubDate>Wed, 16 Dec 2026 13:03:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280994</link>
     <guid isPermaLink="false">CAS-0280994</guid>
@@ -599,16 +607,6 @@ Răspuns: LA MOMENTUL VERIFICARII,AUTO RECLAMAT,NU SE MAI AFLA IN LOCATIE</descr
     <description>Bună ziua. Autoturismul cu numărul de înmatriculare IF 88 ZMC este parcat neregulamentar pe trotuar, ocupând zona pietonală și stânjenind circulația pietonilor. Vă rog să dispuneți măsurile legale. Atașez fotografia.
 
 Răspuns: auto a parasit locatia </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275393</link>
-    <guid isPermaLink="false">CAS-0275393</guid>
-    <pubDate>Thu, 19 Nov 2026 13:24:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua. Autoturismul cu numărul de înmatriculare B 278 TRU este parcat neregulamentar pe trotuar, ocupând spațiul pietonal și blocând circulația pietonilor. Vă rog să dispuneți măsurile legale. Atașez fotografia.
-
-Răspuns: auto a parasit locatia ,</description>
   </item>
 </channel>
 </rss>
