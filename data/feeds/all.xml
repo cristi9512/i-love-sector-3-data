@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280949</link>
+    <guid isPermaLink="false">CAS-0280949</guid>
+    <pubDate>Wed, 16 Dec 2026 01:44:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280948</link>
     <guid isPermaLink="false">CAS-0280948</guid>
@@ -591,14 +599,6 @@ Răspuns: Nu am putut  identifica locatia. Unde este pinul pus sunt locuri de pa
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280888</link>
-    <guid isPermaLink="false">CAS-0280888</guid>
-    <pubDate>Tue, 15 Dec 2026 17:32:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Această mașină nu deține autorizație de parcare și nu este parcată corect</description>
   </item>
 </channel>
 </rss>
