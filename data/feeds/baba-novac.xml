@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281002</link>
+    <guid isPermaLink="false">CAS-0281002</guid>
+    <pubDate>Wed, 16 Dec 2026 08:30:04 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281000</link>
+    <guid isPermaLink="false">CAS-0281000</guid>
+    <pubDate>Wed, 16 Dec 2026 08:27:18 GMT</pubDate>
+    <category>Altele</category>
+    <description>Toate aceste autoturisme care nu elibereaza parcarea pentru curatenie sunt amendate? Isi pierd locul de parcare / autorizața?? cum se procedează in prezent?</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280997</link>
+    <guid isPermaLink="false">CAS-0280997</guid>
+    <pubDate>Wed, 16 Dec 2026 08:23:18 GMT</pubDate>
+    <category>Altele</category>
+    <description>Tinand cont ca la fiecare lucrare intentionat se lovesc copanii care ofera oxigen, umbresc si racoresc vara, ce intenționați sa faceti cu acesti copaci loviti intentionat?</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280986</link>
     <guid isPermaLink="false">CAS-0280986</guid>
@@ -48,12 +72,14 @@ Multumim frumos!</description>
     <description>Trotuar ocupat de masini. accesul pietonal este obligatoriu pe strada alaturi de masini. Va rugam sa eliberati trotuarul de masini. Va multumin. Strada agricultori nr 148. Zilnic este ocupat de masini, nimeni nu schimba nimic.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280963</link>
     <guid isPermaLink="false">CAS-0280963</guid>
     <pubDate>Wed, 16 Dec 2026 06:24:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Autoturisme parcate pe trotuar, blocheaza accesul la trecerea pentru pietoni.</description>
+    <description>Autoturisme parcate pe trotuar, blocheaza accesul la trecerea pentru pietoni.
+
+Răspuns: A FOST APLICATA SOMATIE </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -561,39 +587,6 @@ Răspuns: AUTO LA CARE FACETI REFERIE NU SE MAI AFLA IN LOCATIE </description>
     <pubDate>Mon, 14 Dec 2026 08:43:21 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Pe trotuar pe Decebal</description>
-  </item>
-  <item>
-    <title>Reabilitare blocuri · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280501</link>
-    <guid isPermaLink="false">CAS-0280501</guid>
-    <pubDate>Mon, 14 Dec 2026 08:11:51 GMT</pubDate>
-    <category>Reabilitare blocuri</category>
-    <description>Bună ziua ,
-
-Vă rog să îmi comunicați dacă blocul din bd Decebal nr 2, bl H3, sc 1,  este inclus în programul de reabilitare termică, în ce etapă se află documentația în acest moment și care este termenul estimat pentru începerea efectivă a lucrărilor.
-Vă mulțumesc anticipat pentru răspuns și pentru sprijinul acordat.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280499</link>
-    <guid isPermaLink="false">CAS-0280499</guid>
-    <pubDate>Mon, 14 Dec 2026 08:06:47 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua,
-
-În grădina aferentă blocului G16, din strada Baba Novac Nr 13, de câteva luni este săpată o groapă de către cei de la Termoenergetica București, a avut loc acolo o intervenție în primavara-vară (aproximativ 7-8 luni) și de atunci nimeni nu a mai trecut pe acolo, groapa a rămas neacoperită. Consideram că reprezintă un pericol mai ales pentru copii din zona ce tranziteaza acea strada. Va rugam sa ne ajutați cu suport in acest sens. Atașez mai jos foto pentru o identificare mai facilă .
-
-Mulțumim de ajutor!
-Florin Simescu 
-Administrator Bloc G16</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280490</link>
-    <guid isPermaLink="false">CAS-0280490</guid>
-    <pubDate>Mon, 14 Dec 2026 07:26:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>este parcata de ieri pe trotuar si blocheaza complet accesul spre bloc</description>
   </item>
 </channel>
 </rss>
