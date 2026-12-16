@@ -6,7 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · Noua · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281159</link>
+    <guid isPermaLink="false">CAS-0281159</guid>
+    <pubDate>Wed, 16 Dec 2026 19:59:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>cj14dke dacia</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281158</link>
+    <guid isPermaLink="false">CAS-0281158</guid>
+    <pubDate>Wed, 16 Dec 2026 19:55:55 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua,
+
+Vă rog să verificați situația locului de parcare nr. 21 din Aleea Prevederii nr. 2 și să dispuneți modificarea acestuia din loc de parcare nominal în loc de parcare nenominal, precum și marcarea corespunzătoare a acestuia.
+
+Persoana pentru care fusese emisă autorizația nominală de parcare a decedat, iar în prezent locul este ocupat de diferite persoane, deși acestea cunosc situația. S-a ajuns chiar la discuții și certuri între vecini cu privire la cine are dreptul să parcheze pe acest loc.
+
+Există deja două sesizări înregistrate în aplicația Primăriei, în care au fost semnalate autoturisme diferite parcate pe acest loc: CAS-0280415 și CAS-0277599.
+
+De asemenea, prin sesizarea CAS-0280612, am semnalat faptul că autoturismul B94CPI, pentru care fusese emisă autorizația nominală, a fost identificat parcat pe un alt loc, la un bloc vecin.
+
+Din informațiile pe care le dețin, autoturismul a fost preluat de un nepot al fostului titular, iar soția acestuia se află internată într-un cămin de îngrijire deci nu are cine sa-l mai foloseasca.
+
+Având în vedere aceste aspecte, vă rog să clarificați situația administrativă a locului de parcare nr. 21 și să actualizați evidențele, astfel încât acesta să fie trecut ca loc nenominal și marcat în consecință.
+
+Consider că această măsură ar elimina situația actuală, în care mai mulți locatari își dispută folosirea aceluiași loc de parcare.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281157</link>
     <guid isPermaLink="false">CAS-0281157</guid>
     <pubDate>Wed, 16 Dec 2026 19:45:40 GMT</pubDate>
@@ -531,24 +563,6 @@ Răspuns: CONFORM FOTO ATASATE DE DUMNEAVOASTRA NR CORECT ESTE B 26 LFN,NU B 26 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 INTRUCAT NU OCUPA UN LOC DE PARCARE NENOMINAL CI LOCUL DE PARCARE NOMINAL NR.  55 . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281099</link>
-    <guid isPermaLink="false">CAS-0281099</guid>
-    <pubDate>Wed, 16 Dec 2026 15:44:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 10</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281098</link>
-    <guid isPermaLink="false">CAS-0281098</guid>
-    <pubDate>Wed, 16 Dec 2026 15:37:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN. </description>
   </item>
 </channel>
 </rss>
