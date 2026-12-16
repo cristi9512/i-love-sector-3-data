@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281078</link>
+    <guid isPermaLink="false">CAS-0281078</guid>
+    <pubDate>Wed, 16 Dec 2026 14:35:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat din nou de masini stationate ilegal</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281061</link>
     <guid isPermaLink="false">CAS-0281061</guid>
@@ -599,17 +607,6 @@ Multumesc</description>
 Rog reabilitarea limitatorul de viteza de pe strada Drumul Murgului, in dreptul numărului 1, bl.S33 (cum ma uit la bloc, este in stanga). Acesta s-a uzat/deformat si mașinile circula cu viteza mare generând un risc pentru locuitori
 
 o zi buna</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280217</link>
-    <guid isPermaLink="false">CAS-0280217</guid>
-    <pubDate>Sat, 12 Dec 2026 18:13:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, autoturismul cu elementele de identificare oferite nu a fost depistat in locatia indicata.</description>
   </item>
 </channel>
 </rss>

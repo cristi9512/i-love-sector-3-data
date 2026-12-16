@@ -10967,3 +10967,9 @@
 {"at":"2026-12-16T14:01:16.462Z","ticket":"CAS-0280305","field":"reply","from":"","to":"Trimis raspuns Vă informăm că documentul depus de dumneavoastră, înregistrat cu numărul 464094, a fost soluționat și se regăsește în atasament.\n\n Raspunsul a fost trimis prin email catre cetatean."}
 {"at":"2026-12-16T14:15:41.951Z","ticket":"CAS-0281071","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-16T14:31:05.140Z","ticket":"CAS-0281074","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281055","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281055","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281055","field":"reply","from":"","to":"Nespecificat Registratura Loc de parcare eliberat.O zi bună."}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281070","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281070","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T14:45:42.009Z","ticket":"CAS-0281070","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LOCUL DE PARCARE A FOST ELIBERAT. "}
