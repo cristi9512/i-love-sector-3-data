@@ -10544,3 +10544,10 @@
 {"at":"2026-12-16T10:01:03.295Z","ticket":"CAS-0280987","field":"status","from":"O","to":"C"}
 {"at":"2026-12-16T10:01:03.295Z","ticket":"CAS-0280987","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-16T10:01:03.295Z","ticket":"CAS-0280987","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\nam luat măsurile legale cu privire la autoturismul reclamat de dumneavoastră."}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0280972","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0280972","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0280972","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\nam luat măsurile legale cu privire la posesorii animalelor de companie care nu-și respectă obligațiile,\nzona rămâne in atentie."}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0281019","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0281019","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0281019","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\nautoturismul reclamat nu se află in locația indicată conform codului pin tansmis."}
+{"at":"2026-12-16T10:15:45.097Z","ticket":"CAS-0281023","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281024</link>
+    <guid isPermaLink="false">CAS-0281024</guid>
+    <pubDate>Wed, 16 Dec 2026 10:06:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>aceste auto sunt lasate in acest loc nemiscate de mai multe luni, avand si prelata pe ele confirma ca sunt lasate acolo pe termen lung. acolo nu sunt locuri de parcare. Se pot face acolo locuri de parcare nenominale la fel ca pe strada Marin Pazon, ca sa putem parca si noi cei ce platim loc de parcare nenominal.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281012</link>
     <guid isPermaLink="false">CAS-0281012</guid>
@@ -593,16 +601,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Wed, 09 Dec 2026 19:57:58 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Stâlp lumină parcare defect de circa 3 săptămâni .zona neiluminată .strada prevederii nr.17,adiacent blocului R13,sc.1</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279560</link>
-    <guid isPermaLink="false">CAS-0279560</guid>
-    <pubDate>Wed, 09 Dec 2026 18:54:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 74
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 21:26, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>
