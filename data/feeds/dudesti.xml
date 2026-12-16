@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281016</link>
+    <guid isPermaLink="false">CAS-0281016</guid>
+    <pubDate>Wed, 16 Dec 2026 09:23:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate neregulamentar, aceeasi problema zilnic, va rog sa luati masuri urgent</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280930</link>
     <guid isPermaLink="false">CAS-0280930</guid>
@@ -569,14 +577,6 @@ Răspuns: AUTO NU A MAI FOST GASIT IN LOCATIE </description>
     <description>Str Cultul patriei parcare pe trotuar
 
 Răspuns: Verificare constatare trotuarul a fost depistat gol în momentul verificării și efectuate planșe foto.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280084</link>
-    <guid isPermaLink="false">CAS-0280084</guid>
-    <pubDate>Sat, 12 Dec 2026 09:22:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Calea Dudesti in dreptul trecerii de la service autosoft</description>
   </item>
 </channel>
 </rss>
