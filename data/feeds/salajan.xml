@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281106</link>
+    <guid isPermaLink="false">CAS-0281106</guid>
+    <pubDate>Wed, 16 Dec 2026 16:14:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar ghita serban blocat de masina B202WTR</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281104</link>
+    <guid isPermaLink="false">CAS-0281104</guid>
+    <pubDate>Wed, 16 Dec 2026 16:12:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar. Strada Ilioara nr 2.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281086</link>
     <guid isPermaLink="false">CAS-0281086</guid>
     <pubDate>Wed, 16 Dec 2026 15:09:12 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 18:06 Verificare 2 sesizari infocet nr 469407 si 469410/16.12.2026 unde se reclama ca auto cu nr , ca nu detine autorizatie de parcare nenominala. In urma verificarilor efectuate, rezulta ca auto in cauza detine autorizati e de parcare nenominala iar petentul a facut o eroare materiala, tastand gresit numarul de inmatriculare.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -592,26 +610,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA LA ORELE 19.43, AUTOTURISMUL NU SE MAI AFL
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, CONDUCATORUL AUTOTURISMULUI A FOST IDENTIFICAT SI AVERTIZAT VERBAL CF. PREVEDERILOR LEGALE.A ELIBERAT LOCUL DE PARCARE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280587</link>
-    <guid isPermaLink="false">CAS-0280587</guid>
-    <pubDate>Mon, 14 Dec 2026 13:45:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locația indicată. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280523</link>
-    <guid isPermaLink="false">CAS-0280523</guid>
-    <pubDate>Mon, 14 Dec 2026 09:28:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE FIIND IDENTIFICAT IN ZONĂ,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
 </channel>
 </rss>
