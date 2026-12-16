@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-16T11:01:05.559Z",
-  "lastChange": "2026-12-16T11:01:05.559Z",
+  "lastRun": "2026-12-16T11:15:40.441Z",
+  "lastChange": "2026-12-16T11:15:40.441Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2733,
-    "added": 6,
-    "updated": 2,
+    "fetched": 2357,
+    "added": 2,
+    "updated": 4,
     "removed": 0,
-    "changes": 6
+    "changes": 12
   },
   "totals": {
-    "incidents": 51620,
-    "open": 1979,
+    "incidents": 51622,
+    "open": 1977,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-16T11:01:05.559Z",
+    "asOf": "2026-12-16T11:15:40.441Z",
     "days": 30,
-    "open": 1979,
+    "open": 1977,
     "total": 220,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 46,
+        "open": 44,
         "n": 7
       },
       "3": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 2,
+        "open": 3,
         "n": 0
       },
       "16": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 614,
+        "open": 612,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 12,
+        "open": 13,
         "n": 1
       }
     }
