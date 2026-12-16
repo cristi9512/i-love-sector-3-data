@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281166</link>
+    <guid isPermaLink="false">CAS-0281166</guid>
+    <pubDate>Wed, 16 Dec 2026 20:41:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina este parcata ilegal in dreptul blocului nostru, ne blocheaza toata vizibilitatea si este risc foarte mare sa facem accidente din cauza ei</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281161</link>
     <guid isPermaLink="false">CAS-0281161</guid>
@@ -579,16 +587,6 @@ Răspuns: Nu a fost identificat auto in locatie</description>
     <pubDate>Tue, 15 Dec 2026 07:22:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>In continuare se parcheaza pe trotuarul de pe strada Agricultori nr 150 - nr 138. Va rugam sa eliberati trotuarul pentru circulatia pietonilor in siguranta si in mod civilizat. va multumim</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280716</link>
-    <guid isPermaLink="false">CAS-0280716</guid>
-    <pubDate>Tue, 15 Dec 2026 02:34:17 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna ziua! Alarma de la Scoala Leonardo da Vinci a pornit in repetate randuri in noapte dispre luni spre marti 15.12.2026 cu un zgomot asurzitor. Va rugam sa veniti si sa dati foc acelei alarme!
-
-Răspuns: un reprezentant al unitatii de invatamant a venit in locatie si a remediat problema.</description>
   </item>
 </channel>
 </rss>
