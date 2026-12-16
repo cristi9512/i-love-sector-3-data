@@ -11271,3 +11271,18 @@
 {"at":"2026-12-16T21:45:41.187Z","ticket":"CAS-0281137","field":"status","from":"O","to":"C"}
 {"at":"2026-12-16T21:45:41.187Z","ticket":"CAS-0281137","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-16T21:45:41.187Z","ticket":"CAS-0281137","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU SE AFLA IN LOCATIE IN MOMENTUL VERIFICARII"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281165","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281165","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281165","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată dar, la momentul verificării, nu am constatat aspectele sesizate. Pe viitor, pentru o mai bună opertivitate, apelați Dispeceratul Poliției Locale Sector 3 la n umărul 021.9543, iar un echipaj se va deplasa și va lua măsurile ce se impun.\nCu stimă,"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281152","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281152","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281152","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281151","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281151","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281151","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281040","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281040","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281040","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022\n"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281037","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281037","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T22:01:05.339Z","ticket":"CAS-0281037","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE."}
