@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280956</link>
+    <guid isPermaLink="false">CAS-0280956</guid>
+    <pubDate>Wed, 16 Dec 2026 05:44:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280951</link>
     <guid isPermaLink="false">CAS-0280951</guid>
@@ -607,16 +615,6 @@ Vă asigurăm că zona Târgului de Crăciun din Parcul IOR va rămâne în aten
     <description>nu exista iluminat public
 exista trecere de pietoni
 nu se vede nimic</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280433</link>
-    <guid isPermaLink="false">CAS-0280433</guid>
-    <pubDate>Sun, 13 Dec 2026 18:46:32 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>nu exista trotuar
-nu avem ochi la spate
-este dublu sens de circulatie auto</description>
   </item>
 </channel>
 </rss>
