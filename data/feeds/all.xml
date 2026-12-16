@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280986</link>
+    <guid isPermaLink="false">CAS-0280986</guid>
+    <pubDate>Wed, 16 Dec 2026 07:56:27 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua! 
+Va rugam sa toaletati si copacii din fata si lateralele blocului 40, aleea frt. tudor ctin 6, care ajung in contact cu fatada blocului.
+Multumim frumos!</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280985</link>
+    <guid isPermaLink="false">CAS-0280985</guid>
+    <pubDate>Wed, 16 Dec 2026 07:45:53 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Ati schimbat un capac de canal functional de 15 ani cu un gunoi de capac care a cazut in interior intr-o luna. Acum avem un canal fara capac in drum, va rog sa veniti sa reparati</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Lipscani</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280984</link>
     <guid isPermaLink="false">CAS-0280984</guid>
@@ -539,26 +557,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care 
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locația indicată.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280919</link>
-    <guid isPermaLink="false">CAS-0280919</guid>
-    <pubDate>Tue, 15 Dec 2026 19:26:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul 7........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280918</link>
-    <guid isPermaLink="false">CAS-0280918</guid>
-    <pubDate>Tue, 15 Dec 2026 19:25:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
