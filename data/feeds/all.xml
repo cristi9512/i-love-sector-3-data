@@ -6,7 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281095</link>
+    <guid isPermaLink="false">CAS-0281095</guid>
+    <pubDate>Wed, 16 Dec 2026 15:30:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281094</link>
+    <guid isPermaLink="false">CAS-0281094</guid>
+    <pubDate>Wed, 16 Dec 2026 15:29:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare neregulamentara</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281093</link>
+    <guid isPermaLink="false">CAS-0281093</guid>
+    <pubDate>Wed, 16 Dec 2026 15:29:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare în zona de coborâre cu cărucior copii sau persoane cu dizabilități.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281092</link>
+    <guid isPermaLink="false">CAS-0281092</guid>
+    <pubDate>Wed, 16 Dec 2026 15:23:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare fara autorizatie si fara tarif orar achitat</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281091</link>
     <guid isPermaLink="false">CAS-0281091</guid>
     <pubDate>Wed, 16 Dec 2026 15:14:18 GMT</pubDate>
@@ -46,16 +78,16 @@ Toate cele bune.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281087</link>
-    <guid isPermaLink="false">CAS-0281087</guid>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281086</link>
+    <guid isPermaLink="false">CAS-0281086</guid>
     <pubDate>Wed, 16 Dec 2026 15:09:12 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281086</link>
-    <guid isPermaLink="false">CAS-0281086</guid>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281087</link>
+    <guid isPermaLink="false">CAS-0281087</guid>
     <pubDate>Wed, 16 Dec 2026 15:09:12 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
@@ -399,12 +431,14 @@ O zi bună,
 Lucia Nistor</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281047</link>
     <guid isPermaLink="false">CAS-0281047</guid>
     <pubDate>Wed, 16 Dec 2026 10:50:11 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismul reclamat nu este în locație.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -415,12 +449,14 @@ Lucia Nistor</description>
     <description>Blocheaza sensul de circulatie</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281043</link>
     <guid isPermaLink="false">CAS-0281043</guid>
     <pubDate>Wed, 16 Dec 2026 10:40:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Idem sesizare nr.468870, o seară bună.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -479,12 +515,14 @@ Lucia Nistor</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281035</link>
     <guid isPermaLink="false">CAS-0281035</guid>
     <pubDate>Wed, 16 Dec 2026 10:27:03 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismul reclamat nu este în locație.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -495,42 +533,6 @@ Lucia Nistor</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281033</link>
-    <guid isPermaLink="false">CAS-0281033</guid>
-    <pubDate>Wed, 16 Dec 2026 10:20:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281032</link>
-    <guid isPermaLink="false">CAS-0281032</guid>
-    <pubDate>Wed, 16 Dec 2026 10:19:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281031</link>
-    <guid isPermaLink="false">CAS-0281031</guid>
-    <pubDate>Wed, 16 Dec 2026 10:18:17 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>...anvelope dezumflate..langa trecere pietoni</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281030</link>
-    <guid isPermaLink="false">CAS-0281030</guid>
-    <pubDate>Wed, 16 Dec 2026 10:17:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Obstructie vedere soferi pe trecerea pietoni..e marcaj clar ca nu se parcheaza..vin si cu viteza si din curba</description>
   </item>
 </channel>
 </rss>

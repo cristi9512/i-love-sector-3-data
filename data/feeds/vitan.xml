@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281095</link>
+    <guid isPermaLink="false">CAS-0281095</guid>
+    <pubDate>Wed, 16 Dec 2026 15:30:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281093</link>
+    <guid isPermaLink="false">CAS-0281093</guid>
+    <pubDate>Wed, 16 Dec 2026 15:29:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare în zona de coborâre cu cărucior copii sau persoane cu dizabilități.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281092</link>
+    <guid isPermaLink="false">CAS-0281092</guid>
+    <pubDate>Wed, 16 Dec 2026 15:23:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare fara autorizatie si fara tarif orar achitat</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281091</link>
     <guid isPermaLink="false">CAS-0281091</guid>
     <pubDate>Wed, 16 Dec 2026 15:14:18 GMT</pubDate>
@@ -570,43 +594,6 @@ Răspuns: A FOST APLICATA INSTIINTARE SI EFECTUATE FOTO</description>
     <pubDate>Sun, 13 Dec 2026 11:11:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna ziua. Referitor la sesizarile nr.0244410 si 0251067, facute in vara, cu privire la parcarea in continuarea locurilor trasate sau intre locurile trasate, in dreptul copacului. Revin cu sugestia de a delimita fizic, nu doar prin marcaje, aceasta parcare. Aceleasi masini sunt parcate zilnic, impiedicand accesul la locurile nenominale trasate si platite. In plus, colegii de la locala nu ii pot amenda, justificandu-se ca nu se afla in zona marcata.</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280272</link>
-    <guid isPermaLink="false">CAS-0280272</guid>
-    <pubDate>Sun, 13 Dec 2026 10:04:39 GMT</pubDate>
-    <category>Altele</category>
-    <description>Incredibil cum se tolereaza un asa comportament! De cativa ani va sesizez ca in acest spatiu de langa cosul de gunoi e mereu murdar cu deseuri menajere. Ce masuri ati luat pana in prezent?
-
-Răspuns: Trimis raspuns Transmis spre solutionare </description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · Rezolvată Parţial · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280263</link>
-    <guid isPermaLink="false">CAS-0280263</guid>
-    <pubDate>Sun, 13 Dec 2026 09:12:00 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Str. Alunelului, nr 1, bl 40, având în vedere poziționarea acestuia chiar lângă trotuarul pietonal, carosabil și autovehiculele parcate, starea actuală a arborelui prezintă risc de accidentare pentru pietoni și risc de avariere a autovehiculelor staționate sau aflate în trafic. Vă rog să dispuneți verificarea de specialitate în teren și efectuarea lucrărilor de toaletare/degajare a coroanei (îndepărtarea porțiunilor rupte, uscate sau care prezintă pericol de cădere), precum și evacuarea resturilor vegetale rezultate.
-
-Răspuns: Trimis raspuns Buna ziua,
-Vă transmitem faptul că, orice intervenţie efectuată de către echipele operaţionale ale Direcţiei Generale de Salubritate pentru toaletarea arborilor aflaţi pe raza Sectorului 3 va fi efectuată exclusiv în urma eliberării avizelor necesare. 
-            Vă informăm faptul că în conformitate H.C.G.M.B. nr. 304/2009, Direcția de Mediu din cadrul Primăriei Municipiului București este instituția abilitată în emiterea avizului de specialitate în baza căruia se efectuează, în perioada de repaus vegetativ, operațiunile de toaletare.
-Vă mulţumim pentru implicarea dumneavoastră ȋn asigurarea unui climat civilizat pe raza Sectorului 3 si vă asigurăm de ȋntreaga noastră disponibilitate ȋn soluţionarea problemelor cu care vă confruntaţi, în limita competențelor instituției noastre. 
-Cu deosebită considerație,
-Directia Generala de Salubritate Sector 3
- </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280211</link>
-    <guid isPermaLink="false">CAS-0280211</guid>
-    <pubDate>Sat, 12 Dec 2026 17:45:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
