@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281101</link>
+    <guid isPermaLink="false">CAS-0281101</guid>
+    <pubDate>Wed, 16 Dec 2026 15:52:39 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Iluminatul stradal nu functioneaza de aproape 3 luni</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281100</link>
+    <guid isPermaLink="false">CAS-0281100</guid>
+    <pubDate>Wed, 16 Dec 2026 15:47:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281099</link>
     <guid isPermaLink="false">CAS-0281099</guid>
     <pubDate>Wed, 16 Dec 2026 15:44:56 GMT</pubDate>
@@ -521,22 +537,6 @@ Răspuns: Idem sesizare nr.468870, o seară bună.</description>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281040</link>
     <guid isPermaLink="false">CAS-0281040</guid>
     <pubDate>Wed, 16 Dec 2026 10:35:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281039</link>
-    <guid isPermaLink="false">CAS-0281039</guid>
-    <pubDate>Wed, 16 Dec 2026 10:35:16 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Rog trasarea unei treceri de pietoni la finalul trotuarului de pe strada Drumul Gura garlitei la intersectie cu Drumul gura racului. Este singura zona unde e posibila traversarea iar soferii nu acorda prioritate din cauza lipsei unei treceri de pietoni trasate si semnalizate. De asemenea limitatorul de viteza de la aceasta intersectie a fost distrus iar acum viteza cu care se circula este peste cea permisa.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281037</link>
-    <guid isPermaLink="false">CAS-0281037</guid>
-    <pubDate>Wed, 16 Dec 2026 10:34:54 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
