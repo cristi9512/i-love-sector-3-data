@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-16T12:45:47.913Z",
-  "lastChange": "2026-12-16T12:45:47.913Z",
+  "lastRun": "2026-12-16T13:01:31.423Z",
+  "lastChange": "2026-12-16T13:01:31.423Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2807,
-    "added": 0,
-    "updated": 35,
+    "fetched": 2946,
+    "added": 3,
+    "updated": 6,
     "removed": 0,
-    "changes": 105
+    "changes": 18
   },
   "totals": {
-    "incidents": 51626,
-    "open": 1870,
+    "incidents": 51629,
+    "open": 1867,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-16T12:45:47.913Z",
+    "asOf": "2026-12-16T13:01:31.423Z",
     "days": 30,
-    "open": 1870,
-    "total": 200,
+    "open": 1867,
+    "total": 194,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 46,
         "n": 7
       },
       "3": {
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 130,
-        "n": 7
+        "open": 128,
+        "n": 5
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -63,23 +63,23 @@
       },
       "9": {
         "name": "Altele",
-        "open": 176,
-        "n": 9
+        "open": 175,
+        "n": 8
       },
       "10": {
         "name": "Străzi",
-        "open": 281,
-        "n": 32
+        "open": 280,
+        "n": 31
       },
       "11": {
         "name": "Parcuri",
-        "open": 40,
-        "n": 2
+        "open": 39,
+        "n": 1
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 22,
-        "n": 1
+        "open": 21,
+        "n": 0
       },
       "13": {
         "name": "Unități de Învățământ(probleme administrative)",
