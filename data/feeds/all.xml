@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280984</link>
+    <guid isPermaLink="false">CAS-0280984</guid>
+    <pubDate>Wed, 16 Dec 2026 07:42:12 GMT</pubDate>
+    <category>Altele</category>
+    <description>Parcagiu agresiv. 
+Persoanele care se aflau pe strada au spus faptul ca la nivelul politiei locale se cunoaste despre activitatea acestei persoane.</description>
+  </item>
+  <item>
+    <title>Animale de companie · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280983</link>
+    <guid isPermaLink="false">CAS-0280983</guid>
+    <pubDate>Wed, 16 Dec 2026 07:35:22 GMT</pubDate>
+    <category>Animale de companie</category>
+    <description>Acest trotuar care este in drumul copiilor spre gradinita este plin de excremente de caine. Nu functioneaza planul dvs de masuri si nici nu se curata zilnic, dupa cum apar excremente. Exista camere de luat vederi, rog mult faceti echipa cu totii chiar daca lucrati in directii diferite si amentati, urmariti, identificati persoanele care nu strang dupa animale. sunt mereu aceleasi, locuiesc aici, nu vin din alte sectoare sa isi faca nevoie cainii pe trotuarele aici in zona.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280982</link>
     <guid isPermaLink="false">CAS-0280982</guid>
@@ -542,26 +559,6 @@ Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</descripti
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280917</link>
-    <guid isPermaLink="false">CAS-0280917</guid>
-    <pubDate>Tue, 15 Dec 2026 19:13:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 23
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar, pe locul de parcare la care faceți referire, este parcat un autoturism pentru care este eliberată autorizație de parcare pe loc nenominal.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280916</link>
-    <guid isPermaLink="false">CAS-0280916</guid>
-    <pubDate>Tue, 15 Dec 2026 19:11:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT SE AFLA PE UN LOC DE PARCARE NOMINAL,IN ASTFEL DE SITUATII SESIZAREA TREBUIE SA VINA DIN PARTEA TITULARULUI DIN AUTORIZATIE.</description>
   </item>
 </channel>
 </rss>
