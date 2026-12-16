@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281121</link>
+    <guid isPermaLink="false">CAS-0281121</guid>
+    <pubDate>Wed, 16 Dec 2026 17:09:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul N........ Deține autorizație nenominala de parcare pentru  zona B-12, precum și pentru zonele B-11,B-13,B-14,B-5,C-7,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281119</link>
+    <guid isPermaLink="false">CAS-0281119</guid>
+    <pubDate>Wed, 16 Dec 2026 17:08:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281106</link>
     <guid isPermaLink="false">CAS-0281106</guid>
@@ -593,26 +609,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 19.32 , AUTOTURISMU
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280607</link>
-    <guid isPermaLink="false">CAS-0280607</guid>
-    <pubDate>Mon, 14 Dec 2026 15:33:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,
-
-Răspuns: SESIZAREA A FOST VERIFICATA LA ORELE 19.43, AUTOTURISMUL NU SE MAI AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280605</link>
-    <guid isPermaLink="false">CAS-0280605</guid>
-    <pubDate>Mon, 14 Dec 2026 15:31:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, CONDUCATORUL AUTOTURISMULUI A FOST IDENTIFICAT SI AVERTIZAT VERBAL CF. PREVEDERILOR LEGALE.A ELIBERAT LOCUL DE PARCARE.</description>
   </item>
 </channel>
 </rss>

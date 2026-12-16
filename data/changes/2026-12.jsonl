@@ -11030,3 +11030,6 @@
 {"at":"2026-12-16T16:45:43.056Z","ticket":"CAS-0281103","field":"reply","from":"","to":"Nespecificat Registratura AUTO NU SE MAI AFLAU IN LOCATIE. AU FOST PUSE INSTIINTARI AUTOTURISMELOR STATIONATE NEREGULAMENTAR IN ZONA"}
 {"at":"2026-12-16T17:01:10.064Z","ticket":"CAS-0281115","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-16T17:01:10.064Z","ticket":"CAS-0281114","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-16T17:15:47.644Z","ticket":"CAS-0281073","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T17:15:47.644Z","ticket":"CAS-0281073","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T17:15:47.644Z","ticket":"CAS-0281073","field":"reply","from":"","to":"Nespecificat Registratura AUTO NU ESTE PARCAT PE UN LOC DE PARCARE TRASAT SI NUMEROTAT CORESPUNZATOR,,NU FACE OBIECTUL SESIZARII"}

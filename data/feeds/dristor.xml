@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281123</link>
+    <guid isPermaLink="false">CAS-0281123</guid>
+    <pubDate>Wed, 16 Dec 2026 17:13:52 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Pavele sarite pe trotuar cu circulatie ridicata reprezinta un pericol de accidentare</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281099</link>
     <guid isPermaLink="false">CAS-0281099</guid>
@@ -595,14 +603,6 @@ Multumim pentru ajutor</description>
     <pubDate>Sun, 13 Dec 2026 12:42:57 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Staționare ilegală exact sub indicatorul „Oprirea Interzisă” (adresa PS3 nr. 410691/26.11.2026). Deși reclam problema de un an, acum se parchează sfidând direct indicatorul. Solicit amenzi (nu avertismente) și ridicarea mașinilor care blochează intersecția.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280312</link>
-    <guid isPermaLink="false">CAS-0280312</guid>
-    <pubDate>Sun, 13 Dec 2026 12:18:00 GMT</pubDate>
-    <category>Altele</category>
-    <description>Nu se poate parca , au fost montate noile pavele , mașinile care erau pe fostul trotuar parchează lângă pavele , avem locuri plătite si nu putem parca</description>
   </item>
 </channel>
 </rss>
