@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Industriilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281110</link>
+    <guid isPermaLink="false">CAS-0281110</guid>
+    <pubDate>Wed, 16 Dec 2026 16:27:00 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pe strada Iosifesti nr4 o canapea abandonată pe care stau câini și dorm…. Mai încurcă și traficul …</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281109</link>
+    <guid isPermaLink="false">CAS-0281109</guid>
+    <pubDate>Wed, 16 Dec 2026 16:17:43 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua! Vă solicit efectuarea lucrărilor de toaletare a unui copac situat în zona Nerva Traian, strada Logofatul Tautu, nr 6, bl C5, pe straduta din lateralul intrarii blocului. Ramurile au crescut excesiv si intra in balcoanele de la etajul 1 si 2. Având în vedere riscurile asociate, vă solicit să analizați situația și să dispuneți efectuarea lucrărilor de toaletare, fiind si o perioada propice cand copacul nu este in vegetatie. Vă mulțumesc pentru înțelegere și sprijin.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281108</link>
+    <guid isPermaLink="false">CAS-0281108</guid>
+    <pubDate>Wed, 16 Dec 2026 16:17:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281107</link>
     <guid isPermaLink="false">CAS-0281107</guid>
     <pubDate>Wed, 16 Dec 2026 16:14:45 GMT</pubDate>
@@ -14,7 +38,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281106</link>
     <guid isPermaLink="false">CAS-0281106</guid>
     <pubDate>Wed, 16 Dec 2026 16:14:38 GMT</pubDate>
@@ -192,12 +216,15 @@ Toate cele bune.</description>
 Răspuns: 18:06 Verificare 2 sesizari infocet nr 469407 si 469410/16.12.2026 unde se reclama ca auto cu nr , ca nu detine autorizatie de parcare nenominala. In urma verificarilor efectuate, rezulta ca auto in cauza detine autorizati e de parcare nenominala iar petentul a facut o eroare materiala, tastand gresit numarul de inmatriculare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281087</link>
     <guid isPermaLink="false">CAS-0281087</guid>
     <pubDate>Wed, 16 Dec 2026 15:09:12 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 18:06 Verificare 2 sesizari infocet nr 469407 si 469410/16.12.2026 unde se reclama ca auto cu nr , ca nu detine autorizatie de parcare nenominala. In urma verificarilor efectuate, rezulta ca auto in cauza detine autorizati e de parcare nenominala iar petentul a facut o eroare materiala, tastand gresit numarul de inmatriculare.
+Va multumesc!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -359,12 +386,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LOCUL DE PARCARE A FOST ELI
     <description>Parcare pe trotuar</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281068</link>
     <guid isPermaLink="false">CAS-0281068</guid>
     <pubDate>Wed, 16 Dec 2026 13:43:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.O seară bună.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
@@ -383,12 +412,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LOCUL DE PARCARE A FOST ELI
     <description>BT16TER este in acelasi loc ca la prima sesizare de ieri si ca la a doua de astazi. Haideti sa nu ne batem joc de inteligenta cetatenilor ca nu ati gasit auto. Aleea Banu Udrea, cf pin aplicatie, langa parc. In continuare in acelasi loc, dupa sesizarea de ieri, fara a achita tarif parcare</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281065</link>
     <guid isPermaLink="false">CAS-0281065</guid>
     <pubDate>Wed, 16 Dec 2026 13:39:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismul reclamat nu este în locația oferită. O seară bună.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -511,41 +542,6 @@ Răspuns: Loc de parcare eliberat.O zi bună.</description>
     <description>Nu știu dacă am ales categoria corectă dar la Efy Residence pe  Gură Gârliței, constructorul a împrăștiat polistiren expandat pe toată strada.
 
 Chiar este normal ca acest tip de deșeu să ajungă peste tot în jurul unei construcții?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281050</link>
-    <guid isPermaLink="false">CAS-0281050</guid>
-    <pubDate>Wed, 16 Dec 2026 10:52:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: REVENITI CU O ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDENTIAT TIPUL LOCULUI DE PARCARE </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281049</link>
-    <guid isPermaLink="false">CAS-0281049</guid>
-    <pubDate>Wed, 16 Dec 2026 10:51:48 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281048</link>
-    <guid isPermaLink="false">CAS-0281048</guid>
-    <pubDate>Wed, 16 Dec 2026 10:50:33 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Bună ziua,
-
-Vă scriu cu privire la mizeria absolută care a ajuns să fie în acest sector autointitulat “sector verde”.
-De când a venit toamna, străzile și trotuarele sunt inundate de o mare de frunze care nu au fost curățate deloc, astfel ca în anumite zone ele au putrezit, mucegăit, fermentat. Sunt o mamă care se plimbă zilnic cu copilul în cărucior prin cartier și a devenit aproape imposibil să mai pot circula pe vreun trotuar. Foarte des mă întâlnesc și cu mașinile care ar trebui să curețe și să spele străzile, sau cu angajații care ar trebui să măture trotuarele și vă spun ca uneori mă uit cu stupoare la ei cum doar se prefac ca muncesc. Lasă o mizerie în urma lor mai mare decât au găsit și timpul trece peste noi toți degeaba. 
-De asemenea, trotuarele mai sunt pline și de o mare de excremente de câini, era o vreme în care poliția comunitară patrula și îi amenda pe stăpânii iresponsabili. Practic acum am ajuns să circul pe șoseaua de mașini pentru ca trotuarele care oricum erau îngustate și deloc circulabile (te întâlneai cu un copac sau stâlp în mijlocul lui) mai sunt pline și de vegetație în putrefacție și excremente.
-Vorbim de zona 1 decembrie, piața Ozana, străzile Jean Steriadi, Fetești, gura Ialomiței, aleea Buhuși, poștașului etc - acestea sunt doar câteva exemple, dar în realitate zona mizerabilă este mai mare. 
-Va invit la o plimbare prin zona de nici măcar 15 minute să vă dați seama în ce hal au devenit străzile și trotuarele și vă rog respectuos să luați măsuri în ceea ce privește mizeria. 
-
-O zi bună,
-Lucia Nistor</description>
   </item>
 </channel>
 </rss>
