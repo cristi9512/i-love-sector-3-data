@@ -6,6 +6,50 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281115</link>
+    <guid isPermaLink="false">CAS-0281115</guid>
+    <pubDate>Wed, 16 Dec 2026 16:44:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Drumul gura putnei
+Sunt masini pe trotuare la orice ora din zi si din noapte. Le mai sanctioneaza cineva? Parcarea de la primarie e la o strada distanta</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281114</link>
+    <guid isPermaLink="false">CAS-0281114</guid>
+    <pubDate>Wed, 16 Dec 2026 16:44:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281113</link>
+    <guid isPermaLink="false">CAS-0281113</guid>
+    <pubDate>Wed, 16 Dec 2026 16:42:12 GMT</pubDate>
+    <category>Altele</category>
+    <description>Revin cu problema câinilor vagabonzi pe strada Drumul Lunca Bisericii… se pare ca nu s-a luat nici o masura întrucât in continuare circula liberi si fericiți. 
+Pot intelege ce mi-a zis domnul care m-a sunat referitor la această problema, dupa prima sesizare, ca am cam luat teapa mutandu-ma in această zona cu multe sincope…. vad deja asta… dar nu pot intelege faptul ca nu se pot prinde niște caini, in contextul in care problema cainilor vagabonzi in Bucureşti, teoretic, este rezolvata de mulți ani. 
+Atașez si poze pentru exemplificare… din dimineața zilei de 16.12.2026. 
+Vă rog sa rezolvati problema… nu printr-un apel inutil ( pe care l-am primit după sesizarea trecuta) …. ci actionand in teren.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281112</link>
+    <guid isPermaLink="false">CAS-0281112</guid>
+    <pubDate>Wed, 16 Dec 2026 16:38:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto BMW albastru fara numele inmatriculare, parcat pe trecerea de pietoni.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281111</link>
+    <guid isPermaLink="false">CAS-0281111</guid>
+    <pubDate>Wed, 16 Dec 2026 16:32:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Industriilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281110</link>
     <guid isPermaLink="false">CAS-0281110</guid>
@@ -62,7 +106,7 @@
     <description>Masini parcate pe trotuar. Strada Ilioara nr 2.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281103</link>
     <guid isPermaLink="false">CAS-0281103</guid>
     <pubDate>Wed, 16 Dec 2026 16:08:43 GMT</pubDate>
@@ -74,7 +118,9 @@ Prezenta acestor vehicule limiteaza vizibilitatea punand in pericol viata elevil
 Va rog sa facilitati relocarea unui echipaj in jurul orelor 17 pentru a stopa acest fenomen.
 
 
-Valeriu Vacaru</description>
+Valeriu Vacaru
+
+Răspuns: AUTO NU SE MAI AFLAU IN LOCATIE. AU FOST PUSE INSTIINTARI AUTOTURISMELOR STATIONATE NEREGULAMENTAR IN ZONA</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -198,12 +244,14 @@ Multumesc,
 Toate cele bune.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281088</link>
     <guid isPermaLink="false">CAS-0281088</guid>
     <pubDate>Wed, 16 Dec 2026 15:09:39 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 18:26 Verificare sesizare infocet nr 469409/16.12.2026 din al Laceni nr unde se reclama ca auto cu nr  nu detine autorizatie de parcare nenominala, ajunsi la fata locului orele 18:30, auto in cauza nu a mai fost identific at in locatia reclamata.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -498,50 +546,6 @@ Răspuns: Autoturismul reclamat are achitat tariful orar pentru loc nenominal, n
     <pubDate>Wed, 16 Dec 2026 11:40:13 GMT</pubDate>
     <category>Străzi</category>
     <description>Sesizatea  nr.418986 / 06.11.2026 a fost soluționată doar partial ci nu in totalitate conform raspunsului dvs. .In continuare toata str.  Aleea Plenitei este mizerabila . Totodată  cerem eliberarea străzii de masinile parcate (majoritatea din provincie)  deoarece împiedică interventia masinilor de pompieri, salvare, salubritate. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281055</link>
-    <guid isPermaLink="false">CAS-0281055</guid>
-    <pubDate>Wed, 16 Dec 2026 11:23:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Loc parcare nominal nr 17 din Mircea vodă 47 ocupat de auto din poza.
-
-Răspuns: Loc de parcare eliberat.O zi bună.</description>
-  </item>
-  <item>
-    <title>Rampe de acces persoane cu dizabilitati · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281054</link>
-    <guid isPermaLink="false">CAS-0281054</guid>
-    <pubDate>Wed, 16 Dec 2026 11:14:55 GMT</pubDate>
-    <category>Rampe de acces persoane cu dizabilitati</category>
-    <description>Loc parcare nominal nr 17 de pe Mircea vodă 47. Ocupat! Rog a se lua măsurile necesare!</description>
-  </item>
-  <item>
-    <title>Animale de companie · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281053</link>
-    <guid isPermaLink="false">CAS-0281053</guid>
-    <pubDate>Wed, 16 Dec 2026 11:05:46 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Zona cuprinsa intre strazile Fetesti, Gura Ialomitei, Aleea Buhusi, Strada Buhusi si Aleea Fetesti este plina de excremente de animale, precum si de frunze si mizerii din copaci la tot pasul.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281052</link>
-    <guid isPermaLink="false">CAS-0281052</guid>
-    <pubDate>Wed, 16 Dec 2026 10:55:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Sunt două mașini care blochează accesul mașinii de gunoi la genele îngropate se întâmplă zi de zi din cauza constructorului care permite muncitorul să parcheze oriunde.</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281051</link>
-    <guid isPermaLink="false">CAS-0281051</guid>
-    <pubDate>Wed, 16 Dec 2026 10:54:05 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Nu știu dacă am ales categoria corectă dar la Efy Residence pe  Gură Gârliței, constructorul a împrăștiat polistiren expandat pe toată strada.
-
-Chiar este normal ca acest tip de deșeu să ajungă peste tot în jurul unei construcții?</description>
   </item>
 </channel>
 </rss>
