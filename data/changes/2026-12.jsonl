@@ -10420,3 +10420,6 @@
 {"at":"2026-12-16T00:01:12.973Z","ticket":"CAS-0278840","field":"status","from":"O","to":"C"}
 {"at":"2026-12-16T00:01:12.973Z","ticket":"CAS-0278840","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-16T00:01:12.973Z","ticket":"CAS-0278840","field":"reply","from":"","to":"Nespecificat Registratura răspuns conex 454932"}
+{"at":"2026-12-16T01:01:20.141Z","ticket":"CAS-0280948","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T01:01:20.141Z","ticket":"CAS-0280948","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T01:01:20.141Z","ticket":"CAS-0280948","field":"reply","from":"","to":"Nespecificat Registratura BUNA SEARA,AM EFECTUAT VERFICARI IN LOCATIE,LOCUL DE PARCARE LA CARE FACETI REFERIRE ESTE UN LOC DE PARCARE NOMINAL,NU AM PUTUT LUA LEGATURA CU DUMNEAVOASTRA."}
