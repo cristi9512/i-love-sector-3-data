@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Parcuri · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281148</link>
+    <guid isPermaLink="false">CAS-0281148</guid>
+    <pubDate>Wed, 16 Dec 2026 18:45:59 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Roata metalica rupta. Necesita înlocuire sau sudura de colt, pe toată suprafață de contact a=0.7xtmin.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281147</link>
     <guid isPermaLink="false">CAS-0281147</guid>
     <pubDate>Wed, 16 Dec 2026 18:45:15 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>masina parcata pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281146</link>
     <guid isPermaLink="false">CAS-0281146</guid>
     <pubDate>Wed, 16 Dec 2026 18:44:46 GMT</pubDate>
@@ -602,16 +610,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Buna seara,
 
 Revin cu o sesizare pentru acelasi autoturism pentru care am facut sesizare in data de 14.12.2026 la ora 8:25 tot pentru parcare neregulamentara pe trotuar ingreunand accesul. Se pare ca posesorul autoturismului nu tine cont de masuri.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280612</link>
-    <guid isPermaLink="false">CAS-0280612</guid>
-    <pubDate>Mon, 14 Dec 2026 15:44:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 21
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul a care faceți referire fiind depistat la fața locului, a fost identificat conducătorul auto, au fost luate măsurile ce se impun iar locul a fost eliberat.</description>
   </item>
 </channel>
 </rss>
