@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280953</link>
+    <guid isPermaLink="false">CAS-0280953</guid>
+    <pubDate>Wed, 16 Dec 2026 04:45:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280952</link>
     <guid isPermaLink="false">CAS-0280952</guid>
@@ -585,17 +593,6 @@ Răspuns: SESIZARE INCOMPLETA-LIPSA FOTO</description>
     <pubDate>Tue, 15 Dec 2026 17:43:57 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcare in line dubla, in curba, pe zona pietonala ...</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280892</link>
-    <guid isPermaLink="false">CAS-0280892</guid>
-    <pubDate>Tue, 15 Dec 2026 17:43:04 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Urmare a situației meteo din zilele 30.11-02.12.2026 va solicitam tăierea copacului care a distrus fațada blocului. 
-Totodată va sesizam faptul ca in spatele blocului este un brad uscat , care ar trebui taiat si un tei care lovește in geamurile apartamentelor si trebuie toaletat.
-Si există in spațiul verde de pe stradă un pom rupt de la vânt,  care nu a fost ridicat.
-Anca Georgescu președinte - 0770328869</description>
   </item>
 </channel>
 </rss>
