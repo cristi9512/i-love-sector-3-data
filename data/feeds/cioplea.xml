@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281129</link>
+    <guid isPermaLink="false">CAS-0281129</guid>
+    <pubDate>Wed, 16 Dec 2026 17:30:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașina parcată pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281128</link>
+    <guid isPermaLink="false">CAS-0281128</guid>
+    <pubDate>Wed, 16 Dec 2026 17:28:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281124</link>
+    <guid isPermaLink="false">CAS-0281124</guid>
+    <pubDate>Wed, 16 Dec 2026 17:20:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto pe trotuar, nu este loc pentru pietoni.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281107</link>
     <guid isPermaLink="false">CAS-0281107</guid>
@@ -765,30 +789,6 @@ VA MULTUMIM !</description>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280357</link>
     <guid isPermaLink="false">CAS-0280357</guid>
     <pubDate>Sun, 13 Dec 2026 14:05:09 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280356</link>
-    <guid isPermaLink="false">CAS-0280356</guid>
-    <pubDate>Sun, 13 Dec 2026 14:04:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280355</link>
-    <guid isPermaLink="false">CAS-0280355</guid>
-    <pubDate>Sun, 13 Dec 2026 14:03:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280354</link>
-    <guid isPermaLink="false">CAS-0280354</guid>
-    <pubDate>Sun, 13 Dec 2026 14:03:29 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare neregulamentara</description>
   </item>
