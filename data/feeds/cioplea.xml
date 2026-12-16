@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281031</link>
+    <guid isPermaLink="false">CAS-0281031</guid>
+    <pubDate>Wed, 16 Dec 2026 10:18:17 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>...anvelope dezumflate..langa trecere pietoni</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281030</link>
+    <guid isPermaLink="false">CAS-0281030</guid>
+    <pubDate>Wed, 16 Dec 2026 10:17:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Obstructie vedere soferi pe trecerea pietoni..e marcaj clar ca nu se parcheaza..vin si cu viteza si din curba</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280998</link>
     <guid isPermaLink="false">CAS-0280998</guid>
@@ -773,26 +789,6 @@ VA MULTUMIM !</description>
     <pubDate>Sun, 13 Dec 2026 14:00:16 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare neregulamentara</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280336</link>
-    <guid isPermaLink="false">CAS-0280336</guid>
-    <pubDate>Sun, 13 Dec 2026 13:26:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 24a
-
-Răspuns: La momentul verificarii, autoturismul in cauza, nu se  mai afla in locatie!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280333</link>
-    <guid isPermaLink="false">CAS-0280333</guid>
-    <pubDate>Sun, 13 Dec 2026 13:22:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 09.03.2027 18:00.
-
-Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>
