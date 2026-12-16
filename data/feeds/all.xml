@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <title>Parcuri · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281021</link>
+    <guid isPermaLink="false">CAS-0281021</guid>
+    <pubDate>Wed, 16 Dec 2026 09:36:29 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>rupt de o saptamana, copiii si au prins degetele picioarele sub rotativa</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281020</link>
     <guid isPermaLink="false">CAS-0281020</guid>
     <pubDate>Wed, 16 Dec 2026 09:30:56 GMT</pubDate>
@@ -14,7 +22,7 @@
     <description>BT16TER Aleea Banu Udrea, cf pin aplicatie, langa parc. In continuare in acelasi loc, dupa sesizarea de ieri, fara a achita tarif parcare</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281019</link>
     <guid isPermaLink="false">CAS-0281019</guid>
     <pubDate>Wed, 16 Dec 2026 09:30:02 GMT</pubDate>
@@ -125,12 +133,15 @@ Loc de joaca Dimitrie Anghel intersecția Panait Cerna.
 Mulțumesc</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281007</link>
     <guid isPermaLink="false">CAS-0281007</guid>
     <pubDate>Wed, 16 Dec 2026 08:50:40 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>galagie infernala, tobe, urlat, etc. “colindatori”</description>
+    <description>galagie infernala, tobe, urlat, etc. “colindatori”
+
+Răspuns: Bună ziua,
+in locația indicată nu erau colindătorii la momentul verificării.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -512,12 +523,14 @@ Doresc sa semnalez o parcare neregulamentara care incurca circulatia in ambele s
 Revin cu o sesizare pe subiectul parcarilor neregulamentare de pe strada Marului, sector 3. Va rog sa aveti in vedere deoarece din lipsa actiunilor, tot mai multi posesori de autoturisme parcheaza dupa modelul celorlalti. IF18UZF parcheaza de 4 zile in acelasi mod.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280959</link>
     <guid isPermaLink="false">CAS-0280959</guid>
     <pubDate>Wed, 16 Dec 2026 06:12:04 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>parcare în fiecare dimineață pe trecere 8-8.15</description>
+    <description>parcare în fiecare dimineață pe trecere 8-8.15
+
+Răspuns: AUTO NU A MAI FOST IDENTIFICAT IN LOCATIE. </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -548,14 +561,6 @@ Răspuns: 08.32 AM PRELUAT SI VERIFICAT SESIZAREA INFOCET NR 468116/2026. AJUNS 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280955</link>
-    <guid isPermaLink="false">CAS-0280955</guid>
-    <pubDate>Wed, 16 Dec 2026 05:37:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autovehicule stationate pe trotuar.</description>
   </item>
 </channel>
 </rss>
