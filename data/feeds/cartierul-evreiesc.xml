@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281069</link>
+    <guid isPermaLink="false">CAS-0281069</guid>
+    <pubDate>Wed, 16 Dec 2026 13:52:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281062</link>
     <guid isPermaLink="false">CAS-0281062</guid>
@@ -599,16 +607,6 @@ Răspuns: LA MOMENTUL VERIFICARII,PERSOANELE IN CAUZA,NU SE MAI AFLAU IN LOCATIE
     <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICARII,AUTO RECLAMAT,NU SE MAI AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275394</link>
-    <guid isPermaLink="false">CAS-0275394</guid>
-    <pubDate>Thu, 19 Nov 2026 13:26:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua. Autoturismul cu numărul de înmatriculare IF 88 ZMC este parcat neregulamentar pe trotuar, ocupând zona pietonală și stânjenind circulația pietonilor. Vă rog să dispuneți măsurile legale. Atașez fotografia.
-
-Răspuns: auto a parasit locatia </description>
   </item>
 </channel>
 </rss>
