@@ -10576,3 +10576,9 @@
 {"at":"2026-12-16T10:45:42.831Z","ticket":"CAS-0281034","field":"status","from":"O","to":"C"}
 {"at":"2026-12-16T10:45:42.831Z","ticket":"CAS-0281034","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-16T10:45:42.831Z","ticket":"CAS-0281034","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEGALE"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0281033","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0281033","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0281033","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0280969","field":"status","from":"O","to":"C"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0280969","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-16T11:01:05.559Z","ticket":"CAS-0280969","field":"reply","from":"","to":"Nespecificat Registratura AUTO NU A MAI FOST IDENTIFICAT IN LOCATIE LA MOMETUL VERIFICARILOR "}
