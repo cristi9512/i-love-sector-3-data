@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-16T17:45:47.042Z",
-  "lastChange": "2026-12-16T17:45:47.042Z",
+  "lastRun": "2026-12-16T18:01:06.916Z",
+  "lastChange": "2026-12-16T18:01:06.916Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2665,
-    "added": 2,
-    "updated": 4,
+    "fetched": 2552,
+    "added": 0,
+    "updated": 14,
     "removed": 0,
-    "changes": 10
+    "changes": 42
   },
   "totals": {
     "incidents": 51699,
-    "open": 1906,
+    "open": 1892,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-16T17:45:47.042Z",
+    "asOf": "2026-12-16T18:01:06.916Z",
     "days": 30,
-    "open": 1906,
+    "open": 1892,
     "total": 201,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 55,
+        "open": 54,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 129,
+        "open": 128,
         "n": 7
       },
       "5": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 38,
+        "open": 36,
         "n": 4
       },
       "9": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 279,
+        "open": 274,
         "n": 33
       },
       "11": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 16,
+        "open": 15,
         "n": 2
       },
       "19": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 616,
+        "open": 614,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 13,
+        "open": 11,
         "n": 1
       }
     }
