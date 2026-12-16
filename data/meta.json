@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-16T19:15:40.836Z",
-  "lastChange": "2026-12-16T19:15:40.836Z",
+  "lastRun": "2026-12-16T19:30:58.928Z",
+  "lastChange": "2026-12-16T19:30:58.928Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2565,
+    "fetched": 2791,
     "added": 1,
-    "updated": 6,
+    "updated": 3,
     "removed": 0,
-    "changes": 18
+    "changes": 9
   },
   "totals": {
-    "incidents": 51722,
-    "open": 1869,
+    "incidents": 51723,
+    "open": 1867,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-16T19:15:40.836Z",
+    "asOf": "2026-12-16T19:30:58.928Z",
     "days": 30,
-    "open": 1869,
-    "total": 199,
+    "open": 1867,
+    "total": 200,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 58,
+        "open": 56,
         "n": 7
       },
       "3": {
@@ -44,7 +44,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 126,
-        "n": 7
+        "n": 8
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 39,
+        "open": 38,
         "n": 0
       },
       "17": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 611,
+        "open": 612,
         "n": 2
       },
       "32": {
