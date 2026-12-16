@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280952</link>
+    <guid isPermaLink="false">CAS-0280952</guid>
+    <pubDate>Wed, 16 Dec 2026 04:21:54 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>teren plin de deseuri</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280951</link>
+    <guid isPermaLink="false">CAS-0280951</guid>
+    <pubDate>Wed, 16 Dec 2026 04:20:39 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Buna ziua!
+In spatele blocului 40 din aleea Frt. Tudor Ctin 6 se afla un copac ce se sprijina si apasa pe aerisirea caminului de la Termoenergetica.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280950</link>
     <guid isPermaLink="false">CAS-0280950</guid>
@@ -579,28 +596,6 @@ Răspuns: SESIZARE INCOMPLETA-LIPSA FOTO</description>
 Totodată va sesizam faptul ca in spatele blocului este un brad uscat , care ar trebui taiat si un tei care lovește in geamurile apartamentelor si trebuie toaletat.
 Si există in spațiul verde de pe stradă un pom rupt de la vânt,  care nu a fost ridicat.
 Anca Georgescu președinte - 0770328869</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280891</link>
-    <guid isPermaLink="false">CAS-0280891</guid>
-    <pubDate>Tue, 15 Dec 2026 17:38:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare pe trecere
-
-Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280890</link>
-    <guid isPermaLink="false">CAS-0280890</guid>
-    <pubDate>Tue, 15 Dec 2026 17:34:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini staționate neregulamentar, în fiecare seară.
-B-178-TEV și B-336-SCE
-Multumesc!
-
-Răspuns: Nu am putut  identifica locatia. Unde este pinul pus sunt locuri de parcare. Va rugam sa ne comunicati o adresa exacta</description>
   </item>
 </channel>
 </rss>
