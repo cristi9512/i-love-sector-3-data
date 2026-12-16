@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Ordine și liniște publică · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281171</link>
+    <guid isPermaLink="false">CAS-0281171</guid>
+    <pubDate>Wed, 16 Dec 2026 21:19:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281170</link>
     <guid isPermaLink="false">CAS-0281170</guid>
     <pubDate>Wed, 16 Dec 2026 21:15:03 GMT</pubDate>
@@ -251,12 +259,14 @@ Va multumesc!</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281143</link>
     <guid isPermaLink="false">CAS-0281143</guid>
     <pubDate>Wed, 16 Dec 2026 18:31:55 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -360,12 +370,14 @@ Multumesc anticipat.
  Astept răspuns la rezolvarea acestei sesizări.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281132</link>
     <guid isPermaLink="false">CAS-0281132</guid>
     <pubDate>Wed, 16 Dec 2026 18:03:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZARE INCOMPLETA- LIPSA FOTO CONCLUDENTA PRIVIND AUTO RECLAMAT</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -543,16 +555,6 @@ Vă rog sa rezolvati problema… nu printr-un apel inutil ( pe care l-am primit 
     <pubDate>Wed, 16 Dec 2026 16:38:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto BMW albastru fara numele inmatriculare, parcat pe trecerea de pietoni.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281111</link>
-    <guid isPermaLink="false">CAS-0281111</guid>
-    <pubDate>Wed, 16 Dec 2026 16:32:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENITI CU SESIZAREA ATASAND MINIM O FOTOGRAFIE DIN CARE SA REIASA ATAT NUMARUL DE INMATRICULARE CAT SI TIPUL DE PARCAJ.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>

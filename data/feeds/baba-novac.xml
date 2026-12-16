@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281171</link>
+    <guid isPermaLink="false">CAS-0281171</guid>
+    <pubDate>Wed, 16 Dec 2026 21:19:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281169</link>
     <guid isPermaLink="false">CAS-0281169</guid>
     <pubDate>Wed, 16 Dec 2026 21:12:54 GMT</pubDate>
@@ -205,12 +213,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI
 Răspuns: REVENITI CU O ALTA SESIZARE UNDE SA ATASATI O NOUA FOTOGRAFIE IN CARE SA FIE EVIDENTIAT TIPUL LOCULUI DE PARCARE </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281049</link>
     <guid isPermaLink="false">CAS-0281049</guid>
     <pubDate>Wed, 16 Dec 2026 10:51:48 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , PERSOANELE CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -579,14 +589,6 @@ Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE DE PARCARE PE 
     <description>Blocheaza sensul de circulatie.
 
 Răspuns: Nu a fost identificat auto in locatie</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280750</link>
-    <guid isPermaLink="false">CAS-0280750</guid>
-    <pubDate>Tue, 15 Dec 2026 07:36:03 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Pe strada Fruntaș Constantin Tudor este noroi pentru că mașinile nu-și spala rotile când pleacă de pe șantier.</description>
   </item>
 </channel>
 </rss>
