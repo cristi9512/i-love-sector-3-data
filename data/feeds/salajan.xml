@@ -6,7 +6,17 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280961</link>
+    <guid isPermaLink="false">CAS-0280961</guid>
+    <pubDate>Wed, 16 Dec 2026 06:23:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Doresc sa semnalez o parcare neregulamentara care incurca circulatia in ambele sensuri</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280960</link>
     <guid isPermaLink="false">CAS-0280960</guid>
     <pubDate>Wed, 16 Dec 2026 06:14:19 GMT</pubDate>
@@ -601,14 +611,6 @@ Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea a fost verificată la data de 14.12.2026, ora 12:15, încă vehiculul reclamat nu a mai fost găsit în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280420</link>
-    <guid isPermaLink="false">CAS-0280420</guid>
-    <pubDate>Sun, 13 Dec 2026 18:24:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
 </channel>
 </rss>

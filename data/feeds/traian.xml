@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280962</link>
+    <guid isPermaLink="false">CAS-0280962</guid>
+    <pubDate>Wed, 16 Dec 2026 06:24:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Daca nici pe astia care au parcat asa la 10m de sectia de politie nu ii amendati… chiar trec zeci de angajati MAI pe acolo. Si zeci de copii la scoli!</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280932</link>
     <guid isPermaLink="false">CAS-0280932</guid>
@@ -185,12 +193,21 @@ Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălc
     <description>tot trotuarul de pe Moise Nicoară este ocupa ilegal de autoturisme. acest lucru se repetă zilnic..în zona se afla și o școală. va rog sa redați oamenilor trotuarul și să ridicați autovehiculele</description>
   </item>
   <item>
-    <title>Mașini abandonate · În lucru · Traian</title>
+    <title>Mașini abandonate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280575</link>
     <guid isPermaLink="false">CAS-0280575</guid>
     <pubDate>Mon, 14 Dec 2026 13:02:09 GMT</pubDate>
     <category>Mașini abandonate</category>
-    <description>Nu are itp si nici rca!!!</description>
+    <description>Nu are itp si nici rca!!!
+
+Răspuns: Trimis raspuns                   Urmare a sesizării dumneavoastră înregistrată în cadrul Primăriei Sectorului 3 - Direcția Generală de Poliție Locală, vă comunicăm următoarele:
+-	Autovehiculul menționat de dvs. în petiție se află în evidențele serviciului nostru urmând a se emite documentele privind declararea starii de abandon a autovehiculelor conform procedurilor legale din  Legea 421/2002  privind regimul juridic al vehiculelor fără stăpân sau abandonate pe terenuri aparținând domeniului public sau privat al statului ori al unităților administrativ-teritoriale.
+-	Prin urmare, rămâne în atenție, urmând ca, la împlinirea termenului de 6 luni de la identificare, dacă proprietarul nu ridică autovehiculul, vor fi demarate procedurile actului normativ mai sus menționat.
+	
+	
+                Cu stimă,
+Serviciul Control Protecția Mediului
+ Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
@@ -577,16 +594,6 @@ Răspuns: Trimis raspuns Buna ziua,
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: ÎN URMA VERIFICĂRILOR EFECTUATE, AUTOTURISMUL LA CARE FACEȚI REFERIRE NU A MAI FOST GĂSIT  ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279855</link>
-    <guid isPermaLink="false">CAS-0279855</guid>
-    <pubDate>Fri, 11 Dec 2026 07:39:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua
-Autoturismele parcheaza sistematic pe trotuar si in giratoriu.
-Va multumesc</description>
   </item>
 </channel>
 </rss>

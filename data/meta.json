@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-16T06:15:39.321Z",
-  "lastChange": "2026-12-16T06:15:39.321Z",
+  "lastRun": "2026-12-16T06:30:56.203Z",
+  "lastChange": "2026-12-16T06:30:56.203Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2156,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2562,
+    "added": 5,
+    "updated": 8,
     "removed": 0,
-    "changes": 3
+    "changes": 22
   },
   "totals": {
-    "incidents": 51536,
-    "open": 1941,
+    "incidents": 51541,
+    "open": 1939,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-16T06:15:39.321Z",
+    "asOf": "2026-12-16T06:30:56.203Z",
     "days": 30,
-    "open": 1941,
+    "open": 1939,
     "total": 215,
     "byCategory": {
       "2": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 94,
+        "open": 91,
         "n": 10
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 186,
+        "open": 185,
         "n": 11
       },
       "10": {
@@ -73,7 +73,7 @@
       },
       "11": {
         "name": "Parcuri",
-        "open": 41,
+        "open": 42,
         "n": 4
       },
       "12": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 41,
+        "open": 40,
         "n": 0
       },
       "17": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 17,
+        "open": 16,
         "n": 2
       },
       "19": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 29,
+        "open": 28,
         "n": 1
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 595,
+        "open": 599,
         "n": 2
       },
       "32": {
