@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T13:45:42.368Z",
-  "lastChange": "2026-12-17T13:45:42.368Z",
+  "lastRun": "2026-12-17T14:01:09.288Z",
+  "lastChange": "2026-12-17T14:01:09.288Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2689,
-    "added": 4,
-    "updated": 5,
+    "fetched": 2670,
+    "added": 2,
+    "updated": 9,
     "removed": 0,
-    "changes": 15
+    "changes": 27
   },
   "totals": {
-    "incidents": 51854,
-    "open": 1777,
+    "incidents": 51856,
+    "open": 1770,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T13:45:42.368Z",
+    "asOf": "2026-12-17T14:01:09.288Z",
     "days": 30,
-    "open": 1777,
-    "total": 185,
+    "open": 1770,
+    "total": 184,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 57,
+        "open": 55,
         "n": 7
       },
       "3": {
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 74,
-        "n": 8
+        "open": 73,
+        "n": 7
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 245,
+        "open": 244,
         "n": 23
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 20,
+        "open": 18,
         "n": 0
       },
       "13": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 33,
+        "open": 32,
         "n": 0
       },
       "17": {
