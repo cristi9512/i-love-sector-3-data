@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281247</link>
+    <guid isPermaLink="false">CAS-0281247</guid>
+    <pubDate>Thu, 17 Dec 2026 10:48:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar la intersectia str fizicienilor cu Blvd energeticienilor</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281213</link>
     <guid isPermaLink="false">CAS-0281213</guid>
@@ -802,14 +810,6 @@ Având în vedere cele de mai sus, vă rog să dispuneți demontarea și ridicar
 Atașez prezentei cereri fotografii care demonstrează starea de insalubritate generată de prezența acestor recipiente.
 
 Răspuns: Trimis raspuns Transmis spre salubrizare </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280471</link>
-    <guid isPermaLink="false">CAS-0280471</guid>
-    <pubDate>Mon, 14 Dec 2026 05:46:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>autovehicule parcate in zona de stationare interzisa</description>
   </item>
 </channel>
 </rss>
