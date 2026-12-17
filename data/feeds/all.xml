@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281412</link>
+    <guid isPermaLink="false">CAS-0281412</guid>
+    <pubDate>Thu, 17 Dec 2026 22:49:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281411</link>
     <guid isPermaLink="false">CAS-0281411</guid>
@@ -343,12 +351,14 @@ Răspuns: 21:21 Verificare sesizare infocet nr 471253/17.12.2026, poza neconclud
 fara masuri.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281373</link>
     <guid isPermaLink="false">CAS-0281373</guid>
     <pubDate>Thu, 17 Dec 2026 18:40:53 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTO MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
@@ -446,12 +456,14 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII ; REVE
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 7</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281361</link>
     <guid isPermaLink="false">CAS-0281361</guid>
     <pubDate>Thu, 17 Dec 2026 17:42:13 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 49</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 49
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
@@ -536,18 +548,6 @@ vă rog să trimiteti o fotografie elocventă pentru a prelua și verifica sesiz
 
 Răspuns: BUNĂ SEARA.
 AUTOTURISMUL RECLAMAT NU ESTE PARCAT PE LOC NENOMINAL.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281351</link>
-    <guid isPermaLink="false">CAS-0281351</guid>
-    <pubDate>Thu, 17 Dec 2026 17:21:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună seara,
-la ora 20:27,autoturismul reclamat de dumneavoastră,
-nu e afla in locația indicată.</description>
   </item>
 </channel>
 </rss>
