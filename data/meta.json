@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T13:15:41.292Z",
-  "lastChange": "2026-12-17T13:15:41.292Z",
+  "lastRun": "2026-12-17T13:31:07.187Z",
+  "lastChange": "2026-12-17T13:31:07.187Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2526,
+    "fetched": 2684,
     "added": 2,
-    "updated": 5,
+    "updated": 3,
     "removed": 0,
-    "changes": 15
+    "changes": 9
   },
   "totals": {
-    "incidents": 51848,
-    "open": 1779,
+    "incidents": 51850,
+    "open": 1778,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T13:15:41.292Z",
+    "asOf": "2026-12-17T13:31:07.187Z",
     "days": 30,
-    "open": 1779,
-    "total": 184,
+    "open": 1778,
+    "total": 185,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -54,7 +54,7 @@
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
         "open": 74,
-        "n": 7
+        "n": 8
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 244,
+        "open": 245,
         "n": 23
       },
       "11": {
@@ -98,12 +98,12 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 34,
+        "open": 33,
         "n": 0
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 3,
+        "open": 2,
         "n": 0
       },
       "18": {
