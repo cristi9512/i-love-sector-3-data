@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281225</link>
+    <guid isPermaLink="false">CAS-0281225</guid>
+    <pubDate>Thu, 17 Dec 2026 08:41:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe Bulevardul Nicolae Grigorescu pe prima banda unde s-au facut reparatii, asfaltul s-a lasat si acum masinile ating cu bara fata si cu baia de ulei asfaltul. Denivelarea este foarte mare si am zgariat masina pe dedesubt. Va rog sa luati masuri si sa imi spuneti unde ma adresez pentru recuperarea prejudiciului.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281224</link>
     <guid isPermaLink="false">CAS-0281224</guid>
@@ -241,12 +249,14 @@ Strada Gheorghe Județul nr. 5</description>
     <description>Trotuar ocupat de masini zilnic. Aceleasi masini blocheaza accesul pietonal. Strada Agricultori nr 148. va multumim</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281197</link>
     <guid isPermaLink="false">CAS-0281197</guid>
     <pubDate>Thu, 17 Dec 2026 06:36:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA  09 25 ,INSA  SESIZAREA A FOST TRANSMISA CU O FOTOGRAFIE NECONCLUDENTA  DIN CARE SA REIASA NUMAR DE INMATRICULARE CAT SI  TIPUL DE PARCAJ .</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
@@ -545,20 +555,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <description>Masina este parcata ilegal in dreptul blocului nostru, ne blocheaza toata vizibilitatea si este risc foarte mare sa facem accidente din cauza ei
 
 Răspuns: Au fost dispuse măsuri tehnico-administrative , ridicare autovehicul.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281165</link>
-    <guid isPermaLink="false">CAS-0281165</guid>
-    <pubDate>Wed, 16 Dec 2026 20:17:03 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara,
-In complexul din strada gura Arieșului Nr 41-45, scara 1, etaj 3, apartament 16 vecinii tipa, trântesc și cearta in continuu de cel puțin 2 ore, nu pot să mă odihnesc și bănuiesc că se bat intre ei. In apartament sunt copii minori care asista la așa ceva. Îmi dărâmă tavanul in cap și se aude gălăgia și pe palierul blocului.
-Va rog frumos sa interveniți, întrucât această situație persista de cel puțin 2 săptămâni.
-Seara buna!
-
-Răspuns: Sesizarea dumneavoastră a fost verificată dar, la momentul verificării, nu am constatat aspectele sesizate. Pe viitor, pentru o mai bună opertivitate, apelați Dispeceratul Poliției Locale Sector 3 la n umărul 021.9543, iar un echipaj se va deplasa și va lua măsurile ce se impun.
-Cu stimă,</description>
   </item>
 </channel>
 </rss>
