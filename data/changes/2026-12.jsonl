@@ -12237,3 +12237,4 @@
 {"at":"2026-12-17T21:31:00.735Z","ticket":"CAS-0281392","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T21:31:00.735Z","ticket":"CAS-0281392","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-17T21:31:00.735Z","ticket":"CAS-0281392","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII LOCUL DE PARCARE NR. 23 ESTE LIBER . "}
+{"at":"2026-12-17T21:45:44.678Z","ticket":"CAS-0281404","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
