@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281218</link>
+    <guid isPermaLink="false">CAS-0281218</guid>
+    <pubDate>Thu, 17 Dec 2026 08:17:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 29</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281202</link>
     <guid isPermaLink="false">CAS-0281202</guid>
@@ -613,16 +621,6 @@ Răspuns: pentru tulburarea ordini si linisti publice adresativa SERV ORDINE SI 
     <description>masina care ocupa abuziv spatiul public si blocheaza trotuarul
 
 Răspuns: Auto nu se mai afla in locatie. Zona ramane in atentie</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280709</link>
-    <guid isPermaLink="false">CAS-0280709</guid>
-    <pubDate>Mon, 14 Dec 2026 21:12:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform HCLS3 nr 346/2022.Ulterioar identificarii proprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
 </channel>
 </rss>
