@@ -11953,3 +11953,9 @@
 {"at":"2026-12-17T14:30:57.108Z","ticket":"CAS-0281207","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T14:30:57.108Z","ticket":"CAS-0281207","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-17T14:30:57.108Z","ticket":"CAS-0281207","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul nu a fost gasit in locatie."}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281282","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281282","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281282","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,am luat măsurile legale cu privire la autoturismul reclamat."}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281234","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281234","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T14:45:48.210Z","ticket":"CAS-0281234","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul nu a fost gasit in locatie."}
