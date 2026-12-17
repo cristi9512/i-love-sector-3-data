@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281281</link>
+    <guid isPermaLink="false">CAS-0281281</guid>
+    <pubDate>Thu, 17 Dec 2026 13:05:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281279</link>
     <guid isPermaLink="false">CAS-0281279</guid>
@@ -87,12 +95,14 @@ Repet și menționez că aplicația deține dovada sesizării făcute de mine ș
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281256</link>
     <guid isPermaLink="false">CAS-0281256</guid>
     <pubDate>Thu, 17 Dec 2026 11:41:14 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Blocare acces garqj</description>
+    <description>Blocare acces garqj
+
+Răspuns: auto a părăsit locatia si conducatorul auto a fost sanctionat conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -203,20 +213,24 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</d
     <description>Masini parcate pe trotuar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281206</link>
     <guid isPermaLink="false">CAS-0281206</guid>
     <pubDate>Thu, 17 Dec 2026 06:55:11 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
+    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea
+
+Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281204</link>
     <guid isPermaLink="false">CAS-0281204</guid>
     <pubDate>Thu, 17 Dec 2026 06:54:39 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar</description>
+    <description>Auto parcat pe trotuar
+
+Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -543,16 +557,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281037</link>
     <guid isPermaLink="false">CAS-0281037</guid>
-    <pubDate>Wed, 16 Dec 2026 10:34:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281038</link>
-    <guid isPermaLink="false">CAS-0281038</guid>
     <pubDate>Wed, 16 Dec 2026 10:34:54 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
