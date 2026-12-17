@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281182</link>
+    <guid isPermaLink="false">CAS-0281182</guid>
+    <pubDate>Thu, 17 Dec 2026 04:03:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281181</link>
     <guid isPermaLink="false">CAS-0281181</guid>
@@ -602,16 +610,6 @@ Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se
     <pubDate>Wed, 16 Dec 2026 17:13:52 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Pavele sarite pe trotuar cu circulatie ridicata reprezinta un pericol de accidentare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281122</link>
-    <guid isPermaLink="false">CAS-0281122</guid>
-    <pubDate>Wed, 16 Dec 2026 17:09:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, avem o masina parcata neregulamentar, va rugam frumos luati masuri, desi sunt locuri libere deparcare, el nu vrea sa plateasca, locatoa este pe strada Foisorului nr 16 in spatele blocului F11C char in spatele blocului, masina este parcata pe mijlocul strazii, multumim pt intelegere
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>
