@@ -11595,3 +11595,10 @@
 {"at":"2026-12-17T11:15:41.321Z","ticket":"CAS-0281240","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T11:15:41.321Z","ticket":"CAS-0281240","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-17T11:15:41.321Z","ticket":"CAS-0281240","field":"reply","from":"","to":"Nespecificat Registratura IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE."}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281250","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281214","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281214","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281214","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE. "}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281242","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281242","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T11:31:04.288Z","ticket":"CAS-0281242","field":"reply","from":"","to":"Nespecificat Registratura AUTO LA CARE SE FACE REFERIRE ARE TARIF ORAR ACHITAT."}
