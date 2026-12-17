@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281364</link>
+    <guid isPermaLink="false">CAS-0281364</guid>
+    <pubDate>Thu, 17 Dec 2026 17:57:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autostazionează neregulamentar pe trotuar, vă rog să luați măsurile necesare și să cereți montarea de stâlpișori pentru a nu mai pătrunde pe zona pietonală</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281363</link>
+    <guid isPermaLink="false">CAS-0281363</guid>
+    <pubDate>Thu, 17 Dec 2026 17:57:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto staționează neregulamentar pe trotuar, fix pe zona pietonală</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281362</link>
     <guid isPermaLink="false">CAS-0281362</guid>
     <pubDate>Thu, 17 Dec 2026 17:44:31 GMT</pubDate>
@@ -404,12 +420,14 @@ Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fos
 Răspuns: In urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281198</link>
     <guid isPermaLink="false">CAS-0281198</guid>
     <pubDate>Thu, 17 Dec 2026 06:37:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Trotuar ocupat de masini zilnic. Aceleasi masini blocheaza accesul pietonal. Strada Agricultori nr 148. va multumim</description>
+    <description>Trotuar ocupat de masini zilnic. Aceleasi masini blocheaza accesul pietonal. Strada Agricultori nr 148. va multumim
+
+Răspuns: Buna seara! Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -550,24 +568,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Va rog sa eliberati intersectia, se parcheaza neregulamentar si nu exista vizibilitate.
 
 Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281112</link>
-    <guid isPermaLink="false">CAS-0281112</guid>
-    <pubDate>Wed, 16 Dec 2026 16:38:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto BMW albastru fara numele inmatriculare, parcat pe trecerea de pietoni.
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Rampe de acces persoane cu dizabilitati · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281105</link>
-    <guid isPermaLink="false">CAS-0281105</guid>
-    <pubDate>Wed, 16 Dec 2026 16:12:42 GMT</pubDate>
-    <category>Rampe de acces persoane cu dizabilitati</category>
-    <description>Masina parcata pe trotuar</description>
   </item>
 </channel>
 </rss>
