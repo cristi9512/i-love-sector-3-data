@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281184</link>
+    <guid isPermaLink="false">CAS-0281184</guid>
+    <pubDate>Thu, 17 Dec 2026 04:55:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Recurent. De ce mai faceți marcaje?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281177</link>
     <guid isPermaLink="false">CAS-0281177</guid>
@@ -789,16 +797,6 @@ Vă mulțumim pentru sesizare! </description>
 
 Răspuns: IN URMA PATRULARII IN ZONA,NU AU FOST DEPISTATE PERSOANE CARE FAC OBIECTUL SESIZARII
 ZONA RAMANE IN ATENTIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280405</link>
-    <guid isPermaLink="false">CAS-0280405</guid>
-    <pubDate>Sun, 13 Dec 2026 17:04:33 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
   </item>
 </channel>
 </rss>

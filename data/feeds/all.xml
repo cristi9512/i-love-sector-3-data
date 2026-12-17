@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281184</link>
+    <guid isPermaLink="false">CAS-0281184</guid>
+    <pubDate>Thu, 17 Dec 2026 04:55:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Recurent. De ce mai faceți marcaje?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281183</link>
+    <guid isPermaLink="false">CAS-0281183</guid>
+    <pubDate>Thu, 17 Dec 2026 04:51:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>si din nou parcare gratis pt unii noaptea in spatele blocului a13</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281182</link>
     <guid isPermaLink="false">CAS-0281182</guid>
@@ -22,20 +38,24 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281180</link>
     <guid isPermaLink="false">CAS-0281180</guid>
     <pubDate>Thu, 17 Dec 2026 03:43:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281179</link>
     <guid isPermaLink="false">CAS-0281179</guid>
     <pubDate>Thu, 17 Dec 2026 03:13:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
   </item>
   <item>
     <title>Mașini abandonate · În lucru · Vitan</title>
@@ -592,24 +612,6 @@ Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se
     <description>in fiecare zi, 24/7. luam masuri? multumesc.
 
 Răspuns: Verificare,constatare,auto a parasit locatia,au fost efectuate planse foto.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281124</link>
-    <guid isPermaLink="false">CAS-0281124</guid>
-    <pubDate>Wed, 16 Dec 2026 17:20:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto pe trotuar, nu este loc pentru pietoni.
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281123</link>
-    <guid isPermaLink="false">CAS-0281123</guid>
-    <pubDate>Wed, 16 Dec 2026 17:13:52 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Pavele sarite pe trotuar cu circulatie ridicata reprezinta un pericol de accidentare</description>
   </item>
 </channel>
 </rss>
