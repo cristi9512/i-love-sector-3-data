@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcuri · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281250</link>
+    <guid isPermaLink="false">CAS-0281250</guid>
+    <pubDate>Thu, 17 Dec 2026 11:14:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata neregulamentar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281249</link>
+    <guid isPermaLink="false">CAS-0281249</guid>
+    <pubDate>Thu, 17 Dec 2026 11:10:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281248</link>
     <guid isPermaLink="false">CAS-0281248</guid>
     <pubDate>Thu, 17 Dec 2026 11:00:42 GMT</pubDate>
@@ -78,12 +94,14 @@ O zi frumoasa,
 George Petre</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281240</link>
     <guid isPermaLink="false">CAS-0281240</guid>
     <pubDate>Thu, 17 Dec 2026 10:19:37 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
@@ -123,12 +141,14 @@ rog ridicati auto</description>
     <description>Vă sesizez o parcare neregulamentară B 389 MDT pe trotuar forțând pietonii să circule pe carosabil cu posibile accidente rutiere aleea Blăjel imobil 9B.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281235</link>
     <guid isPermaLink="false">CAS-0281235</guid>
     <pubDate>Thu, 17 Dec 2026 09:36:53 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Urători cu tobe intre blocuri pe radu ghe-becatei-petre Ionescu</description>
+    <description>Urători cu tobe intre blocuri pe radu ghe-becatei-petre Ionescu
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, GRUPUL DE COLINDATORI LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE. PERSOANELOR IN CAUZA LE-AU FOST ADUSE LA CUNOSTINTA PREVEDERILOR LEGALE SI TOTODATA AU FOST SANCTIONATE CONTRAVENTIONAL.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Traian</title>
@@ -174,12 +194,14 @@ Multumesc</description>
     <description>Aceeasi problema in fiecare zi. Acelasi Auto blocheaza sensul de circulate si parcarile din zona.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată intern · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281227</link>
     <guid isPermaLink="false">CAS-0281227</guid>
     <pubDate>Thu, 17 Dec 2026 09:04:36 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Urători care bat toba între blocuri pe aleile adiacente bulevardului 1 Decembrie intre trapezului si iosif hodos</description>
+    <description>Urători care bat toba între blocuri pe aleile adiacente bulevardului 1 Decembrie intre trapezului si iosif hodos
+
+Răspuns: IN CORELATIE CU SESIZAREA INFOCET NR. 470370 LA CARE S-A RASPUNS PETENTULUI.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Gurilor</title>
@@ -530,24 +552,6 @@ Răspuns: LA FATA LOCULUI MARCAJUL NENOMINAL NU ESTE LIZIBIL NU SE POT LUA MASUR
     <pubDate>Thu, 17 Dec 2026 06:02:24 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Cameră de supraveghere este orientată greșit sau defectă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281188</link>
-    <guid isPermaLink="false">CAS-0281188</guid>
-    <pubDate>Thu, 17 Dec 2026 05:35:27 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>In fiecare zi aceste autovehicule parchează neregulamentar pe zona trasata.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281187</link>
-    <guid isPermaLink="false">CAS-0281187</guid>
-    <pubDate>Thu, 17 Dec 2026 05:27:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar
-
-Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto .</description>
   </item>
 </channel>
 </rss>
