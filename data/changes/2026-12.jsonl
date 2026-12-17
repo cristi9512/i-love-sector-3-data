@@ -11899,3 +11899,18 @@
 {"at":"2026-12-17T13:31:07.187Z","ticket":"CAS-0281257","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T13:31:07.187Z","ticket":"CAS-0281257","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-17T13:31:07.187Z","ticket":"CAS-0281257","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE PENTRU LOC NENOMINAL."}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280579","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280579","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280579","field":"reply","from":"","to":"In curs de rezolvare TRIMIS MAIL Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280576","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280576","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280576","field":"reply","from":"","to":"Trimis raspuns TRIMIS MAIL Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280676","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280676","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0280676","field":"reply","from":"","to":"Trimis raspuns TRIMIS MAIL Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281276","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281276","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281276","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul nu a fost gasit in locatie."}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281284","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281284","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T13:45:42.368Z","ticket":"CAS-0281284","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie, autoturismul a fost identificat find intocmite documentele in vederea luarii masurilor legale."}

@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281287</link>
+    <guid isPermaLink="false">CAS-0281287</guid>
+    <pubDate>Thu, 17 Dec 2026 13:43:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281286</link>
+    <guid isPermaLink="false">CAS-0281286</guid>
+    <pubDate>Thu, 17 Dec 2026 13:40:58 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Spații verzi · Declinat competenţa · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281271</link>
     <guid isPermaLink="false">CAS-0281271</guid>
@@ -610,25 +626,6 @@ Va multumesc1</description>
     <pubDate>Tue, 15 Dec 2026 07:36:49 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>amplasare deficitară de tomberoane care blochează aliniamentul imaginar al trotuarului în intersectie și continuitate acestuia. în această situație, pietonii sunt obligați să meargă pe carosabil</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280747</link>
-    <guid isPermaLink="false">CAS-0280747</guid>
-    <pubDate>Tue, 15 Dec 2026 07:25:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280745</link>
-    <guid isPermaLink="false">CAS-0280745</guid>
-    <pubDate>Tue, 15 Dec 2026 07:24:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>va rog luati masuri, strada a devenit impracticabila, nu se poate circula, masinile sunt parcate pe carosabil, nu stationare. Se fac deja cateva luni si lumea sa obisnuieste sa parcheze.
-Strada nu este cu sens unic, se intalnesc 2 masini si se blocheaza strada</description>
   </item>
 </channel>
 </rss>
