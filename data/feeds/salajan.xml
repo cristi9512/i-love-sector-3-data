@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281199</link>
+    <guid isPermaLink="false">CAS-0281199</guid>
+    <pubDate>Thu, 17 Dec 2026 06:38:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Revin cu problema parcarii neregulamentare, vad ca nu s-a kuat nicio masura si auto cu nr B 198 BOX parcheaza nestingherit. Parcare Bl X10 Stelian Mihale</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281194</link>
+    <guid isPermaLink="false">CAS-0281194</guid>
+    <pubDate>Thu, 17 Dec 2026 06:32:10 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Containerele pentru deseuri sunt arhipline pe Strada Marului, iar gunoiul a inceput sa se acumuleze pe domeniul public. Solicit golirea imediata a containerelor, igienizarea zonei si respectarea frecventei de colectare pentru a preveni repetarea acestei situatii. Multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281176</link>
     <guid isPermaLink="false">CAS-0281176</guid>
@@ -609,41 +625,6 @@ Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a into
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara . Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat conform HCLS3 nr 346/2022.Ulterioar identificarii proprietarului i se va aplica sanctiunea prevazuta de actul normativ.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280695</link>
-    <guid isPermaLink="false">CAS-0280695</guid>
-    <pubDate>Mon, 14 Dec 2026 19:51:28 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Buna ziua,
-
-Va sesizez cu privire la doua autovehicule care ocupa locuri de parcare pe domeniul public si care par a fi abandonate, avand in vedere perioada indelungata in care acestea nu au fost miscate.
-
-Este vorba despre:
-
-1. Autoturism marca Peugeot, numar de inmatriculare B 777 UTT, care nu pare sa fi fost miscat de mai bine de o luna.
-2. Autoturism marca Smart, numar de inmatriculare B 212 JKS, care se afla in aceeasi situatie de aproximativ 6 luni, fara sa existe semne ca ar mai fi utilizat.
-
-Ambele autovehicule prezinta indicii vizibile de stationare indelungata, iar acumularea de murdarie, frunze si alte depuneri pe caroserie si parbriz sugereaza ca nu au mai fost utilizate de o perioada considerabila.
-
-Prezenta acestora impiedica inclusiv efectuarea corespunzatoare a operatiunilor de curatenie si intretinere a domeniului public, ocupand permanent locuri de parcare care ar putea fi utilizate de alti cetateni.
-
-Va rog sa dispuneti verificarea situatiei de catre Politia Locala Sector 3, sa efectuati demersurile necesare pentru identificarea proprietarilor si sa verificati daca sunt indeplinite conditiile legale pentru constatarea starii de abandon si ridicarea autovehiculelor, dupa caz.
-
-Atasez fotografii relevante pentru identificarea celor doua autovehicule.
-
-Va multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280694</link>
-    <guid isPermaLink="false">CAS-0280694</guid>
-    <pubDate>Mon, 14 Dec 2026 19:48:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>
