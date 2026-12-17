@@ -11475,3 +11475,9 @@
 {"at":"2026-12-17T05:01:05.574Z","ticket":"CAS-0281179","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T05:01:05.574Z","ticket":"CAS-0281179","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-17T05:01:05.574Z","ticket":"CAS-0281179","field":"reply","from":"","to":"Nespecificat Registratura IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE."}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281071","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281071","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281071","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturimsul reclamat a parasit locatia."}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281099","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281099","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T05:15:40.803Z","ticket":"CAS-0281099","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor in locatia indicata,aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
