@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Altele · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281246</link>
+    <guid isPermaLink="false">CAS-0281246</guid>
+    <pubDate>Thu, 17 Dec 2026 10:44:36 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua, cand urmeaza si sectorul 3 exemplul Clujului? Multumesc</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281245</link>
+    <guid isPermaLink="false">CAS-0281245</guid>
+    <pubDate>Thu, 17 Dec 2026 10:41:24 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>rugăm curățenie zona 72. după refacerea trotuarelor de pe pădurea craiului, zona parculet-loc de joacă care s.a terminat în noiembrie a rămas un amestec de nisip și frunze. nu s.a făcut curățenie mecanizata din cauza vremii dar nici nu a trecut vreo echipă să mature. in parculet-loc de joacă, vine zilnic o echipă de suflătoare ce aruncă frunzele și mizeria în afara, în zona locurilor de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281244</link>
     <guid isPermaLink="false">CAS-0281244</guid>
     <pubDate>Thu, 17 Dec 2026 10:29:22 GMT</pubDate>
@@ -533,27 +549,6 @@ Răspuns: au fost aplicate cinci instintari informative </description>
     <description>Autoturisme parcate neregulamentar care incurca accesul la parcarea de resedinta
 
 Răspuns: a fost demarata procedura de identificare si sanctionare pentru patru auto stationate neregulamentar.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281184</link>
-    <guid isPermaLink="false">CAS-0281184</guid>
-    <pubDate>Thu, 17 Dec 2026 04:55:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Recurent. De ce mai faceți marcaje?
-
-Răspuns: a fost demarata procedura de identificare si santionare a cond. auto .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281183</link>
-    <guid isPermaLink="false">CAS-0281183</guid>
-    <pubDate>Thu, 17 Dec 2026 04:51:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>si din nou parcare gratis pt unii noaptea in spatele blocului a13
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite, conform foto atasata, a parasit locatia indicata.</description>
   </item>
 </channel>
 </rss>
