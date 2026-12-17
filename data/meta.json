@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T15:15:42.963Z",
-  "lastChange": "2026-12-17T15:15:42.963Z",
+  "lastRun": "2026-12-17T15:30:58.976Z",
+  "lastChange": "2026-12-17T15:30:58.976Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2485,
-    "added": 7,
+    "fetched": 2674,
+    "added": 3,
     "updated": 1,
     "removed": 0,
-    "changes": 1
+    "changes": 3
   },
   "totals": {
-    "incidents": 51876,
-    "open": 1784,
+    "incidents": 51879,
+    "open": 1786,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T15:15:42.963Z",
+    "asOf": "2026-12-17T15:30:58.976Z",
     "days": 30,
-    "open": 1784,
+    "open": 1786,
     "total": 186,
     "byCategory": {
       "2": {
@@ -73,7 +73,7 @@
       },
       "11": {
         "name": "Parcuri",
-        "open": 35,
+        "open": 37,
         "n": 1
       },
       "12": {
