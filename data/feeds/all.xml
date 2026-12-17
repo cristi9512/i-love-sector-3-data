@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281188</link>
+    <guid isPermaLink="false">CAS-0281188</guid>
+    <pubDate>Thu, 17 Dec 2026 05:35:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>In fiecare zi aceste autovehicule parchează neregulamentar pe zona trasata.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281187</link>
     <guid isPermaLink="false">CAS-0281187</guid>
@@ -598,16 +606,6 @@ Vă sesizez această problemă (recurenta).</description>
     <description>Mașina parcată pe trotuar
 
 Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281128</link>
-    <guid isPermaLink="false">CAS-0281128</guid>
-    <pubDate>Wed, 16 Dec 2026 17:28:06 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Lipsă poză.O seară bună.</description>
   </item>
 </channel>
 </rss>
