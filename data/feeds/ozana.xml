@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281410</link>
+    <guid isPermaLink="false">CAS-0281410</guid>
+    <pubDate>Thu, 17 Dec 2026 21:59:58 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Reparare trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281386</link>
     <guid isPermaLink="false">CAS-0281386</guid>
@@ -622,16 +630,6 @@ Dar nu, in fiecare zi fix in programul de liniste ne deranjati si ne treziti cop
     <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: CONEXAT LA SESIZAREA 467951/2026 - SE VA FORMULA UN SINGUR RĂSPUNS</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280922</link>
-    <guid isPermaLink="false">CAS-0280922</guid>
-    <pubDate>Tue, 15 Dec 2026 19:47:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu este parcat pe un loc de parcare sistematizat.</description>
   </item>
 </channel>
 </rss>
