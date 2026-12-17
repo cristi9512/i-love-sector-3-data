@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281413</link>
+    <guid isPermaLink="false">CAS-0281413</guid>
+    <pubDate>Thu, 17 Dec 2026 23:05:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281412</link>
     <guid isPermaLink="false">CAS-0281412</guid>
@@ -537,17 +545,6 @@ TREBUIE SĂ TRIMITEȚI O FOTOGRAFIE DIN CARE SĂ REIASĂ TRASAREA LOCULUI DE PAR
 
 Răspuns: bună seara,
 vă rog să trimiteti o fotografie elocventă pentru a prelua și verifica sesizarea dumneavoastră.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281352</link>
-    <guid isPermaLink="false">CAS-0281352</guid>
-    <pubDate>Thu, 17 Dec 2026 17:22:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA.
-AUTOTURISMUL RECLAMAT NU ESTE PARCAT PE LOC NENOMINAL.</description>
   </item>
 </channel>
 </rss>
