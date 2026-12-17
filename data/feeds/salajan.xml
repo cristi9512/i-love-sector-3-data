@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281343</link>
+    <guid isPermaLink="false">CAS-0281343</guid>
+    <pubDate>Thu, 17 Dec 2026 16:54:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281341</link>
+    <guid isPermaLink="false">CAS-0281341</guid>
+    <pubDate>Thu, 17 Dec 2026 16:46:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENITI CU SESIZAREA ATASAND MINIM O FOTOGRAFIE DIN CARE SA REIASA ATAT NUMARUL DE INMATRICULARE CAT SI TIPUL DE PARCAJ. VA MULTUMIM!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281333</link>
     <guid isPermaLink="false">CAS-0281333</guid>
@@ -600,24 +618,6 @@ Răspuns: AM PRLEUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA C
     <description>Va rog sa trasati locurile de parcare din bateria B6 zona strada Rotunda si gradinita 241. Zona a fost asfaltata dupa ce s-au refacut trotuarele.
 
 Răspuns: Trimis notificari TRIMIS MAIL Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280768</link>
-    <guid isPermaLink="false">CAS-0280768</guid>
-    <pubDate>Tue, 15 Dec 2026 09:59:06 GMT</pubDate>
-    <category>Altele</category>
-    <description>parcare ocupata</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280767</link>
-    <guid isPermaLink="false">CAS-0280767</guid>
-    <pubDate>Tue, 15 Dec 2026 09:58:54 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Mobilier depozitat pe holul blocului G1 nr. 1A, Stelian N Mihale la etajul 10.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, ASPECTELE RECLAMATE SE CONFIRMA. SE MENTIONEAZA FAPTUL CA PERSOANA RASPUNZATOARE DE DEPOZITAREA MOBILIERULUI A TRANSMIS CONDUCERII BLOCULUI SI CU ACCEPTUL ACESTORA A DEPOZITATE PIESELE DE MOBILIER PE SPATIUL COMUN PENTRU O PERIOADA DETERMINATA FIIND TOTODATA INREGISTRATA SOLICITARE DE EVACUARE SI COLECTARE A ACESTORA. VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
