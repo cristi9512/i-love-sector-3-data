@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281244</link>
+    <guid isPermaLink="false">CAS-0281244</guid>
+    <pubDate>Thu, 17 Dec 2026 10:29:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281241</link>
+    <guid isPermaLink="false">CAS-0281241</guid>
+    <pubDate>Thu, 17 Dec 2026 10:21:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Masina gri din fotografiile atasate este inca parcata neregulamentar, chiar daca ati inchis ticketul deschis ieri.
+Va rog sa aplicati amenda acestui om care tine masina gri oarcata acolo de doua saptamani.
+Am setat pe harta locatia exacta unde trebuie sa veniti.
+
+Cu respect,
+O zi frumoasa,
+George Petre</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281212</link>
     <guid isPermaLink="false">CAS-0281212</guid>
@@ -602,24 +626,6 @@ Răspuns: SESIZARE DUMNEAVOASTRA A FOST TRASMIS CATRE SERVICIUL DE SALUBRITATE  
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LUCRARE CONEXATA CU SESIZAREA NR.464353</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280454</link>
-    <guid isPermaLink="false">CAS-0280454</guid>
-    <pubDate>Sun, 13 Dec 2026 20:35:27 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata fara autorizatie pe loc B8 , eu posesor de autorizatie trebuie sa parchez jumatate de km de casa , s-au mai facut 2 sesizari pentru acesasta masina astazi si nu a venit nimeni sa verifice doar s-a bifat din aplicatie ca nu s-a gasit masina . Va rog sa luati masuri imediate! nr masina B898DOC daca nu se intelege din poza.
-
-Răspuns: BUNA ZIUA , AJUNSI LA FATA LOCULUI CELE SESIZATE SE CONFIRMA ,CONTRAR CELOR SPUSE DE DUMNEAVOASTRA , AU FOST LUATE MASURILE LEGALE, TOTODATA  IN URMA VIZUALIZARII AFISULUI DIN AUTO IN CARE ERA MENTIONAT FAPTUL CA AUTO ESTE DEFECT, S-A LUAT LEGATURA TELEFONIC CU PROPRIETARA AUTOVEHICULULUI  UNDE NE-A COMUNICAT CA V-A ELIBERA LOCUL IN CEL MAI SCURT TIMP.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280452</link>
-    <guid isPermaLink="false">CAS-0280452</guid>
-    <pubDate>Sun, 13 Dec 2026 20:17:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Este un bmw nou stationat neregulamentar aici chiar unde începe stația pt Night Bus și ieșirea din parcare....</description>
   </item>
 </channel>
 </rss>
