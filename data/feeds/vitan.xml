@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281331</link>
+    <guid isPermaLink="false">CAS-0281331</guid>
+    <pubDate>Thu, 17 Dec 2026 16:33:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai putin de 25m de intersectiile cu Zizin si Foisoreanu. Solicit ridicarea tuturor autoturismelor parcate neregulamentar.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281330</link>
     <guid isPermaLink="false">CAS-0281330</guid>
@@ -603,23 +611,6 @@ Răspuns: Trimis raspuns TRIMIS RASPUNS Raspunsul a fost trimis prin email catre
     <description>Masini parcate pe parcarea de resedinta; nu achita niciodata tarif si nu detin autorizatie
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280495</link>
-    <guid isPermaLink="false">CAS-0280495</guid>
-    <pubDate>Mon, 14 Dec 2026 08:01:28 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Gunoi depozitat pe strada
-
-Răspuns: Trimis raspuns Buna ziua,
-Referitor la sesizarea dumneavoastră privind depozitarea deșeurilor pe domeniul public, vă informăm că a fost dispusă deplasarea unei echipe în teren pentru verificarea situației semnalate.
-
-În funcție de cele constatate, vor fi luate măsurile legale și administrative necesare pentru salubrizarea zonei și prevenirea repetării acestei situații.
-
-Vă mulțumim pentru sesizare și pentru implicarea în menținerea curățeniei în spațiul public.
-
-Cu stimă, </description>
   </item>
 </channel>
 </rss>
