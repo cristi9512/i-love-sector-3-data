@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281308</link>
+    <guid isPermaLink="false">CAS-0281308</guid>
+    <pubDate>Thu, 17 Dec 2026 15:11:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281307</link>
+    <guid isPermaLink="false">CAS-0281307</guid>
+    <pubDate>Thu, 17 Dec 2026 15:09:03 GMT</pubDate>
+    <category>Altele</category>
+    <description>Banca rupta</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281288</link>
     <guid isPermaLink="false">CAS-0281288</guid>
@@ -604,26 +620,6 @@ Răspuns: Trimis raspuns trimis raspuns Raspunsul a fost trimis prin email catre
     <pubDate>Mon, 14 Dec 2026 08:18:14 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>I fata strazii tomis nr 8 bloc h3 s-au scos gardurile de pe marginea aleii (de curand montate) si nu s-au pus la loc. Stau asa de cateva saptamani. Atasez poza.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280488</link>
-    <guid isPermaLink="false">CAS-0280488</guid>
-    <pubDate>Mon, 14 Dec 2026 07:17:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO LA CARE FACETI REFERIRE  NUMARUL AUTO ESTE GRESIT </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280456</link>
-    <guid isPermaLink="false">CAS-0280456</guid>
-    <pubDate>Sun, 13 Dec 2026 20:42:49 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Cineva a abandonat o bucata mare de sticla geam aici pe trotuar în spatele blocului. Problema este ca sticla e crăpata. Și se sprijină de cutia de gaze instalație pe care scrie cu litere mari &quot;Atenție pericol de explozie oricând&quot; :/..
-
-Răspuns: SESIZARE DUMNEAVOASTRA A FOST TRASMIS CATRE SERVICIUL DE SALUBRITATE  SECTOR 3 </description>
   </item>
 </channel>
 </rss>
