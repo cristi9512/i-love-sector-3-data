@@ -12042,3 +12042,15 @@
 {"at":"2026-12-17T17:15:42.065Z","ticket":"CAS-0280858","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T17:15:42.065Z","ticket":"CAS-0280858","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-17T17:15:42.065Z","ticket":"CAS-0280858","field":"reply","from":"","to":"Trimis raspuns La data de 17.12.2026, ora 01:00, vehiculul a fost ridicat și transportat la locul de depozitare vehicule ridicate de pe domeniul public. "}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281083","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281083","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281083","field":"reply","from":"","to":"Trimis raspuns Vă rugăm să reveniți cu sesizarea atașând o fotografie cu vehiculul reclamat și cu parcajul unde acesta se află la momentul înregistrării sesizării. Vă mulțumim! "}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281330","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281330","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281330","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA,\nLA ORA 19:16,AUTOTURISMUL RECLAMAT NU SE AFLA IN LOCATIA INDICATA."}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281318","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281318","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0281318","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA,\nLOCUL DE PARCARE NU ESTE SISTEMATIZAT."}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0280768","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0280768","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T17:30:57.459Z","ticket":"CAS-0280768","field":"reply","from":"","to":"Trimis raspuns Sesizarea a fost verificată la data de 15.12.2026, ora 15:30. Auto reclamat nu se află în locație. Pe locul 11 din bateria 414 este parcat autoturismul autorizat pentru aceasta. "}

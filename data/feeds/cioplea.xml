@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281354</link>
+    <guid isPermaLink="false">CAS-0281354</guid>
+    <pubDate>Thu, 17 Dec 2026 17:27:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281349</link>
+    <guid isPermaLink="false">CAS-0281349</guid>
+    <pubDate>Thu, 17 Dec 2026 17:19:48 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281348</link>
+    <guid isPermaLink="false">CAS-0281348</guid>
+    <pubDate>Thu, 17 Dec 2026 17:17:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281337</link>
     <guid isPermaLink="false">CAS-0281337</guid>
@@ -690,45 +714,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
     <pubDate>Mon, 14 Dec 2026 15:46:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto IF18WFZ parcat neregulamentar pe colțul intersecției blocând vizibilitatea și accesul.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280604</link>
-    <guid isPermaLink="false">CAS-0280604</guid>
-    <pubDate>Mon, 14 Dec 2026 15:29:16 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua,
-
-Va adresez aceasta sezizare cu privire la situatia carosabilului din spatele blocului N5, Sc 1, zona: Loc parcare Nr. 19, drumul de acces catre bulevard Camil Ressu, si amplasamentul tomberoanelor de reciclare.
-Respectivul perimetru a fost spart pentru inlocuire teava principala apa calda, iar de mai mult de 6 luni terasamentul a inceput sa se lase, asfaltul crapandu-se si formand, deja, gropi adancite, ce fac circulatia dificila si cu potential de a afecta autovehiculele, sau accidentari ale pietonilor.
-Va rog sa inspectati si sa reparati arealul respectiv.
-
-Va multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280603</link>
-    <guid isPermaLink="false">CAS-0280603</guid>
-    <pubDate>Mon, 14 Dec 2026 15:24:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280598</link>
-    <guid isPermaLink="false">CAS-0280598</guid>
-    <pubDate>Mon, 14 Dec 2026 14:45:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>La 6-7 ore de la prima sesizare mașina încă se află pe locul nepotrivit. 
-Interesul poliției locale pentru centateni este ZERO! 
-
-Oare când se vor lua măsurile necesare ??? 
-
-Aștept cu mare interes rezolvarea problemelor
-
-Răspuns: auto nu a fost depistat in locatie</description>
   </item>
 </channel>
 </rss>

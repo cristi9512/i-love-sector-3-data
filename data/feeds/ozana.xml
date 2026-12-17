@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281350</link>
+    <guid isPermaLink="false">CAS-0281350</guid>
+    <pubDate>Thu, 17 Dec 2026 17:20:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281340</link>
     <guid isPermaLink="false">CAS-0281340</guid>
@@ -611,16 +619,6 @@ Numar inmatriculare: B 411 ABD</description>
     <pubDate>Tue, 15 Dec 2026 18:11:02 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Chear in fiecare seara se gaseste cate un smecher care nu are parcare sau care nu are chef sa plateasca pt parcare si parcheaza pe coltul strazii si fin cauza lor nu putem sa ne asiguram si riscam un accident,dar se pare ca nimeni nu este interesat sa fie sanctionati.In fiecare zi daca treceti pe acolo gasiti masini parcate pe coltul strazii de aici si problema ca nu te poti asigura in siguranta</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280899</link>
-    <guid isPermaLink="false">CAS-0280899</guid>
-    <pubDate>Tue, 15 Dec 2026 18:04:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locația indicată. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
   </item>
 </channel>
 </rss>
