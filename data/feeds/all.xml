@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281192</link>
+    <guid isPermaLink="false">CAS-0281192</guid>
+    <pubDate>Thu, 17 Dec 2026 06:14:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe carosabil, obstrucționează circulația</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281191</link>
+    <guid isPermaLink="false">CAS-0281191</guid>
+    <pubDate>Thu, 17 Dec 2026 06:07:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281190</link>
+    <guid isPermaLink="false">CAS-0281190</guid>
+    <pubDate>Thu, 17 Dec 2026 06:02:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>În fiecare dimineață, pe strada Ion Minulescu din sectorul 3, sunt aproximativ aceleași 10 mașini parcate neregulamentar, care blochează complet sensul de mers spre Bd Timpuri Noi. Circulația este blocată complet, la oră de vârf, fiind nevoiți să intrăm pe contrasens pentru înaintare. Rog verificare și măsuri. Mulțumesc anticipat!</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281189</link>
+    <guid isPermaLink="false">CAS-0281189</guid>
+    <pubDate>Thu, 17 Dec 2026 06:02:24 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Cameră de supraveghere este orientată greșit sau defectă.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281188</link>
     <guid isPermaLink="false">CAS-0281188</guid>
@@ -567,45 +599,6 @@ Nu este prima data,persoana având 2 mașini cu nr B 04 EKE si B 05 EKE
 Atașez poze din zile diferite.
 Multumesc anticipat.
  Astept răspuns la rezolvarea acestei sesizări.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281132</link>
-    <guid isPermaLink="false">CAS-0281132</guid>
-    <pubDate>Wed, 16 Dec 2026 18:03:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZARE INCOMPLETA- LIPSA FOTO CONCLUDENTA PRIVIND AUTO RECLAMAT</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281131</link>
-    <guid isPermaLink="false">CAS-0281131</guid>
-    <pubDate>Wed, 16 Dec 2026 17:36:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 20
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281130</link>
-    <guid isPermaLink="false">CAS-0281130</guid>
-    <pubDate>Wed, 16 Dec 2026 17:31:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara! 
-Vă sesizez această problemă (recurenta).</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281129</link>
-    <guid isPermaLink="false">CAS-0281129</guid>
-    <pubDate>Wed, 16 Dec 2026 17:30:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina parcată pe trotuar
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>
