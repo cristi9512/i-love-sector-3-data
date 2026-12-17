@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T06:45:41.877Z",
-  "lastChange": "2026-12-17T06:45:41.877Z",
+  "lastRun": "2026-12-17T07:01:06.288Z",
+  "lastChange": "2026-12-17T07:01:06.288Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2731,
-    "added": 6,
-    "updated": 5,
+    "fetched": 2881,
+    "added": 7,
+    "updated": 0,
     "removed": 0,
-    "changes": 13
+    "changes": 0
   },
   "totals": {
-    "incidents": 51767,
-    "open": 1819,
+    "incidents": 51774,
+    "open": 1826,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T06:45:41.877Z",
+    "asOf": "2026-12-17T07:01:06.288Z",
     "days": 30,
-    "open": 1819,
+    "open": 1826,
     "total": 204,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 33,
+        "open": 34,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 122,
+        "open": 123,
         "n": 8
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 166,
+        "open": 168,
         "n": 11
       },
       "10": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 14,
+        "open": 15,
         "n": 2
       },
       "19": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 598,
+        "open": 600,
         "n": 2
       },
       "32": {
