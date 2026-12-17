@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T09:01:10.224Z",
-  "lastChange": "2026-12-17T09:01:10.224Z",
+  "lastRun": "2026-12-17T09:15:40.752Z",
+  "lastChange": "2026-12-17T09:15:40.752Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2584,
+    "fetched": 2404,
     "added": 1,
-    "updated": 1,
+    "updated": 2,
     "removed": 0,
-    "changes": 3
+    "changes": 6
   },
   "totals": {
-    "incidents": 51794,
-    "open": 1834,
+    "incidents": 51795,
+    "open": 1833,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T09:01:10.224Z",
+    "asOf": "2026-12-17T09:15:40.752Z",
     "days": 30,
-    "open": 1834,
-    "total": 205,
+    "open": 1833,
+    "total": 206,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -64,7 +64,7 @@
       "9": {
         "name": "Altele",
         "open": 168,
-        "n": 11
+        "n": 12
       },
       "10": {
         "name": "Străzi",
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 3,
+        "open": 2,
         "n": 0
       },
       "16": {
