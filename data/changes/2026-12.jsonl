@@ -11496,3 +11496,6 @@
 {"at":"2026-12-17T05:46:06.509Z","ticket":"CAS-0281066","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T05:46:06.509Z","ticket":"CAS-0281066","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-17T05:46:06.509Z","ticket":"CAS-0281066","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite a parasit locatia indicata."}
+{"at":"2026-12-17T06:01:05.487Z","ticket":"CAS-0281067","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T06:01:05.487Z","ticket":"CAS-0281067","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T06:01:05.487Z","ticket":"CAS-0281067","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor in locatia indicata,aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale."}
