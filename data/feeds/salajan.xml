@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281316</link>
+    <guid isPermaLink="false">CAS-0281316</guid>
+    <pubDate>Thu, 17 Dec 2026 15:44:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua! Toata saptamana, dupa ora 16, semafoarele au fost oprite. Va rog sa le remediati. Se creeaza zilnic un haos de nedescris. Multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281298</link>
     <guid isPermaLink="false">CAS-0281298</guid>
@@ -616,16 +624,6 @@ Răspuns: AUTO NU SE MAI AFLA IN LOCATIE</description>
     <description>Buna dimineata,
 
 Va aduc la cunostinta prin aceasta sesizare modul de parcare neregulamentara pe trotuar a 2 autoturisme care ingreuneaza circulatia pe trotuar, unul dintre ele, cel de culoare neagra, parcheaza frecvent in acest fel. Pentru cel de culoare neagra este a 3-a sesizare.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280731</link>
-    <guid isPermaLink="false">CAS-0280731</guid>
-    <pubDate>Tue, 15 Dec 2026 06:07:43 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Mașina abandonată fără numere pe trotuar. Theodor Pallady 7
-
-Răspuns: Trimis raspuns Având în vedere sesizarea nr. 466457/2026 înregistrată în cadrul Primăriei Sectorului 3 – Direcția Generală de Poliție Locală Sector 3, Serviciul Control Protecția Mediului, referitoare la un autoturism posibil abandonat în zona bd. Th. Pallady, vă comunicăm faptul că, în urma efectuării verificărilor, a fost identificat autoturismul marca Opel, fără plăcuțe de înmatriculare, acesta a fost înregistrat în evidența serviciului nostru, urmând procedura Lg. 421/2002, privind regimul juridic al vehiculelor fără stăpân sau abandonate pe terenuri aparținând domeniului public sau privat al statului ori al unităților administrativ-teritoriale. Cu stimă. Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>
