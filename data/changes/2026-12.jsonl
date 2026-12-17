@@ -11409,3 +11409,6 @@
 {"at":"2026-12-17T02:01:37.697Z","ticket":"CAS-0281125","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T02:01:37.697Z","ticket":"CAS-0281125","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-17T02:01:37.697Z","ticket":"CAS-0281125","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,auto a parasit locatia,au fost efectuate planse foto."}
+{"at":"2026-12-17T02:45:42.570Z","ticket":"CAS-0281166","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T02:45:42.570Z","ticket":"CAS-0281166","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-17T02:45:42.570Z","ticket":"CAS-0281166","field":"reply","from":"","to":"Nespecificat Registratura Au fost dispuse măsuri tehnico-administrative , ridicare autovehicul."}
