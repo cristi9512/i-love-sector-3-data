@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T11:45:50.552Z",
-  "lastChange": "2026-12-17T11:45:50.552Z",
+  "lastRun": "2026-12-17T12:01:11.048Z",
+  "lastChange": "2026-12-17T12:01:11.048Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2493,
-    "added": 4,
-    "updated": 2,
+    "fetched": 2501,
+    "added": 6,
+    "updated": 8,
     "removed": 0,
-    "changes": 6
+    "changes": 24
   },
   "totals": {
-    "incidents": 51822,
-    "open": 1846,
+    "incidents": 51828,
+    "open": 1844,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T11:45:50.552Z",
+    "asOf": "2026-12-17T12:01:11.048Z",
     "days": 30,
-    "open": 1846,
+    "open": 1844,
     "total": 207,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 43,
+        "open": 46,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 123,
+        "open": 121,
         "n": 8
       },
       "5": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 168,
+        "open": 167,
         "n": 12
       },
       "10": {
         "name": "Străzi",
-        "open": 258,
+        "open": 257,
         "n": 32
       },
       "11": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 151,
+        "open": 150,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 39,
+        "open": 38,
         "n": 0
       },
       "17": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 23,
+        "open": 21,
         "n": 2
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 608,
+        "open": 611,
         "n": 2
       },
       "32": {
