@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-17T19:30:59.421Z",
-  "lastChange": "2026-12-17T19:30:59.421Z",
+  "lastRun": "2026-12-17T19:44:06.091Z",
+  "lastChange": "2026-12-17T19:44:06.091Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2785,
+    "fetched": 2788,
     "added": 3,
     "updated": 2,
     "removed": 0,
-    "changes": 6
+    "changes": 4
   },
   "totals": {
-    "incidents": 51951,
-    "open": 1780,
+    "incidents": 51954,
+    "open": 1782,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T19:30:59.421Z",
+    "asOf": "2026-12-17T19:44:06.091Z",
     "days": 30,
-    "open": 1780,
-    "total": 185,
+    "open": 1782,
+    "total": 186,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 59,
+        "open": 60,
         "n": 7
       },
       "3": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 128,
+        "open": 129,
         "n": 1
       },
       "15": {
@@ -119,7 +119,7 @@
       "20": {
         "name": "Terenuri insalubre",
         "open": 19,
-        "n": 0
+        "n": 1
       },
       "21": {
         "name": "Reabilitare blocuri",

@@ -12197,3 +12197,7 @@
 {"at":"2026-12-17T19:30:59.421Z","ticket":"CAS-0281374","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T19:30:59.421Z","ticket":"CAS-0281374","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-17T19:30:59.421Z","ticket":"CAS-0281374","field":"reply","from":"","to":"Nespecificat Registratura \n21:21 Verificare sesizare infocet nr 471253/17.12.2026, poza neconcludenta cu tipul de par caj(nu se poate distinge daca auto reclamat este parcat pe un loc de parcare sistematizat) \nfara masuri."}
+{"at":"2026-12-17T19:44:06.091Z","ticket":"CAS-0281386","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-17T19:44:06.091Z","ticket":"CAS-0281379","field":"status","from":"O","to":"C"}
+{"at":"2026-12-17T19:44:06.091Z","ticket":"CAS-0281379","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-17T19:44:06.091Z","ticket":"CAS-0281379","field":"reply","from":"","to":"Nespecificat Registratura 21:25  Verificare sesizare infocet nr471268/17.12,2026 din str Gura Ialomitei 7 unde se recl\nama ca auto cu nr nu detine autorizatie de parcare nenominala .Ajunsi la fata locu\nlui orele 21:37, auto in cauza are platit tariful orar de parcare nenominal."}
