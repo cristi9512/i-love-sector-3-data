@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281292</link>
+    <guid isPermaLink="false">CAS-0281292</guid>
+    <pubDate>Thu, 17 Dec 2026 14:09:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina care staționează neregulamentar în blocând accesul la un loc de parcare nenominal.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281287</link>
     <guid isPermaLink="false">CAS-0281287</guid>
@@ -618,14 +626,6 @@ Va multumesc1</description>
     <pubDate>Tue, 15 Dec 2026 11:16:01 GMT</pubDate>
     <category>Străzi</category>
     <description>Vă rog să aduceți la nivelul carosabilului această gură de vizitare a canalului</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280751</link>
-    <guid isPermaLink="false">CAS-0280751</guid>
-    <pubDate>Tue, 15 Dec 2026 07:36:49 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>amplasare deficitară de tomberoane care blochează aliniamentul imaginar al trotuarului în intersectie și continuitate acestuia. în această situație, pietonii sunt obligați să meargă pe carosabil</description>
   </item>
 </channel>
 </rss>
