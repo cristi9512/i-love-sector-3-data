@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281187</link>
+    <guid isPermaLink="false">CAS-0281187</guid>
+    <pubDate>Thu, 17 Dec 2026 05:27:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281186</link>
+    <guid isPermaLink="false">CAS-0281186</guid>
+    <pubDate>Thu, 17 Dec 2026 05:27:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281185</link>
+    <guid isPermaLink="false">CAS-0281185</guid>
+    <pubDate>Thu, 17 Dec 2026 05:19:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturisme parcate neregulamentar care incurca accesul la parcarea de resedinta</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281184</link>
     <guid isPermaLink="false">CAS-0281184</guid>
@@ -584,34 +608,6 @@ Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Lipsă poză.O seară bună.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281127</link>
-    <guid isPermaLink="false">CAS-0281127</guid>
-    <pubDate>Wed, 16 Dec 2026 17:24:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>locurile de parcare ale persoanelor cu dizabilitate sunt mereu ocupate neregulamentar. parcarea mega image dristor.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281126</link>
-    <guid isPermaLink="false">CAS-0281126</guid>
-    <pubDate>Wed, 16 Dec 2026 17:24:03 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Va rog sa eliberati intersectia, se parcheaza neregulamentar si nu exista vizibilitate.
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281125</link>
-    <guid isPermaLink="false">CAS-0281125</guid>
-    <pubDate>Wed, 16 Dec 2026 17:23:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>in fiecare zi, 24/7. luam masuri? multumesc.
-
-Răspuns: Verificare,constatare,auto a parasit locatia,au fost efectuate planse foto.</description>
   </item>
 </channel>
 </rss>

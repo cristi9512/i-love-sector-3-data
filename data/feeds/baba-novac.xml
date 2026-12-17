@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281187</link>
+    <guid isPermaLink="false">CAS-0281187</guid>
+    <pubDate>Thu, 17 Dec 2026 05:27:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281186</link>
+    <guid isPermaLink="false">CAS-0281186</guid>
+    <pubDate>Thu, 17 Dec 2026 05:27:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281179</link>
     <guid isPermaLink="false">CAS-0281179</guid>
@@ -599,24 +615,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280783</link>
-    <guid isPermaLink="false">CAS-0280783</guid>
-    <pubDate>Tue, 15 Dec 2026 11:12:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-1, precum și pentru zonele A-5,B-2,B-4,
-
-Răspuns: AUTOTURISMUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE DE PARCARE PE LOC NOMINAL IN ZONA B-1 SI ZONELE ADIACENTE . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280761</link>
-    <guid isPermaLink="false">CAS-0280761</guid>
-    <pubDate>Tue, 15 Dec 2026 09:11:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B287DIO restrictioneaza vizibilitatea in dreptul trecerii de pietoni. este parcată acolo de peste o lună.</description>
   </item>
 </channel>
 </rss>

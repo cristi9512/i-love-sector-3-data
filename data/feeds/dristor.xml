@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281185</link>
+    <guid isPermaLink="false">CAS-0281185</guid>
+    <pubDate>Thu, 17 Dec 2026 05:19:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturisme parcate neregulamentar care incurca accesul la parcarea de resedinta</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281168</link>
     <guid isPermaLink="false">CAS-0281168</guid>
@@ -148,20 +156,26 @@ Răspuns: Au fost luate masuri pentri identificarea soferilor si sanctionarea lo
 Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281061</link>
     <guid isPermaLink="false">CAS-0281061</guid>
     <pubDate>Wed, 16 Dec 2026 12:53:02 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281060</link>
     <guid isPermaLink="false">CAS-0281060</guid>
     <pubDate>Wed, 16 Dec 2026 12:52:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturimsul reclamat a parasit locatia.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
@@ -606,14 +620,6 @@ Răspuns: BUNA ZIUA , AJUNSI LA FATA LOCULUI CELE SESIZATE SE CONFIRMA ,CONTRAR 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: la momentul verificarii,auto in cauza,nu se afla in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280412</link>
-    <guid isPermaLink="false">CAS-0280412</guid>
-    <pubDate>Sun, 13 Dec 2026 17:25:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar</description>
   </item>
 </channel>
 </rss>
