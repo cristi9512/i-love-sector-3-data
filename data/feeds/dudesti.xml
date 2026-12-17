@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281361</link>
+    <guid isPermaLink="false">CAS-0281361</guid>
+    <pubDate>Thu, 17 Dec 2026 17:42:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 49</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281360</link>
+    <guid isPermaLink="false">CAS-0281360</guid>
+    <pubDate>Thu, 17 Dec 2026 17:41:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281359</link>
+    <guid isPermaLink="false">CAS-0281359</guid>
+    <pubDate>Thu, 17 Dec 2026 17:38:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281355</link>
     <guid isPermaLink="false">CAS-0281355</guid>
@@ -14,12 +38,15 @@
     <description>Parcare neregulametara</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281352</link>
     <guid isPermaLink="false">CAS-0281352</guid>
     <pubDate>Thu, 17 Dec 2026 17:22:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA.
+AUTOTURISMUL RECLAMAT NU ESTE PARCAT PE LOC NENOMINAL.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
@@ -552,34 +579,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <pubDate>Sun, 13 Dec 2026 17:42:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Vă sesizez o parcare neregulamentară TL 05 FBY blocând accesul pietonilor pe trotuar în special cei cu cărucioare str.Breaza bloc V15.  Au mai fost sesizări în acest sens.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280410</link>
-    <guid isPermaLink="false">CAS-0280410</guid>
-    <pubDate>Sun, 13 Dec 2026 17:13:29 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>In spatele blocurilor j5, j4 de pe Lucian Blaga nu se face curat deloc nici la pubele mari de gunoi cât nici în spatele blocurilor unde sunt spații verzi pline de mizerie pungi etc
-
-Răspuns: Trimis raspuns Transmis spre solutionare </description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280408</link>
-    <guid isPermaLink="false">CAS-0280408</guid>
-    <pubDate>Sun, 13 Dec 2026 17:09:57 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>​Bună ziua! Semnalez că pe trotuar este montată o protecție (canal de cablu), fixată direct pe pavaj de la poartă până la bordură, cel mai probabil pentru încărcarea unei mașini. Ocupă fără drept domeniul public și încurcă pietonii, existând riscul ca oamenii să se împiedice. Vă rog să verificați și să dispuneți demontarea ei. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280387</link>
-    <guid isPermaLink="false">CAS-0280387</guid>
-    <pubDate>Sun, 13 Dec 2026 15:56:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>

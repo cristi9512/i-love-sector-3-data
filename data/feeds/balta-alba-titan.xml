@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281358</link>
+    <guid isPermaLink="false">CAS-0281358</guid>
+    <pubDate>Thu, 17 Dec 2026 17:36:32 GMT</pubDate>
+    <category>Străzi</category>
+    <description>locul de parcare cu numărul 24 cod parcare 3595 este ocupat de alta mașină cu număr de înmatriculare B411ELF ,nu are numărul în geam sa pot sa îl sun ,locul de parcare s-a făcut pentru persona cu dizabilități dar jos scrie B13,din data de 15.12.2026 este alocat pentru persoana cu dizabilități</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281347</link>
     <guid isPermaLink="false">CAS-0281347</guid>
@@ -24,13 +32,15 @@
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281344</link>
     <guid isPermaLink="false">CAS-0281344</guid>
     <pubDate>Thu, 17 Dec 2026 16:55:53 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Bună seara! În parcul Titanel de câteva ore se dau petarde încontinuu. Ar fi minunat să se facă ceva bani la buget din amenzile celor care fac asta. 
-Mulțumesc!</description>
+Mulțumesc!
+
+Răspuns: sesizarea dvs nu se confirma</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -569,14 +579,6 @@ Directia Generala de Salubritate Sector 3. </description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280705</link>
-    <guid isPermaLink="false">CAS-0280705</guid>
-    <pubDate>Mon, 14 Dec 2026 20:37:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>nu se poate intra in parcare</description>
   </item>
 </channel>
 </rss>
