@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-17T20:31:01.313Z",
-  "lastChange": "2026-12-17T20:31:01.313Z",
+  "lastRun": "2026-12-17T20:45:48.655Z",
+  "lastChange": "2026-12-17T20:45:48.655Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2785,
+    "fetched": 2861,
     "added": 2,
-    "updated": 0,
+    "updated": 3,
     "removed": 0,
-    "changes": 0
+    "changes": 7
   },
   "totals": {
-    "incidents": 51961,
+    "incidents": 51963,
     "open": 1784,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-17T20:31:01.313Z",
+    "asOf": "2026-12-17T20:45:48.655Z",
     "days": 30,
     "open": 1784,
-    "total": 186,
+    "total": 187,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 59,
+        "open": 57,
         "n": 7
       },
       "3": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 159,
+        "open": 160,
         "n": 7
       },
       "10": {
@@ -74,7 +74,7 @@
       "11": {
         "name": "Parcuri",
         "open": 37,
-        "n": 1
+        "n": 2
       },
       "12": {
         "name": "Trasare parcare",
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 622,
+        "open": 623,
         "n": 2
       },
       "32": {
