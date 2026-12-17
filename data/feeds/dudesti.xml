@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281236</link>
+    <guid isPermaLink="false">CAS-0281236</guid>
+    <pubDate>Thu, 17 Dec 2026 09:40:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 389 MDT pe trotuar forțând pietonii să circule pe carosabil cu posibile accidente rutiere aleea Blăjel imobil 9B.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281203</link>
     <guid isPermaLink="false">CAS-0281203</guid>
@@ -573,16 +581,6 @@ Răspuns: LA MOMENTUL VERIFICARII,AUTO IN CAUZA,NU SE AFLA IN LOCATIE</descripti
     <pubDate>Sun, 13 Dec 2026 11:49:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Vă sesizez o parcare neregulamentară B 967 NYK pe loc marcat la sol ca fiind Oprire interzisă str.Agatha Bârsescu bloc V16-V17.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280294</link>
-    <guid isPermaLink="false">CAS-0280294</guid>
-    <pubDate>Sun, 13 Dec 2026 11:47:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: FOTO NECLONCLUDENTE</description>
   </item>
 </channel>
 </rss>
