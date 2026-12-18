@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281417</link>
+    <guid isPermaLink="false">CAS-0281417</guid>
+    <pubDate>Fri, 18 Dec 2026 03:40:28 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281416</link>
     <guid isPermaLink="false">CAS-0281416</guid>
@@ -86,12 +94,14 @@ Iar motocicletele sunt parcate pe trotuar la blocul V41,nicidecum în locuri de 
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESSIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281408</link>
     <guid isPermaLink="false">CAS-0281408</guid>
     <pubDate>Thu, 17 Dec 2026 21:32:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>zilnic masini parcate pe TOT trotuarul. pietonii trebuie sa mearga pe carosabil sau sa traverseze ilegal</description>
+    <description>zilnic masini parcate pe TOT trotuarul. pietonii trebuie sa mearga pe carosabil sau sa traverseze ilegal
+
+Răspuns: Verificare,constatare,au fost aplicate 2 înstiintări.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
@@ -571,18 +581,6 @@ Răspuns: Ajunsi la fata locului am constatat ca B 750 KIM ocupa fara drept un l
     <description>Am primit o instiintare de plata pe numele Stefan Antonia Carmen, pe adresa imobilului din proprietatea mea Str Fiziecienilor nr 9, bl D4A, ap 76. - rol 1249728.
 Mentionez ca nu cunosc aceasta persoana si doresc sa afluu cum e posibil acest lucru. Va rog sa remediati situatia si sa nu mai apara acest impozit inregistrat pe adresa mea.
 Multumesc.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281356</link>
-    <guid isPermaLink="false">CAS-0281356</guid>
-    <pubDate>Thu, 17 Dec 2026 17:30:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA,
-PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ,
-TREBUIE SĂ TRIMITEȚI O FOTOGRAFIE DIN CARE SĂ REIASĂ TRASAREA LOCULUI DE PARCARE.</description>
   </item>
 </channel>
 </rss>

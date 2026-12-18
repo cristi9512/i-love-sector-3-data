@@ -12350,3 +12350,6 @@
 {"at":"2026-12-18T03:15:47.313Z","ticket":"CAS-0281416","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T03:15:47.313Z","ticket":"CAS-0281416","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-18T03:15:47.313Z","ticket":"CAS-0281416","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA PERSOANA NU SE AFLA IN ZONA INDICATA. SESIZAREA A FOST DIRECTIONATA CATRE DEPARTAMENTUL COMPETENT IN VEDEREA SALUBRIZARII"}
+{"at":"2026-12-18T03:45:47.139Z","ticket":"CAS-0281408","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T03:45:47.139Z","ticket":"CAS-0281408","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T03:45:47.139Z","ticket":"CAS-0281408","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,au fost aplicate 2 înstiintări."}
