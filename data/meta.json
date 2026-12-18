@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T21:30:55.929Z",
-  "lastChange": "2026-12-18T21:30:55.929Z",
+  "lastRun": "2026-12-18T21:45:45.667Z",
+  "lastChange": "2026-12-18T21:45:45.667Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2801,
+    "fetched": 2577,
     "added": 2,
-    "updated": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 6
+    "changes": 0
   },
   "totals": {
-    "incidents": 52215,
-    "open": 1801,
+    "incidents": 52217,
+    "open": 1803,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T21:30:55.929Z",
+    "asOf": "2026-12-18T21:45:45.667Z",
     "days": 30,
-    "open": 1801,
+    "open": 1803,
     "total": 188,
     "byCategory": {
       "2": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 38,
+        "open": 39,
         "n": 4
       },
       "9": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 13,
+        "open": 14,
         "n": 2
       },
       "19": {
