@@ -6,6 +6,33 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281538</link>
+    <guid isPermaLink="false">CAS-0281538</guid>
+    <pubDate>Fri, 18 Dec 2026 13:29:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281537</link>
+    <guid isPermaLink="false">CAS-0281537</guid>
+    <pubDate>Fri, 18 Dec 2026 13:17:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281536</link>
+    <guid isPermaLink="false">CAS-0281536</guid>
+    <pubDate>Fri, 18 Dec 2026 13:15:55 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Va aduc la cunostinta prezenta unui autovehicul abandonat de cel putin 1 an pe trotuarul blocului de pe Florescu Ion 2, la adresa Strada Cavafii Vechi, nr. 1, Sector 3, Bucuresti. Autovehiculul pare stationat de mult timp, prezentand praf si vegetatie acumulate, precum si pamant/frunze pe parbriz, blocand locuri de parcare.
+Aceasta situatie ocupa inutil domeniul public si un loc de parcare ce ar putea fi folosit de alti cetateni, incalcand OUG nr. 195/2002, art. 73 privind interdictia abandonarii vehiculelor pe domeniul public.
+
+Va solicit sa efectuati verificarile necesare pentru identificarea proprietarului si ridicarea autovehiculului abandonat de pe domeniul public.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281535</link>
     <guid isPermaLink="false">CAS-0281535</guid>
@@ -511,43 +538,6 @@ Răspuns: Am preluat si verificat sesizarea dumneavoastra . Autoturismul in cauz
     <pubDate>Fri, 18 Dec 2026 09:42:56 GMT</pubDate>
     <category>Altele</category>
     <description>Nu se asteapta la rand sa faci stanga pe st.Victor Brauner si masini forteaza de pe banda 3 incurcamd circulatia; chiar si cat e politia dimineata in intersectie mai sunt unii lasati in timp ce prostii asteapta ca cineva sa respecte legile</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281478</link>
-    <guid isPermaLink="false">CAS-0281478</guid>
-    <pubDate>Fri, 18 Dec 2026 09:30:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar ocupat de masini visavis de kta market</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281477</link>
-    <guid isPermaLink="false">CAS-0281477</guid>
-    <pubDate>Fri, 18 Dec 2026 09:29:07 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Bună ziua,
-
-Vă aduc la cunoștință faptul că în zona în care locuiesc se resimte un miros extrem de puternic și persistent de fum și plastic ars.
-
-Mirosul este foarte neplăcut, afectează calitatea aerului și îmi provoacă disconfort, agravând problemele respiratorii și afectându-mi starea de sănătate.
-
-Vă rog să dispuneți verificări urgente pentru identificarea sursei acestui miros și să luați măsurile necesare pentru remedierea situației, astfel încât să fie asigurat un mediu sănătos și sigur pentru locuitorii din zonă.
-
-Vă mulțumesc pentru sprijin și aștept un răspuns cu privire la măsurile întreprinse.
-
-Cu stimă,
-Geanina</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281476</link>
-    <guid isPermaLink="false">CAS-0281476</guid>
-    <pubDate>Fri, 18 Dec 2026 09:28:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar
-
-Răspuns: se confirma, am aplicat doua somatii</description>
   </item>
 </channel>
 </rss>
