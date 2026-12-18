@@ -6,12 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281414</link>
+    <guid isPermaLink="false">CAS-0281414</guid>
+    <pubDate>Thu, 17 Dec 2026 23:51:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blochează calea de acces în bloc,nu este prima oară.
+Nici nu sunt locatari măcar ai blocului.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281413</link>
     <guid isPermaLink="false">CAS-0281413</guid>
     <pubDate>Thu, 17 Dec 2026 23:05:18 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
@@ -544,17 +555,6 @@ TREBUIE SĂ TRIMITEȚI O FOTOGRAFIE DIN CARE SĂ REIASĂ TRASAREA LOCULUI DE PAR
     <pubDate>Thu, 17 Dec 2026 17:27:22 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281353</link>
-    <guid isPermaLink="false">CAS-0281353</guid>
-    <pubDate>Thu, 17 Dec 2026 17:23:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: bună seara,
-vă rog să trimiteti o fotografie elocventă pentru a prelua și verifica sesizarea dumneavoastră.</description>
   </item>
 </channel>
 </rss>

@@ -12290,3 +12290,6 @@
 {"at":"2026-12-17T23:45:42.982Z","ticket":"CAS-0281212","field":"status","from":"O","to":"C"}
 {"at":"2026-12-17T23:45:42.982Z","ticket":"CAS-0281212","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-17T23:45:42.982Z","ticket":"CAS-0281212","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
+{"at":"2026-12-18T00:01:30.284Z","ticket":"CAS-0281413","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T00:01:30.284Z","ticket":"CAS-0281413","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T00:01:30.284Z","ticket":"CAS-0281413","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M."}
