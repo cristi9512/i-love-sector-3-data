@@ -12860,3 +12860,12 @@
 {"at":"2026-12-18T17:31:01.824Z","ticket":"CAS-0281486","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T17:31:01.824Z","ticket":"CAS-0281486","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T17:31:01.824Z","ticket":"CAS-0281486","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARILOR IN LOCATIE,AUTO NU A FOST IDENTIFICAT."}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281578","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281578","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281578","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturimsul reclamat a parasit locatia."}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281543","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281543","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281543","field":"reply","from":"","to":"Nespecificat Registratura bună seara,\nautotursmul reclamat la momentul verificării nu se afla in locatia indicata."}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281589","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281589","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T17:42:30.685Z","ticket":"CAS-0281589","field":"reply","from":"","to":"Nespecificat Registratura LIPSA FOTOGRAFIR NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CATE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE MARCAJ."}
