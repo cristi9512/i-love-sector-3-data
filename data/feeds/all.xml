@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281449</link>
+    <guid isPermaLink="false">CAS-0281449</guid>
+    <pubDate>Fri, 18 Dec 2026 07:10:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281448</link>
+    <guid isPermaLink="false">CAS-0281448</guid>
+    <pubDate>Fri, 18 Dec 2026 07:05:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate in drum</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281447</link>
     <guid isPermaLink="false">CAS-0281447</guid>
     <pubDate>Fri, 18 Dec 2026 06:59:17 GMT</pubDate>
@@ -61,12 +77,14 @@ Str. Voroneț nr.12, Bl. D7. in spatele blocului.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Comerț stradal neautorizat · În lucru · Sălăjan</title>
+    <title>Comerț stradal neautorizat · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281441</link>
     <guid isPermaLink="false">CAS-0281441</guid>
     <pubDate>Fri, 18 Dec 2026 06:34:09 GMT</pubDate>
     <category>Comerț stradal neautorizat</category>
-    <description>la gura de metrou Nicolae Grigorescu , intrarea/iesirea Lotrioara</description>
+    <description>la gura de metrou Nicolae Grigorescu , intrarea/iesirea Lotrioara
+
+Răspuns: - la fata locului , sesizarea se confirma / s-au luat masurile legale in speta .</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -256,12 +274,14 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
 Vă mulțumim! </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281419</link>
     <guid isPermaLink="false">CAS-0281419</guid>
     <pubDate>Fri, 18 Dec 2026 04:40:14 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat si verificat sesizarea dumneavoastra. La fata locului s-a prezentat conducatorul auto . Acesta a fost legitimat si sanctionat conform HCLS3 346/2022 M12 si locul de parcare a fost eliberat.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -545,24 +565,6 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI
     <pubDate>Thu, 17 Dec 2026 19:46:00 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>stationat in afara locurilor de parcare pe coltul unei intersecții de iesire din parcare</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281389</link>
-    <guid isPermaLink="false">CAS-0281389</guid>
-    <pubDate>Thu, 17 Dec 2026 19:38:48 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>In fata blocului m23 sc1 , copacii necesita toaletare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281388</link>
-    <guid isPermaLink="false">CAS-0281388</guid>
-    <pubDate>Thu, 17 Dec 2026 19:34:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 15
-
-Răspuns: PENTRU VERIFICAREA UNEI SESIZARI PRIVIND OCUPAREA UNUI LOC DE PARCARE NENOMINAL ESTE NECESAR SA ATASATI O FOTOGRAFIE CONCLUDENTA DIN CARE SA REIASA TIPUL DE PARCAJ SI AUTOTURISMUL LA CARE FACETI REFERIRE . </description>
   </item>
 </channel>
 </rss>
