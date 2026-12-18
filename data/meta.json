@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T11:24:54.158Z",
-  "lastChange": "2026-12-18T11:24:54.158Z",
+  "lastRun": "2026-12-18T11:31:00.452Z",
+  "lastChange": "2026-12-18T11:31:00.452Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2323,
-    "added": 2,
+    "fetched": 2657,
+    "added": 7,
     "updated": 1,
     "removed": 0,
-    "changes": 3
+    "changes": 1
   },
   "totals": {
-    "incidents": 52070,
-    "open": 1800,
+    "incidents": 52077,
+    "open": 1807,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T11:24:54.158Z",
+    "asOf": "2026-12-18T11:31:00.452Z",
     "days": 30,
-    "open": 1800,
+    "open": 1807,
     "total": 191,
     "byCategory": {
       "2": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 14,
+        "open": 15,
         "n": 0
       },
       "13": {
@@ -113,12 +113,12 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 20,
+        "open": 21,
         "n": 1
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 644,
+        "open": 648,
         "n": 2
       },
       "32": {
