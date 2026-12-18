@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281494</link>
+    <guid isPermaLink="false">CAS-0281494</guid>
+    <pubDate>Fri, 18 Dec 2026 10:23:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 311 ASX pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281492</link>
+    <guid isPermaLink="false">CAS-0281492</guid>
+    <pubDate>Fri, 18 Dec 2026 10:21:38 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>de foarte mult timp curierii sau conducătorii moto intra și circula cu viteză pe trotuarul pietonal. va rog sa patrulați mai des și să aplicați amenzi.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281488</link>
     <guid isPermaLink="false">CAS-0281488</guid>
@@ -563,25 +579,6 @@ Răspuns: AUTO LA CARE SE FACE REFERIRE NU MAI ESTE IN LOCATIE</description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTO LA CARE SE FACE REFERIRE NU MAI ESTE IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280621</link>
-    <guid isPermaLink="false">CAS-0280621</guid>
-    <pubDate>Mon, 14 Dec 2026 16:21:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO LA CARE SE FACE REFERIRE NU MAI ESTE IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280615</link>
-    <guid isPermaLink="false">CAS-0280615</guid>
-    <pubDate>Mon, 14 Dec 2026 15:53:52 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Doresc să sesizez faptul că deșeurile menajere de la adresa Intrarea Aniversării nr. 41 nu au mai fost ridicate de aproximativ 3 săptămâni. Până acum, gunoiul era colectat periodic de mașina serviciului de salubritate, însă de atunci nu a mai venit nimeni.
-În prezent, toate cele trei pubele sunt pline până la refuz, iar numeroși saci de gunoi s-au adunat pe jos, în parcarea din curtea blocului, ocupând inclusiv locuri de parcare. Situația creează un risc real pentru sănătatea publică (mirosuri, apariția șobolanilor și a altor dăunători), mai ales că este vorba de o clădire cu dublă destinație: o parte birouri și o parte locuințe.</description>
   </item>
 </channel>
 </rss>
