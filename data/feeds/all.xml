@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Gurilor</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281473</link>
+    <guid isPermaLink="false">CAS-0281473</guid>
+    <pubDate>Fri, 18 Dec 2026 09:04:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281472</link>
+    <guid isPermaLink="false">CAS-0281472</guid>
+    <pubDate>Fri, 18 Dec 2026 09:04:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281471</link>
+    <guid isPermaLink="false">CAS-0281471</guid>
+    <pubDate>Fri, 18 Dec 2026 09:01:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare neregulamentara zilnica in curba, blocheaza vizibilitatea si creeaza pericol de accident</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281470</link>
     <guid isPermaLink="false">CAS-0281470</guid>
     <pubDate>Fri, 18 Dec 2026 09:00:23 GMT</pubDate>
@@ -97,12 +121,15 @@ Va rog sa verificati daca este necesara aceasta frecventa si sa cereti firmei de
 Multumesc.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281456</link>
     <guid isPermaLink="false">CAS-0281456</guid>
     <pubDate>Fri, 18 Dec 2026 07:57:28 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință. Totodata lipseste si adresa unde se afla autoturismul reclamat.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -248,20 +275,32 @@ Vă mulțumim!</description>
 Răspuns: - la fata locului , sesizarea se confirma / s-au luat masurile legale in speta .</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281440</link>
     <guid isPermaLink="false">CAS-0281440</guid>
     <pubDate>Fri, 18 Dec 2026 06:28:56 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Bună ziua,
+Sesizarea Dvs. a fost verificată la ora 10:52, autoturismul la care faceți referire a fost găsit in locația indicată,au fost luate măsurile legale care se impun.
+
+O zi bună!
+</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281439</link>
     <guid isPermaLink="false">CAS-0281439</guid>
     <pubDate>Fri, 18 Dec 2026 06:28:25 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Bună ziua,
+Sesizarea Dvs. a fost verificată la ora 10:52, autoturismul la care faceți referire a fost găsit in locația indicată,au fost luate măsurile legale care se impun.
+
+O zi bună!
+</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
@@ -531,37 +570,6 @@ Răspuns: NUMARUL DE INMATRICULARE DIN SESIZARE NU CORESPUNDE CU NUMARUL DE INMA
     <pubDate>Thu, 17 Dec 2026 22:42:12 GMT</pubDate>
     <category>Altele</category>
     <description>Iluminat public nefuncțional</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281410</link>
-    <guid isPermaLink="false">CAS-0281410</guid>
-    <pubDate>Thu, 17 Dec 2026 21:59:58 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Reparare trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281409</link>
-    <guid isPermaLink="false">CAS-0281409</guid>
-    <pubDate>Thu, 17 Dec 2026 21:43:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Dinou un autoturism ocupă locul de parcare MOTO. 
-Măcar a avut bunul simț sa lase accesul liber în bloc.
-Cu siguranță nu a plătit nici el parcarea.
-Iar motocicletele sunt parcate pe trotuar la blocul V41,nicidecum în locuri de parcare cu taxă!
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESSIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281408</link>
-    <guid isPermaLink="false">CAS-0281408</guid>
-    <pubDate>Thu, 17 Dec 2026 21:32:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>zilnic masini parcate pe TOT trotuarul. pietonii trebuie sa mearga pe carosabil sau sa traverseze ilegal
-
-Răspuns: Verificare,constatare,au fost aplicate 2 înstiintări.</description>
   </item>
 </channel>
 </rss>
