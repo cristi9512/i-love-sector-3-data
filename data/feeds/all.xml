@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281466</link>
+    <guid isPermaLink="false">CAS-0281466</guid>
+    <pubDate>Fri, 18 Dec 2026 08:44:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar in timpul programului de lucru al institutiei publice</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281465</link>
+    <guid isPermaLink="false">CAS-0281465</guid>
+    <pubDate>Fri, 18 Dec 2026 08:40:55 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pentru dep Circulatie. Rog luati masuri pentru acest autoturism parcat de luni bune pe o suprafata care nu este loc de parcare, astfel limitand vizibilitatea la iesirea din parcare din spatele blocului de pe Calea Vitan 108 si punand viata in pericol a celor aflati regulamentar in circulatie.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281464</link>
+    <guid isPermaLink="false">CAS-0281464</guid>
+    <pubDate>Fri, 18 Dec 2026 08:36:00 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Lipsa panouri de preselectare benzi</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281463</link>
     <guid isPermaLink="false">CAS-0281463</guid>
     <pubDate>Fri, 18 Dec 2026 08:30:17 GMT</pubDate>
@@ -14,7 +38,7 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281462</link>
     <guid isPermaLink="false">CAS-0281462</guid>
     <pubDate>Fri, 18 Dec 2026 08:29:25 GMT</pubDate>
@@ -307,14 +331,16 @@ Va aduc la cunostinta o parcare neregulamentara pe trotuar .</description>
     <description>trecere de pietoni pentru siguranța mașinilor nu a copiilor care merg la grădiniță</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281427</link>
     <guid isPermaLink="false">CAS-0281427</guid>
     <pubDate>Fri, 18 Dec 2026 05:58:05 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Bună dimineața,
 sesizez aceeași problemă că și ieri dimineață pe Ion Minulescu. Aceleași 10 mașini care staționează neregulamentar pe banda de mers înspre Timpuri Noi. Acest fapt, nu se întâmplă de ieri, ci de câteva săptămâni, iar în lipsă de măsuri, vor continua la fel.
-Mulțumesc anticipat!</description>
+Mulțumesc anticipat!
+
+Răspuns: zona sesizata este ibera , din locatie au fost ridicate sase auto .</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
@@ -541,36 +567,6 @@ Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se
     <pubDate>Thu, 17 Dec 2026 21:29:37 GMT</pubDate>
     <category>Străzi</category>
     <description>Gropi apărute pe banda 3 aproape de intersecția cu pasajul Mihai Bravu.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281403</link>
-    <guid isPermaLink="false">CAS-0281403</guid>
-    <pubDate>Thu, 17 Dec 2026 21:26:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu a mai fost depistat în locație.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281402</link>
-    <guid isPermaLink="false">CAS-0281402</guid>
-    <pubDate>Thu, 17 Dec 2026 21:11:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281401</link>
-    <guid isPermaLink="false">CAS-0281401</guid>
-    <pubDate>Thu, 17 Dec 2026 21:00:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO RECLAMAT NU SE AFLA IN LOCATIE IN MOMENTUL VERIFICARII</description>
   </item>
 </channel>
 </rss>

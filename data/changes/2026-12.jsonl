@@ -12438,3 +12438,8 @@
 {"at":"2026-12-18T08:31:13.911Z","ticket":"CAS-0262373","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T08:31:13.911Z","ticket":"CAS-0262373","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-18T08:31:13.911Z","ticket":"CAS-0262373","field":"reply","from":"","to":"Trimis raspuns e-mail Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-18T08:45:47.883Z","ticket":"CAS-0281462","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-18T08:45:47.883Z","ticket":"CAS-0281463","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-18T08:45:47.883Z","ticket":"CAS-0281427","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T08:45:47.883Z","ticket":"CAS-0281427","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T08:45:47.883Z","ticket":"CAS-0281427","field":"reply","from":"","to":"Nespecificat Registratura zona sesizata este ibera , din locatie au fost ridicate sase auto ."}
