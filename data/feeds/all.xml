@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281506</link>
+    <guid isPermaLink="false">CAS-0281506</guid>
+    <pubDate>Fri, 18 Dec 2026 11:06:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Intersectia asta arata mai rau ca traficul din Asia foarte saraca, in Bangladesh arata mai bine. Aveti avize de la Rutiera de 5-6 ani aici sa faceti o trecere, sa puneti stalpisori, sa ai pe unde merge. Macar mergeti zilnic si amendati daca altceva nu sunteti in stare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281505</link>
     <guid isPermaLink="false">CAS-0281505</guid>
@@ -48,12 +56,14 @@
 Răspuns: BUNA ZIUA,AGENTII AU VERIFICAT LOCATIA ,AUTO A FOST GASIT.SAU INTOCMIT DOCUMENTELE CONFORM HCLS 3 346/22</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281500</link>
     <guid isPermaLink="false">CAS-0281500</guid>
     <pubDate>Fri, 18 Dec 2026 10:37:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA ZIUA ATI COMUNICAT NU NUMAR DE INMATICULARE GRESIT</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
@@ -554,16 +564,6 @@ Deși au mai fost formulate sesizări și dispuse măsuri, acestea nu au avut ef
 
 Vă solicit dispunerea unor măsuri eficiente, care să conducă la respectarea marcajelor și la menținerea permanentă a accesului liber la ghenă, nu doar la remedierea temporară a situației.
 Anexez fotografii justificative.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281443</link>
-    <guid isPermaLink="false">CAS-0281443</guid>
-    <pubDate>Fri, 18 Dec 2026 06:41:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>7 mașini parcate neregulamentar in dreptul semnului de parcare interzisa!
-Din cauza lor ne chinuim sa intram si sa ieșim din parcarea platita la Primarie.
-Str. Voroneț nr.12, Bl. D7. in spatele blocului.</description>
   </item>
 </channel>
 </rss>
