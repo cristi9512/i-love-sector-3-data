@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281665</link>
+    <guid isPermaLink="false">CAS-0281665</guid>
+    <pubDate>Fri, 18 Dec 2026 23:19:29 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,este a treia solicitare pe care o fac ... chiar nu se poate remedia panta din față intrării în imobil ?</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281664</link>
     <guid isPermaLink="false">CAS-0281664</guid>
@@ -170,12 +178,14 @@ Data: 18.12.2026
 Semnătura: MARGINE SERBAN</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281657</link>
     <guid isPermaLink="false">CAS-0281657</guid>
     <pubDate>Fri, 18 Dec 2026 21:46:45 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Este un tip aici de vreo 30Ani cu geaca de piele și cu o trotineta manuala de copii mici :/ face rap și tipa cuvinte vulgare, mi a tulburat liniștea în timp ce așteptam pe băncuță o comandă da.</description>
+    <description>Este un tip aici de vreo 30Ani cu geaca de piele și cu o trotineta manuala de copii mici :/ face rap și tipa cuvinte vulgare, mi a tulburat liniștea în timp ce așteptam pe băncuță o comandă da.
+
+Răspuns: In urma verificarilor in locatie persoana la care se face referire in sesizare nu a fost gasita.</description>
   </item>
   <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
@@ -679,12 +689,15 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intoc
     <description>nu am loc sa trec cu masina de ei</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281623</link>
     <guid isPermaLink="false">CAS-0281623</guid>
     <pubDate>Fri, 18 Dec 2026 19:34:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 01:08 Verificare sesizare infocet nr 472683/18.12.2026 din str Marin Pazon nr 2 unde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala. Ajunsi la fata locului orele 01:10, auto in cauza nu amai fost identificat in locatia reclamata.
+Va multumesc!</description>
   </item>
   <item>
     <title>Altele · În lucru · Sălăjan</title>
@@ -857,14 +870,6 @@ Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehic
     <pubDate>Fri, 18 Dec 2026 17:49:53 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Se da cu vopsea pe C3</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281604</link>
-    <guid isPermaLink="false">CAS-0281604</guid>
-    <pubDate>Fri, 18 Dec 2026 17:47:49 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Se tot dă cu vopsea pe C3</description>
   </item>
 </channel>
 </rss>
