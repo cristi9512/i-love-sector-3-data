@@ -12822,3 +12822,10 @@
 {"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR IN LOCATIE ,LA SOL NU SE VEDE MARCAJUL DE CULOARE GALBEN B-5, CA NENOMINAL.SE VA ANUNTA SERVICIUL PARCARI PT REMEDIERE."}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281564","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281564","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281564","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite (fotografia atasata sesizarii) detine autorizatie de parcare nenominala pentru zona A-7.\nVa recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmatriculare al autovehiculelor asupra carora doriti sa intervenim, in caz contrar vor fi dispuse masuri sanctionare cf.Lg.61/1991, pentru alarmarea nejustificata a organelor de ordine publica."}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281558","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281558","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281558","field":"reply","from":"","to":"Nespecificat Registratura auto a fost ridicat"}
+{"at":"2026-12-18T16:45:45.132Z","ticket":"CAS-0281582","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
