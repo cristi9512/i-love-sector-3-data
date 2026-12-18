@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T12:15:49.432Z",
-  "lastChange": "2026-12-18T12:15:49.432Z",
+  "lastRun": "2026-12-18T12:31:01.989Z",
+  "lastChange": "2026-12-18T12:31:01.989Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2264,
+    "fetched": 2396,
     "added": 3,
-    "updated": 14,
+    "updated": 21,
     "removed": 0,
-    "changes": 42
+    "changes": 63
   },
   "totals": {
-    "incidents": 52088,
-    "open": 1788,
+    "incidents": 52091,
+    "open": 1770,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T12:15:49.432Z",
+    "asOf": "2026-12-18T12:31:01.989Z",
     "days": 30,
-    "open": 1788,
+    "open": 1770,
     "total": 191,
     "byCategory": {
       "2": {
@@ -38,12 +38,12 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 28,
+        "open": 27,
         "n": 2
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 116,
+        "open": 112,
         "n": 7
       },
       "5": {
@@ -53,27 +53,27 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 62,
+        "open": 59,
         "n": 8
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 39,
+        "open": 38,
         "n": 4
       },
       "9": {
         "name": "Altele",
-        "open": 160,
+        "open": 157,
         "n": 7
       },
       "10": {
         "name": "Străzi",
-        "open": 246,
+        "open": 245,
         "n": 22
       },
       "11": {
         "name": "Parcuri",
-        "open": 33,
+        "open": 32,
         "n": 3
       },
       "12": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 127,
+        "open": 126,
         "n": 1
       },
       "15": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 15,
+        "open": 14,
         "n": 2
       },
       "19": {
@@ -118,12 +118,12 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 22,
+        "open": 21,
         "n": 1
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 9,
+        "open": 7,
         "n": 1
       },
       "22": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 647,
+        "open": 648,
         "n": 2
       },
       "32": {

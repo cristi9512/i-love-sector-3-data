@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281529</link>
+    <guid isPermaLink="false">CAS-0281529</guid>
+    <pubDate>Fri, 18 Dec 2026 12:23:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare ocupata cu masini care nu au platit taxa de parcare</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281528</link>
+    <guid isPermaLink="false">CAS-0281528</guid>
+    <pubDate>Fri, 18 Dec 2026 12:23:06 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua! Se poate face o trecere de pietoni aici? Este iesirea din parc care duce catre una dintre intrarile de la scoala 195 si multi parinti si copiii trec strada dimineata pe acolo dar nu exista  o trecere de pietoni. Multumesc</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281527</link>
+    <guid isPermaLink="false">CAS-0281527</guid>
+    <pubDate>Fri, 18 Dec 2026 12:18:53 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Buna ziua! Se poate face o trecere de pietoni aici?</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281526</link>
     <guid isPermaLink="false">CAS-0281526</guid>
@@ -515,34 +539,6 @@ Răspuns: se confirma, am aplicat doua somatii</description>
     <pubDate>Fri, 18 Dec 2026 09:00:23 GMT</pubDate>
     <category>Străzi</category>
     <description>placaje puse incorect, groapa expusa care a provocat zgarietura pe janta pe drum Gura Calitei, in fata complexului Astorium</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281469</link>
-    <guid isPermaLink="false">CAS-0281469</guid>
-    <pubDate>Fri, 18 Dec 2026 08:59:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281468</link>
-    <guid isPermaLink="false">CAS-0281468</guid>
-    <pubDate>Fri, 18 Dec 2026 08:54:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Am fost sunat de pers respectiva sa mut masina pe motiv ca are parcarea platita si ca acela ar fi loc nominal desi a fost vopsit ca fiind nenominal.
-
-Răspuns: BUNA ZIUA,AGENTII AU VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTO RECLAMAT A FOST GASIT IN LOCATIE .AU FOST INTOCMITE DOCUMENTELE IN BAZA HCLS 3 346/22</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281467</link>
-    <guid isPermaLink="false">CAS-0281467</guid>
-    <pubDate>Fri, 18 Dec 2026 08:46:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA ZIUA,AGENTII AU VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTO RECLAMAT A FOST GASIT .AU FOST INTOCMITE DOCUMENTELE IN BAZA HCLS 3 346/22</description>
   </item>
 </channel>
 </rss>
