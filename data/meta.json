@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T08:01:11.478Z",
-  "lastChange": "2026-12-18T08:01:11.478Z",
+  "lastRun": "2026-12-18T08:15:43.415Z",
+  "lastChange": "2026-12-18T08:15:43.415Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2639,
-    "added": 3,
+    "fetched": 2433,
+    "added": 2,
     "updated": 1,
     "removed": 0,
     "changes": 3
   },
   "totals": {
-    "incidents": 52021,
-    "open": 1775,
+    "incidents": 52023,
+    "open": 1776,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T08:01:11.478Z",
+    "asOf": "2026-12-18T08:15:43.415Z",
     "days": 30,
-    "open": 1775,
+    "open": 1776,
     "total": 190,
     "byCategory": {
       "2": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 65,
+        "open": 67,
         "n": 7
       },
       "7": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 128,
+        "open": 127,
         "n": 1
       },
       "15": {
