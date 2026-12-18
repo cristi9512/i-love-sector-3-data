@@ -12507,3 +12507,6 @@
 {"at":"2026-12-18T11:16:02.690Z","ticket":"CAS-0281500","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T11:16:02.690Z","ticket":"CAS-0281500","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T11:16:02.690Z","ticket":"CAS-0281500","field":"reply","from":"","to":"Nespecificat Registratura BUNA ZIUA ATI COMUNICAT NU NUMAR DE INMATICULARE GRESIT"}
+{"at":"2026-12-18T11:24:54.158Z","ticket":"CAS-0281476","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T11:24:54.158Z","ticket":"CAS-0281476","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T11:24:54.158Z","ticket":"CAS-0281476","field":"reply","from":"","to":"Nespecificat Registratura se confirma, am aplicat doua somatii"}
