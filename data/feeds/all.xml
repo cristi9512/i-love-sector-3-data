@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281480</link>
+    <guid isPermaLink="false">CAS-0281480</guid>
+    <pubDate>Fri, 18 Dec 2026 09:44:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 28</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281479</link>
+    <guid isPermaLink="false">CAS-0281479</guid>
+    <pubDate>Fri, 18 Dec 2026 09:42:56 GMT</pubDate>
+    <category>Altele</category>
+    <description>Nu se asteapta la rand sa faci stanga pe st.Victor Brauner si masini forteaza de pe banda 3 incurcamd circulatia; chiar si cat e politia dimineata in intersectie mai sunt unii lasati in timp ce prostii asteapta ca cineva sa respecte legile</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281478</link>
     <guid isPermaLink="false">CAS-0281478</guid>
     <pubDate>Fri, 18 Dec 2026 09:30:16 GMT</pubDate>
@@ -201,12 +217,14 @@ Multumesc</description>
     <description>Fiti cu noi, nu fiti gunoi! Cctv, investigatii, preventie si panou</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281453</link>
     <guid isPermaLink="false">CAS-0281453</guid>
     <pubDate>Fri, 18 Dec 2026 07:34:17 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: La data si ora efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra auto indicat fiind dispuse masurile legale in consecinta.</description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Dudeşti</title>
@@ -552,28 +570,6 @@ Răspuns: Am preluat si verificat sesizarea dumneavoastra. La fata locului s-a p
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: La data si ora efectuarii verificarilor aspectele sesizate se confrima, asupra autovehiculului indicat fiind dispuse masurile legale in consecinta.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281417</link>
-    <guid isPermaLink="false">CAS-0281417</guid>
-    <pubDate>Fri, 18 Dec 2026 03:40:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La data si ora efectuarii verificarilor in locatia indicata nu au pitut fi dispuse masurile legale conform regulamentului de paracre datorita deteriorarii marcajlor orizontale, acestea nefiind vizibile.
-Am informat serviciul abilitat in vederea retrasarii marcajelor specifice parcarii de resedinta.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281416</link>
-    <guid isPermaLink="false">CAS-0281416</guid>
-    <pubDate>Fri, 18 Dec 2026 00:58:15 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Am văzut un om cu căciulă neagra mai gras cu un cărucior de metal, scotea gunoiul de ghena și îl arunca pe strada direct, mai și striga ceva despre &quot;Pirații Ghenei&quot;.. L am urmărit ceva timp, cum termina cu o ghena se ducea la următoarea de pe strada și făcea la fel. Acuma toată strada este blocată de gunoi....
-
-Răspuns: LOCATIA A FOST VERIFICATA PERSOANA NU SE AFLA IN ZONA INDICATA. SESIZAREA A FOST DIRECTIONATA CATRE DEPARTAMENTUL COMPETENT IN VEDEREA SALUBRIZARII</description>
   </item>
 </channel>
 </rss>
