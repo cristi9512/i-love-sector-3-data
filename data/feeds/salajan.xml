@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281535</link>
+    <guid isPermaLink="false">CAS-0281535</guid>
+    <pubDate>Fri, 18 Dec 2026 13:08:46 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Animale de companie · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281532</link>
     <guid isPermaLink="false">CAS-0281532</guid>
@@ -613,16 +621,6 @@ Doresc sa semnalez o parcare neregulamentara care incurca circulatia in ambele s
     <description>Buna ziua,
 
 Revin cu o sesizare pe subiectul parcarilor neregulamentare de pe strada Marului, sector 3. Va rog sa aveti in vedere deoarece din lipsa actiunilor, tot mai multi posesori de autoturisme parcheaza dupa modelul celorlalti. IF18UZF parcheaza de 4 zile in acelasi mod.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280959</link>
-    <guid isPermaLink="false">CAS-0280959</guid>
-    <pubDate>Wed, 16 Dec 2026 06:12:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare în fiecare dimineață pe trecere 8-8.15
-
-Răspuns: AUTO NU A MAI FOST IDENTIFICAT IN LOCATIE. </description>
   </item>
 </channel>
 </rss>
