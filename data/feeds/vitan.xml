@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281621</link>
+    <guid isPermaLink="false">CAS-0281621</guid>
+    <pubDate>Fri, 18 Dec 2026 19:01:56 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Capac canal deplasat.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281619</link>
     <guid isPermaLink="false">CAS-0281619</guid>
@@ -597,16 +605,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <pubDate>Tue, 15 Dec 2026 16:12:38 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>POATE FACE CEVA UN ECHIPAJ</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280842</link>
-    <guid isPermaLink="false">CAS-0280842</guid>
-    <pubDate>Tue, 15 Dec 2026 15:01:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
