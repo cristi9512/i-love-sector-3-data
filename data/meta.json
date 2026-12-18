@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T06:01:24.669Z",
-  "lastChange": "2026-12-18T06:01:24.669Z",
+  "lastRun": "2026-12-18T06:16:01.713Z",
+  "lastChange": "2026-12-18T06:16:01.713Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2484,
-    "added": 3,
+    "fetched": 2175,
+    "added": 6,
     "updated": 1,
     "removed": 0,
-    "changes": 3
+    "changes": 1
   },
   "totals": {
-    "incidents": 51993,
-    "open": 1768,
+    "incidents": 51999,
+    "open": 1774,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T06:01:24.669Z",
+    "asOf": "2026-12-18T06:16:01.713Z",
     "days": 30,
-    "open": 1768,
+    "open": 1774,
     "total": 187,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 114,
+        "open": 116,
         "n": 5
       },
       "5": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 162,
+        "open": 163,
         "n": 7
       },
       "10": {
         "name": "Străzi",
-        "open": 246,
+        "open": 247,
         "n": 22
       },
       "11": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 625,
+        "open": 627,
         "n": 2
       },
       "32": {

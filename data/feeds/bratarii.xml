@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281432</link>
+    <guid isPermaLink="false">CAS-0281432</guid>
+    <pubDate>Fri, 18 Dec 2026 06:08:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocare cale de access in imobil. punere in imposibilitate de intrare / iesire in conditii de siguranta rutiera din proprietate.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281374</link>
     <guid isPermaLink="false">CAS-0281374</guid>
@@ -681,16 +689,6 @@ Totodată, precizăm că stabilirea existenței unor eventuale depășiri ale ni
 În consecință, în urma verificărilor efectuate până în prezent, nu au fost identificate elemente obiective care să permită constatarea existenței unei fapte contravenționale aflate în sfera de competență a Serviciului Control Protecția Mediului și, pe cale de consecință, dispunerea unor măsuri sancționatorii.
 Instituția noastră va continua monitorizarea respectării măsurilor dispuse operatorului economic, în limitele competențelor legale conferite.
 </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0276926</link>
-    <guid isPermaLink="false">CAS-0276926</guid>
-    <pubDate>Thu, 26 Nov 2026 08:58:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3,
-
-Răspuns: Sesizarea dumneavoastră a fost preluată la ora 11.05, în urma verificării constatându-se faptul că autovehiculul marca Skode de culoare gri având numarul de înmatriculare B 916 PNM deține autorizatie nenominala de parcare pentru zona C-6, precum și pentru zonele B-15,C-5,C-7,D-3.</description>
   </item>
 </channel>
 </rss>
