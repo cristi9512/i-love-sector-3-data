@@ -12758,3 +12758,13 @@
 {"at":"2026-12-18T14:01:10.905Z","ticket":"CAS-0281529","field":"reply","from":"","to":"Nespecificat Registratura BUNA ZIUA,AM DAT CURS SESIZARII DUMNEAVOASTRA,IN URMA EFECTUARII VERIFICARILOR,AU FOST APLICATE MASURILE LEGALE ASUPRA AUTOTURISMELOR DEPISTATE IN LOCATIA INDICATA.VA MULTUMIM !"}
 {"at":"2026-12-18T14:01:10.905Z","ticket":"CAS-0281544","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-18T14:15:45.626Z","ticket":"CAS-0281552","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281496","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281496","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281496","field":"reply","from":"","to":"Nespecificat Registratura in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281497","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281497","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281497","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281489","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281489","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281489","field":"reply","from":"","to":"Nespecificat Registratura auto cu numarul de BR a fost ridicat"}
+{"at":"2026-12-18T14:31:25.680Z","ticket":"CAS-0281557","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
