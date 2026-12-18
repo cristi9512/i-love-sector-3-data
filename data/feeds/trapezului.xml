@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281605</link>
+    <guid isPermaLink="false">CAS-0281605</guid>
+    <pubDate>Fri, 18 Dec 2026 17:49:53 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Se da cu vopsea pe C3</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281604</link>
+    <guid isPermaLink="false">CAS-0281604</guid>
+    <pubDate>Fri, 18 Dec 2026 17:47:49 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Se tot dă cu vopsea pe C3</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281548</link>
     <guid isPermaLink="false">CAS-0281548</guid>
@@ -585,27 +601,6 @@ Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serv
     <description>Auto B04ZUM stationat neregulamentar pe str Vitioara nr 118 blocand strada. Rog soluționare
 
 Răspuns: Bun verificare constatare sesizarea nu se mai confirmă.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280068</link>
-    <guid isPermaLink="false">CAS-0280068</guid>
-    <pubDate>Sat, 12 Dec 2026 08:32:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>bună ziua, mașina parcată neregulamentar chiar în fata garajului, nu are nr. de telefon, vă rog să mă anunțați. mulțumesc, strada plutonier maj.Marin Pazon nr.43
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.
-</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280049</link>
-    <guid isPermaLink="false">CAS-0280049</guid>
-    <pubDate>Sat, 12 Dec 2026 06:33:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 08.55 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
