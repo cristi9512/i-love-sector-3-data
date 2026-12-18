@@ -12917,3 +12917,9 @@
 {"at":"2026-12-18T18:16:06.782Z","ticket":"CAS-0281521","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T18:16:06.782Z","ticket":"CAS-0281521","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T18:16:06.782Z","ticket":"CAS-0281521","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor la fata locului, nu au fost depistate auto stationate neregulamentar"}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281595","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281595","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281595","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nAm dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol care semnalizeaza locul de parcare ca fiind nenominal, lipseste.\nAm transmis catre Serviciul Parcari in vederea retrasarii locului de parcare."}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281495","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281495","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T18:30:59.762Z","ticket":"CAS-0281495","field":"reply","from":"","to":"Nespecificat Registratura au fost luate masurile legale conform RAOUG195/2002"}

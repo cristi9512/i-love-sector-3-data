@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281616</link>
+    <guid isPermaLink="false">CAS-0281616</guid>
+    <pubDate>Fri, 18 Dec 2026 18:30:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281614</link>
+    <guid isPermaLink="false">CAS-0281614</guid>
+    <pubDate>Fri, 18 Dec 2026 18:18:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașini parcate pe trotuar, pietonii circulă cu dificultate pe trotuar. ce caută mașinile pe trotuar dacă nu sunt parcări amenajate și de ce nu se aplică amenzi?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281564</link>
     <guid isPermaLink="false">CAS-0281564</guid>
@@ -569,26 +585,6 @@ Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
 
 Răspuns: bună dimineata,
 am luat măsurile legale cu privire la autoturismul reclamat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280673</link>
-    <guid isPermaLink="false">CAS-0280673</guid>
-    <pubDate>Mon, 14 Dec 2026 18:30:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol lipseste.
-Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280652</link>
-    <guid isPermaLink="false">CAS-0280652</guid>
-    <pubDate>Mon, 14 Dec 2026 17:38:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>IL 15 TAV - audi -  mașină parcată pe trotuar, încurcă circulația pietonilor.</description>
   </item>
 </channel>
 </rss>
