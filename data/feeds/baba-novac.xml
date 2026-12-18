@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281443</link>
+    <guid isPermaLink="false">CAS-0281443</guid>
+    <pubDate>Fri, 18 Dec 2026 06:41:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>7 mașini parcate neregulamentar in dreptul semnului de parcare interzisa!
+Din cauza lor ne chinuim sa intram si sa ieșim din parcarea platita la Primarie.
+Str. Voroneț nr.12, Bl. D7. in spatele blocului.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281440</link>
     <guid isPermaLink="false">CAS-0281440</guid>
@@ -566,16 +576,6 @@ Răspuns: LA FATA LOCULUI MARCAJUL NENOMINAL NU ESTE LIZIBIL NU SE POT LUA MASUR
     <description>Auto parcat pe trotuar
 
 Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281186</link>
-    <guid isPermaLink="false">CAS-0281186</guid>
-    <pubDate>Thu, 17 Dec 2026 05:27:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar
-
-Răspuns: au fost aplicate cinci instintari informative </description>
   </item>
 </channel>
 </rss>
