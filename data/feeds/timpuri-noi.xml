@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281650</link>
+    <guid isPermaLink="false">CAS-0281650</guid>
+    <pubDate>Fri, 18 Dec 2026 21:02:11 GMT</pubDate>
+    <category>Altele</category>
+    <description>Bună ziua. Cum pot schimba numărul la mașină ptr locul de parcare pe care îl dețin. Mulțumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281616</link>
     <guid isPermaLink="false">CAS-0281616</guid>
@@ -576,17 +584,6 @@ Răspuns: Autoturismul reclamat nu este în locație. </description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismului reclamat i s-a aplicat înștiințare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280717</link>
-    <guid isPermaLink="false">CAS-0280717</guid>
-    <pubDate>Tue, 15 Dec 2026 03:34:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: bună dimineata,
-am luat măsurile legale cu privire la autoturismul reclamat.</description>
   </item>
 </channel>
 </rss>

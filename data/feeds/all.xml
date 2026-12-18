@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281652</link>
+    <guid isPermaLink="false">CAS-0281652</guid>
+    <pubDate>Fri, 18 Dec 2026 21:08:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar pe str drumul murgului imediat la iesirea din parcare</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281651</link>
+    <guid isPermaLink="false">CAS-0281651</guid>
+    <pubDate>Fri, 18 Dec 2026 21:03:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281650</link>
+    <guid isPermaLink="false">CAS-0281650</guid>
+    <pubDate>Fri, 18 Dec 2026 21:02:11 GMT</pubDate>
+    <category>Altele</category>
+    <description>Bună ziua. Cum pot schimba numărul la mașină ptr locul de parcare pe care îl dețin. Mulțumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281649</link>
     <guid isPermaLink="false">CAS-0281649</guid>
@@ -702,32 +726,6 @@ Va recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmat
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata,aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia indicata.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281591</link>
-    <guid isPermaLink="false">CAS-0281591</guid>
-    <pubDate>Fri, 18 Dec 2026 17:16:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281590</link>
-    <guid isPermaLink="false">CAS-0281590</guid>
-    <pubDate>Fri, 18 Dec 2026 17:08:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>are rost să vă fac sesizările astea? parcare neregulamentară.. încurcă tot traficul..</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281589</link>
-    <guid isPermaLink="false">CAS-0281589</guid>
-    <pubDate>Fri, 18 Dec 2026 17:04:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 18.12.2026 20:42.
-
-Răspuns: LIPSA FOTOGRAFIR NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CATE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE MARCAJ.</description>
   </item>
 </channel>
 </rss>
