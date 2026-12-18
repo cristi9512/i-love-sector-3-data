@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T18:30:59.762Z",
-  "lastChange": "2026-12-18T18:30:59.762Z",
+  "lastRun": "2026-12-18T18:46:03.626Z",
+  "lastChange": "2026-12-18T18:46:03.626Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2483,
-    "added": 6,
-    "updated": 2,
+    "fetched": 2863,
+    "added": 3,
+    "updated": 5,
     "removed": 0,
-    "changes": 6
+    "changes": 13
   },
   "totals": {
-    "incidents": 52178,
-    "open": 1777,
+    "incidents": 52181,
+    "open": 1776,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T18:30:59.762Z",
+    "asOf": "2026-12-18T18:46:03.626Z",
     "days": 30,
-    "open": 1777,
-    "total": 189,
+    "open": 1776,
+    "total": 186,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 42,
+        "open": 43,
         "n": 7
       },
       "3": {
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 57,
-        "n": 7
+        "open": 55,
+        "n": 5
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -113,13 +113,13 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 21,
-        "n": 1
+        "open": 20,
+        "n": 0
       },
       "21": {
         "name": "Reabilitare blocuri",

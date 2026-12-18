@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281619</link>
+    <guid isPermaLink="false">CAS-0281619</guid>
+    <pubDate>Fri, 18 Dec 2026 18:42:38 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Sunt aici 2 oameni mascați ce se ocupa cu lucruri necurate în mijlocul străzii, tarasc lemne, împing cărucioare cu lanterne, unul mi a băgat lanterna în ochi, mi au creat o stare de frică, ar trebui masuri rapide pt liniște și deblocarea drumului...</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281609</link>
     <guid isPermaLink="false">CAS-0281609</guid>
@@ -14,12 +22,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281600</link>
     <guid isPermaLink="false">CAS-0281600</guid>
     <pubDate>Fri, 18 Dec 2026 17:35:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA SEARA,ASPECTELE SESIZATE SE CONFIRMA,ASUPRA AUTOTURISMULUI RECLAMAT AU FOST APLICATE MASURILE LEGALE.VA MULTUMIM !</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
@@ -597,16 +607,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280836</link>
-    <guid isPermaLink="false">CAS-0280836</guid>
-    <pubDate>Tue, 15 Dec 2026 14:26:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA AUTO RECLAMAT NU SE AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>
