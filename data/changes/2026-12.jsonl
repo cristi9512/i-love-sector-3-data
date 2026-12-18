@@ -12819,3 +12819,6 @@
 {"at":"2026-12-18T16:15:48.436Z","ticket":"CAS-0281538","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T16:15:48.436Z","ticket":"CAS-0281538","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T16:15:48.436Z","ticket":"CAS-0281538","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTR, INSA AUTO TR 38 SIL NU SE AFLA IN ZONA. AM DEPISTAT DOAR REMORCA CU NR B 129 RBV, CARE ESTE PARCAT PE LOCUL NR 9 NOMINAL."}
+{"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-18T16:31:03.209Z","ticket":"CAS-0281473","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR IN LOCATIE ,LA SOL NU SE VEDE MARCAJUL DE CULOARE GALBEN B-5, CA NENOMINAL.SE VA ANUNTA SERVICIUL PARCARI PT REMEDIERE."}

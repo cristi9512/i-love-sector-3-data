@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T16:15:48.436Z",
-  "lastChange": "2026-12-18T16:15:48.436Z",
+  "lastRun": "2026-12-18T16:31:03.209Z",
+  "lastChange": "2026-12-18T16:31:03.209Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2592,
-    "added": 2,
-    "updated": 6,
+    "fetched": 2649,
+    "added": 4,
+    "updated": 1,
     "removed": 0,
-    "changes": 12
+    "changes": 3
   },
   "totals": {
-    "incidents": 52140,
-    "open": 1772,
+    "incidents": 52144,
+    "open": 1775,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T16:15:48.436Z",
+    "asOf": "2026-12-18T16:31:03.209Z",
     "days": 30,
-    "open": 1772,
-    "total": 187,
+    "open": 1775,
+    "total": 188,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -64,7 +64,7 @@
       "9": {
         "name": "Altele",
         "open": 157,
-        "n": 7
+        "n": 8
       },
       "10": {
         "name": "Străzi",
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 661,
+        "open": 663,
         "n": 2
       },
       "32": {
