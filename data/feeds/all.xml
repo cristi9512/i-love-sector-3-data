@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281649</link>
+    <guid isPermaLink="false">CAS-0281649</guid>
+    <pubDate>Fri, 18 Dec 2026 20:55:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar langa oficiul postal</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281648</link>
+    <guid isPermaLink="false">CAS-0281648</guid>
+    <pubDate>Fri, 18 Dec 2026 20:53:31 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna seara, ma numesc Tâlvan Cristian, locuiesc in Mihai Bravu 295, bl 15, sc B, si am locul de parcare cu numarul 19, in spatele locului de parcare fix in spatele masini mele este un stalp cu un panou pe el pe care scrie P , acel stalp cat si panoul numai sunt drepte, sunt inclinate si daca misti de stalp se misca foarte tare, nu stiu cat mai rezista si o sa cada, ideea este ca felul in care este inclinat este fix spre masina mea iar daca va cadea se vor produce daune masini mele, va rog daca se poate inlocuirea lui, multumesc !!!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281647</link>
     <guid isPermaLink="false">CAS-0281647</guid>
@@ -22,12 +38,14 @@
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281645</link>
     <guid isPermaLink="false">CAS-0281645</guid>
     <pubDate>Fri, 18 Dec 2026 20:36:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Sălăjan</title>
@@ -710,24 +728,6 @@ La momentul efectuarii verificarilor in locatia indicata,aspectele sesizate nu s
     <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 18.12.2026 20:42.
 
 Răspuns: LIPSA FOTOGRAFIR NECESARA VERIFICARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CATE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE MARCAJ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281588</link>
-    <guid isPermaLink="false">CAS-0281588</guid>
-    <pubDate>Fri, 18 Dec 2026 17:02:40 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT A FOST IDENTIFICAT IN LOCATIE,S-A APLICAT INSTIINTARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281587</link>
-    <guid isPermaLink="false">CAS-0281587</guid>
-    <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara! Acest autoturism imi ocupa loc nominal de parcare, are numar afisat in geam, dar nu raspunde. Va rog rezolvati problema, nu este prima data cand se intampla. Multumesc!</description>
   </item>
 </channel>
 </rss>
