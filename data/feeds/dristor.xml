@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281426</link>
+    <guid isPermaLink="false">CAS-0281426</guid>
+    <pubDate>Fri, 18 Dec 2026 05:51:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281401</link>
     <guid isPermaLink="false">CAS-0281401</guid>
@@ -627,14 +635,6 @@ va rog sa anulati aceasta autorizatie datorita erorii mele si sa mi reiau locul 
 Multumesc pentru intelegere
 
 Răspuns: Fara raspuns conex cu 463679</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280530</link>
-    <guid isPermaLink="false">CAS-0280530</guid>
-    <pubDate>Mon, 14 Dec 2026 09:44:07 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Bună ziua! Trimit cerere in atașament</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281428</link>
+    <guid isPermaLink="false">CAS-0281428</guid>
+    <pubDate>Fri, 18 Dec 2026 05:59:19 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trecere de pietoni pentru siguranța mașinilor nu a copiilor care merg la grădiniță</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281427</link>
+    <guid isPermaLink="false">CAS-0281427</guid>
+    <pubDate>Fri, 18 Dec 2026 05:58:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună dimineața,
+sesizez aceeași problemă că și ieri dimineață pe Ion Minulescu. Aceleași 10 mașini care staționează neregulamentar pe banda de mers înspre Timpuri Noi. Acest fapt, nu se întâmplă de ieri, ci de câteva săptămâni, iar în lipsă de măsuri, vor continua la fel.
+Mulțumesc anticipat!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281426</link>
+    <guid isPermaLink="false">CAS-0281426</guid>
+    <pubDate>Fri, 18 Dec 2026 05:51:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281425</link>
     <guid isPermaLink="false">CAS-0281425</guid>
@@ -551,35 +577,6 @@ Răspuns: AUTO A FOST GASIT IN LOCATIE,S A APLICAT INSTIINTARE URMAND A FI SANCT
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281367</link>
-    <guid isPermaLink="false">CAS-0281367</guid>
-    <pubDate>Thu, 17 Dec 2026 18:12:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua. Vă rog să amendați șoferul și să ridicați mașina parcată ilegal în fața scări blocului V30 scara C, în zona de acțiune a indicatorului staționare interzisă. Mulțumesc. Cristian.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281366</link>
-    <guid isPermaLink="false">CAS-0281366</guid>
-    <pubDate>Thu, 17 Dec 2026 18:10:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA,
-FOTOGRAFIA TRIMISĂ NU ESTE ELOCVENTĂ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281365</link>
-    <guid isPermaLink="false">CAS-0281365</guid>
-    <pubDate>Thu, 17 Dec 2026 17:58:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-14, precum și pentru zonele B-12,B-13,B-17,B-5,
-
-Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII ; REVENITI CU SESIZAREA ATASAND MINIM O FOTOGRAFIE DIN CARE SA REIASA ATAT NUMARUL DE INMATRICULARE CAT SI TIPUL DE PARCAJ . VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
