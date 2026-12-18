@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281586</link>
+    <guid isPermaLink="false">CAS-0281586</guid>
+    <pubDate>Fri, 18 Dec 2026 16:54:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mereu parchează pe trotuar , pe lângă ca îngustează strada .</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281566</link>
     <guid isPermaLink="false">CAS-0281566</guid>
@@ -618,15 +626,6 @@ Vă informăm că aspectele semnalate privind depozitarea deșeurilor în zona p
 În ceea ce privește identificarea persoanelor care depozitează necorespunzător deșeurile și aplicarea eventualelor sancțiuni, aceste aspecte intră în competența Poliției Locale.
 
 Vă mulțumim pentru sesizare! </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281009</link>
-    <guid isPermaLink="false">CAS-0281009</guid>
-    <pubDate>Wed, 16 Dec 2026 08:55:04 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Uitati cum se parcheaza ilegal la iesirea din parcarea supraterana de pe rotunda 8 si se dta fara plata ca noi ceilalti care platim
-Va dau si solutia în poza</description>
   </item>
 </channel>
 </rss>

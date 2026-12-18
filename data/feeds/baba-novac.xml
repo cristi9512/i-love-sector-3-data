@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281587</link>
+    <guid isPermaLink="false">CAS-0281587</guid>
+    <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara! Acest autoturism imi ocupa loc nominal de parcare, are numar afisat in geam, dar nu raspunde. Va rog rezolvati problema, nu este prima data cand se intampla. Multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281582</link>
     <guid isPermaLink="false">CAS-0281582</guid>
@@ -46,12 +54,14 @@
     <description>Trotuar ocupat de masini. Strada Agricultori nr 150 - nr 138. Zilnic este la fel. Incompetenta sau nepasare?</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281572</link>
     <guid isPermaLink="false">CAS-0281572</guid>
     <pubDate>Fri, 18 Dec 2026 15:46:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DVS .CELE SESIZATE SE CONFIRMA.AUTO A FOST IDENTIFICAT IN LOCATIE,AU FOST LUATE MASURILE LEGALE CE SE IMPUN.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -265,12 +275,14 @@ O zi bună!
 </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281421</link>
     <guid isPermaLink="false">CAS-0281421</guid>
     <pubDate>Fri, 18 Dec 2026 05:03:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Este blocat accesul pe 2 benzi pe Strada Eufrosina Popescu. Masini parcate in curba si pe carosabil</description>
+    <description>Este blocat accesul pe 2 benzi pe Strada Eufrosina Popescu. Masini parcate in curba si pe carosabil
+
+Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -556,15 +568,6 @@ Răspuns: In urma verificarilor in locatie, autoturismul a fost identificat find
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul nu a fost gasit in locatie.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281275</link>
-    <guid isPermaLink="false">CAS-0281275</guid>
-    <pubDate>Thu, 17 Dec 2026 12:50:22 GMT</pubDate>
-    <category>Altele</category>
-    <description>buna ziua. astăzi 17.12.2026 am fost sancționat abuziv de către un echipaj al poliției locale sector 3, prin telefon, care în urma unei solicitării făcute de mine, precum că un autoturism ocupă un loc de parcare nenominal B4 fără a deține autorizație și fără a fi plătit tariful orar. Echipajul sosit la fața locului m a constatat telefonic să mi transmită aspectul că voi fi sancționat pentru că i am pus pe drum inutil. Degeaba am încercat să i explic agentul care nici măcar nu s a indenticat că nu este așa cum spune a continuat discursul de tip monolog prin care în repetate rânduri îmi spunea că voi fi sancționat. numărul sesizării este 470480. 
-Repet și menționez că aplicația deține dovada sesizării făcute de mine și confirmă ceea ce scriu aici. Agentul nici măcar nu a încercat să se convingă de aspectul sus menționat ci doar să mă amendeze (sancționeze) pe mine. Doresc să fiu informat în scris cine sunt agenții care au fost la fața locului pentru a derula ulterior măsurile necesare.</description>
   </item>
 </channel>
 </rss>
