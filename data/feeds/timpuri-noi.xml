@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281422</link>
+    <guid isPermaLink="false">CAS-0281422</guid>
+    <pubDate>Fri, 18 Dec 2026 05:08:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281415</link>
     <guid isPermaLink="false">CAS-0281415</guid>
@@ -572,16 +580,6 @@ Răspuns: IN LOCATIE S-A LUAT LEGATURA TELEFONIC CU PETENTA SI REFERITOR LA SOLI
     <pubDate>Mon, 14 Dec 2026 11:46:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>A parcat masina fix langa trecerea de pietoni de la timpuri noi square.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280545</link>
-    <guid isPermaLink="false">CAS-0280545</guid>
-    <pubDate>Mon, 14 Dec 2026 10:40:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AU FOST LUATE MASURILE LEGALE</description>
   </item>
 </channel>
 </rss>

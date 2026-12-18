@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281421</link>
+    <guid isPermaLink="false">CAS-0281421</guid>
+    <pubDate>Fri, 18 Dec 2026 05:03:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Este blocat accesul pe 2 benzi pe Strada Eufrosina Popescu. Masini parcate in curba si pe carosabil</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281400</link>
     <guid isPermaLink="false">CAS-0281400</guid>
@@ -572,16 +580,6 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</d
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCGMB124/2008.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281169</link>
-    <guid isPermaLink="false">CAS-0281169</guid>
-    <pubDate>Wed, 16 Dec 2026 21:12:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-1, precum și pentru zonele A-5,B-2,B-4,
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.ACESTA DETINE AUTORIZATIE B-1.</description>
   </item>
 </channel>
 </rss>

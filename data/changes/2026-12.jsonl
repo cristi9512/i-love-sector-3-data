@@ -12354,3 +12354,6 @@
 {"at":"2026-12-18T03:45:47.139Z","ticket":"CAS-0281408","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-18T03:45:47.139Z","ticket":"CAS-0281408","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,au fost aplicate 2 înstiintări."}
 {"at":"2026-12-18T05:01:12.189Z","ticket":"CAS-0281420","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-18T05:15:44.247Z","ticket":"CAS-0281418","field":"status","from":"O","to":"C"}
+{"at":"2026-12-18T05:15:44.247Z","ticket":"CAS-0281418","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-18T05:15:44.247Z","ticket":"CAS-0281418","field":"reply","from":"","to":"Nespecificat Registratura La data si ora efectuarii verificarilor aspectele sesizate se confrima, asupra autovehiculului indicat fiind dispuse masurile legale in consecinta."}
