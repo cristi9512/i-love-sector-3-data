@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T10:31:01.088Z",
-  "lastChange": "2026-12-18T10:31:01.088Z",
+  "lastRun": "2026-12-18T10:45:41.817Z",
+  "lastChange": "2026-12-18T10:45:41.817Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2564,
-    "added": 9,
-    "updated": 2,
+    "fetched": 2623,
+    "added": 4,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 52059,
-    "open": 1797,
+    "incidents": 52063,
+    "open": 1798,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T10:31:01.088Z",
+    "asOf": "2026-12-18T10:45:41.817Z",
     "days": 30,
-    "open": 1797,
+    "open": 1798,
     "total": 191,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 117,
+        "open": 118,
         "n": 7
       },
       "5": {
