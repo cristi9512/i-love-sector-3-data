@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281452</link>
+    <guid isPermaLink="false">CAS-0281452</guid>
+    <pubDate>Fri, 18 Dec 2026 07:26:30 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna ziua! Cand se traseaza locul meu de parcare nominal? Am mai facut o sesizare in septembrie si nu s-a intamplat nimic.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281444</link>
     <guid isPermaLink="false">CAS-0281444</guid>
@@ -586,14 +594,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <description>Masina parcata pe trotuar. Blochează accesul pietonal.
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280472</link>
-    <guid isPermaLink="false">CAS-0280472</guid>
-    <pubDate>Mon, 14 Dec 2026 05:48:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară CT 46 EDY blocând accesul pietonilor pe trotuar în special cei cu cărucioare  intr.Trubadurului vis-a-vis de imobil 9B.</description>
   </item>
 </channel>
 </rss>

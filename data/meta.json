@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-18T07:15:46.226Z",
-  "lastChange": "2026-12-18T07:15:46.226Z",
+  "lastRun": "2026-12-18T07:31:01.607Z",
+  "lastChange": "2026-12-18T07:31:01.607Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2613,
-    "added": 2,
+    "fetched": 2513,
+    "added": 3,
     "updated": 3,
     "removed": 0,
-    "changes": 7
+    "changes": 9
   },
   "totals": {
-    "incidents": 52014,
+    "incidents": 52017,
     "open": 1777,
     "months": [
       "2026-05",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T07:15:46.226Z",
+    "asOf": "2026-12-18T07:31:01.607Z",
     "days": 30,
     "open": 1777,
     "total": 189,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 40,
+        "open": 39,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 116,
+        "open": 117,
         "n": 7
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 69,
+        "open": 68,
         "n": 7
       },
       "7": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 13,
+        "open": 14,
         "n": 0
       },
       "13": {
