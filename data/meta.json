@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T09:45:46.998Z",
-  "lastChange": "2026-12-18T09:45:46.998Z",
+  "lastRun": "2026-12-18T10:01:09.190Z",
+  "lastChange": "2026-12-18T10:01:09.190Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2402,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2314,
+    "added": 3,
+    "updated": 1,
     "removed": 0,
-    "changes": 4
+    "changes": 1
   },
   "totals": {
-    "incidents": 52042,
-    "open": 1785,
+    "incidents": 52045,
+    "open": 1788,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T09:45:46.998Z",
+    "asOf": "2026-12-18T10:01:09.190Z",
     "days": 30,
-    "open": 1785,
+    "open": 1788,
     "total": 191,
     "byCategory": {
       "2": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 36,
+        "open": 37,
         "n": 4
       },
       "9": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 246,
+        "open": 248,
         "n": 22
       },
       "11": {
