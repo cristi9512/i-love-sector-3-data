@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281477</link>
+    <guid isPermaLink="false">CAS-0281477</guid>
+    <pubDate>Fri, 18 Dec 2026 09:29:07 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Bună ziua,
+
+Vă aduc la cunoștință faptul că în zona în care locuiesc se resimte un miros extrem de puternic și persistent de fum și plastic ars.
+
+Mirosul este foarte neplăcut, afectează calitatea aerului și îmi provoacă disconfort, agravând problemele respiratorii și afectându-mi starea de sănătate.
+
+Vă rog să dispuneți verificări urgente pentru identificarea sursei acestui miros și să luați măsurile necesare pentru remedierea situației, astfel încât să fie asigurat un mediu sănătos și sigur pentru locuitorii din zonă.
+
+Vă mulțumesc pentru sprijin și aștept un răspuns cu privire la măsurile întreprinse.
+
+Cu stimă,
+Geanina</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281456</link>
     <guid isPermaLink="false">CAS-0281456</guid>
@@ -550,12 +569,14 @@ Data: 16.12.2026</description>
     <description>groapa f adanca</description>
   </item>
   <item>
-    <title>Străzi · În lucru · Ozana</title>
+    <title>Străzi · Declinat competenţa · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281004</link>
     <guid isPermaLink="false">CAS-0281004</guid>
     <pubDate>Wed, 16 Dec 2026 08:37:49 GMT</pubDate>
     <category>Străzi</category>
-    <description>groapa foarte adanca</description>
+    <description>groapa foarte adanca
+
+Răspuns: Declinat competenta Trimis email Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -620,16 +641,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280955</link>
-    <guid isPermaLink="false">CAS-0280955</guid>
-    <pubDate>Wed, 16 Dec 2026 05:37:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autovehicule stationate pe trotuar.
-
-Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>
