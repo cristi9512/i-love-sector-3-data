@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281540</link>
+    <guid isPermaLink="false">CAS-0281540</guid>
+    <pubDate>Fri, 18 Dec 2026 13:35:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 22</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281522</link>
     <guid isPermaLink="false">CAS-0281522</guid>
@@ -601,16 +609,6 @@ Răspuns: BUNĂ SEARA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ
     <category>Străzi</category>
     <description>Buna ziua. 
 La trecerea de pietoni de pe calea vitan 205, nu exista iluminare. Este periculoasă traversarea. Multe accidente se intampla. Va rog sa montati un stalp de iluminat sau speed bump pentru a reduce viteza. Mulțumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280606</link>
-    <guid isPermaLink="false">CAS-0280606</guid>
-    <pubDate>Mon, 14 Dec 2026 15:32:46 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGAM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA EFECTUĂRII VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
