@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281463</link>
+    <guid isPermaLink="false">CAS-0281463</guid>
+    <pubDate>Fri, 18 Dec 2026 08:30:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281453</link>
     <guid isPermaLink="false">CAS-0281453</guid>
@@ -582,16 +590,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Bună ziua ! 
 
 Indicatorul rutier din fața Petrom Mall Vitan trebuie reparat. Mulțumesc !</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280508</link>
-    <guid isPermaLink="false">CAS-0280508</guid>
-    <pubDate>Mon, 14 Dec 2026 08:35:51 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar. Blochează accesul pietonal.
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>

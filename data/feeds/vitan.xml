@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281462</link>
+    <guid isPermaLink="false">CAS-0281462</guid>
+    <pubDate>Fri, 18 Dec 2026 08:29:25 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Nu detine autorizatie; nu a achitat tarif parcare</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281404</link>
     <guid isPermaLink="false">CAS-0281404</guid>
@@ -597,21 +605,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIE
 rog trimiteti o echipa de la salubrizare cu masina sa ridice gunoiul. multumesc
 
 Răspuns: Trimis raspuns Transmis spre solutionare </description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280550</link>
-    <guid isPermaLink="false">CAS-0280550</guid>
-    <pubDate>Mon, 14 Dec 2026 10:59:13 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Prin prezenta, doresc să vă aduc la cunoștință o situație deosebit de gravă existentă în zona de sub Pasajull Mihai Bravu, unde mai multe persoane fără adăpost au ocupat în mod abuziv spațiul public, transformând această zonă într-un loc insalubru și periculos pentru cetățeni.
-Situația este îngrijorătoare și presupune următoarele aspecte:
-Persoanele care frecventează și ocupă acest spațiu manifestă un comportament agresiv și intimidant față de persoanele care tranzitează zona.
-Există suspiciuni și situații observate de consum de substanțe interzise, precum și de comercializare a drogurilor.
-Spațiul este utilizat pentru satisfacerea nevoilor fiziologice, fiind transformat într-un focar de insalubritate și un real pericol pentru sănătatea publică.
-Sunt lăsate în urmă deșeuri menajere, ambalaje, resturi alimentare și alte materiale, fără respectarea normelor elementare de igienă.
-Există riscul producerii unor conflicte, acte de violență sau alte incidente care pot afecta siguranța persoanelor care tranzitează zona.
-Prezența acestor persoane și comportamentul manifestat creează un sentiment permanent de nesiguranță în rândul cetățenilor, care ajung să evite traversarea sau utilizarea spațiului respectiv.</description>
   </item>
 </channel>
 </rss>
