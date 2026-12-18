@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Străzi · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281576</link>
+    <guid isPermaLink="false">CAS-0281576</guid>
+    <pubDate>Fri, 18 Dec 2026 16:00:59 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 510 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!.........................</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281575</link>
+    <guid isPermaLink="false">CAS-0281575</guid>
+    <pubDate>Fri, 18 Dec 2026 16:00:13 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-7, precum și pentru zonele B-12,B-13,B-15,C-4,C-6,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281568</link>
     <guid isPermaLink="false">CAS-0281568</guid>
     <pubDate>Fri, 18 Dec 2026 15:27:26 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
@@ -619,24 +637,6 @@ Răspuns: Declinat competenta Trimis email Raspunsul a fost trimis prin email ca
     <pubDate>Wed, 16 Dec 2026 08:26:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Bună ziua! La intersecția dintre Strada Fetești și Aleea Giurgeni 1 și in continuare pe Aleea Giurgeni 2 în dreptul blocului F7 sunt staționate zilnic mașini în zona oprire interzisă. Până în momentul de față nu s-a luat nici-o măsură.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280996</link>
-    <guid isPermaLink="false">CAS-0280996</guid>
-    <pubDate>Wed, 16 Dec 2026 08:18:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe Aleea Giurgeni nr 2, în fața blocului F7 sunt staționate neregulamentar peste 10 mașini deși este zona oprire interzisă. După cum se poate vedea și în sesizările anterioare aceasta e o practică zilnică și încă nu s-a luat nici o măsură.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280992</link>
-    <guid isPermaLink="false">CAS-0280992</guid>
-    <pubDate>Wed, 16 Dec 2026 08:09:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE PENTRU PARCARE PE LOC NENOMINAL, NUMARUL DE INMATRICULARE FIIND INTRODUS GRESIT IN PLATFORMA PENTRU VERIFICARI GIS S3.</description>
   </item>
 </channel>
 </rss>

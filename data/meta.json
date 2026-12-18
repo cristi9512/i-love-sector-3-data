@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-18T15:45:49.690Z",
-  "lastChange": "2026-12-18T15:45:49.690Z",
+  "lastRun": "2026-12-18T16:01:17.648Z",
+  "lastChange": "2026-12-18T16:01:17.648Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2493,
-    "added": 3,
-    "updated": 2,
+    "fetched": 2407,
+    "added": 5,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 52133,
-    "open": 1771,
+    "incidents": 52138,
+    "open": 1773,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-18T15:45:49.690Z",
+    "asOf": "2026-12-18T16:01:17.648Z",
     "days": 30,
-    "open": 1771,
+    "open": 1773,
     "total": 187,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 240,
+        "open": 241,
         "n": 21
       },
       "11": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 659,
+        "open": 660,
         "n": 2
       },
       "32": {
