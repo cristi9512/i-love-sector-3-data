@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281698</link>
+    <guid isPermaLink="false">CAS-0281698</guid>
+    <pubDate>Sat, 19 Dec 2026 09:01:47 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Solicit verificarea și clarificarea regimului juridic al suprafeței din spatele imobilului Str. Alexandru Vlahuță nr. 1, în special în zona Scării 1.
+
+Deși pe stradă există parcări amenajate și delimitate oficial, zona în cauză este utilizată de ani de zile pentru parcarea unor autoturisme, fără ca suprafețele respective să fie amenajate și reglementate ca locuri de parcare (probabil că unele autoturisme nici nu dețin autorizație de parcare valabilă S3).
+
+Totodată, mașinile parcate obstrucționează accesul la rampa pentru persoane cu dizabilități și poate îngreuna accesul pompierilor, ambulanțelor și vehiculelor serviciilor publice.
+
+Solicit clarificarea destinației și regimului juridic al terenului, verificarea legalității parcării autoturismelor și analizarea posibilității amenajării și delimitării oficiale a locurilor de parcare, dacă regimul terenului permite acest lucru.
+
+Doresc o soluție legală și transparentă.
+
+Solicit expres ca datele mele de identificare și de contact să nu fie divulgate terților, în afara situațiilor prevăzute de lege.
+
+Scopul sesizării este clarificarea situației și instituirea unor reguli unitare, nu favorizarea sau dezavantajarea anumitor proprietari ori locatari.
+
+Înțelegem preocuparea PS3 pentru valorificarea domeniului public și maximizarea veniturilor obținute din administrarea locurilor de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281687</link>
     <guid isPermaLink="false">CAS-0281687</guid>
@@ -571,17 +593,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <pubDate>Tue, 15 Dec 2026 11:07:52 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>A parcat langa trecerea de pietoni.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280749</link>
-    <guid isPermaLink="false">CAS-0280749</guid>
-    <pubDate>Tue, 15 Dec 2026 07:32:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua!
-Am facut sesizare privind parcare neregulamentara in spatele blocului M38 din Nerva Traian 10.
-In fiecare seara se parcheaza pe trotuar si nu se mai popate trece cu masina. Sunt masini mari de diferiti curieri si obtureaza trecerea.
-V-am trimis si poze. Va rog sa faceti ceva sa nu se mai parcheze acolo.</description>
   </item>
 </channel>
 </rss>
