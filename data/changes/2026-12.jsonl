@@ -13025,3 +13025,7 @@
 {"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea ju se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie."}
+{"at":"2026-12-19T06:30:55.594Z","ticket":"CAS-0281669","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T06:30:55.594Z","ticket":"CAS-0281669","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T06:30:55.594Z","ticket":"CAS-0281669","field":"reply","from":"","to":"Nespecificat Registratura Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință.\n\nVă mulțumim!\n"}
+{"at":"2026-12-19T06:30:55.594Z","ticket":"CAS-0281678","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
