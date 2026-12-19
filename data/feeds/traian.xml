@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281697</link>
+    <guid isPermaLink="false">CAS-0281697</guid>
+    <pubDate>Sat, 19 Dec 2026 08:55:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281599</link>
     <guid isPermaLink="false">CAS-0281599</guid>
@@ -615,18 +623,6 @@ Răspuns: in urma verificarilor in locatie am constatat ca este zii de ridicare 
     <category>Altele</category>
     <description>Nu este iluminata trecerea de pietoni Lucian Blaga cu Blvd unirii, este a doua oară când nu se oprește la trecere
 Menționez că eram cu copil și cu câine după mine... Nu a oprit deloc.. semaforul nu este intreptat către mașini și iluminatul este foarte slab pe toată strada</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280397</link>
-    <guid isPermaLink="false">CAS-0280397</guid>
-    <pubDate>Sun, 13 Dec 2026 16:29:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua. Dl costel iar depoziteaza gunoaie la coltul strazii. Dl locuieste la ceaus radu nr 2, ap 1.
-
-Va multumesc
-
-Răspuns: Trimis raspuns Urmare a sesizării, vă comunicăm următoarele: Întrucât în momentul verificărilor, polițiștii locali nu au surprins persoane care să depoziteze deșeuri la colțul străzii și având în vedere faptul că agentul constatator poate aplica o sancțiune contravențională doar în măsura în care constată prin propriile simțuri fapta, persoanele în cauză nu au putut fi sancționate.  </description>
   </item>
 </channel>
 </rss>
