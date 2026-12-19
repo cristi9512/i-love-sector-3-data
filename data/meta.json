@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-19T07:45:41.380Z",
-  "lastChange": "2026-12-19T07:45:41.380Z",
+  "lastRun": "2026-12-19T08:01:05.549Z",
+  "lastChange": "2026-12-19T08:01:05.549Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2692,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2702,
+    "added": 1,
+    "updated": 2,
     "removed": 0,
-    "changes": 3
+    "changes": 6
   },
   "totals": {
-    "incidents": 52250,
-    "open": 1814,
+    "incidents": 52251,
+    "open": 1813,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-19T07:45:41.380Z",
+    "asOf": "2026-12-19T08:01:05.549Z",
     "days": 30,
-    "open": 1814,
+    "open": 1813,
     "total": 192,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 35,
+        "open": 33,
         "n": 7
       },
       "3": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 7,
+        "open": 8,
         "n": 1
       },
       "22": {
