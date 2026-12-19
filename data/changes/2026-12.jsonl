@@ -12995,3 +12995,12 @@
 {"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"reply","from":"","to":"Nespecificat Registratura IN MOMENTUL VERIFICARII NU AU FOST DEPISTATE PERSOANELE MASCATE CONFORM DESCRIERII FACAND LUCRURI NECURATE"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281611","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281611","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281611","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale."}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281612","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281612","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281612","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale."}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"reply","from":"","to":"Nespecificat Registratura In urma analizarii sesizarii am constatat lipsa unei fotografii din care sa reiasa tipul parcajului de resedinta si numarul de inmatriculare al autoturismului sesizat."}
