@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281760</link>
+    <guid isPermaLink="false">CAS-0281760</guid>
+    <pubDate>Sat, 19 Dec 2026 15:15:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-16, precum și pentru zonele B-13,B-15,B-17,B-18,</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281757</link>
     <guid isPermaLink="false">CAS-0281757</guid>
@@ -22,12 +30,14 @@
     <description>petarde aruncate la locul de joaca</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281752</link>
     <guid isPermaLink="false">CAS-0281752</guid>
     <pubDate>Sat, 19 Dec 2026 14:30:45 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>3 copii aruncă petarde în locul de joacă.</description>
+    <description>3 copii aruncă petarde în locul de joacă.
+
+Răspuns: AM VERIFICAT LOCATIA INDICATA SI NU AM DEPISTAT PERSOANE CARE SA  FACA OBIECTUL SESIZARII </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -574,16 +584,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN S
     <description>Un arbore foarte înclinat atinge cu crengile peretele blocului din strada Gura Ialomiței Nr 18 bloc PC12 scara 1.
 Când bate vântul zgârie peretele anvelopant atât de tare incat a produs ruperea izolației.Va rog să luați urgent măsuri de îndepărtarea crengilor care zgârie peretele
 Va mulțumesc anticipat</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281293</link>
-    <guid isPermaLink="false">CAS-0281293</guid>
-    <pubDate>Thu, 17 Dec 2026 14:12:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM VERIFICAT SESIZAREA DUMNEAVOASTRĂ,CONSTATAND FAPTUL CĂ NUMARUL DE INMATRICULARE DIN SESIZARE NU CORESPUNDE CU NUMARUL DE INMATRICULARE DIN FOTOGRAFIA ATAȘATĂ SESIZARII.VA RUGAM REVENITI CU O NOUA SESIZARE DIN CARE SA REIASA FAPTUL CA AUTOTURISMUL OCUPA UN LOC DE PARCARE DE RESEDINTA,IAR NUMARUL DE INMATRICULARE DIN SESIZARE SA CORESPUNDA CU CEL DIN FOTOGRAFIA ATASATĂ SESIZARII.</description>
   </item>
 </channel>
 </rss>

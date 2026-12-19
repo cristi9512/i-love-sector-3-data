@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Ozana</title>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281760</link>
+    <guid isPermaLink="false">CAS-0281760</guid>
+    <pubDate>Sat, 19 Dec 2026 15:15:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-16, precum și pentru zonele B-13,B-15,B-17,B-18,</description>
+  </item>
+  <item>
+    <title>Parcuri · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281759</link>
+    <guid isPermaLink="false">CAS-0281759</guid>
+    <pubDate>Sat, 19 Dec 2026 15:08:28 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Buna, pe str Papazoglu langa blocul de la nr 1,se afla un parculet,un mic spatiu verde cu banci si cu un loc de joaca pentru copii.. Spre surprinderea mea,parcul a fost desfiintat in proportie de trei sferturi,a ramas doar locul de joaca. Acum se construieste in fostul  spatiu verde,din sectorul&quot;verde&quot; care nu mai e demult verde un bloc lipit de blocul existent. Ma intreb cine a hotarat ca sunt destule spatii verzi intre blocuri si a dat aprobare pentru inca un beton profitabil..Poate un alt cadou facut de dl Negoita pentru fratele dumnealui,sau alt dezvoltator imobiliar cu dare de mana sau.... Multumesc</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281758</link>
     <guid isPermaLink="false">CAS-0281758</guid>
     <pubDate>Sat, 19 Dec 2026 14:59:48 GMT</pubDate>
@@ -56,12 +72,14 @@
     <description>petarde aruncate la locul de joaca</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281752</link>
     <guid isPermaLink="false">CAS-0281752</guid>
     <pubDate>Sat, 19 Dec 2026 14:30:45 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>3 copii aruncă petarde în locul de joacă.</description>
+    <description>3 copii aruncă petarde în locul de joacă.
+
+Răspuns: AM VERIFICAT LOCATIA INDICATA SI NU AM DEPISTAT PERSOANE CARE SA  FACA OBIECTUL SESIZARII </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -203,12 +221,15 @@ Răspuns: AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU A FOST GASIT IN LOC
 Răspuns: LOCUL A FOST ELIBERAT.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Dristor</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281737</link>
     <guid isPermaLink="false">CAS-0281737</guid>
     <pubDate>Sat, 19 Dec 2026 12:37:42 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>a treia oara pe ziua de azi, tobe, galagie infernala in orele de liniste</description>
+    <description>a treia oara pe ziua de azi, tobe, galagie infernala in orele de liniste
+
+Răspuns: Buna ziua,
+La data si ora efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, nu au fost depistate persoane care sa tulbure linistea ori ordinea publica.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -552,22 +573,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație. La fata locului s-a prezentat conducatorul autoturismului care a fost sanctionat contraventional cf HCLS3 346/2022 M12 . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281700</link>
-    <guid isPermaLink="false">CAS-0281700</guid>
-    <pubDate>Sat, 19 Dec 2026 09:12:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Obtureaza vederea la dreapta si in oglinda de sus  si pietonii sunt mascati</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281699</link>
-    <guid isPermaLink="false">CAS-0281699</guid>
-    <pubDate>Sat, 19 Dec 2026 09:02:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationari ilegale pe o banda de mers. Erau cel putin 6 masini. Piata Ramnicu Sarat</description>
   </item>
 </channel>
 </rss>
