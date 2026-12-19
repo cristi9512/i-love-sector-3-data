@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281751</link>
+    <guid isPermaLink="false">CAS-0281751</guid>
+    <pubDate>Sat, 19 Dec 2026 14:27:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocheaza locul de parcare  nenominal ( strada sapte drumuri 47) dupa plecare cu tomberonul.
+poseseor auto b01 exg
+peoprietar de la adresa sapte drumuri nr 47</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281745</link>
     <guid isPermaLink="false">CAS-0281745</guid>
@@ -26,12 +36,14 @@ Având în vedere răspunsul dvs anterior, că lucrarea nu este finalizată, vă
 Menționez că situația declarată încă nu este rezolvată.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281738</link>
     <guid isPermaLink="false">CAS-0281738</guid>
     <pubDate>Sat, 19 Dec 2026 12:41:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe locul meu de parcare fara numar lasat</description>
+    <description>masina parcata pe locul meu de parcare fara numar lasat
+
+Răspuns: LOCUL A FOST ELIBERAT.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -838,17 +850,6 @@ Răspuns: in urma verificarilor efectuate la fata locului, auto sesizat nu a fos
     <description>Parcat in intrarea parcului
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281490</link>
-    <guid isPermaLink="false">CAS-0281490</guid>
-    <pubDate>Fri, 18 Dec 2026 10:20:54 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Stimate Domnule Primar, 
-Subsemnata, Sîrbu Elena, în calitate de proprietar al apartamentului nr. 31 situat în str. Dristorului nr 96, bloc 12 B, scara A, etaj 7, va aduc la cunostinta o situatie care poate pune in pericol structura de rezistenta a blocului, mai exact, vecinul de la apartamentul nr. 27 situat un etaj mai jos efectueaza lucrari de renovare care ridica suspiciuni cu privire la afectarea structurii de rezistenta a blocului.
-Avand in vedere aceasta situatie, va solicit respectuos efectuarea unui control la imobil pentru verificarea lucrarilor de catre departamentul abilitat. 
-Va multumesc si solicit comunicarea raspunsului in termenul legal.</description>
   </item>
 </channel>
 </rss>

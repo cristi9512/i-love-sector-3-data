@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281752</link>
+    <guid isPermaLink="false">CAS-0281752</guid>
+    <pubDate>Sat, 19 Dec 2026 14:30:45 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>3 copii aruncă petarde în locul de joacă.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281751</link>
+    <guid isPermaLink="false">CAS-0281751</guid>
+    <pubDate>Sat, 19 Dec 2026 14:27:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocheaza locul de parcare  nenominal ( strada sapte drumuri 47) dupa plecare cu tomberonul.
+poseseor auto b01 exg
+peoprietar de la adresa sapte drumuri nr 47</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281750</link>
     <guid isPermaLink="false">CAS-0281750</guid>
@@ -121,12 +139,14 @@ Vă mulțumesc,</description>
 Răspuns: AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU A FOST GASIT IN LOCATIE .  DIN FOTOGRAFIA INCARCATA IN SESIZARE TREBUIE SA SE OBSERVE  TIPUL PARCAJULUI </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281738</link>
     <guid isPermaLink="false">CAS-0281738</guid>
     <pubDate>Sat, 19 Dec 2026 12:41:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe locul meu de parcare fara numar lasat</description>
+    <description>masina parcata pe locul meu de parcare fara numar lasat
+
+Răspuns: LOCUL A FOST ELIBERAT.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Dristor</title>
@@ -338,12 +358,15 @@ Răspuns: Am preluat si verificat sesizarea dumneavoastra. Numar de inmatricular
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281713</link>
     <guid isPermaLink="false">CAS-0281713</guid>
     <pubDate>Sat, 19 Dec 2026 10:47:20 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua,
+La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -555,25 +578,6 @@ Răspuns: CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPIS
     <description>Merg pe strada cu tobele si fluierele si produc un zgomot teribil
 
 Răspuns: LA ORA VERIFICARII LOCATIEI NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII,ZONA VA RAMANE IN ATENTIE PT. REVERIFICARE/MONITORIZARE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281692</link>
-    <guid isPermaLink="false">CAS-0281692</guid>
-    <pubDate>Sat, 19 Dec 2026 08:07:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281691</link>
-    <guid isPermaLink="false">CAS-0281691</guid>
-    <pubDate>Sat, 19 Dec 2026 08:05:07 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>locul 6 de langa punctul termic de pe strada Branduselor nu e trasat A9 dar in aplicatie e nenominal</description>
   </item>
 </channel>
 </rss>

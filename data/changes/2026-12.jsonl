@@ -13107,3 +13107,9 @@
 {"at":"2026-12-19T14:15:50.679Z","ticket":"CAS-0281739","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T14:15:50.679Z","ticket":"CAS-0281739","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-19T14:15:50.679Z","ticket":"CAS-0281739","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU A FOST GASIT IN LOCATIE .  DIN FOTOGRAFIA INCARCATA IN SESIZARE TREBUIE SA SE OBSERVE  TIPUL PARCAJULUI "}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281713","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281713","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281713","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua,\nLa momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia."}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281738","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281738","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T14:31:00.365Z","ticket":"CAS-0281738","field":"reply","from":"","to":"Nespecificat Registratura LOCUL A FOST ELIBERAT."}
