@@ -13086,3 +13086,7 @@
 {"at":"2026-12-19T11:01:07.455Z","ticket":"CAS-0281711","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T11:01:07.455Z","ticket":"CAS-0281711","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-19T11:01:07.455Z","ticket":"CAS-0281711","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII LOCATIEI NU AU FOST DEPISTATE PERSOANE CARE SA INCALCE PREVEDERILE LEGALE,ZONA VA RAMANE IN ATENTIE PT. REVERIFICARE."}
+{"at":"2026-12-19T11:46:02.086Z","ticket":"CAS-0281721","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-19T11:46:02.086Z","ticket":"CAS-0281720","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T11:46:02.086Z","ticket":"CAS-0281720","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T11:46:02.086Z","ticket":"CAS-0281720","field":"reply","from":"","to":"Nespecificat Registratura Am preluat si verificat sesizarea dumneavoastra. Numar de inmatriculare incorect. Nu este complet , motiv pentru care a indicat faptul ca autoturismul nu detine autorizatie/abonament/tarif orar achitat. Autoturismul in cauza detine autorizatie pe zona C-4 , unde are loc reclamatia."}
