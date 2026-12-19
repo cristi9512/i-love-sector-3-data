@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Dudeşti</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281770</link>
+    <guid isPermaLink="false">CAS-0281770</guid>
+    <pubDate>Sat, 19 Dec 2026 15:53:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281769</link>
     <guid isPermaLink="false">CAS-0281769</guid>
     <pubDate>Sat, 19 Dec 2026 15:45:06 GMT</pubDate>
@@ -124,12 +132,14 @@ Va rog sa imi explicati si mie la ce se refera inchiderea solicitarilor cu “ n
     <description>Masini parcate neregulamentar</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281756</link>
     <guid isPermaLink="false">CAS-0281756</guid>
     <pubDate>Sat, 19 Dec 2026 14:38:43 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA SE AFLA IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROCES VERBAL DE CONSTATARE IN VEDEREA SANCTIONARII PROPRIETARULUI </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -566,16 +576,6 @@ S au făcut sesizări pentru re-locarea acelui coș unde se strâng mereu oameni
 Este în fața unui spațiu comercial - salon înfrumusețare.
 
 Răspuns: LA MOMENTUL VERIFICARII LOCATIEI NU AU FOST DEPISTATE PERSOANE CARE SA INCALCE PREVEDERILE LEGALE,ZONA VA RAMANE IN ATENTIE PT. REVERIFICARE.</description>
-  </item>
-  <item>
-    <title>Comerț stradal neautorizat · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281710</link>
-    <guid isPermaLink="false">CAS-0281710</guid>
-    <pubDate>Sat, 19 Dec 2026 10:04:23 GMT</pubDate>
-    <category>Comerț stradal neautorizat</category>
-    <description>Toneta facuta din lemn, unde se vand artificii si petarde in fata Auchan Vitan.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE CASUTA DE LEMN LA CARE SE FACE REFERIRE ESTE AMPLASATA PE PROPRIETATE PRIVATA CARE APARTINE MAGAZINULUI AUCHAN.PT. VERIFICAREA ASPECTELOR CU PRIVIRE LA AUTORIZATII,ETC,VA RUGAM SA VA ADRESATI INSTITUTIILOR ABILITATE.</description>
   </item>
 </channel>
 </rss>
