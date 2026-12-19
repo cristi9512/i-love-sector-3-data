@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281719</link>
+    <guid isPermaLink="false">CAS-0281719</guid>
+    <pubDate>Sat, 19 Dec 2026 11:17:49 GMT</pubDate>
+    <category>Străzi</category>
+    <description>multiple capace de canal defecte - fac zgomot</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281704</link>
     <guid isPermaLink="false">CAS-0281704</guid>
@@ -567,14 +575,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DET
     <pubDate>Thu, 17 Dec 2026 06:14:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe carosabil, obstrucționează circulația</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281182</link>
-    <guid isPermaLink="false">CAS-0281182</guid>
-    <pubDate>Thu, 17 Dec 2026 04:03:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare pe trotuar</description>
   </item>
 </channel>
 </rss>
