@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281692</link>
+    <guid isPermaLink="false">CAS-0281692</guid>
+    <pubDate>Sat, 19 Dec 2026 08:07:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281676</link>
     <guid isPermaLink="false">CAS-0281676</guid>
@@ -613,16 +621,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281022</link>
-    <guid isPermaLink="false">CAS-0281022</guid>
-    <pubDate>Wed, 16 Dec 2026 09:56:00 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Pubelele blochează trotuarul, de-asemenea nu poți ieși în siguranță cu mașina deoarece nu ai vizibilitate. 
-Trebuiesc mutate !!
-Pietoni sunt obligați să meargă în partea carosabilă pt a le ocoli.</description>
   </item>
 </channel>
 </rss>
