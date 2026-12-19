@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281676</link>
+    <guid isPermaLink="false">CAS-0281676</guid>
+    <pubDate>Sat, 19 Dec 2026 06:07:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>am încercat sa va contactez telefonic,  nu gaseste robotul strada. nu pot iesi de pe străduță cu masina, din cauza ca autovehiculul din Iasi a parcat pe colt. pe partea dreapta sunt locuri de parcare nenominale. Va rog sa verificați situația, intrucat întâmpinăm des aceasta problema. multumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281617</link>
     <guid isPermaLink="false">CAS-0281617</guid>
@@ -615,16 +623,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU 
     <description>Pubelele blochează trotuarul, de-asemenea nu poți ieși în siguranță cu mașina deoarece nu ai vizibilitate. 
 Trebuiesc mutate !!
 Pietoni sunt obligați să meargă în partea carosabilă pt a le ocoli.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281013</link>
-    <guid isPermaLink="false">CAS-0281013</guid>
-    <pubDate>Wed, 16 Dec 2026 09:16:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>

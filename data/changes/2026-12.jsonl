@@ -13020,3 +13020,8 @@
 {"at":"2026-12-19T05:45:45.418Z","ticket":"CAS-0281666","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-19T05:45:45.418Z","ticket":"CAS-0281666","field":"reply","from":"","to":"Nespecificat Registratura CONFIRMAM ASPECTELE SESIZATE,AUTO DETINE AUTORIZATIE VALABILA."}
 {"at":"2026-12-19T06:01:10.155Z","ticket":"CAS-0281669","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0281673","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0281672","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T06:15:43.840Z","ticket":"CAS-0279089","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea ju se confirma, la momentul verificarii, auto reclamat nu se mai afla in locatie."}
