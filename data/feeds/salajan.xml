@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281829</link>
+    <guid isPermaLink="false">CAS-0281829</guid>
+    <pubDate>Sat, 19 Dec 2026 21:59:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281826</link>
     <guid isPermaLink="false">CAS-0281826</guid>
     <pubDate>Sat, 19 Dec 2026 21:44:04 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,CONDUCATORUL AUTO A FOST IDENTIFICAT SI SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT. </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -588,16 +598,6 @@ ambulant si neautorizat). Ajunsi lafata locului, orele 15:00, speta se confirma,
     <description>Pe Bulevardul Nicolae Grigorescu pe prima banda unde s-au facut reparatii, asfaltul s-a lasat si acum masinile ating cu bara fata si cu baia de ulei asfaltul. Denivelarea este foarte mare si am zgariat masina pe dedesubt. Va rog sa luati masuri si sa imi spuneti unde ma adresez pentru recuperarea prejudiciului.
 
 Răspuns: Trimis delegatie Trimis email Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281218</link>
-    <guid isPermaLink="false">CAS-0281218</guid>
-    <pubDate>Thu, 17 Dec 2026 08:17:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 29
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
