@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281679</link>
+    <guid isPermaLink="false">CAS-0281679</guid>
+    <pubDate>Sat, 19 Dec 2026 06:37:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281678</link>
     <guid isPermaLink="false">CAS-0281678</guid>
@@ -860,16 +868,6 @@ Va mulțumesc!</description>
     <description>Sunt aici 2 oameni mascați ce se ocupa cu lucruri necurate în mijlocul străzii, tarasc lemne, împing cărucioare cu lanterne, unul mi a băgat lanterna în ochi, mi au creat o stare de frică, ar trebui masuri rapide pt liniște și deblocarea drumului...
 
 Răspuns: IN MOMENTUL VERIFICARII NU AU FOST DEPISTATE PERSOANELE MASCATE CONFORM DESCRIERII FACAND LUCRURI NECURATE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281618</link>
-    <guid isPermaLink="false">CAS-0281618</guid>
-    <pubDate>Fri, 18 Dec 2026 18:41:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE ESTE PARCAT PE LOCUL NR 22 NOMINAL , CU NR DE TELEFON LA LOC VIZIBIL.</description>
   </item>
 </channel>
 </rss>

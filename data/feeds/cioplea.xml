@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281679</link>
+    <guid isPermaLink="false">CAS-0281679</guid>
+    <pubDate>Sat, 19 Dec 2026 06:37:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281666</link>
     <guid isPermaLink="false">CAS-0281666</guid>
@@ -605,16 +613,6 @@ Timofte Emilian</description>
     <description>Mașina staționează pe loc care nu este de parcare, are scurgeri de ulei direct pe asfalt.
 
 Răspuns: A ost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280791</link>
-    <guid isPermaLink="false">CAS-0280791</guid>
-    <pubDate>Tue, 15 Dec 2026 11:46:30 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Parca activitățile de colindare printre blocuri cu boxe si sunet puternic, larmă, au fost interzise. Unde este poliția locală?
-
-Răspuns: LOCATIA MENTIONATĂ DE DUMNEAVOASTRA A FOST VERIFICATĂ,NU AU FOST DEPISTATI COLINDĂTORI CARE SĂ TULBURE ORDINEA SI LINIȘTEA PUBLICĂ.ZONA VA RĂMÂNE IN ATENTIA POLITIEI LOCALE SECTOR 3.</description>
   </item>
 </channel>
 </rss>
