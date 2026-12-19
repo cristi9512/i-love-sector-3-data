@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281715</link>
+    <guid isPermaLink="false">CAS-0281715</guid>
+    <pubDate>Sat, 19 Dec 2026 10:54:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281714</link>
+    <guid isPermaLink="false">CAS-0281714</guid>
+    <pubDate>Sat, 19 Dec 2026 10:53:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281703</link>
     <guid isPermaLink="false">CAS-0281703</guid>
@@ -565,26 +581,6 @@ Răspuns: Buna ziua! În momentul verificarii petitiei calea de acces era libera
     <description>Vă sesizez o parcare neregulamentară B 130 SLF blocând accesul pietonilor pe trotuar în special cei cu cărucioare intr.Trubadurului vis-a-vis de imobil 9B.
 
 Răspuns: a fost demarata procedura de indentificare si sanctionare a cond auto .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280722</link>
-    <guid isPermaLink="false">CAS-0280722</guid>
-    <pubDate>Tue, 15 Dec 2026 05:36:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul reclamat nu este în locație. În viitor  efectuați poză/e concludente, marcajele la sol, numărul de înmatriculare al autoturismului reclamat,  sa fie vizibile. O zi bună.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280711</link>
-    <guid isPermaLink="false">CAS-0280711</guid>
-    <pubDate>Mon, 14 Dec 2026 21:29:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.
-
-Răspuns: Au fost luate maduri legale aplicata înstiintare.</description>
   </item>
 </channel>
 </rss>
