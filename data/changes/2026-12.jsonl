@@ -13004,3 +13004,6 @@
 {"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-19T01:01:24.841Z","ticket":"CAS-0281581","field":"reply","from":"","to":"Nespecificat Registratura In urma analizarii sesizarii am constatat lipsa unei fotografii din care sa reiasa tipul parcajului de resedinta si numarul de inmatriculare al autoturismului sesizat."}
+{"at":"2026-12-19T01:15:46.911Z","ticket":"CAS-0281591","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T01:15:46.911Z","ticket":"CAS-0281591","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T01:15:46.911Z","ticket":"CAS-0281591","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor, autoturismul indicat nu a fost gasit in locatie."}
