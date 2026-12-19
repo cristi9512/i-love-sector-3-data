@@ -12992,3 +12992,6 @@
 {"at":"2026-12-18T23:30:59.043Z","ticket":"CAS-0281657","field":"status","from":"O","to":"C"}
 {"at":"2026-12-18T23:30:59.043Z","ticket":"CAS-0281657","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-18T23:30:59.043Z","ticket":"CAS-0281657","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor in locatie persoana la care se face referire in sesizare nu a fost gasita."}
+{"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T00:15:46.788Z","ticket":"CAS-0281619","field":"reply","from":"","to":"Nespecificat Registratura IN MOMENTUL VERIFICARII NU AU FOST DEPISTATE PERSOANELE MASCATE CONFORM DESCRIERII FACAND LUCRURI NECURATE"}
