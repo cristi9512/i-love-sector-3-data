@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281792</link>
+    <guid isPermaLink="false">CAS-0281792</guid>
+    <pubDate>Sat, 19 Dec 2026 18:19:48 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281780</link>
     <guid isPermaLink="false">CAS-0281780</guid>
@@ -589,16 +597,6 @@ Solicit aplicarea masurilor legale si dispunerea ridicarii autovehiculului, avan
 Va rog sa imi comunicati concret ce masuri suplimentare vor fi luate pentru solutionarea acestei situatii.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. Astfel, avînd în vedere cele constatate în urma prezentei sesizări,și a constatărilor ulteriosare, a fost dispusă măsura tehnico-administrativă de ridicare a autoturismului, locul de parcare fiind eliberat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281174</link>
-    <guid isPermaLink="false">CAS-0281174</guid>
-    <pubDate>Wed, 16 Dec 2026 22:04:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Deține autorizație nominala de parcare pentru  locul 33
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat conducătorul/proprietarul auto.</description>
   </item>
 </channel>
 </rss>

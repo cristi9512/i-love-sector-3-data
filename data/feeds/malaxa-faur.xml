@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281795</link>
+    <guid isPermaLink="false">CAS-0281795</guid>
+    <pubDate>Sat, 19 Dec 2026 18:29:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 81</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281793</link>
+    <guid isPermaLink="false">CAS-0281793</guid>
+    <pubDate>Sat, 19 Dec 2026 18:24:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 81</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281777</link>
     <guid isPermaLink="false">CAS-0281777</guid>
@@ -542,24 +558,6 @@ Răspuns: AM ANALIZAT SESIZAREA DUMNEAVOASTRA SI AM OBSERVAT CA NU AU FOST ATASA
     <pubDate>Sat, 12 Dec 2026 11:50:49 GMT</pubDate>
     <category>Străzi</category>
     <description>Se pot instala cumva cocoase de viteza sau cum se numesc pe strada aceasta ca sa descurajeze lumea sa mearga tare, sunt multi care trec cu 50 la ora pe straduta asta si copii daca ies din scara nu vad nimic de gard, se pot intampla nenorociri :(.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280131</link>
-    <guid isPermaLink="false">CAS-0280131</guid>
-    <pubDate>Sat, 12 Dec 2026 11:49:03 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata cu 2 roti pe trotuar care imi ocupa si spatiul locului meu de parcare platit nominal</description>
-  </item>
-  <item>
-    <title>Trasare parcare · Rezolvată Parţial · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280130</link>
-    <guid isPermaLink="false">CAS-0280130</guid>
-    <pubDate>Sat, 12 Dec 2026 11:47:10 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Parcarile nu au fost trasate de aproape 2 saptamani de la finalizarea lucrarilor in zona.
-
-Răspuns: In curs de rezolvare trimis mail Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>
