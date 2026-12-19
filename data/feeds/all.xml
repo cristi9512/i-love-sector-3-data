@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281772</link>
+    <guid isPermaLink="false">CAS-0281772</guid>
+    <pubDate>Sat, 19 Dec 2026 16:07:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281771</link>
+    <guid isPermaLink="false">CAS-0281771</guid>
+    <pubDate>Sat, 19 Dec 2026 16:04:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281770</link>
     <guid isPermaLink="false">CAS-0281770</guid>
@@ -556,26 +572,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu 
 
 Răspuns: Buna ziua,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281712</link>
-    <guid isPermaLink="false">CAS-0281712</guid>
-    <pubDate>Sat, 19 Dec 2026 10:29:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281711</link>
-    <guid isPermaLink="false">CAS-0281711</guid>
-    <pubDate>Sat, 19 Dec 2026 10:11:30 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Bulevardul Ramnicu Sărat 10, oamenii consumă băuturi alcoolice în spațiul public, vorbesc urat, deranjează liniștea publică.
-S au făcut sesizări pentru re-locarea acelui coș unde se strâng mereu oamenii și consumă băuturi alcoolice însă fără vreo acțiune din partea primăriei.
-Este în fața unui spațiu comercial - salon înfrumusețare.
-
-Răspuns: LA MOMENTUL VERIFICARII LOCATIEI NU AU FOST DEPISTATE PERSOANE CARE SA INCALCE PREVEDERILE LEGALE,ZONA VA RAMANE IN ATENTIE PT. REVERIFICARE.</description>
   </item>
 </channel>
 </rss>
