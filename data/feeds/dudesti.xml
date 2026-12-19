@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281796</link>
+    <guid isPermaLink="false">CAS-0281796</guid>
+    <pubDate>Sat, 19 Dec 2026 18:40:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Va solicit asigurarea cu stalpisori o zonelor trecerilor de pietoni din zona Pietei Vitan</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281783</link>
     <guid isPermaLink="false">CAS-0281783</guid>
@@ -585,14 +593,6 @@ si Mihail TEACA
 Administrator - 0728800140
 
 Răspuns: Trimis raspuns PETITIE REDIRECTIONATA ISU Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280773</link>
-    <guid isPermaLink="false">CAS-0280773</guid>
-    <pubDate>Tue, 15 Dec 2026 10:12:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate in spic la intersectia str caloian judetul cu str traian popovici. din cauza lor nu exista vizibilitate cand intri de pe str caloian judetul in intersectie, aceasta fiind Strada cu cedeaza si cu atat mai mult trebuie sa ai.vizibilitate pentru a vedea daca vin masini de pe str traian popovici carora trebuie sa le acorzi prioritate</description>
   </item>
 </channel>
 </rss>
