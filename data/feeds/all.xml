@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281784</link>
+    <guid isPermaLink="false">CAS-0281784</guid>
+    <pubDate>Sat, 19 Dec 2026 17:37:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar imposibil de utilizat</description>
+  </item>
+  <item>
+    <title>Străzi · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281783</link>
+    <guid isPermaLink="false">CAS-0281783</guid>
+    <pubDate>Sat, 19 Dec 2026 17:35:46 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Retrasarea de urgenta a trecerii de pietoni din dreptul Mega Image - Piata Vitan</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281782</link>
     <guid isPermaLink="false">CAS-0281782</guid>
     <pubDate>Sat, 19 Dec 2026 17:29:40 GMT</pubDate>
@@ -566,28 +582,6 @@ Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL L
 
 Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL LICARET NR.1 SI FOTOTOGRAFII LA AUTO RECLAMAT.
 -REFERITOR LA SESIZARE A FOST INTOCMITA DOCUMENTATIA PT. APLICAREA DE SANCTIUNE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281724</link>
-    <guid isPermaLink="false">CAS-0281724</guid>
-    <pubDate>Sat, 19 Dec 2026 11:49:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>haideți să facem ceva cu parcările astea, nu ai loc sa treci cu un cărucior pe trotuar și pe strada sunt locuri libere de parcare dar cu plata ...</description>
-  </item>
-  <item>
-    <title>Verificări construcții/Lucrări neautorizate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281723</link>
-    <guid isPermaLink="false">CAS-0281723</guid>
-    <pubDate>Sat, 19 Dec 2026 11:47:34 GMT</pubDate>
-    <category>Verificări construcții/Lucrări neautorizate</category>
-    <description>Buna ziua. Pe strada Aleea Barajul Saduluu nr2, la blocul de 4 etaje, vizavi de blocul M35, niste persoane au acapara gradina blocului, au ingradit-o si au amenajat-o dupa bunul plac. Zilele acestea, in acest perimetru, acele persoane au sacrificat si parlit un porc chiar acolo? E posibil asa ceva? cum au obtinut acel spatiu si este permis sa faci asa ceva acolo (taiat si parlit porcul).  Va las mai jos o filmare de la taierea porcului, pentru ca s-au filmat si au postat pe facebook si va las si link cu locatia exacta. Astept sa luati masuri.
-
-https://www.facebook.com/share/r/1E4maocCoa/
-
-https://maps.app.goo.gl/ZQqxHP6QrHg8K7Xa9?g_st=ac
-
-Va rog sa verificati roata gradina blocului cu 4 etaje, pentru ca este posibil sa fi acaparat domeniul public mai mult decat am vazut eu.</description>
   </item>
 </channel>
 </rss>
