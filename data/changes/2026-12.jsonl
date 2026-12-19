@@ -13199,3 +13199,12 @@
 {"at":"2026-12-19T17:38:09.953Z","ticket":"CAS-0281782","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-19T17:45:44.739Z","ticket":"CAS-0281784","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-19T17:45:44.739Z","ticket":"CAS-0281783","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0281781","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0281781","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0281781","field":"reply","from":"","to":"Nespecificat Registratura Buna seara,\nLa momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite (fotografia atasata sesizarii) detine tarif orar achitat.\nVa recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmatriculare al autovehiculelor asupra carora doriti sa intervenim, in caz contrar vor fi dispuse masuri sanctionare cf.Lg.61/1991, pentru alarmarea nejustificata a organelor de ordine publica."}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280692","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280692","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280692","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU ESTE IN LOCATIA INDICATA."}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280559","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280559","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-19T18:01:05.720Z","ticket":"CAS-0280559","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA MENTIONATA VA FI AVUTA IN VEDERE SI VERIFICATA PT.CONSTATAREA INCALCARILOR PRIVIND LINISTEA PUBLICA."}

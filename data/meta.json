@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-19T17:45:44.739Z",
-  "lastChange": "2026-12-19T17:45:44.739Z",
+  "lastRun": "2026-12-19T18:01:05.720Z",
+  "lastChange": "2026-12-19T18:01:05.720Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2543,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2644,
+    "added": 3,
+    "updated": 3,
     "removed": 0,
-    "changes": 2
+    "changes": 9
   },
   "totals": {
-    "incidents": 52346,
+    "incidents": 52349,
     "open": 1861,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-19T17:45:44.739Z",
+    "asOf": "2026-12-19T18:01:05.720Z",
     "days": 30,
     "open": 1861,
     "total": 204,

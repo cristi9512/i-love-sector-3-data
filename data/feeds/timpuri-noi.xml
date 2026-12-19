@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281787</link>
+    <guid isPermaLink="false">CAS-0281787</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:23 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Vă sesizez lipsa iluminatului public corespunzător în zona trecerilor de pietoni situate la intersecția bulevardului Mircea Vodă cu strada Apahida (restaurant Sardin).
+
+Bulevardul este iluminat doar pe o singură parte, respectiv pe sensul de circulație dinspre Piața Unirii către Timpuri Noi, partea opusă fiind permanent în întuneric.
+
+Pe timpul nopții, vizibilitatea pietonilor angajați în traversare este practic inexistentă, această situație generând un risc major de producere a accidentelor rutiere.
+
+Vă solicit să dispuneți, în regim de urgență, măsurile necesare pentru asigurarea iluminatului public pe ambele sensuri de circulație, precum și iluminarea corespunzătoare a trecerilor de pietoni din zona menționată.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281749</link>
     <guid isPermaLink="false">CAS-0281749</guid>
@@ -590,14 +604,6 @@ Răspuns: SESIZARE INCOMPLETA-LIPSA ADRESA</description>
     <pubDate>Tue, 15 Dec 2026 12:58:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>A parcat langa trecerea de pietoni. Nu este vreun semn de parcare acolo</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280813</link>
-    <guid isPermaLink="false">CAS-0280813</guid>
-    <pubDate>Tue, 15 Dec 2026 12:54:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>A parcat pe trecerea de pietoni in fata Ministerului Finantelor</description>
   </item>
 </channel>
 </rss>
