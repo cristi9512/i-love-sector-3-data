@@ -13297,3 +13297,6 @@
 {"at":"2026-12-19T19:15:45.343Z","ticket":"CAS-0281760","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T19:15:45.343Z","ticket":"CAS-0281760","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-19T19:15:45.343Z","ticket":"CAS-0281760","field":"reply","from":"","to":"Nespecificat Registratura A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA SE AFLA IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROCES VERBAL DE CONSTATARE IN VEDEREA SANCTIONARII PROPRIETARULUI "}
+{"at":"2026-12-19T19:30:59.458Z","ticket":"CAS-0281716","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T19:30:59.458Z","ticket":"CAS-0281716","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T19:30:59.458Z","ticket":"CAS-0281716","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA AUTO LA CARE SE FACE REFERIRE IN SESIZARE NU OCUPA LOC NENOMINAL,ACESTA ESTE PARCAT PE UN LOC NOMINAL.REFERITOR LA LOCURILE NENOMINALE DIN ZONA SI ANUME 18,19 ACESTEA NU SUNT MACATE CORESPUNZATOR."}

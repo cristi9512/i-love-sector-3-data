@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281802</link>
+    <guid isPermaLink="false">CAS-0281802</guid>
+    <pubDate>Sat, 19 Dec 2026 19:28:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281794</link>
     <guid isPermaLink="false">CAS-0281794</guid>
@@ -138,12 +146,14 @@ Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL L
     <description>Masina parcata neregulamentar pe spatiu unde nu este trasat loc de parcare, ce obtureaza vizibilitatea pentru a te asigura la iesirea de pe strada.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281716</link>
     <guid isPermaLink="false">CAS-0281716</guid>
     <pubDate>Sat, 19 Dec 2026 11:01:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Bună ziua vă  să mai faceți verificări și pe strada intrarea reconstrucției numărul 10 parcarea din față scări 1 este ocupată de un autoturism care deține un loc de parcare lângă adică locul 17 și acesta parchează mașina pe locul 18 și pe 17 mașina  la care nu plătește nici un fel de abonament ( locul 18 este destinat parcării b4 nenominal ) tot odată și în fața scări 2 este o mașină parcată de 2 luni care nu s-a mișcat și nu deține loc de parcare ( mașina roșie din foto ) vă rog faceți verificări deoarece nu avem unde parca mașina datorită ca sunt ocupate de autoturisme care nu dețin autorizați de parcare și când se mai fac verificări verificați și parcările laterale străzi principale deoarece mașina poliției locale nu se abate de pe strada principală</description>
+    <description>Bună ziua vă  să mai faceți verificări și pe strada intrarea reconstrucției numărul 10 parcarea din față scări 1 este ocupată de un autoturism care deține un loc de parcare lângă adică locul 17 și acesta parchează mașina pe locul 18 și pe 17 mașina  la care nu plătește nici un fel de abonament ( locul 18 este destinat parcării b4 nenominal ) tot odată și în fața scări 2 este o mașină parcată de 2 luni care nu s-a mișcat și nu deține loc de parcare ( mașina roșie din foto ) vă rog faceți verificări deoarece nu avem unde parca mașina datorită ca sunt ocupate de autoturisme care nu dețin autorizați de parcare și când se mai fac verificări verificați și parcările laterale străzi principale deoarece mașina poliției locale nu se abate de pe strada principală
+
+Răspuns: LOCATIA A FOST VERIFICATA AUTO LA CARE SE FACE REFERIRE IN SESIZARE NU OCUPA LOC NENOMINAL,ACESTA ESTE PARCAT PE UN LOC NOMINAL.REFERITOR LA LOCURILE NENOMINALE DIN ZONA SI ANUME 18,19 ACESTEA NU SUNT MACATE CORESPUNZATOR.</description>
   </item>
   <item>
     <title>Altele · În lucru · Baba Novac</title>
@@ -860,16 +870,6 @@ Răspuns: LA MOMENTUL VERIFICARILOR AUTO NU A MAI FOST IDENTIFICAT IN LOCATIE.</
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DVS,CELE SESIZATE SE CONFIRMA,AUTO A FOST IDENTIFICAT IN LOCATIE,LUANDU-SE MASURILE LEGALE CE SE IMPUN.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281502</link>
-    <guid isPermaLink="false">CAS-0281502</guid>
-    <pubDate>Fri, 18 Dec 2026 10:45:54 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DVS.CELE SESIZATE SE CONFIRMA,AUTO A FOST IDENTIFICAT IN LOCATIE,LUANDU-SE MASURILE LEGALE CE SE IMPUN.</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281803</link>
+    <guid isPermaLink="false">CAS-0281803</guid>
+    <pubDate>Sat, 19 Dec 2026 19:30:18 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>gunoaie aruncate lângă pubele</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281799</link>
     <guid isPermaLink="false">CAS-0281799</guid>
@@ -584,16 +592,6 @@ Răspuns: Neconcordanță între numărul  de înmatriculare din conținutul ses
     <description>masina abandonata
 
 Răspuns: Trimis raspuns Sesizarea a fost verificată la data de 14.12.2026, ora 23:00, vehiculul reclamat fiind găsit în locație. La data respectivă a fost întocmit proces verbal de constatare și s-a aplicat înștiințare pe parbriz. La data de 17.12.2026, ora 01:00, vehiculul a fost ridicat și transportat la locul de depozitare vehicule ridicate de pe domeniul public. </description>
-  </item>
-  <item>
-    <title>Mașini abandonate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280257</link>
-    <guid isPermaLink="false">CAS-0280257</guid>
-    <pubDate>Sun, 13 Dec 2026 08:06:00 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>masina fara numar de inmatriculare abandonata pe un loc nenominal.
-
-Răspuns: Trimis raspuns Sesizarea dumneavoastră a fost verificată la data de 14.12.2026, ora 23:00, însă vehiculul reclamat nu a mai fost găsit în locație. </description>
   </item>
 </channel>
 </rss>
