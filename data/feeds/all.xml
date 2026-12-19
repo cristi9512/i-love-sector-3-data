@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281812</link>
+    <guid isPermaLink="false">CAS-0281812</guid>
+    <pubDate>Sat, 19 Dec 2026 20:15:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281811</link>
+    <guid isPermaLink="false">CAS-0281811</guid>
+    <pubDate>Sat, 19 Dec 2026 20:07:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara, autoturismul Passat, cu Nr. B208DEV blocheaza strada in fiecare zi. Blocheaza masinile parcate si accestul la proprietatatea si parcarea din capatul strazii. Va rog sa luati masuri legale. Multumesc,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281810</link>
     <guid isPermaLink="false">CAS-0281810</guid>
@@ -552,28 +568,6 @@ Răspuns: SESIZAREA  SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN . AU FOS
     <description>petarde aruncate la locul de joaca
 
 Răspuns: AM VERIFICAT LOCATIA INDICATA SI NU AM DEPISTAT PERSOANE CARE SA  FACA OBIECTUL SESIZARII </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281752</link>
-    <guid isPermaLink="false">CAS-0281752</guid>
-    <pubDate>Sat, 19 Dec 2026 14:30:45 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>3 copii aruncă petarde în locul de joacă.
-
-Răspuns: AM VERIFICAT LOCATIA INDICATA SI NU AM DEPISTAT PERSOANE CARE SA  FACA OBIECTUL SESIZARII </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281751</link>
-    <guid isPermaLink="false">CAS-0281751</guid>
-    <pubDate>Sat, 19 Dec 2026 14:27:36 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza locul de parcare  nenominal ( strada sapte drumuri 47) dupa plecare cu tomberonul.
-poseseor auto b01 exg
-peoprietar de la adresa sapte drumuri nr 47
-
-Răspuns: LOCATIA A FOST VERIFICATA TOMBERONUL LA CARE SE FACE REFERIRE IN SESIZARE NU A FOST GASIT.</description>
   </item>
 </channel>
 </rss>
