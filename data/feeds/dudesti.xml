@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281814</link>
+    <guid isPermaLink="false">CAS-0281814</guid>
+    <pubDate>Sat, 19 Dec 2026 20:22:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281811</link>
     <guid isPermaLink="false">CAS-0281811</guid>
@@ -568,14 +576,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , PERSOANELE CE FACE
     <pubDate>Tue, 15 Dec 2026 11:58:29 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>din acest pom cad crengi care sunt rute si face mizerie peste masina si locul de parcare platit</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280786</link>
-    <guid isPermaLink="false">CAS-0280786</guid>
-    <pubDate>Tue, 15 Dec 2026 11:20:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
   </item>
 </channel>
 </rss>
