@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281711</link>
+    <guid isPermaLink="false">CAS-0281711</guid>
+    <pubDate>Sat, 19 Dec 2026 10:11:30 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Bulevardul Ramnicu Sărat 10, oamenii consumă băuturi alcoolice în spațiul public, vorbesc urat, deranjează liniștea publică.
+S au făcut sesizări pentru re-locarea acelui coș unde se strâng mereu oamenii și consumă băuturi alcoolice însă fără vreo acțiune din partea primăriei.
+Este în fața unui spațiu comercial - salon înfrumusețare.</description>
+  </item>
+  <item>
+    <title>Comerț stradal neautorizat · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281710</link>
+    <guid isPermaLink="false">CAS-0281710</guid>
+    <pubDate>Sat, 19 Dec 2026 10:04:23 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>Toneta facuta din lemn, unde se vand artificii si petarde in fata Auchan Vitan.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281700</link>
     <guid isPermaLink="false">CAS-0281700</guid>
@@ -575,28 +593,6 @@ Răspuns: BUNA SEARA,AU FOST LUATE MASURILE LEGALE CARE SE IMPUN </description>
     <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,
 
 Răspuns: SESIZARE NEJUSTIFICATA AUTO DETINE AUTORIZATIE VALABILA EMISA DE PS3</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280908</link>
-    <guid isPermaLink="false">CAS-0280908</guid>
-    <pubDate>Tue, 15 Dec 2026 18:31:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,
-
-Răspuns: SESIZARE NEJUSTIFICATA AUTO DETINE AUTORIZATIE VALABILA EMISA DE PS3</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280890</link>
-    <guid isPermaLink="false">CAS-0280890</guid>
-    <pubDate>Tue, 15 Dec 2026 17:34:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini staționate neregulamentar, în fiecare seară.
-B-178-TEV și B-336-SCE
-Multumesc!
-
-Răspuns: Nu am putut  identifica locatia. Unde este pinul pus sunt locuri de parcare. Va rugam sa ne comunicati o adresa exacta</description>
   </item>
 </channel>
 </rss>

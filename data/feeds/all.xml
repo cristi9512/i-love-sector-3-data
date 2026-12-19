@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281711</link>
+    <guid isPermaLink="false">CAS-0281711</guid>
+    <pubDate>Sat, 19 Dec 2026 10:11:30 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Bulevardul Ramnicu Sărat 10, oamenii consumă băuturi alcoolice în spațiul public, vorbesc urat, deranjează liniștea publică.
+S au făcut sesizări pentru re-locarea acelui coș unde se strâng mereu oamenii și consumă băuturi alcoolice însă fără vreo acțiune din partea primăriei.
+Este în fața unui spațiu comercial - salon înfrumusețare.</description>
+  </item>
+  <item>
+    <title>Comerț stradal neautorizat · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281710</link>
+    <guid isPermaLink="false">CAS-0281710</guid>
+    <pubDate>Sat, 19 Dec 2026 10:04:23 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>Toneta facuta din lemn, unde se vand artificii si petarde in fata Auchan Vitan.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281709</link>
     <guid isPermaLink="false">CAS-0281709</guid>
@@ -50,12 +68,14 @@ nu se poate parca de ea, încurcă.</description>
 În starea actuală, componentele din interior sunt accesibile oricărei persoane, inclusiv copiilor sau trecătorilor.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281705</link>
     <guid isPermaLink="false">CAS-0281705</guid>
     <pubDate>Sat, 19 Dec 2026 09:27:58 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Colindatori cu boxă pe bd 1 dec 64a</description>
+    <description>Colindatori cu boxă pe bd 1 dec 64a
+
+Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 12:05 . In momentul verificarilor efectuate , aspectele reclamate nu se confirma. Nu au fost identificate persoane care sa faca obiectul sesizarii. Locatia va ramane in atentia Politiei Locale. Va multumim!</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -691,22 +711,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intoc
     <pubDate>Fri, 18 Dec 2026 21:08:55 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe trotuar pe str drumul murgului imediat la iesirea din parcare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281651</link>
-    <guid isPermaLink="false">CAS-0281651</guid>
-    <pubDate>Fri, 18 Dec 2026 21:03:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar in fata trecerii de pietoni</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281650</link>
-    <guid isPermaLink="false">CAS-0281650</guid>
-    <pubDate>Fri, 18 Dec 2026 21:02:11 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună ziua. Cum pot schimba numărul la mașină ptr locul de parcare pe care îl dețin. Mulțumesc</description>
   </item>
 </channel>
 </rss>
