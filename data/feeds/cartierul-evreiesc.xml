@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Cartierul Evreiesc</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · Noua · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281763</link>
+    <guid isPermaLink="false">CAS-0281763</guid>
+    <pubDate>Sat, 19 Dec 2026 15:29:38 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Bună ziua ! 
+
+La intersecția dintre IC Brătianu și Corneliu Coposu se află mai multe porțiuni murdare de grafiti ce trebuie curățate.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281544</link>
     <guid isPermaLink="false">CAS-0281544</guid>
@@ -588,16 +598,6 @@ Răspuns: auto a parasit locatia </description>
     <pubDate>Fri, 20 Nov 2026 10:30:25 GMT</pubDate>
     <category>Străzi</category>
     <description>Iluminatul public nu funcționează. Strada e în beznă seara și nu te simți deloc în siguranță.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0275617</link>
-    <guid isPermaLink="false">CAS-0275617</guid>
-    <pubDate>Fri, 20 Nov 2026 08:02:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul in cauza a fost identificat in locatie, fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>
 </channel>
 </rss>
