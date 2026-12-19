@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Sălăjan</title>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281818</link>
+    <guid isPermaLink="false">CAS-0281818</guid>
+    <pubDate>Sat, 19 Dec 2026 20:34:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-19, precum și pentru zonele B-17,B-18,B-20,B-3,</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281817</link>
     <guid isPermaLink="false">CAS-0281817</guid>
     <pubDate>Sat, 19 Dec 2026 20:30:41 GMT</pubDate>
@@ -588,14 +596,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU 
     <pubDate>Thu, 17 Dec 2026 06:53:00 GMT</pubDate>
     <category>Altele</category>
     <description>Buna ziua! Rog sa aveti amabilitatea pe zona hasurata sa faceti un loc de parcare pentru motocicleta, deoarece in continuare se parcheaza pe acel loc hasurat si incurca foarte mult accesul in parcare. Parcare str. Stelian Mihale, bl X10. Va multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281199</link>
-    <guid isPermaLink="false">CAS-0281199</guid>
-    <pubDate>Thu, 17 Dec 2026 06:38:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Revin cu problema parcarii neregulamentare, vad ca nu s-a kuat nicio masura si auto cu nr B 198 BOX parcheaza nestingherit. Parcare Bl X10 Stelian Mihale</description>
   </item>
 </channel>
 </rss>
