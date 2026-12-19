@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281791</link>
+    <guid isPermaLink="false">CAS-0281791</guid>
+    <pubDate>Sat, 19 Dec 2026 18:10:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281724</link>
     <guid isPermaLink="false">CAS-0281724</guid>
@@ -585,14 +593,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
 
 Răspuns: bună ziua,
 autoturismul reclamat nu se află in locația indicată conform codului pin tansmis.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281010</link>
-    <guid isPermaLink="false">CAS-0281010</guid>
-    <pubDate>Wed, 16 Dec 2026 09:03:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto stationate non stop neregulamentar!</description>
   </item>
 </channel>
 </rss>

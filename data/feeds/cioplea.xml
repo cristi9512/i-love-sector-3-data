@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281790</link>
+    <guid isPermaLink="false">CAS-0281790</guid>
+    <pubDate>Sat, 19 Dec 2026 18:05:11 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281789</link>
+    <guid isPermaLink="false">CAS-0281789</guid>
+    <pubDate>Sat, 19 Dec 2026 18:02:41 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Puneți o cameră de supraveghere pe stâlpul de pe Sebeșana care este pe trotuarul cu FanBox Mureșana 18.
+
+Unii își aduc gunoiul menajer și îl lasă aici. Pozele sunt făcute la prânz; acum la ora 20 tot aici este gunoiul.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281788</link>
     <guid isPermaLink="false">CAS-0281788</guid>
     <pubDate>Sat, 19 Dec 2026 18:01:00 GMT</pubDate>
@@ -579,25 +597,6 @@ Pe strada Danubiu nu a fost efectuată curățenia lunară. Nici în ziua pentru
     <pubDate>Wed, 16 Dec 2026 07:09:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat KR58 OEB din nou neregulamentar pe o strada cu sens unic, blocheaza calea de acces atat pentru cetateni cat si pentru autovehicule, in special cele de interventie in caz de urgenta.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280952</link>
-    <guid isPermaLink="false">CAS-0280952</guid>
-    <pubDate>Wed, 16 Dec 2026 04:21:54 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>teren plin de deseuri</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280948</link>
-    <guid isPermaLink="false">CAS-0280948</guid>
-    <pubDate>Wed, 16 Dec 2026 00:11:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>BMW NEGRU 
- NT-77-YFR ocupă locul de parcare ce nu îi aparține, în mod repetat, fara să-și lase numărul în geam măcar .
-
-Răspuns: BUNA SEARA,AM EFECTUAT VERFICARI IN LOCATIE,LOCUL DE PARCARE LA CARE FACETI REFERIRE ESTE UN LOC DE PARCARE NOMINAL,NU AM PUTUT LUA LEGATURA CU DUMNEAVOASTRA.</description>
   </item>
 </channel>
 </rss>
