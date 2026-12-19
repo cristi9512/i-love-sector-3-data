@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Noua · Trapezului</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281805</link>
+    <guid isPermaLink="false">CAS-0281805</guid>
+    <pubDate>Sat, 19 Dec 2026 19:40:50 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Revin la sesizările anterioare și vă informez că problema nu s-a rezolvat.
+După cum constatați din foto atașat sunt în continuare mașini parcate pe aleea din spatele blocului G7 în fața locurilor de parcare plătite, cere ce face foarte dificilă parcarea și ieșirea din parcare.
+Am solicitat în sesizările anterioare rezolvarea situației dar problema persistă.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281804</link>
+    <guid isPermaLink="false">CAS-0281804</guid>
+    <pubDate>Sat, 19 Dec 2026 19:39:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281803</link>
     <guid isPermaLink="false">CAS-0281803</guid>
     <pubDate>Sat, 19 Dec 2026 19:30:18 GMT</pubDate>
@@ -562,26 +580,6 @@ Răspuns: AUTO IN CAUZA SE AFLA IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROC
     <pubDate>Sat, 19 Dec 2026 13:23:14 GMT</pubDate>
     <category>Parcuri</category>
     <description>Acese aparate de fitness sunt stricate, pericol.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281745</link>
-    <guid isPermaLink="false">CAS-0281745</guid>
-    <pubDate>Sat, 19 Dec 2026 13:17:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA INDICATA A FOST VERIFICATA AUTO RECLAMAT NU A FOST GASIT.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281744</link>
-    <guid isPermaLink="false">CAS-0281744</guid>
-    <pubDate>Sat, 19 Dec 2026 13:16:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM VERIFICAT PARCAJUL IAR AUTO IN CAUZA NU A FOST GASIT IN LOCATIE . DIN FOTOGRAFIA INCARCATA IN SESIZARE TREBUIE SA SE VADA TIPUL PARCAJULUI </description>
   </item>
 </channel>
 </rss>
