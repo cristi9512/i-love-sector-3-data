@@ -13053,3 +13053,7 @@
 {"at":"2026-12-19T09:15:45.562Z","ticket":"CAS-0281693","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T09:15:45.562Z","ticket":"CAS-0281693","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-19T09:15:45.562Z","ticket":"CAS-0281693","field":"reply","from":"","to":"Nespecificat Registratura LA ORA VERIFICARII LOCATIEI NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII,ZONA VA RAMANE IN ATENTIE PT. REVERIFICARE/MONITORIZARE."}
+{"at":"2026-12-19T09:30:55.778Z","ticket":"CAS-0281694","field":"status","from":"O","to":"C"}
+{"at":"2026-12-19T09:30:55.778Z","ticket":"CAS-0281694","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-19T09:30:55.778Z","ticket":"CAS-0281694","field":"reply","from":"","to":"Nespecificat Registratura CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE."}
+{"at":"2026-12-19T09:30:55.778Z","ticket":"CAS-0281701","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

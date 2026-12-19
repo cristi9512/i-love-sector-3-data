@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281703</link>
+    <guid isPermaLink="false">CAS-0281703</guid>
+    <pubDate>Sat, 19 Dec 2026 09:22:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere și în intersecție</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281574</link>
     <guid isPermaLink="false">CAS-0281574</guid>
@@ -577,15 +585,6 @@ Răspuns: Autoturismul reclamat nu este în locație. În viitor  efectuați poz
     <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.
 
 Răspuns: Au fost luate maduri legale aplicata înstiintare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280692</link>
-    <guid isPermaLink="false">CAS-0280692</guid>
-    <pubDate>Mon, 14 Dec 2026 19:44:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mi-a fost ocupat locul de parcare nominal în strada LT Aurel Botea nr 1 a baterie 4200_1 numărul 7 
-va rog sa ma ajutati cu eliberarea acestuia</description>
   </item>
 </channel>
 </rss>
