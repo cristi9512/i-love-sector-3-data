@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281726</link>
+    <guid isPermaLink="false">CAS-0281726</guid>
+    <pubDate>Sat, 19 Dec 2026 11:51:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281725</link>
+    <guid isPermaLink="false">CAS-0281725</guid>
+    <pubDate>Sat, 19 Dec 2026 11:50:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281722</link>
     <guid isPermaLink="false">CAS-0281722</guid>
@@ -841,34 +857,6 @@ Răspuns: Sesizarea nu se confirma, auto reclamat nu se mai afla in locatie.</de
     <description>7 mașini parcate neregulamentar in dreptul semnului de parcare interzisa!
 Din cauza lor ne chinuim sa intram si sa ieșim din parcarea platita la Primarie.
 Str. Voroneț nr.12, Bl. D7. in spatele blocului.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281440</link>
-    <guid isPermaLink="false">CAS-0281440</guid>
-    <pubDate>Fri, 18 Dec 2026 06:28:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Bună ziua,
-Sesizarea Dvs. a fost verificată la ora 10:52, autoturismul la care faceți referire a fost găsit in locația indicată,au fost luate măsurile legale care se impun.
-
-O zi bună!
-</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281439</link>
-    <guid isPermaLink="false">CAS-0281439</guid>
-    <pubDate>Fri, 18 Dec 2026 06:28:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Bună ziua,
-Sesizarea Dvs. a fost verificată la ora 10:52, autoturismul la care faceți referire a fost găsit in locația indicată,au fost luate măsurile legale care se impun.
-
-O zi bună!
-</description>
   </item>
 </channel>
 </rss>
