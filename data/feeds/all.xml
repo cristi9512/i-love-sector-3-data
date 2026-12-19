@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281709</link>
+    <guid isPermaLink="false">CAS-0281709</guid>
+    <pubDate>Sat, 19 Dec 2026 09:47:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua.
+Detin locul de parcare de resedinta nr 2, bateria 3124, str Sergent Dumitru Pene 1
+De multe luni de zile am o problema care se repeta la fiecare 2-3 zile:
+Sunt masini care parcheaza de-a lungul trotuarului aflat perpedicular pe locurile de resedinta 1-7, al meu fiind nr 2
+Din cauza strazii foarte inguste, frecvent nu pot intra/iesi din locul de parcare, din cauza masinilor parcate in fata masinii mele.
+Atat eu cat si vecinii de pe locurile 1-7, am facut sesizari la Politia Locala sector 3, insa acestia au zic ca nu pot aplica amenzi, intrucat nu exista un semn de circulatie care se interzica parcarea de-a lungul acelui trotuar.
+Insa sunt nevoit la 4.30 dimineata sa chem taxi, pt a ajunge la serviciu, ca nu pot pleca din parcare, ceea ce va dati seama, nu este deloc normal.
+Mai grav este ca daca ar fi o situatie de urgenta in bloc, precum un incendiu sau cutremur, autospeciala de pompieri nu ar putea avea acces la scara blocului meu, J52.
+Va rog sa luati in calcul 2 variante:
+Fie amplasati un semn de circulatie &quot;Parcarea interzisa&quot;, fie mutati gardul si bordura, cu 1 metru in spatele masinilor din parcarea de resedinta 1-7, catre gradina blocului, ca sa avem spatiu de manevra.
+Va rog mult sa gasiti o solutie cat mai urgent, multumesc anticipat.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281708</link>
     <guid isPermaLink="false">CAS-0281708</guid>
     <pubDate>Sat, 19 Dec 2026 09:44:44 GMT</pubDate>
@@ -64,12 +82,14 @@ nu se poate parca de ea, încurcă.</description>
     <description>Stationare neregulamentara si blocare strada</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281701</link>
     <guid isPermaLink="false">CAS-0281701</guid>
     <pubDate>Sat, 19 Dec 2026 09:14:31 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație. La fata locului s-a prezentat conducatorul autoturismului care a fost sanctionat contraventional cf HCLS3 346/2022 M12 . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -110,12 +130,14 @@ Scopul sesizării este clarificarea situației și instituirea unor reguli unita
 Înțelegem preocuparea PS3 pentru valorificarea domeniului public și maximizarea veniturilor obținute din administrarea locurilor de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281697</link>
     <guid isPermaLink="false">CAS-0281697</guid>
     <pubDate>Sat, 19 Dec 2026 08:55:22 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , DAR NU SE POT LUA MASURI DEOARECE LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -685,14 +707,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intoc
     <pubDate>Fri, 18 Dec 2026 21:02:11 GMT</pubDate>
     <category>Altele</category>
     <description>Bună ziua. Cum pot schimba numărul la mașină ptr locul de parcare pe care îl dețin. Mulțumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281649</link>
-    <guid isPermaLink="false">CAS-0281649</guid>
-    <pubDate>Fri, 18 Dec 2026 20:55:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar langa oficiul postal</description>
   </item>
 </channel>
 </rss>

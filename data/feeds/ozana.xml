@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281709</link>
+    <guid isPermaLink="false">CAS-0281709</guid>
+    <pubDate>Sat, 19 Dec 2026 09:47:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua.
+Detin locul de parcare de resedinta nr 2, bateria 3124, str Sergent Dumitru Pene 1
+De multe luni de zile am o problema care se repeta la fiecare 2-3 zile:
+Sunt masini care parcheaza de-a lungul trotuarului aflat perpedicular pe locurile de resedinta 1-7, al meu fiind nr 2
+Din cauza strazii foarte inguste, frecvent nu pot intra/iesi din locul de parcare, din cauza masinilor parcate in fata masinii mele.
+Atat eu cat si vecinii de pe locurile 1-7, am facut sesizari la Politia Locala sector 3, insa acestia au zic ca nu pot aplica amenzi, intrucat nu exista un semn de circulatie care se interzica parcarea de-a lungul acelui trotuar.
+Insa sunt nevoit la 4.30 dimineata sa chem taxi, pt a ajunge la serviciu, ca nu pot pleca din parcare, ceea ce va dati seama, nu este deloc normal.
+Mai grav este ca daca ar fi o situatie de urgenta in bloc, precum un incendiu sau cutremur, autospeciala de pompieri nu ar putea avea acces la scara blocului meu, J52.
+Va rog sa luati in calcul 2 variante:
+Fie amplasati un semn de circulatie &quot;Parcarea interzisa&quot;, fie mutati gardul si bordura, cu 1 metru in spatele masinilor din parcarea de resedinta 1-7, catre gradina blocului, ca sa avem spatiu de manevra.
+Va rog mult sa gasiti o solutie cat mai urgent, multumesc anticipat.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281705</link>
     <guid isPermaLink="false">CAS-0281705</guid>
@@ -612,16 +630,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281026</link>
-    <guid isPermaLink="false">CAS-0281026</guid>
-    <pubDate>Wed, 16 Dec 2026 10:11:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
