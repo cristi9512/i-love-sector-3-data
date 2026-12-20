@@ -13361,3 +13361,6 @@
 {"at":"2026-12-19T23:01:08.585Z","ticket":"CAS-0281827","field":"status","from":"O","to":"C"}
 {"at":"2026-12-19T23:01:08.585Z","ticket":"CAS-0281827","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-19T23:01:08.585Z","ticket":"CAS-0281827","field":"reply","from":"","to":"Nespecificat Registratura AU FOST APLICATE MASURILE LEGALE IN VIGOARE"}
+{"at":"2026-12-20T00:01:10.145Z","ticket":"CAS-0281832","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T00:01:10.145Z","ticket":"CAS-0281832","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T00:01:10.145Z","ticket":"CAS-0281832","field":"reply","from":"","to":"Nespecificat Registratura AU FOST LUATE MASURILE LEGALE IN VIGOARE"}
