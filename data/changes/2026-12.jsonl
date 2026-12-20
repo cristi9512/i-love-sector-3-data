@@ -13737,3 +13737,6 @@
 {"at":"2026-12-20T22:31:12.448Z","ticket":"CAS-0281995","field":"status","from":"O","to":"C"}
 {"at":"2026-12-20T22:31:12.448Z","ticket":"CAS-0281995","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-20T22:31:12.448Z","ticket":"CAS-0281995","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,CONDUCATORUL AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT SI SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT. VA MULTUMIM!"}
+{"at":"2026-12-20T23:31:02.770Z","ticket":"CAS-0281986","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T23:31:02.770Z","ticket":"CAS-0281986","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-20T23:31:02.770Z","ticket":"CAS-0281986","field":"reply","from":"","to":"Nespecificat Registratura AUTO RECLAMAT NU ESTE IN LOCATIA INDICATA."}
