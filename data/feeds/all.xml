@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281843</link>
+    <guid isPermaLink="false">CAS-0281843</guid>
+    <pubDate>Sun, 20 Dec 2026 06:57:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna dimineața! 
+Aceasta masina blocheaza accesul pietonilor, al persoanelor cu dizabilități si al oamenilor cu cărucior de copii.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281842</link>
     <guid isPermaLink="false">CAS-0281842</guid>
@@ -578,14 +587,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Sat, 19 Dec 2026 17:37:32 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Trotuar imposibil de utilizat</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281783</link>
-    <guid isPermaLink="false">CAS-0281783</guid>
-    <pubDate>Sat, 19 Dec 2026 17:35:46 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Retrasarea de urgenta a trecerii de pietoni din dreptul Mega Image - Piata Vitan</description>
   </item>
 </channel>
 </rss>
