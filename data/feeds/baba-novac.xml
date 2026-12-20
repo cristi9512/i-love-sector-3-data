@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281897</link>
+    <guid isPermaLink="false">CAS-0281897</guid>
+    <pubDate>Sun, 20 Dec 2026 11:49:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe spațiul verde din zona parcare blocurilor S2 si S3, langa gardul secției de Politie.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281881</link>
     <guid isPermaLink="false">CAS-0281881</guid>
@@ -882,16 +890,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind
     <pubDate>Fri, 18 Dec 2026 18:17:23 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281611</link>
-    <guid isPermaLink="false">CAS-0281611</guid>
-    <pubDate>Fri, 18 Dec 2026 18:16:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>

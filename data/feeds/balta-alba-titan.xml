@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281899</link>
+    <guid isPermaLink="false">CAS-0281899</guid>
+    <pubDate>Sun, 20 Dec 2026 11:58:44 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>terenurile sunt închise deși pe usa scrie ca se vor deschide pe 19 decembrie 2027</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281896</link>
     <guid isPermaLink="false">CAS-0281896</guid>
@@ -579,19 +587,6 @@ Răspuns: BUNA ZIUA,AGENTII AU VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTO RECLAMAT A
 Nici nu sunt locatari măcar ai blocului.
 
 Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281409</link>
-    <guid isPermaLink="false">CAS-0281409</guid>
-    <pubDate>Thu, 17 Dec 2026 21:43:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Dinou un autoturism ocupă locul de parcare MOTO. 
-Măcar a avut bunul simț sa lase accesul liber în bloc.
-Cu siguranță nu a plătit nici el parcarea.
-Iar motocicletele sunt parcate pe trotuar la blocul V41,nicidecum în locuri de parcare cu taxă!
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESSIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008.</description>
   </item>
 </channel>
 </rss>
