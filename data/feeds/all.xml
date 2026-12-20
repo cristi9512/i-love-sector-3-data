@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Dristor</title>
+    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281850</link>
+    <guid isPermaLink="false">CAS-0281850</guid>
+    <pubDate>Sun, 20 Dec 2026 07:22:34 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>G</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281849</link>
+    <guid isPermaLink="false">CAS-0281849</guid>
+    <pubDate>Sun, 20 Dec 2026 07:16:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 27</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281848</link>
     <guid isPermaLink="false">CAS-0281848</guid>
     <pubDate>Sun, 20 Dec 2026 07:14:47 GMT</pubDate>
@@ -38,12 +54,14 @@
     <description>Mașina parcată neregulamentar pe colț, incomodează atât virajul cat și locul de parcare de lângă rezultând în înghesuirea locurilor cu consecințele aferente (pagube în accesarea locului, conflicte între vecini).</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281844</link>
     <guid isPermaLink="false">CAS-0281844</guid>
     <pubDate>Sun, 20 Dec 2026 07:04:25 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Iar parcheaza masini in curba si reduc vizibilitatea, crescand sansele de accident.</description>
+    <description>Iar parcheaza masini in curba si reduc vizibilitatea, crescand sansele de accident.
+
+Răspuns: Au fost aplicate instiintari</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -55,12 +73,14 @@
 Aceasta masina blocheaza accesul pietonilor, al persoanelor cu dizabilități si al oamenilor cu cărucior de copii.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281842</link>
     <guid isPermaLink="false">CAS-0281842</guid>
     <pubDate>Sun, 20 Dec 2026 05:41:21 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Bună ziua, de câteva zile am un scuter care îmi încurcă accesul la locul de parcare.  parcarea din Bulevardul Camil Ressu, nr 58, bl D1B, pe locul de parcare nr. 22b</description>
+    <description>Bună ziua, de câteva zile am un scuter care îmi încurcă accesul la locul de parcare.  parcarea din Bulevardul Camil Ressu, nr 58, bl D1B, pe locul de parcare nr. 22b
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
@@ -551,27 +571,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în ca
 
 Răspuns: Buna seara,
 Am dat curs sesizarii dumneavoastra, la momentul efectuarii verificarilor aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia indicata.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281790</link>
-    <guid isPermaLink="false">CAS-0281790</guid>
-    <pubDate>Sat, 19 Dec 2026 18:05:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281789</link>
-    <guid isPermaLink="false">CAS-0281789</guid>
-    <pubDate>Sat, 19 Dec 2026 18:02:41 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Puneți o cameră de supraveghere pe stâlpul de pe Sebeșana care este pe trotuarul cu FanBox Mureșana 18.
-
-Unii își aduc gunoiul menajer și îl lasă aici. Pozele sunt făcute la prânz; acum la ora 20 tot aici este gunoiul.</description>
   </item>
 </channel>
 </rss>

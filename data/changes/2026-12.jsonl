@@ -13434,3 +13434,10 @@
 {"at":"2026-12-20T06:45:50.828Z","ticket":"CAS-0281841","field":"status","from":"O","to":"C"}
 {"at":"2026-12-20T06:45:50.828Z","ticket":"CAS-0281841","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-20T06:45:50.828Z","ticket":"CAS-0281841","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281844","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281844","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281844","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate instiintari"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281842","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281842","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281842","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
+{"at":"2026-12-20T07:31:16.866Z","ticket":"CAS-0281848","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
