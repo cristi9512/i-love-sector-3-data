@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281990</link>
+    <guid isPermaLink="false">CAS-0281990</guid>
+    <pubDate>Sun, 20 Dec 2026 20:15:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281898</link>
     <guid isPermaLink="false">CAS-0281898</guid>
@@ -569,14 +577,6 @@ Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</descripti
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZARE INCOMPLETA-LIPSA FOTO</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280839</link>
-    <guid isPermaLink="false">CAS-0280839</guid>
-    <pubDate>Tue, 15 Dec 2026 14:33:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata neregulamentar, blocheaza accesul</description>
   </item>
 </channel>
 </rss>
