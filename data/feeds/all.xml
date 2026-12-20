@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281842</link>
+    <guid isPermaLink="false">CAS-0281842</guid>
+    <pubDate>Sun, 20 Dec 2026 05:41:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua, de câteva zile am un scuter care îmi încurcă accesul la locul de parcare.  parcarea din Bulevardul Camil Ressu, nr 58, bl D1B, pe locul de parcare nr. 22b</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281841</link>
     <guid isPermaLink="false">CAS-0281841</guid>
@@ -574,16 +582,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Sat, 19 Dec 2026 17:35:46 GMT</pubDate>
     <category>Străzi</category>
     <description>Retrasarea de urgenta a trecerii de pietoni din dreptul Mega Image - Piata Vitan</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281782</link>
-    <guid isPermaLink="false">CAS-0281782</guid>
-    <pubDate>Sat, 19 Dec 2026 17:29:40 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: FOTOGRAFIA INCARCATA IN SESIZARE NU ESTE CLARA . VA RUGAM REVENI-TI CU O NOUA SESIZARE IN CARE SA INCARCATI CEL PUTIN O FOTOGRAFIE DIN CARE SA REIASA TIPUL PARCAJULUI CAT SI NUMARUL DE INMATRICULARE AL AUTOVEHICULULUI </description>
   </item>
 </channel>
 </rss>
