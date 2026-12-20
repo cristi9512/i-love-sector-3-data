@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-20T12:15:47.511Z",
-  "lastChange": "2026-12-20T12:15:47.511Z",
+  "lastRun": "2026-12-20T12:30:59.156Z",
+  "lastChange": "2026-12-20T12:30:59.156Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2332,
-    "added": 10,
-    "updated": 0,
+    "fetched": 2237,
+    "added": 4,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 1
   },
   "totals": {
-    "incidents": 52470,
-    "open": 1886,
+    "incidents": 52474,
+    "open": 1890,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-20T12:15:47.511Z",
+    "asOf": "2026-12-20T12:30:59.156Z",
     "days": 30,
-    "open": 1886,
+    "open": 1890,
     "total": 216,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 44,
+        "open": 46,
         "n": 7
       },
       "3": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 171,
+        "open": 172,
         "n": 15
       },
       "10": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 15,
+        "open": 16,
         "n": 2
       },
       "19": {
