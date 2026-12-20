@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-20T07:45:57.015Z",
-  "lastChange": "2026-12-20T07:45:57.015Z",
+  "lastRun": "2026-12-20T08:01:05.503Z",
+  "lastChange": "2026-12-20T08:01:05.503Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2664,
-    "added": 1,
-    "updated": 0,
+    "fetched": 2647,
+    "added": 2,
+    "updated": 2,
     "removed": 0,
-    "changes": 0
+    "changes": 6
   },
   "totals": {
-    "incidents": 52412,
+    "incidents": 52414,
     "open": 1850,
     "months": [
       "2026-05",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-20T07:45:57.015Z",
+    "asOf": "2026-12-20T08:01:05.503Z",
     "days": 30,
     "open": 1850,
-    "total": 210,
+    "total": 211,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -44,7 +44,7 @@
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
         "open": 106,
-        "n": 10
+        "n": 11
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 251,
+        "open": 252,
         "n": 28
       },
       "11": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 3,
+        "open": 2,
         "n": 0
       },
       "16": {
