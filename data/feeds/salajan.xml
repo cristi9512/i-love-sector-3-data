@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281954</link>
+    <guid isPermaLink="false">CAS-0281954</guid>
+    <pubDate>Sun, 20 Dec 2026 16:43:10 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe strada malul cu flori intersecție cu strada Marului este rămas indicator cu obligatoriu la dreapta deși momentan pe  strada Marului se circulă în ambele sensuri din cauza lucrărilor</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281935</link>
     <guid isPermaLink="false">CAS-0281935</guid>
@@ -585,16 +593,6 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENI
     <pubDate>Thu, 17 Dec 2026 16:35:34 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Zilnic tot mai multe masini ocupa trotuarul. pietonii sunt obligati sa circule pe strada. Strada Ilioara nr 2</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281323</link>
-    <guid isPermaLink="false">CAS-0281323</guid>
-    <pubDate>Thu, 17 Dec 2026 15:54:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008.</description>
   </item>
 </channel>
 </rss>

@@ -13566,3 +13566,9 @@
 {"at":"2026-12-20T16:31:13.663Z","ticket":"CAS-0281932","field":"status","from":"O","to":"C"}
 {"at":"2026-12-20T16:31:13.663Z","ticket":"CAS-0281932","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-20T16:31:13.663Z","ticket":"CAS-0281932","field":"reply","from":"","to":"Nespecificat Registratura BUNA ZIUA,AUTOTURISMUL RECLAMAT A FOST GASIT INN LOCATIA INDICATA.\nAU FOST INTOCMITE DOCUMENTELE CONFORM HCLS 3 346/22"}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281938","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281938","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281938","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 18:36, însă, autoturismul în cauză nu a mai fost identificat în locație."}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281944","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281944","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T16:45:50.527Z","ticket":"CAS-0281944","field":"reply","from":"","to":"Nespecificat Registratura Având în vedere particularitatea locului indicat de dumneavoastră, serviciile specializate din cadrul Primariei Sectorului 3 vor acționa în consecință.Am efectuat fotografii si am transmis pt trasari."}
