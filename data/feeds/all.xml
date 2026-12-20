@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281928</link>
+    <guid isPermaLink="false">CAS-0281928</guid>
+    <pubDate>Sun, 20 Dec 2026 14:13:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281927</link>
+    <guid isPermaLink="false">CAS-0281927</guid>
+    <pubDate>Sun, 20 Dec 2026 14:08:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281926</link>
     <guid isPermaLink="false">CAS-0281926</guid>
@@ -275,12 +291,14 @@ Multumesc!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281897</link>
     <guid isPermaLink="false">CAS-0281897</guid>
     <pubDate>Sun, 20 Dec 2026 11:49:17 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe spațiul verde din zona parcare blocurilor S2 si S3, langa gardul secției de Politie.</description>
+    <description>masina parcata pe spațiul verde din zona parcare blocurilor S2 si S3, langa gardul secției de Politie.
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.LG. 24/2007.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -532,23 +550,6 @@ Vă mulțumim!</description>
 Răspuns: BUNĂ ZIUA !
  
  AUTOTURISMUL NU SE AFLĂ PARCAT PE LOC SISTEMATIZAT .</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281868</link>
-    <guid isPermaLink="false">CAS-0281868</guid>
-    <pubDate>Sun, 20 Dec 2026 09:04:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara. Blocheaza o jumatate de banda chiar in intersectie. Risc f ridicat de accident. 
-Rog luare urgent masuri.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281867</link>
-    <guid isPermaLink="false">CAS-0281867</guid>
-    <pubDate>Sun, 20 Dec 2026 09:04:39 GMT</pubDate>
-    <category>Altele</category>
-    <description>buna ziua, va rog să urgentati soluționarea sesizării 424190. din nou, era să fiu lovită de mașină fix în același punct. chiar nu se poate face un trotuar pentru pietoni, pe care să nu staționeze mașinile, așa cum deja o fac în zonă? Pe spațiul pe care staționează mașinile, lângă garduri, se poate face un trotuar. nu se pot amplasa niște limitatoare de viteză? Cu stimă!</description>
   </item>
 </channel>
 </rss>
