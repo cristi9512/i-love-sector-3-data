@@ -13663,3 +13663,13 @@
 {"at":"2026-12-20T18:15:44.976Z","ticket":"CAS-0278085","field":"status","from":"O","to":"C"}
 {"at":"2026-12-20T18:15:44.976Z","ticket":"CAS-0278085","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-20T18:15:44.976Z","ticket":"CAS-0278085","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281886","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281886","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281886","field":"reply","from":"","to":"Nespecificat Registratura NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN "}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281902","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281902","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281902","field":"reply","from":"","to":"Nespecificat Registratura NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN "}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281929","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281929","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281929","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA SESIZATA"}
+{"at":"2026-12-20T18:31:00.139Z","ticket":"CAS-0281975","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
