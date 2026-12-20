@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281905</link>
+    <guid isPermaLink="false">CAS-0281905</guid>
+    <pubDate>Sun, 20 Dec 2026 12:10:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281891</link>
     <guid isPermaLink="false">CAS-0281891</guid>
@@ -586,16 +594,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu 
 
 Răspuns: Bună ziua,
 in locația indicată nu erau colindătorii la momentul verificării.</description>
-  </item>
-  <item>
-    <title>Animale de companie · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280983</link>
-    <guid isPermaLink="false">CAS-0280983</guid>
-    <pubDate>Wed, 16 Dec 2026 07:35:22 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Acest trotuar care este in drumul copiilor spre gradinita este plin de excremente de caine. Nu functioneaza planul dvs de masuri si nici nu se curata zilnic, dupa cum apar excremente. Exista camere de luat vederi, rog mult faceti echipa cu totii chiar daca lucrati in directii diferite si amentati, urmariti, identificati persoanele care nu strang dupa animale. sunt mereu aceleasi, locuiesc aici, nu vin din alte sectoare sa isi faca nevoie cainii pe trotuarele aici in zona.
-
-Răspuns: IN URMA VERIFICARILOR NU AU FOST DEPISTATE PERSOANELE CARE FAC OBIECTUL SESIZARII. LOCATIA VA RAMANE IN ATENTIA POLITIEI LOCALE</description>
   </item>
 </channel>
 </rss>
