@@ -13466,3 +13466,6 @@
 {"at":"2026-12-20T09:31:17.692Z","ticket":"CAS-0281847","field":"status","from":"O","to":"C"}
 {"at":"2026-12-20T09:31:17.692Z","ticket":"CAS-0281847","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-20T09:31:17.692Z","ticket":"CAS-0281847","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM IDENTIFICAT CONDUCATORUL AUTO, ACESTA FIIND AVERTIZAT CF. HCLS3 346/2022,M12.LOCUL A FOST ELIBERAT."}
+{"at":"2026-12-20T09:45:45.693Z","ticket":"CAS-0281849","field":"status","from":"O","to":"C"}
+{"at":"2026-12-20T09:45:45.693Z","ticket":"CAS-0281849","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-20T09:45:45.693Z","ticket":"CAS-0281849","field":"reply","from":"","to":"Nespecificat Registratura AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN LOCATIA INDICATA CONFORM PIN HARTA."}
