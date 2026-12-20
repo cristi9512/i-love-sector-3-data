@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281861</link>
+    <guid isPermaLink="false">CAS-0281861</guid>
+    <pubDate>Sun, 20 Dec 2026 08:53:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281860</link>
+    <guid isPermaLink="false">CAS-0281860</guid>
+    <pubDate>Sun, 20 Dec 2026 08:52:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281838</link>
     <guid isPermaLink="false">CAS-0281838</guid>
@@ -868,24 +884,6 @@ Răspuns: -In urma verificarilor, autoturismul indicat nu a fost gasit in locati
     <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma analizarii sesizarii am constatat lipsa unei fotografii din care sa reiasa tipul parcajului de resedinta si numarul de inmatriculare al autoturismului sesizat.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281580</link>
-    <guid isPermaLink="false">CAS-0281580</guid>
-    <pubDate>Fri, 18 Dec 2026 16:22:34 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>dinou basul prea puternic se aude prin casti antifonice faceti ceva odata
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA ,INSA LA MOMENTUL VERIFICARII NU AM CONSTATAT NERESPECTAREA LG.61/1991, INSA AM LUAT LEGATURA CU ORGANIZATORUL CARE A LASAT MUZICA MAI INCET.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281579</link>
-    <guid isPermaLink="false">CAS-0281579</guid>
-    <pubDate>Fri, 18 Dec 2026 16:17:02 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat meregulamentar</description>
   </item>
 </channel>
 </rss>
