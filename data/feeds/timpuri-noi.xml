@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281871</link>
+    <guid isPermaLink="false">CAS-0281871</guid>
+    <pubDate>Sun, 20 Dec 2026 09:20:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>DB20DSG blocheaza complet trotuarul in spatele blocului B12 din strada Vlad Dracul nr 3.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281869</link>
     <guid isPermaLink="false">CAS-0281869</guid>
@@ -46,20 +54,24 @@
     <description>Autovehiculul cu numarul D........ Deține autorizație nenominala de parcare pentru  zona A-8, precum și pentru zonele A-10,A-6,A-7,A-9,</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281856</link>
     <guid isPermaLink="false">CAS-0281856</guid>
     <pubDate>Sun, 20 Dec 2026 08:28:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Parcat pe trotuar</description>
+    <description>Parcat pe trotuar
+
+Răspuns: va rugam sa ne comunicati adresa </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281845</link>
     <guid isPermaLink="false">CAS-0281845</guid>
     <pubDate>Sun, 20 Dec 2026 07:06:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Mașina parcată neregulamentar pe colț, incomodează atât virajul cat și locul de parcare de lângă rezultând în înghesuirea locurilor cu consecințele aferente (pagube în accesarea locului, conflicte între vecini).</description>
+    <description>Mașina parcată neregulamentar pe colț, incomodează atât virajul cat și locul de parcare de lângă rezultând în înghesuirea locurilor cu consecințele aferente (pagube în accesarea locului, conflicte între vecini).
+
+Răspuns: Au fost aplicate instiintari</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
@@ -588,14 +600,6 @@ Mulțumesc</description>
 
 Răspuns: bună ziua,
 am luat măsurile legale cu privire la autoturismul reclamat de dumneavoastră.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280941</link>
-    <guid isPermaLink="false">CAS-0280941</guid>
-    <pubDate>Tue, 15 Dec 2026 21:23:54 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>De foarte multe luni acest teren este locul unde diversi indivizi arunca tot felul de obiecte. Va rog luati masuri pentru ca deja este un focar de infectie</description>
   </item>
 </channel>
 </rss>
