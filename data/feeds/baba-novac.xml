@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281881</link>
+    <guid isPermaLink="false">CAS-0281881</guid>
+    <pubDate>Sun, 20 Dec 2026 10:03:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281880</link>
+    <guid isPermaLink="false">CAS-0281880</guid>
+    <pubDate>Sun, 20 Dec 2026 10:02:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
     <title>Terenuri insalubre · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281876</link>
     <guid isPermaLink="false">CAS-0281876</guid>
@@ -862,26 +878,6 @@ Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: In urma verificarilor autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281591</link>
-    <guid isPermaLink="false">CAS-0281591</guid>
-    <pubDate>Fri, 18 Dec 2026 17:16:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor, autoturismul indicat nu a fost gasit in locatie.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281587</link>
-    <guid isPermaLink="false">CAS-0281587</guid>
-    <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara! Acest autoturism imi ocupa loc nominal de parcare, are numar afisat in geam, dar nu raspunde. Va rog rezolvati problema, nu este prima data cand se intampla. Multumesc!
-
-Răspuns: -In urma verificarilor, autoturismul indicat nu a fost gasit in locatie</description>
   </item>
 </channel>
 </rss>
