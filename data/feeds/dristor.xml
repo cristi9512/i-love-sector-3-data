@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281891</link>
+    <guid isPermaLink="false">CAS-0281891</guid>
+    <pubDate>Sun, 20 Dec 2026 10:59:58 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281879</link>
     <guid isPermaLink="false">CAS-0281879</guid>
@@ -588,14 +596,6 @@ in locația indicată nu erau colindătorii la momentul verificării.</descripti
     <description>Acest trotuar care este in drumul copiilor spre gradinita este plin de excremente de caine. Nu functioneaza planul dvs de masuri si nici nu se curata zilnic, dupa cum apar excremente. Exista camere de luat vederi, rog mult faceti echipa cu totii chiar daca lucrati in directii diferite si amentati, urmariti, identificati persoanele care nu strang dupa animale. sunt mereu aceleasi, locuiesc aici, nu vin din alte sectoare sa isi faca nevoie cainii pe trotuarele aici in zona.
 
 Răspuns: IN URMA VERIFICARILOR NU AU FOST DEPISTATE PERSOANELE CARE FAC OBIECTUL SESIZARII. LOCATIA VA RAMANE IN ATENTIA POLITIEI LOCALE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280965</link>
-    <guid isPermaLink="false">CAS-0280965</guid>
-    <pubDate>Wed, 16 Dec 2026 06:29:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Va rog sa sanctionati masinile pe trotuar</description>
   </item>
 </channel>
 </rss>
