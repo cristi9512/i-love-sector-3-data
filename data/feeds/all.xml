@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281969</link>
+    <guid isPermaLink="false">CAS-0281969</guid>
+    <pubDate>Sun, 20 Dec 2026 17:29:48 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>A eliberat locul.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281968</link>
+    <guid isPermaLink="false">CAS-0281968</guid>
+    <pubDate>Sun, 20 Dec 2026 17:25:56 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-2, precum și pentru zonele B-11,C-1,C-3,D-1,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281967</link>
+    <guid isPermaLink="false">CAS-0281967</guid>
+    <pubDate>Sun, 20 Dec 2026 17:21:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281966</link>
     <guid isPermaLink="false">CAS-0281966</guid>
@@ -531,30 +555,6 @@ AU FOST INTOCMITE DOCUMENTELE CONFORM HCLS 3 346/22</description>
     <pubDate>Sun, 20 Dec 2026 12:17:29 GMT</pubDate>
     <category>Mediu/Calitatea Aerului</category>
     <description>va plac lucrarile ps3 de pe bd.grigorescu? praful care ajunge sub rotile masinilor? cine ar trebui sa verifice modul in care se desfasoara aceste lucrari? cand v-am zis ca sunteti un departament inutil in cadrul ps3 v-ati suparat, dar realitatea se pare ca imi da dreptate. am facut sesizare si pentru lucrarile de pe strada trapezului, si tot ceea ce a putut raspunde ps3 a fost ca isi cere scuze pentru disconfortul creat. numai ca acest disconfort este continuu, pentru ca lucearile ps3 nu se opresc. sa nu uitati sa puneti panouri prin sector pe care sa va laudati ca ati redus poluarea...</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281909</link>
-    <guid isPermaLink="false">CAS-0281909</guid>
-    <pubDate>Sun, 20 Dec 2026 12:15:18 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Trotuarul e plin de pamant si la fel si strada. Cand ploua e plin de noroi</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281908</link>
-    <guid isPermaLink="false">CAS-0281908</guid>
-    <pubDate>Sun, 20 Dec 2026 12:13:11 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Cand o sa curatati si spalati Strada Drumul Gura Garlitei, nr 24, 26-28?</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281907</link>
-    <guid isPermaLink="false">CAS-0281907</guid>
-    <pubDate>Sun, 20 Dec 2026 12:12:13 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Cand o sa spalati si periati trotuarul de pe strada drumul gura garlitei nr 24, 26-28?</description>
   </item>
 </channel>
 </rss>
