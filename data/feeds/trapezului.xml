@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281885</link>
+    <guid isPermaLink="false">CAS-0281885</guid>
+    <pubDate>Sun, 20 Dec 2026 10:28:34 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate neregulamentar pe partea carosabila blocand accesul/iesirea masinilor parcate in locurile cu plata. Nu se lasa nr de telefon in geam conform regulamentului de parcare in sectorul 3, blocheaza accesul spre scarile blocului G32 din strada Valea Buzaului nr. 8.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281867</link>
     <guid isPermaLink="false">CAS-0281867</guid>
@@ -587,14 +595,6 @@ multumim</description>
     <pubDate>Sun, 13 Dec 2026 14:00:39 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Buna ziua! Va rog sa aveti in vedere construirea unui trotuar si pe tronsonul de strada din dreptul blocului de pe Aleea Ninsorii 36 A. Momentan trotuarul se termina unde incepe blocul si se regaseste iar abia in dreptul blocului de pe colt cu Aleea Tornadei. Nu este in siguranta sa circulam asa</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280322</link>
-    <guid isPermaLink="false">CAS-0280322</guid>
-    <pubDate>Sun, 13 Dec 2026 12:38:40 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Masina parcata ilegal pe trotuar. Pietonii sunt nevoiti sa mearga pe carosabil</description>
   </item>
 </channel>
 </rss>
