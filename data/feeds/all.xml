@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281944</link>
+    <guid isPermaLink="false">CAS-0281944</guid>
+    <pubDate>Sun, 20 Dec 2026 15:56:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 20</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281943</link>
+    <guid isPermaLink="false">CAS-0281943</guid>
+    <pubDate>Sun, 20 Dec 2026 15:54:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281942</link>
+    <guid isPermaLink="false">CAS-0281942</guid>
+    <pubDate>Sun, 20 Dec 2026 15:54:01 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>In urma refacerii trotuarului si reasfaltarii de pe strada Sebe Nicolae, locul de parcare 24 cod parcare 1910, cat si cele din jur, nu mai sunt trasate si astfel oricine poate parca acolo nestiiind ca in realitate sunt locuri nominale.Rog retrasarea locului de parcare. Acesta este platit, dar practic eu nu beneficiez de un loc deoarece acesta nu mai este trasat de aproximativ 4 luni de zile. Multumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281941</link>
     <guid isPermaLink="false">CAS-0281941</guid>
@@ -531,33 +555,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <pubDate>Sun, 20 Dec 2026 10:28:34 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masini parcate neregulamentar pe partea carosabila blocand accesul/iesirea masinilor parcate in locurile cu plata. Nu se lasa nr de telefon in geam conform regulamentului de parcare in sectorul 3, blocheaza accesul spre scarile blocului G32 din strada Valea Buzaului nr. 8.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281884</link>
-    <guid isPermaLink="false">CAS-0281884</guid>
-    <pubDate>Sun, 20 Dec 2026 10:21:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Chiar nu se pot lua măsuri ca cetățenii să nu-și mai parcheze automobilul pe trotuar?!?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281883</link>
-    <guid isPermaLink="false">CAS-0281883</guid>
-    <pubDate>Sun, 20 Dec 2026 10:13:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ ZIUA, PENTRU A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGĂM  CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDENTE VIZÂND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA  CARE FACEȚI REFERIRE, ÎN VEDEREA VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281882</link>
-    <guid isPermaLink="false">CAS-0281882</guid>
-    <pubDate>Sun, 20 Dec 2026 10:05:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aceasta masina sta parcata aici de mao bine de 2 luni….sunt multe masini in apropiere parcate pe C2 care nu mai functioneaza. Sunt stricate si sunt lasate acolo. Va rog luati masuri, nu se poate sa stea atat de mult timp o masina pe un loc. Multumesc
- Str zemes nr 4 bl PM19 sc 1</description>
   </item>
 </channel>
 </rss>
