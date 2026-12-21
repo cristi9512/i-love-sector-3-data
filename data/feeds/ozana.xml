@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282014</link>
+    <guid isPermaLink="false">CAS-0282014</guid>
+    <pubDate>Mon, 21 Dec 2026 06:54:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autorulota blocheaza accesul in scara blocului</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281998</link>
     <guid isPermaLink="false">CAS-0281998</guid>
@@ -585,16 +593,6 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENI
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENITI CU SESIZAREA ATASAND MINIM O FOTOGRAFIE CLARA DIN CARE SA REIASA ATAT NUMARUL DE INMATRICULARE CAT SI TIPUL DE PARCAJ.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281350</link>
-    <guid isPermaLink="false">CAS-0281350</guid>
-    <pubDate>Thu, 17 Dec 2026 17:20:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 20:15 Verificare sesizare infocet nr 471217/17.12.2026 din str Ceairului nr nunde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala.Ajunsi la fata locului ore le 20:20,auto in cauza nu a mai fost identificat in locatia reclamata.</description>
   </item>
 </channel>
 </rss>
