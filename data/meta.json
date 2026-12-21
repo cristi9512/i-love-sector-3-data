@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-21T07:30:57.887Z",
-  "lastChange": "2026-12-21T07:30:57.887Z",
+  "lastRun": "2026-12-21T07:45:47.372Z",
+  "lastChange": "2026-12-21T07:45:47.372Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2254,
-    "added": 2,
-    "updated": 3,
+    "fetched": 2522,
+    "added": 5,
+    "updated": 1,
     "removed": 0,
-    "changes": 7
+    "changes": 3
   },
   "totals": {
-    "incidents": 52580,
-    "open": 1904,
+    "incidents": 52585,
+    "open": 1908,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-21T07:30:57.887Z",
+    "asOf": "2026-12-21T07:45:47.372Z",
     "days": 30,
-    "open": 1904,
+    "open": 1908,
     "total": 223,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 114,
+        "open": 115,
         "n": 14
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 177,
+        "open": 178,
         "n": 15
       },
       "10": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 129,
+        "open": 130,
         "n": 1
       },
       "15": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 717,
+        "open": 718,
         "n": 2
       },
       "32": {

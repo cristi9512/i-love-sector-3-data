@@ -13804,3 +13804,6 @@
 {"at":"2026-12-21T07:30:57.887Z","ticket":"CAS-0282015","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-21T07:30:57.887Z","ticket":"CAS-0282015","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua,\nSesizarea  Dvs. a fost preluată și verificată la ora 09:25,aspectele sesizate se confirmă, a fost urmată procedura legală care se impune.\n\nO zi bună!"}
 {"at":"2026-12-21T07:30:57.887Z","ticket":"CAS-0282017","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-21T07:45:47.372Z","ticket":"CAS-0282018","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T07:45:47.372Z","ticket":"CAS-0282018","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T07:45:47.372Z","ticket":"CAS-0282018","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, pentru autoturismul la care faceți referire fiind eliberată autorizație."}
