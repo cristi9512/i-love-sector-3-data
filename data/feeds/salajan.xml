@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282082</link>
+    <guid isPermaLink="false">CAS-0282082</guid>
+    <pubDate>Mon, 21 Dec 2026 13:20:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282076</link>
     <guid isPermaLink="false">CAS-0282076</guid>
@@ -586,14 +594,6 @@ Va aduc la cunostinta o parcare neregulamentara pe trotuar .</description>
     <pubDate>Fri, 18 Dec 2026 06:06:31 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>o trecere supra înălțată ar putea mai utilă pentru preșcolari,poate nu s-ar mai parcă mașini zilnic pe ea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281428</link>
-    <guid isPermaLink="false">CAS-0281428</guid>
-    <pubDate>Fri, 18 Dec 2026 05:59:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trecere de pietoni pentru siguranța mașinilor nu a copiilor care merg la grădiniță</description>
   </item>
 </channel>
 </rss>
