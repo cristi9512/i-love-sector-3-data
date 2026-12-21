@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282061</link>
+    <guid isPermaLink="false">CAS-0282061</guid>
+    <pubDate>Mon, 21 Dec 2026 11:10:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe doua locuri.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282060</link>
     <guid isPermaLink="false">CAS-0282060</guid>
@@ -589,14 +597,6 @@ multumesc</description>
     <pubDate>Mon, 21 Dec 2026 04:59:32 GMT</pubDate>
     <category>Altele</category>
     <description>Vi se pare normal stra gura calitei, cu asemenea circulație pietonala sa nu aibă trotuar până la capat spre bratarii, treceri de pietoni și cel mai important sistem de iluminat?!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282001</link>
-    <guid isPermaLink="false">CAS-0282001</guid>
-    <pubDate>Mon, 21 Dec 2026 04:30:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto TR25RWS parcat neregulamentar încurcând circulația pe strada cu sens unic și vizibilitate ok intersecție.</description>
   </item>
 </channel>
 </rss>
