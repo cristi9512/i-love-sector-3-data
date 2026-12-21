@@ -6,7 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Ozana</title>
+    <title>Străzi · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282066</link>
+    <guid isPermaLink="false">CAS-0282066</guid>
+    <pubDate>Mon, 21 Dec 2026 11:34:22 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,
+Este a treia lună în care primim mesaje să eliberăm parcarea și nimeni nu a venit să curețe pe strada Grădinarilor intersecție cu strada Nucului. E vorba de parcarea de pe strada Nucului.
+Așa că vă rugăm să curați parcarea, de urgență, lună viitoare.
+Am întâlnit oameni care își pun programul după cum vrea primăria să curețe străzile. De ce simțiți nevoia sa torturații bieții oameni cu spaima că li se ridică mașinile din parcare, pe care tot ei o plătesc, dacă voi aveți nesimtirea să nu vă țineți de cuvânt și să veniți să spălați/curățați/măturați parcarea atunci când este programat să o faceți?
+De ce aveți plăcerea, PS3, să creați atâta panică și zgomot? Credeți că veți câștiga mai multe voturi?
+De ce nu va țineți de promisiuni?
+Hotărâți-va odată, fie nu ne mai trimiteți notificări să ne mutăm mașinile, fie lăsați sectorul mizerabil așa cum este și nu va mai prefaceți de nimic?
+Cu ce sunt eu obligată să vă bateți joc de timpul meu și de energia mea, ca să eliberez parcarea , să îmi fac programul după prostia voastră și voi să nu respectați ce ați promis?
+Nu va mai jucați cu nervii oamenilor!
+Si așa sectorul e mizerabil, voi vedeți parcările - mai mult ca formă de tortură mintală, dar trotuarele put!</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282065</link>
     <guid isPermaLink="false">CAS-0282065</guid>
     <pubDate>Mon, 21 Dec 2026 11:30:48 GMT</pubDate>
@@ -583,14 +600,6 @@ O zi bună.</description>
     <pubDate>Mon, 21 Dec 2026 06:15:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto PH94SRD se afla parcat pe trotuar, fiind si pe contrasens.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282006</link>
-    <guid isPermaLink="false">CAS-0282006</guid>
-    <pubDate>Mon, 21 Dec 2026 06:13:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Mugur Mugurel se parcheaza in mod constant neregulamentar la mai putin de 25m de intersectiile cu Zizin si Foisoreanu. Solicit sanctionarea tuturor autoturismelor parcate neregulamentar.</description>
   </item>
 </channel>
 </rss>
