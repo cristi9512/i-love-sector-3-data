@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282164</link>
+    <guid isPermaLink="false">CAS-0282164</guid>
+    <pubDate>Mon, 21 Dec 2026 20:46:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceeasi intersectie,acelasi colt in fiecare zi si noapte aceeasi problema care cum il duce capul parcheaza pe coltul intersectiei si de aici apare pericolul de accident,avand in vedere ca nu te mai poti asigura</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282163</link>
     <guid isPermaLink="false">CAS-0282163</guid>
@@ -540,14 +548,6 @@ in speranta unei bune rezolvări a celor sesizate va mulțumesc anticipat.</desc
     <category>Stationare neregulamentara</category>
     <description>Buna ziua,
 Sunt aceste doua autoturisme ce blocheaza in intregime trotuarul. nu se poate circula pe acesta. nu e prima oara, va rog sa luati masurile necesare! Avem trotuare sa fim nevoiti sa mergem pe carosabil si sa riscam sa vim loviti de alte masini?</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282104</link>
-    <guid isPermaLink="false">CAS-0282104</guid>
-    <pubDate>Mon, 21 Dec 2026 14:32:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>indiferent de ora e parcat aici</description>
   </item>
 </channel>
 </rss>
