@@ -14206,3 +14206,9 @@
 {"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE"}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282073","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282073","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282073","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE INFORMATIVA "}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282072","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282072","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T17:01:09.701Z","ticket":"CAS-0282072","field":"reply","from":"","to":"Nespecificat Registratura a fost demarata procedura de identificare si sanctionare a cond auto ."}
