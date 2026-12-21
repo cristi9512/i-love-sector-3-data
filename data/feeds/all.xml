@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282126</link>
+    <guid isPermaLink="false">CAS-0282126</guid>
+    <pubDate>Mon, 21 Dec 2026 16:35:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282125</link>
+    <guid isPermaLink="false">CAS-0282125</guid>
+    <pubDate>Mon, 21 Dec 2026 16:34:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282124</link>
     <guid isPermaLink="false">CAS-0282124</guid>
@@ -551,31 +567,6 @@ Presedinte bloc 3T , Campineanca nr 8 , sect3.</description>
     <description>Mașini staționate ilegal în intersecții
 
 Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282066</link>
-    <guid isPermaLink="false">CAS-0282066</guid>
-    <pubDate>Mon, 21 Dec 2026 11:34:22 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua,
-Este a treia lună în care primim mesaje să eliberăm parcarea și nimeni nu a venit să curețe pe strada Grădinarilor intersecție cu strada Nucului. E vorba de parcarea de pe strada Nucului.
-Așa că vă rugăm să curați parcarea, de urgență, lună viitoare.
-Am întâlnit oameni care își pun programul după cum vrea primăria să curețe străzile. De ce simțiți nevoia sa torturații bieții oameni cu spaima că li se ridică mașinile din parcare, pe care tot ei o plătesc, dacă voi aveți nesimtirea să nu vă țineți de cuvânt și să veniți să spălați/curățați/măturați parcarea atunci când este programat să o faceți?
-De ce aveți plăcerea, PS3, să creați atâta panică și zgomot? Credeți că veți câștiga mai multe voturi?
-De ce nu va țineți de promisiuni?
-Hotărâți-va odată, fie nu ne mai trimiteți notificări să ne mutăm mașinile, fie lăsați sectorul mizerabil așa cum este și nu va mai prefaceți de nimic?
-Cu ce sunt eu obligată să vă bateți joc de timpul meu și de energia mea, ca să eliberez parcarea , să îmi fac programul după prostia voastră și voi să nu respectați ce ați promis?
-Nu va mai jucați cu nervii oamenilor!
-Si așa sectorul e mizerabil, voi vedeți parcările - mai mult ca formă de tortură mintală, dar trotuarele put!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282065</link>
-    <guid isPermaLink="false">CAS-0282065</guid>
-    <pubDate>Mon, 21 Dec 2026 11:30:48 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Vă rog să modificați sensul străzi. Ieșirea din cartier nu este facilă, trebuie să ieșim prin spatele blocului, ocolim prea mult. Dacă venim de pe drumul gura crivățului, ocolul este substanțial. Această schimbare nu a fost gândită absolut deloc.</description>
   </item>
 </channel>
 </rss>

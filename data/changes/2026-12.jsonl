@@ -14203,3 +14203,6 @@
 {"at":"2026-12-21T16:31:07.622Z","ticket":"CAS-0248514","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T16:31:07.622Z","ticket":"CAS-0248514","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
 {"at":"2026-12-21T16:31:07.622Z","ticket":"CAS-0248514","field":"reply","from":"","to":"Nespecificat Registratura Gardul este realizat conform autorizației "}
+{"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T16:45:51.493Z","ticket":"CAS-0282061","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE"}
