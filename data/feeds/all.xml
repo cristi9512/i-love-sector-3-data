@@ -6,7 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282105</link>
+    <guid isPermaLink="false">CAS-0282105</guid>
+    <pubDate>Mon, 21 Dec 2026 14:39:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+Sunt aceste doua autoturisme ce blocheaza in intregime trotuarul. nu se poate circula pe acesta. nu e prima oara, va rog sa luati masurile necesare! Avem trotuare sa fim nevoiti sa mergem pe carosabil si sa riscam sa vim loviti de alte masini?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282104</link>
+    <guid isPermaLink="false">CAS-0282104</guid>
+    <pubDate>Mon, 21 Dec 2026 14:32:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>indiferent de ora e parcat aici</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282103</link>
+    <guid isPermaLink="false">CAS-0282103</guid>
+    <pubDate>Mon, 21 Dec 2026 14:31:13 GMT</pubDate>
+    <category>Altele</category>
+    <description>Montarea de stâlpișori ca mașinile care vin pe bandă din dreapta benzii de obligatoriu la stanga (banda care este de obligatoriu înainte) sa nu mai forțeze și sa facă stanga, blocând astfel accesul celor care vor sa facă stanga, de pe banda corectă, de pe bulevardul Theodor Pallady spre Victor brauner. Majoritatea șoferilor care dublează banda de obligatoriu stanga, vin, intra în intersecție, blocând atât deplasarea celor din spatele lor ( cei care vor sa meargă înainte de pe banda de obligatoriu înainte - banda 3) cât și pe cei de pe banda 4( obligatoriu la stanga ).</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282102</link>
     <guid isPermaLink="false">CAS-0282102</guid>
     <pubDate>Mon, 21 Dec 2026 14:30:13 GMT</pubDate>
@@ -548,37 +573,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care 
     <category>Altele</category>
     <description>Fiti cu noi, nu fiti gunoi!
 Cctv si panouri</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282045</link>
-    <guid isPermaLink="false">CAS-0282045</guid>
-    <pubDate>Mon, 21 Dec 2026 09:46:23 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Fiti cu noi, nu fiti gunoi!</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282044</link>
-    <guid isPermaLink="false">CAS-0282044</guid>
-    <pubDate>Mon, 21 Dec 2026 09:44:38 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Bună ziua
-Astăzi,21.12., a avut loc igienizarea parcării în bateria 2781,în spatele blocului M8. Aceasta lasă de dorit,mult zgomot pentru nimic. Menționez că nu este prima dată,de fapt de fiecare dată se întâmplă la fel,în urma lor rămâne tot mizerie.Va rog să remediați această situație astfel încât să știu de ce trebuie să mut mașina la fiecare așa -zisă curățenie.
-vă atașez câteva foto.
-Mulțumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282043</link>
-    <guid isPermaLink="false">CAS-0282043</guid>
-    <pubDate>Mon, 21 Dec 2026 09:41:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Bună ziua,
-Sesizarea Dvs. a fost verificată la ora 12:40,autoturismul la care faceți referire nu a fost gasit in locația indicată
-O zi bună!</description>
   </item>
 </channel>
 </rss>
