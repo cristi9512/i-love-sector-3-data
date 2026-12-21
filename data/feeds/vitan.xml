@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282017</link>
+    <guid isPermaLink="false">CAS-0282017</guid>
+    <pubDate>Mon, 21 Dec 2026 07:15:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar blocat de scutere</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282015</link>
     <guid isPermaLink="false">CAS-0282015</guid>
@@ -572,17 +580,6 @@ La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autotur
     <description>Staționare în zona de coborâre cu cărucior copii sau persoane cu dizabilități.
 
 Răspuns: Au fost luate maduri legale,aplicata înstiintare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281092</link>
-    <guid isPermaLink="false">CAS-0281092</guid>
-    <pubDate>Wed, 16 Dec 2026 15:23:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare fara autorizatie si fara tarif orar achitat
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturimsul reclamat a parasit locatia.</description>
   </item>
 </channel>
 </rss>
