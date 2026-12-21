@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Rampe de acces persoane cu dizabilitati · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282119</link>
+    <guid isPermaLink="false">CAS-0282119</guid>
+    <pubDate>Mon, 21 Dec 2026 16:11:10 GMT</pubDate>
+    <category>Rampe de acces persoane cu dizabilitati</category>
+    <description>Buna seara,va rog sa ne ajutati cu refacerea de scari si montarea de rampa la bloc y 13 din aleea barajul rovinari nr 3</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282118</link>
     <guid isPermaLink="false">CAS-0282118</guid>
@@ -62,12 +70,15 @@
     <description>duba parcata pe trotuarul de langa liftul de la gura de metrou costin georgian, ocupa tot trotuarul, trebuie ocolita pe carosabil</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282111</link>
     <guid isPermaLink="false">CAS-0282111</guid>
     <pubDate>Mon, 21 Dec 2026 15:08:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Ocupare abuziva a doua locuri de parcare</description>
+    <description>Ocupare abuziva a doua locuri de parcare
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.
+Vă mulțumim!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -209,12 +220,14 @@ Răspuns: bună seara,
 autoturismul pe care dumneavoastră l-ați reclamat detine pe bord legitimatie pentru persoană cu dizabilități.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282095</link>
     <guid isPermaLink="false">CAS-0282095</guid>
     <pubDate>Mon, 21 Dec 2026 13:57:05 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -559,14 +572,6 @@ Si așa sectorul e mizerabil, voi vedeți parcările - mai mult ca formă de tor
     <description>Bandă blocată de o mașină parcată neregulamentar .
 
 Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282059</link>
-    <guid isPermaLink="false">CAS-0282059</guid>
-    <pubDate>Mon, 21 Dec 2026 10:38:35 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Lunca Prutului, o data la ceva timp, se blocheaza cate un tir care cauta un depozit. Va rugam amplasati un semn de circulatie care interzice accesul tirurilor.</description>
   </item>
 </channel>
 </rss>

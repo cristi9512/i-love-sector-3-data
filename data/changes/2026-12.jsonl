@@ -14194,3 +14194,9 @@
 {"at":"2026-12-21T16:01:08.118Z","ticket":"CAS-0282094","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T16:01:08.118Z","ticket":"CAS-0282094","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-21T16:01:08.118Z","ticket":"CAS-0282094","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282111","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282111","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282111","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.\nVă mulțumim!"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282095","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282095","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T16:15:49.285Z","ticket":"CAS-0282095","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE"}
