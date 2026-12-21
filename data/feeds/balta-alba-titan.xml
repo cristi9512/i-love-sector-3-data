@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282133</link>
+    <guid isPermaLink="false">CAS-0282133</guid>
+    <pubDate>Mon, 21 Dec 2026 17:27:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Nu deține autorizație de parcare pe raza sector 3</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282123</link>
     <guid isPermaLink="false">CAS-0282123</guid>
@@ -579,17 +587,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <pubDate>Sat, 19 Dec 2026 08:05:07 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>locul 6 de langa punctul termic de pe strada Branduselor nu e trasat A9 dar in aplicatie e nenominal</description>
-  </item>
-  <item>
-    <title>Reabilitare blocuri · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281690</link>
-    <guid isPermaLink="false">CAS-0281690</guid>
-    <pubDate>Sat, 19 Dec 2026 07:57:47 GMT</pubDate>
-    <category>Reabilitare blocuri</category>
-    <description>La Blocul M31B, Sc B, de pe Strada Lotrioara nr 17. nu s-au facut lucrari de reabilitare ale treptelor si insralarea rampei necesare conform legii, asa cum au fost facute la celelalte scari. Treptele sunt din ce in ce mai defradate, reprezentant un pericol pentru cetateni.
-Rog sa dispuneti instalarea rampei (sunt mai multe persoane in varsta dar si familii cu copii mici care au nevoie) si reabilitarea treptelor - mai ales in conditiile lucrarilor de amenajare a trptuarului care au l9c acum.
-
-Multumesc.</description>
   </item>
 </channel>
 </rss>
