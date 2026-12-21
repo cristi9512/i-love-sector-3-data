@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282029</link>
+    <guid isPermaLink="false">CAS-0282029</guid>
+    <pubDate>Mon, 21 Dec 2026 08:41:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Ocupare loc de parcare plătit nr 116, repartizat de PS 3.Strada Moise Nicoara nr 38</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282028</link>
+    <guid isPermaLink="false">CAS-0282028</guid>
+    <pubDate>Mon, 21 Dec 2026 08:34:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Ocupare loc de parcare plătit.Strada Moise Nicoara 38, lângă cămin UNATC</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282011</link>
     <guid isPermaLink="false">CAS-0282011</guid>
@@ -579,26 +595,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECT
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280919</link>
-    <guid isPermaLink="false">CAS-0280919</guid>
-    <pubDate>Tue, 15 Dec 2026 19:26:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul 7........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280918</link>
-    <guid isPermaLink="false">CAS-0280918</guid>
-    <pubDate>Tue, 15 Dec 2026 19:25:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE.</description>
   </item>
 </channel>
 </rss>

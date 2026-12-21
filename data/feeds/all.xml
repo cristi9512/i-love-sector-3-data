@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282029</link>
+    <guid isPermaLink="false">CAS-0282029</guid>
+    <pubDate>Mon, 21 Dec 2026 08:41:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Ocupare loc de parcare plătit nr 116, repartizat de PS 3.Strada Moise Nicoara nr 38</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282028</link>
+    <guid isPermaLink="false">CAS-0282028</guid>
+    <pubDate>Mon, 21 Dec 2026 08:34:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Ocupare loc de parcare plătit.Strada Moise Nicoara 38, lângă cămin UNATC</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282027</link>
+    <guid isPermaLink="false">CAS-0282027</guid>
+    <pubDate>Mon, 21 Dec 2026 08:31:57 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>In aceasta zona sunt parcate masini care blocheaza accesul pe strada. Va rog sa verificati si sa dispuneti masuri. Multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282026</link>
     <guid isPermaLink="false">CAS-0282026</guid>
@@ -560,36 +584,6 @@ Răspuns: Lipsește fotografia necesară verificării și soluționării sesiză
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 65
 
 Răspuns: BUNA SEARA,LA MOMENTUL VERIFICARII,AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281969</link>
-    <guid isPermaLink="false">CAS-0281969</guid>
-    <pubDate>Sun, 20 Dec 2026 17:29:48 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>A eliberat locul.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281968</link>
-    <guid isPermaLink="false">CAS-0281968</guid>
-    <pubDate>Sun, 20 Dec 2026 17:25:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-2, precum și pentru zonele B-11,C-1,C-3,D-1,
-
-Răspuns: Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcării de reședință.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281967</link>
-    <guid isPermaLink="false">CAS-0281967</guid>
-    <pubDate>Sun, 20 Dec 2026 17:21:35 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIA SESIZATA.</description>
   </item>
 </channel>
 </rss>
