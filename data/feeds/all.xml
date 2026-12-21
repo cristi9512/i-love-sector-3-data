@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Dristor</title>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282102</link>
+    <guid isPermaLink="false">CAS-0282102</guid>
+    <pubDate>Mon, 21 Dec 2026 14:30:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dupa nenumarate sesizari inchise favorabil in ultimele 6 luni referitoare la aceeasi locatie, acelasi trotuar blocat, aceeasi masina cu numere de anglia in continuare blocheaza complet trotuarul, nu inteleg cum in atatea luni de zile autoritatea este incapabila sa redea trotuarul pietonilor, aveti poza cu masina in toate sezoanele posibile, faceti ceva</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282101</link>
+    <guid isPermaLink="false">CAS-0282101</guid>
+    <pubDate>Mon, 21 Dec 2026 14:28:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282100</link>
     <guid isPermaLink="false">CAS-0282100</guid>
     <pubDate>Mon, 21 Dec 2026 14:14:15 GMT</pubDate>
@@ -125,12 +141,14 @@ Am atasat poze si am marcat pe harta locatia exacta.</description>
     <description>Mașină parcată în intersecție</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Ozana</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282086</link>
     <guid isPermaLink="false">CAS-0282086</guid>
     <pubDate>Mon, 21 Dec 2026 13:40:19 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu-ghita serban</description>
+    <description>Colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu-ghita serban
+
+Răspuns: Locatia a fost verificata si monitorizata . Aspectele reclamate nu se confirma. S-a efectuat patrula pe Strazile Plt Radu Gheorghe ; Str petre Ionescu ; Stelian N Mihale ; Varfureni ; Bd 1 Dec 1918.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
@@ -161,12 +179,14 @@ Solicit verificarea și trasarea unui semn cu parcare interzisă în fața blocu
 Mulțumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282082</link>
     <guid isPermaLink="false">CAS-0282082</guid>
     <pubDate>Mon, 21 Dec 2026 13:20:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA , AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
@@ -559,27 +579,6 @@ Mulțumesc</description>
 Răspuns: Bună ziua,
 Sesizarea Dvs. a fost verificată la ora 12:40,autoturismul la care faceți referire nu a fost gasit in locația indicată
 O zi bună!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282042</link>
-    <guid isPermaLink="false">CAS-0282042</guid>
-    <pubDate>Mon, 21 Dec 2026 09:39:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-
-Revin legat de alta parcare neregulamentara pe strada Buga, in spatele Penny Complex Rucar. 
-Atașez poza. Numar de inmatriculare: IF 71 CSL.
-
-Multumesc</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282041</link>
-    <guid isPermaLink="false">CAS-0282041</guid>
-    <pubDate>Mon, 21 Dec 2026 09:37:19 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Nu funcționează pubela de biodegradabil.</description>
   </item>
 </channel>
 </rss>
