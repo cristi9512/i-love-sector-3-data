@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-21T09:45:50.411Z",
-  "lastChange": "2026-12-21T09:45:50.411Z",
+  "lastRun": "2026-12-21T10:01:11.934Z",
+  "lastChange": "2026-12-21T10:01:11.934Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2449,
+    "fetched": 2338,
     "added": 5,
-    "updated": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 1
   },
   "totals": {
-    "incidents": 52605,
-    "open": 1924,
+    "incidents": 52610,
+    "open": 1929,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-21T09:45:50.411Z",
+    "asOf": "2026-12-21T10:01:11.934Z",
     "days": 30,
-    "open": 1924,
+    "open": 1929,
     "total": 223,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 40,
         "n": 7
       },
       "3": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 67,
+        "open": 68,
         "n": 8
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 178,
+        "open": 179,
         "n": 15
       },
       "10": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 14,
+        "open": 16,
         "n": 4
       },
       "20": {
