@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Verificări construcții/Lucrări neautorizate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282078</link>
+    <guid isPermaLink="false">CAS-0282078</guid>
+    <pubDate>Mon, 21 Dec 2026 12:30:38 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Țigăni cu cortu</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282077</link>
+    <guid isPermaLink="false">CAS-0282077</guid>
+    <pubDate>Mon, 21 Dec 2026 12:20:01 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pe str Vulurilor la nr 55 s-au executat lucrari la fatada si tot trotuarul este distrus de lapte de var si tencuiala.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282076</link>
     <guid isPermaLink="false">CAS-0282076</guid>
     <pubDate>Mon, 21 Dec 2026 12:14:33 GMT</pubDate>
@@ -579,26 +595,6 @@ Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autotu
     <pubDate>Mon, 21 Dec 2026 07:28:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat neregulamentar de mai mult de 8h</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282018</link>
-    <guid isPermaLink="false">CAS-0282018</guid>
-    <pubDate>Mon, 21 Dec 2026 07:16:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-4, precum și pentru zonele A-5,B-1,B-7,B-8,
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, pentru autoturismul la care faceți referire fiind eliberată autorizație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282017</link>
-    <guid isPermaLink="false">CAS-0282017</guid>
-    <pubDate>Mon, 21 Dec 2026 07:15:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar blocat de scutere
-
-Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>

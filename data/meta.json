@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-21T12:15:49.027Z",
-  "lastChange": "2026-12-21T12:15:49.027Z",
+  "lastRun": "2026-12-21T12:30:56.559Z",
+  "lastChange": "2026-12-21T12:30:56.559Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2330,
-    "added": 5,
-    "updated": 17,
+    "fetched": 2141,
+    "added": 2,
+    "updated": 42,
     "removed": 0,
-    "changes": 51
+    "changes": 124
   },
   "totals": {
-    "incidents": 52637,
-    "open": 1913,
+    "incidents": 52639,
+    "open": 1874,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-21T12:15:49.027Z",
+    "asOf": "2026-12-21T12:30:56.559Z",
     "days": 30,
-    "open": 1913,
-    "total": 226,
+    "open": 1874,
+    "total": 227,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 114,
+        "open": 112,
         "n": 14
       },
       "5": {
@@ -53,22 +53,22 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 64,
+        "open": 63,
         "n": 8
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 40,
+        "open": 41,
         "n": 5
       },
       "9": {
         "name": "Altele",
-        "open": 174,
-        "n": 15
+        "open": 172,
+        "n": 16
       },
       "10": {
         "name": "Străzi",
-        "open": 255,
+        "open": 252,
         "n": 32
       },
       "11": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 130,
+        "open": 106,
         "n": 1
       },
       "15": {
@@ -138,12 +138,12 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 12,
+        "open": 11,
         "n": 1
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 723,
+        "open": 716,
         "n": 2
       },
       "32": {

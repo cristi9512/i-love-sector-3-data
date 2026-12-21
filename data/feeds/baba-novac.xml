@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282078</link>
+    <guid isPermaLink="false">CAS-0282078</guid>
+    <pubDate>Mon, 21 Dec 2026 12:30:38 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Țigăni cu cortu</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282051</link>
     <guid isPermaLink="false">CAS-0282051</guid>
@@ -618,14 +626,6 @@ Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL L
 
 Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL LICARET NR.1 SI FOTOTOGRAFII LA AUTO RECLAMAT.
 -REFERITOR LA SESIZARE A FOST INTOCMITA DOCUMENTATIA PT. APLICAREA DE SANCTIUNE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281722</link>
-    <guid isPermaLink="false">CAS-0281722</guid>
-    <pubDate>Sat, 19 Dec 2026 11:43:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata neregulamentar pe spatiu unde nu este trasat loc de parcare, ce obtureaza vizibilitatea pentru a te asigura la iesirea de pe strada.</description>
   </item>
 </channel>
 </rss>
