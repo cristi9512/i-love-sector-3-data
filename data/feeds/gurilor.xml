@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · Noua · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282162</link>
+    <guid isPermaLink="false">CAS-0282162</guid>
+    <pubDate>Mon, 21 Dec 2026 20:00:42 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Miros puternic de fum, amestec de substanțe chimice persistent în fiecare seară.</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282161</link>
+    <guid isPermaLink="false">CAS-0282161</guid>
+    <pubDate>Mon, 21 Dec 2026 19:56:27 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Miros de ars irespirabil, toxic, in fiecare seara.Pericol major pentru sanatate!</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282135</link>
     <guid isPermaLink="false">CAS-0282135</guid>
@@ -594,31 +610,6 @@ O zi buna</description>
     <description>Pe strada Drumul Gura Calitei delimitată de stradă Brățării și strada Drumul Gura Bădicului, în dreptul complexului Astorium Life se parchează neregulamentar, îngreunând traficul și punând în pericol pietonii. Strada este suficient de lată dar linia de mașini parcate la trotuar o îngustează făcând-o impracticabila.
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278494</link>
-    <guid isPermaLink="false">CAS-0278494</guid>
-    <pubDate>Fri, 04 Dec 2026 16:18:56 GMT</pubDate>
-    <category>Străzi</category>
-    <description>cand se repara strada si cand se redeschide, cand se curata ,este Inchisa de mai bine de o luna si pentru riverani, este fix santier pe ea</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată Parţial · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278142</link>
-    <guid isPermaLink="false">CAS-0278142</guid>
-    <pubDate>Thu, 03 Dec 2026 05:32:38 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe drumul Gura Caliței/Crivatului/giratoriu calea ferată/Victor Brauner, pe marginea carosabilului, fix lângă trotuar, e vărsat pietriș foarte probabil de pe șantierul de pe Gura  Caliței 6. Se poate ca mașina de curățare să intre mai aproape de trotuar să curețe? Pentru bicicliști e foarte periculos, plus ca mașinile aruncă pietricele și pe trotuar.
-
-Răspuns: Trimis raspuns Bună ziua,
-
-Vă aducem la cunoștință faptul că aspectele semnalate au fost transmise echipelor operaționale din teren, în vederea efectuării operațiunilor de salubrizare a zonei.
-
-Cu deosebită consideratie,
-Direcţia Generală de Salubritate Sector 3
-
- </description>
   </item>
 </channel>
 </rss>
