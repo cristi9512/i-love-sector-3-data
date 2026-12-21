@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282167</link>
+    <guid isPermaLink="false">CAS-0282167</guid>
+    <pubDate>Mon, 21 Dec 2026 22:27:15 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Va rog frumos verificați legalitatea construcției și a avizelor de depozitare a artificiilor. Este foarte aproape de bloc și constituie un pericol pentru noi vecinii. 
+
+Construcția se află pe bulevardul Liviu Rebreanu colț cu 1 decembrie 1918 în fața fostului magazin Gyros.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282048</link>
     <guid isPermaLink="false">CAS-0282048</guid>
@@ -674,17 +684,6 @@ Totodată, se va verifica situația sacilor menționați, în vederea stabilirii
 Vă mulțumim pentru sesizare și pentru implicarea în menținerea unui mediu curat.
 Cu consideratie,
 Directia Generala de Salubritate Sector 3. </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277047</link>
-    <guid isPermaLink="false">CAS-0277047</guid>
-    <pubDate>Thu, 26 Nov 2026 17:22:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>
