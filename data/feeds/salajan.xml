@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282019</link>
+    <guid isPermaLink="false">CAS-0282019</guid>
+    <pubDate>Mon, 21 Dec 2026 07:28:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar de mai mult de 8h</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281995</link>
     <guid isPermaLink="false">CAS-0281995</guid>
@@ -589,16 +597,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar pe locul indicat se afla un autoturism care, în urma verificării, reiese că, are eliberată autorizație de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281375</link>
-    <guid isPermaLink="false">CAS-0281375</guid>
-    <pubDate>Thu, 17 Dec 2026 18:52:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
