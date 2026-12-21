@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282081</link>
+    <guid isPermaLink="false">CAS-0282081</guid>
+    <pubDate>Mon, 21 Dec 2026 12:50:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282080</link>
+    <guid isPermaLink="false">CAS-0282080</guid>
+    <pubDate>Mon, 21 Dec 2026 12:46:30 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate neregulamentar care impiedica serviciul de salubrizare si accesul pe strada a masinilor de gunoi, ambulantelor si masinilor mari</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282079</link>
     <guid isPermaLink="false">CAS-0282079</guid>
     <pubDate>Mon, 21 Dec 2026 12:44:52 GMT</pubDate>
@@ -577,24 +593,6 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
     <pubDate>Mon, 21 Dec 2026 07:33:49 GMT</pubDate>
     <category>Altele</category>
     <description>buna ziua a fost efecyuata o lucrare de teava sparta in aleea Fuiorului 4 bl y3c sc B parcarea. baterie 73 si 74 sau efectuat lucrari si nu au afaltst locul au pus gardulete de 30 zile va rugam sa ne ajutati pt finalizare</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282021</link>
-    <guid isPermaLink="false">CAS-0282021</guid>
-    <pubDate>Mon, 21 Dec 2026 07:33:25 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Primii 3 arbori din fata scarii 2 Matei Basarab 94 par uscati in urma lucrarilor. trebuie verificat stadiu acestora. Multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282020</link>
-    <guid isPermaLink="false">CAS-0282020</guid>
-    <pubDate>Mon, 21 Dec 2026 07:31:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului și tipul de parcaj ocupat, precum și un număr de telefon unde să puteți fii contactat pentru eventualitatea obținerii mai multor detalii în vederea rezolvării speței intr-un mod favorabil. </description>
   </item>
 </channel>
 </rss>
