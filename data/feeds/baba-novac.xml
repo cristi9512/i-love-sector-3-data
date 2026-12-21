@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282051</link>
+    <guid isPermaLink="false">CAS-0282051</guid>
+    <pubDate>Mon, 21 Dec 2026 10:15:46 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Va rog sa luati in considerare, cat mai urgent posibil, retrasarea parcarilor din str. Cercelus nr.52, bl. 11, zona A5, marcate in prezent cu  galben - parcari nenominale. Solicitarea este formulata in contextul in care in ultima perioada toate sesizarile privind ocuparea parcarilor din aceasta zona de autoturisme care nu detin autorizatie de parcare sau pentru care nu se achita taxa de parcare, au fost nesolutionate de Politia Locala din cauza marcajelor care nu mai sunt vizibile. De aceasta situatie profita doar contravenientii si, in general cei care se sustrag de la obligatiile civice, in timp ce toti ceilalti sunt prejudiciati. Cei care achita tarifele de parcare nu gasesc locuri libere in zona, iar administratia locala nu incaseaza veniturile cuvenite conform regulamentului aplicabil. 
+Va multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282042</link>
     <guid isPermaLink="false">CAS-0282042</guid>
@@ -615,16 +624,6 @@ Răspuns: DIN SESIZAREA TRANSMISA LIPSESTE ADRESA EXACTA CARE ESTE IN MOD REAL L
     <pubDate>Sat, 19 Dec 2026 11:43:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata neregulamentar pe spatiu unde nu este trasat loc de parcare, ce obtureaza vizibilitatea pentru a te asigura la iesirea de pe strada.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281716</link>
-    <guid isPermaLink="false">CAS-0281716</guid>
-    <pubDate>Sat, 19 Dec 2026 11:01:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua vă  să mai faceți verificări și pe strada intrarea reconstrucției numărul 10 parcarea din față scări 1 este ocupată de un autoturism care deține un loc de parcare lângă adică locul 17 și acesta parchează mașina pe locul 18 și pe 17 mașina  la care nu plătește nici un fel de abonament ( locul 18 este destinat parcării b4 nenominal ) tot odată și în fața scări 2 este o mașină parcată de 2 luni care nu s-a mișcat și nu deține loc de parcare ( mașina roșie din foto ) vă rog faceți verificări deoarece nu avem unde parca mașina datorită ca sunt ocupate de autoturisme care nu dețin autorizați de parcare și când se mai fac verificări verificați și parcările laterale străzi principale deoarece mașina poliției locale nu se abate de pe strada principală
-
-Răspuns: LOCATIA A FOST VERIFICATA AUTO LA CARE SE FACE REFERIRE IN SESIZARE NU OCUPA LOC NENOMINAL,ACESTA ESTE PARCAT PE UN LOC NOMINAL.REFERITOR LA LOCURILE NENOMINALE DIN ZONA SI ANUME 18,19 ACESTEA NU SUNT MACATE CORESPUNZATOR.</description>
   </item>
 </channel>
 </rss>
