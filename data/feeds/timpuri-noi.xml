@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282122</link>
+    <guid isPermaLink="false">CAS-0282122</guid>
+    <pubDate>Mon, 21 Dec 2026 16:22:34 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282060</link>
     <guid isPermaLink="false">CAS-0282060</guid>
@@ -620,14 +628,6 @@ Răspuns: Informare camera a fost repozitionat  </description>
 
 Răspuns: Buna ziua,
 La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite, conform foto atasata, a parasit locatia indicata.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281155</link>
-    <guid isPermaLink="false">CAS-0281155</guid>
-    <pubDate>Wed, 16 Dec 2026 19:19:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>A parcat langa trecerea de pietoni intr-un spatiu nesemnalizat ca fiind loc de parcare.</description>
   </item>
 </channel>
 </rss>
