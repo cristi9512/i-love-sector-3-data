@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282064</link>
+    <guid isPermaLink="false">CAS-0282064</guid>
+    <pubDate>Mon, 21 Dec 2026 11:28:31 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Aceat spatiu pare foarte neingrijit si de la o zi la alta se transforma intr-o groapa de gunoi.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282061</link>
     <guid isPermaLink="false">CAS-0282061</guid>
@@ -599,14 +607,6 @@ Multumesc,
 Toate cele bune.
 
 Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281084</link>
-    <guid isPermaLink="false">CAS-0281084</guid>
-    <pubDate>Wed, 16 Dec 2026 15:04:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar ocupat de masina parcata</description>
   </item>
 </channel>
 </rss>

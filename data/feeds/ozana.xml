@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282065</link>
+    <guid isPermaLink="false">CAS-0282065</guid>
+    <pubDate>Mon, 21 Dec 2026 11:30:48 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Vă rog să modificați sensul străzi. Ieșirea din cartier nu este facilă, trebuie să ieșim prin spatele blocului, ocolim prea mult. Dacă venim de pe drumul gura crivățului, ocolul este substanțial. Această schimbare nu a fost gândită absolut deloc.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282053</link>
     <guid isPermaLink="false">CAS-0282053</guid>
@@ -577,14 +585,6 @@ Vă mulțumim!</description>
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
 Vă mulțumim! </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281410</link>
-    <guid isPermaLink="false">CAS-0281410</guid>
-    <pubDate>Thu, 17 Dec 2026 21:59:58 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Reparare trotuar</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282062</link>
+    <guid isPermaLink="false">CAS-0282062</guid>
+    <pubDate>Mon, 21 Dec 2026 11:22:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul K........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282026</link>
     <guid isPermaLink="false">CAS-0282026</guid>
@@ -588,17 +596,6 @@ Răspuns: LA MOMENTUL VERIFICARII S-A PREZENTAT CONDUCĂTORUL AUTO CARE A ELIBER
 
 Răspuns: buna seara,
 am luat măsurile legale cu privire la autoturismul reclamat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281319</link>
-    <guid isPermaLink="false">CAS-0281319</guid>
-    <pubDate>Thu, 17 Dec 2026 15:51:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună seara;
-autoturismul reclamat nu se afla in locatia indicată la momentul verficării.</description>
   </item>
 </channel>
 </rss>

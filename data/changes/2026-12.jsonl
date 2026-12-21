@@ -13841,3 +13841,9 @@
 {"at":"2026-12-21T11:01:08.684Z","ticket":"CAS-0282028","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T11:01:08.684Z","ticket":"CAS-0282028","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-21T11:01:08.684Z","ticket":"CAS-0282028","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . LOCUL DE PARCARE NR. 116 ESTE LIBER . "}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282050","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282050","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282050","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. A fost întocmit proces vrbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto."}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282000","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282000","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T11:31:00.105Z","ticket":"CAS-0282000","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
