@@ -13808,3 +13808,9 @@
 {"at":"2026-12-21T07:45:47.372Z","ticket":"CAS-0282018","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-21T07:45:47.372Z","ticket":"CAS-0282018","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, pentru autoturismul la care faceți referire fiind eliberată autorizație."}
 {"at":"2026-12-21T08:01:18.883Z","ticket":"CAS-0282024","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282020","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282020","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282020","field":"reply","from":"","to":"Nespecificat Registratura Pe viitor, atașați o fotografie din care să reiasă numărul autoturismului și tipul de parcaj ocupat, precum și un număr de telefon unde să puteți fii contactat pentru eventualitatea obținerii mai multor detalii în vederea rezolvării speței intr-un mod favorabil. "}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282025","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282025","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T09:01:09.491Z","ticket":"CAS-0282025","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat la fața locului. În urma verificării, reiese că a fost achitat tarif orar până la ora 11:51."}
