@@ -13778,3 +13778,7 @@
 {"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,auto a părăsit locatia."}
+{"at":"2026-12-21T06:30:59.472Z","ticket":"CAS-0282007","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-21T06:30:59.472Z","ticket":"CAS-0277422","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:30:59.472Z","ticket":"CAS-0277422","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-21T06:30:59.472Z","ticket":"CAS-0277422","field":"reply","from":"","to":"Trimis raspuns Buna ziua,\nVă comunicăm faptul că, sesizarea a fost transmisă echipelor operaționale din teren, urmând a fi soluționată în funcție de competența instituției noastre cât și de graficele/planificările de lucru.\nCu deosebită considerație,\nDirectia Generala de Salubritate Sector 3\n "}
