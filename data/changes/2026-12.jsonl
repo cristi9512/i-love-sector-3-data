@@ -13751,3 +13751,30 @@
 {"at":"2026-12-21T01:01:10.047Z","ticket":"CAS-0281996","field":"reply","from":"","to":"Nespecificat Registratura LOCUL DE PARCARE LA CARE SE FACE REFERIRE NU ESTE TRASAT SI MARCAT NENOMINAL."}
 {"at":"2026-12-21T04:46:05.720Z","ticket":"CAS-0282001","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-21T05:15:44.896Z","ticket":"CAS-0282002","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281386","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281386","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281386","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281306","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281306","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281306","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,auto nu se mai află în locatie."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281331","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281331","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281331","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,sesizarea nu se mai confirmă."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281371","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281371","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281371","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai află în locaţie."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281355","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281355","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281355","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281398","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281398","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281398","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281390","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281390","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281390","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281363","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281363","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281363","field":"reply","from":"","to":"Nespecificat Registratura Vetificare,constatare,zona pietonală nu este ocupată de auto."}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-21T06:01:11.492Z","ticket":"CAS-0281364","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,auto a părăsit locatia."}
