@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282166</link>
+    <guid isPermaLink="false">CAS-0282166</guid>
+    <pubDate>Mon, 21 Dec 2026 21:37:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>locul meu de parcare nominal este ocupat de o alta masina cu nr B520RAY</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282163</link>
     <guid isPermaLink="false">CAS-0282163</guid>
@@ -586,16 +594,6 @@ LA ORA 19:16,AUTOTURISMUL RECLAMAT NU SE AFLA IN LOCATIA INDICATA.</description>
     <description>Rugaminte, toaletare arbori!
 Deranjeaza pietonii, respectiv reduc vizibilitatea la trecerea de pietoni!
 La lukoil pe Calea Vitan.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281306</link>
-    <guid isPermaLink="false">CAS-0281306</guid>
-    <pubDate>Thu, 17 Dec 2026 15:04:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe str Foisorului 98 se parcheaza in mod constant neregulamentar la mai putin de 25m de trecerea de pietoni si pe trotuar. Solicit ridicarea autoturismelor parcate neregulamentar.
-
-Răspuns: Verificare,constatare,auto nu se mai află în locatie.</description>
   </item>
 </channel>
 </rss>
