@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282071</link>
+    <guid isPermaLink="false">CAS-0282071</guid>
+    <pubDate>Mon, 21 Dec 2026 11:57:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 22</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282070</link>
+    <guid isPermaLink="false">CAS-0282070</guid>
+    <pubDate>Mon, 21 Dec 2026 11:57:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282069</link>
+    <guid isPermaLink="false">CAS-0282069</guid>
+    <pubDate>Mon, 21 Dec 2026 11:55:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă sesizez o parcare neregulamentară B 464 VVV pe loc marcat la sol ca fiind Oprire interzisă str.Breaza bloc V15.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282039</link>
     <guid isPermaLink="false">CAS-0282039</guid>
@@ -526,13 +550,15 @@ Răspuns: bună ziua,am luat măsurile legale cu privire la autoturismul reclama
     <description>Vă sesizez o parcare neregulamentară B 389 MDT pe trotuar forțând pietonii să circule pe carosabil cu posibile accidente rutiere aleea Blăjel imobil 9B.</description>
   </item>
   <item>
-    <title>Altele · În lucru · Dudeşti</title>
+    <title>Altele · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281203</link>
     <guid isPermaLink="false">CAS-0281203</guid>
     <pubDate>Thu, 17 Dec 2026 06:53:11 GMT</pubDate>
     <category>Altele</category>
     <description>Blocare carosabil
-Strada Gheorghe Județul nr. 5</description>
+Strada Gheorghe Județul nr. 5
+
+Răspuns: Trimis raspuns Urmare a sesizării dumneavoastră înregistrată la Primăria Sectorului 3 , privind amblasarea unor pubele pe domeniul public, vă comunicăm următoarele: Polițiștii locali din cadrul Direcției Generale de Poliție Locală Sector 3 au efectuat verificări în zona menționată, unde au constatat faptul că aspectele semnalate nu se confirmă, în locație nu au fost identificate pubelele semnalate. Pe viitor, pentru o mai bună operativitate, în momentul în care constatați fapte de natură contravențională, vă rugăm să apelați la numărul de telefon 021/9543 alocat Direcției Generale de Poliție Locală Sector 3, în vederea direcționării unui echipaj în locație pentru a dispune măsurile legale ce se impun la momentul oportun. Vă asigurăm de sprijinul instituției noastre în limita competențelor. Cu deosebită considerație, </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
@@ -573,34 +599,6 @@ Răspuns: AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE, AU FOST LUATE MASURILE LEG
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281027</link>
-    <guid isPermaLink="false">CAS-0281027</guid>
-    <pubDate>Wed, 16 Dec 2026 10:11:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul reclamat nu este în locația oferită.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281025</link>
-    <guid isPermaLink="false">CAS-0281025</guid>
-    <pubDate>Wed, 16 Dec 2026 10:09:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Idem sesizare nr.468780 , o seară bună.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281016</link>
-    <guid isPermaLink="false">CAS-0281016</guid>
-    <pubDate>Wed, 16 Dec 2026 09:23:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate neregulamentar, aceeasi problema zilnic, va rog sa luati masuri urgent</description>
   </item>
 </channel>
 </rss>
