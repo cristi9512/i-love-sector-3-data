@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282079</link>
+    <guid isPermaLink="false">CAS-0282079</guid>
+    <pubDate>Mon, 21 Dec 2026 12:44:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate in intervalul orar pentru salubrizare. As dori ca Politia Locala sa ia masuri</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282050</link>
     <guid isPermaLink="false">CAS-0282050</guid>
@@ -575,17 +583,6 @@ Răspuns: AM DAT CURS SESIZARII DUMNEAVOASTRA , LA SOSIREA IN LOCATIE NU AM CONS
     <description>Mașina staționată neregulamentar
 
 Răspuns: Sesizarea nu se confirma, auto reclamat nu a fost găsit in locatie</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281664</link>
-    <guid isPermaLink="false">CAS-0281664</guid>
-    <pubDate>Fri, 18 Dec 2026 22:50:02 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua,
-La intersectia dintre Liviu Rebreanu si Bulevardul Nicolae Grigorescu in jurul statiei de STB si pana la intersectie s-au inceput niste lucrari acum cateva luni dar s-au oprit de ceva timp si lucrurile au ramas in stadiul nefilizat (cum se poate observa in poza). Ne puteti spune cand se vor finaliza aceste lucrari cu astuparea si asfaltarea trotuarului?
-Multumesc!
-Albert</description>
   </item>
 </channel>
 </rss>
