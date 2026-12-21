@@ -13746,3 +13746,6 @@
 {"at":"2026-12-21T00:16:03.201Z","ticket":"CAS-0278044","field":"status","from":"O","to":"C"}
 {"at":"2026-12-21T00:16:03.201Z","ticket":"CAS-0278044","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-21T00:16:03.201Z","ticket":"CAS-0278044","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
+{"at":"2026-12-21T01:01:10.047Z","ticket":"CAS-0281996","field":"status","from":"O","to":"C"}
+{"at":"2026-12-21T01:01:10.047Z","ticket":"CAS-0281996","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-21T01:01:10.047Z","ticket":"CAS-0281996","field":"reply","from":"","to":"Nespecificat Registratura LOCUL DE PARCARE LA CARE SE FACE REFERIRE NU ESTE TRASAT SI MARCAT NENOMINAL."}
