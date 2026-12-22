@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282257</link>
+    <guid isPermaLink="false">CAS-0282257</guid>
+    <pubDate>Tue, 22 Dec 2026 13:54:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto stationate pe banda 1 de circulatie. Este incredibil !! Banda 1 de pe calea Vitan blocata de niste indivizi ca sa cumpere salam.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282248</link>
     <guid isPermaLink="false">CAS-0282248</guid>
     <pubDate>Tue, 22 Dec 2026 12:52:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDCATORULUI AUTO</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -600,16 +610,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <pubDate>Fri, 18 Dec 2026 10:21:38 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>de foarte mult timp curierii sau conducătorii moto intra și circula cu viteză pe trotuarul pietonal. va rog sa patrulați mai des și să aplicați amenzi.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281488</link>
-    <guid isPermaLink="false">CAS-0281488</guid>
-    <pubDate>Fri, 18 Dec 2026 10:14:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La momentul efectuarii verificarilor aspectele sesizate se confirma, asupra autovehiculului depistat in locatie fiind dispuse masurile legale in consecinta.</description>
   </item>
 </channel>
 </rss>
