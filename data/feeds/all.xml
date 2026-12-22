@@ -6,7 +6,20 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282240</link>
+    <guid isPermaLink="false">CAS-0282240</guid>
+    <pubDate>Tue, 22 Dec 2026 11:51:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Pe Intrarea Parului, la locatia marcata pe harta sunt masini parcate care blocheaza circulatia.
+Va rog sa verificati daca au voia sa parcheze acolo si sa ii sanctionati.
+
+Multumesc,</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282239</link>
     <guid isPermaLink="false">CAS-0282239</guid>
     <pubDate>Tue, 22 Dec 2026 11:44:10 GMT</pubDate>
@@ -539,13 +552,15 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AU
     <description>Haideti sa se monteze stalpisori aici pe intrarea de pe trotuar; ca zilnic este folosita in mod ilegal de catre diferite suv , ca sa parcheze pentru a lasa copii la gradinita, desi locuri sunt in jur. Prin parcarea acestor masini, nu se mai poate urca cu carutul pe trotuar si esti nevoit sa mergi pe strada, printre masini</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282184</link>
     <guid isPermaLink="false">CAS-0282184</guid>
     <pubDate>Tue, 22 Dec 2026 06:44:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Trotuare blocate de masini 
-Masini pe trecerea de pietoni</description>
+Masini pe trecerea de pietoni
+
+Răspuns: Au fost luate masuri legale.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
@@ -574,16 +589,6 @@ Pe termen mediu, vă propun să îndepărtați gardul de sârmă și să amenaja
     <pubDate>Tue, 22 Dec 2026 06:28:25 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare pe trecerea de pietoni. Pietonii nu vad masinile, conducatorii auto nu vad pietonii.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282180</link>
-    <guid isPermaLink="false">CAS-0282180</guid>
-    <pubDate>Tue, 22 Dec 2026 06:27:52 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua.
-Pe aleea din spatele blocului B5a (aleea paralelă cu Aurel Botea și cu Cogalnic și situată între acestea două) s-a ars becul destinat iluminatului public din dreptul scării 2. Este bezna acum, pe toată lungimea blocului. 
-Vă rog să faceți demersuri pentru înlocuirea cat mai rapidă a becului, pentru ca în zona trec oameni ai străzii și drogați și este periculos pentru toți, dar mai ales pentru copii și pentru persoane în vârstă.</description>
   </item>
 </channel>
 </rss>
