@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282176</link>
+    <guid isPermaLink="false">CAS-0282176</guid>
+    <pubDate>Tue, 22 Dec 2026 06:14:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>...</description>
+  </item>
+  <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282175</link>
+    <guid isPermaLink="false">CAS-0282175</guid>
+    <pubDate>Tue, 22 Dec 2026 06:10:49 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Buna ziua, 
+
+De cand a inceput santierul trotoarul din fata santierului este ocupat abuziv, din cate se observa a fost si distrus, acum in loc de trotoar este namol pe care masiniile domnilor si munitorii il mutat pe carosabil.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282174</link>
     <guid isPermaLink="false">CAS-0282174</guid>
     <pubDate>Tue, 22 Dec 2026 06:00:50 GMT</pubDate>
@@ -38,12 +56,14 @@
     <description>Duba pe trotuar</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282170</link>
     <guid isPermaLink="false">CAS-0282170</guid>
     <pubDate>Tue, 22 Dec 2026 03:21:55 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>In canalul din gradina blocului H16B din Aleea Fuiorului si-au facut loc de adapost niste oameni ai strazii. Acolo au depozitat gunoaie, acolo traiesc., dar mai grav este ca beau si fumeaza. Va rog sa luati masuri urgent pemntru a nu ne trezi incendiati.</description>
+    <description>In canalul din gradina blocului H16B din Aleea Fuiorului si-au facut loc de adapost niste oameni ai strazii. Acolo au depozitat gunoaie, acolo traiesc., dar mai grav este ca beau si fumeaza. Va rog sa luati masuri urgent pemntru a nu ne trezi incendiati.
+
+Răspuns: LOCATIA A FOST VERIFICATA,PERSOANELE REFUZA INSTITUTIONALIZAREA,PARASIND ZONA IN PREZENTA NOASTRA,AM TRANSMIS SESIZAREA SI CATRE SERVICIUL DE SALUBRIZARE PENTRU A SALUBRIZA ZONA.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
@@ -537,22 +557,6 @@ Răspuns: sesizarea se confirma, am aplicat opt instiintari informative </descri
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282116</link>
-    <guid isPermaLink="false">CAS-0282116</guid>
-    <pubDate>Mon, 21 Dec 2026 15:26:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282115</link>
-    <guid isPermaLink="false">CAS-0282115</guid>
-    <pubDate>Mon, 21 Dec 2026 15:24:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zina hasurata, blocheaza vizibilitatea</description>
   </item>
 </channel>
 </rss>
