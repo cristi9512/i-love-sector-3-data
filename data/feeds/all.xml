@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282254</link>
+    <guid isPermaLink="false">CAS-0282254</guid>
+    <pubDate>Tue, 22 Dec 2026 13:32:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare neregulamentara</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282253</link>
+    <guid isPermaLink="false">CAS-0282253</guid>
+    <pubDate>Tue, 22 Dec 2026 13:31:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 3</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282252</link>
     <guid isPermaLink="false">CAS-0282252</guid>
     <pubDate>Tue, 22 Dec 2026 13:29:30 GMT</pubDate>
@@ -567,28 +583,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 09.55
     <pubDate>Tue, 22 Dec 2026 07:30:26 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Va rog sa imi comunicati ce inseamna raspunsul primit “nespecificat registratura” din sesizarile Cas-0278220, Cas-0280559, Cas-0268796. Sa nu mai spun ca am primit sms sambata ca un echipaj se deplaseaza spre solicitarea cand rugasem sa vina lunea si joia la orele 7 ca doar atunci se face galagie…..</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282194</link>
-    <guid isPermaLink="false">CAS-0282194</guid>
-    <pubDate>Tue, 22 Dec 2026 07:29:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282193</link>
-    <guid isPermaLink="false">CAS-0282193</guid>
-    <pubDate>Tue, 22 Dec 2026 07:24:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentară recurentă. 
-Vă rog să aveți în vedere ca încep să cred ca aceste sesizări sunt inutile, precum și regulile stabilite, în lipsa sancționării nerespectării lor. 
-Vă rog să îmi spuneți dacă vreuna dintre sesizări este neîntemeiată.
-
-Răspuns: Verificare,constatare,au fost luate măsuri,aplicate 3 înştiinţări.</description>
   </item>
 </channel>
 </rss>
