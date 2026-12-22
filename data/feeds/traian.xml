@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282230</link>
+    <guid isPermaLink="false">CAS-0282230</guid>
+    <pubDate>Tue, 22 Dec 2026 10:42:12 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Buna ziua, astazi este zi de curatienie, ce facem cu masinile astea abandonate aici cu lunile? De ce trebuie sa suportam noi ceilalti jegul ? Multumesc</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282195</link>
     <guid isPermaLink="false">CAS-0282195</guid>
@@ -608,15 +616,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Buna ziua, copacul este marcat de cateva zile bune, cat mai dureaza pana este taiat? Sau asteptam sa pice peste cineva?
 
 Răspuns: Informare e-mail Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280715</link>
-    <guid isPermaLink="false">CAS-0280715</guid>
-    <pubDate>Mon, 14 Dec 2026 22:34:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Acest Seat negru a blocat accesul în parcare. 
-Nu se mai poate ieși.</description>
   </item>
 </channel>
 </rss>
