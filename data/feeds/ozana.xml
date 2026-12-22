@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282299</link>
+    <guid isPermaLink="false">CAS-0282299</guid>
+    <pubDate>Tue, 22 Dec 2026 17:31:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Iosif Hodos nr 2</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282298</link>
+    <guid isPermaLink="false">CAS-0282298</guid>
+    <pubDate>Tue, 22 Dec 2026 17:30:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Iosif Hodos nr 2 sunt doua mașini care ne ocupa locurile de parcare neplatind parcarea</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282291</link>
     <guid isPermaLink="false">CAS-0282291</guid>
@@ -565,25 +581,6 @@ Va rog mult sa gasiti o solutie cat mai urgent, multumesc anticipat.</descriptio
     <description>Colindatori cu boxă pe bd 1 dec 64a
 
 Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 12:05 . In momentul verificarilor efectuate , aspectele reclamate nu se confirma. Nu au fost identificate persoane care sa faca obiectul sesizarii. Locatia va ramane in atentia Politiei Locale. Va multumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281692</link>
-    <guid isPermaLink="false">CAS-0281692</guid>
-    <pubDate>Sat, 19 Dec 2026 08:07:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.
-Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281676</link>
-    <guid isPermaLink="false">CAS-0281676</guid>
-    <pubDate>Sat, 19 Dec 2026 06:07:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>am încercat sa va contactez telefonic,  nu gaseste robotul strada. nu pot iesi de pe străduță cu masina, din cauza ca autovehiculul din Iasi a parcat pe colt. pe partea dreapta sunt locuri de parcare nenominale. Va rog sa verificați situația, intrucat întâmpinăm des aceasta problema. multumesc!</description>
   </item>
 </channel>
 </rss>

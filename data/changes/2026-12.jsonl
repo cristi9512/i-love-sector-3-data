@@ -14909,3 +14909,15 @@
 {"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI , NU AU FOST IDENTIFICATE PERSOANE CARE SA FACA OBIECTUL SESIZARI.\nLOCATIA ESTE DATA IN VEDEREA SALUBRIZARI ."}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282187","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282187","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282187","field":"reply","from":"","to":"Nespecificat Registratura au fost aplicate sapte instinitari informative ."}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282203","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282203","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282203","field":"reply","from":"","to":"Nespecificat Registratura a fost aplicata instiintare informativa"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282228","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282228","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282228","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282231","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282231","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T17:31:12.877Z","ticket":"CAS-0282231","field":"reply","from":"","to":"Nespecificat Registratura auto a parasit locatia "}
