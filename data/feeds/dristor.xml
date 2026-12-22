@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282322</link>
+    <guid isPermaLink="false">CAS-0282322</guid>
+    <pubDate>Tue, 22 Dec 2026 19:22:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>În fiecare zi altcineva, vă rog să interveniți, e frustrant pentru noii cei cu locuri de parcare plătite.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282321</link>
+    <guid isPermaLink="false">CAS-0282321</guid>
+    <pubDate>Tue, 22 Dec 2026 19:20:00 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Se poate face ceva cu cei care blochează strada de acces?
+Ne-am săturat</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282319</link>
     <guid isPermaLink="false">CAS-0282319</guid>
@@ -600,28 +617,6 @@ Răspuns: AUTO RECLAMAT NU SE AFLA IN LOCATIE IN MOMENTUL VERIFICARII</descripti
     <description>masini parcate pe trotuar pe str drumul murgului inainte de intersectia cu Blvd camil ressu
 
 Răspuns: Verificare,constatare,trotuarul a fost eliberat.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281370</link>
-    <guid isPermaLink="false">CAS-0281370</guid>
-    <pubDate>Thu, 17 Dec 2026 18:24:52 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Cineva a abandonat aici mai multe deșeuri, mai exact vreascuri, lemne, cutii de carton, cutii incastrate, băncuță de lemn lucrata manual..
-
-Răspuns: Trimis raspuns Buna ziua,Referitor la sesizarea dumneavoastră, vă informăm că aspectele semnalate au fost transmise echipelor din teren, în vederea verificării situației și ridicării deșeurilor abandonate, în limita atribuțiilor Direcției Generale de Salubritate Sector 3.
-Cu consideratie, </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281353</link>
-    <guid isPermaLink="false">CAS-0281353</guid>
-    <pubDate>Thu, 17 Dec 2026 17:23:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: bună seara,
-vă rog să trimiteti o fotografie elocventă pentru a prelua și verifica sesizarea dumneavoastră.</description>
   </item>
 </channel>
 </rss>

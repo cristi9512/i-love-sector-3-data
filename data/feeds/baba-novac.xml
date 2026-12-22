@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282323</link>
+    <guid isPermaLink="false">CAS-0282323</guid>
+    <pubDate>Tue, 22 Dec 2026 19:30:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Sesizez mașini staționate pe trecerea de pietoni, trecerea de pietoni este 95% blocata da..</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282296</link>
     <guid isPermaLink="false">CAS-0282296</guid>
@@ -610,14 +618,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <description>Auto blocheaza strada
 
 Răspuns: Sesizarea nu se confirma</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281876</link>
-    <guid isPermaLink="false">CAS-0281876</guid>
-    <pubDate>Sun, 20 Dec 2026 09:51:21 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Gunoaie aruncate pe strada</description>
   </item>
 </channel>
 </rss>
