@@ -14511,3 +14511,9 @@
 {"at":"2026-12-22T10:45:51.023Z","ticket":"CAS-0282189","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T10:45:51.023Z","ticket":"CAS-0282189","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-22T10:45:51.023Z","ticket":"CAS-0282189","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE NU SE MAI CONFIRMA"}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282226","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282226","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282226","field":"reply","from":"","to":"Nespecificat Registratura Autoturismului reclamat i s-a aplicat înștiințare. O zi bună."}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282225","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282225","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T11:01:11.933Z","ticket":"CAS-0282225","field":"reply","from":"","to":"Nespecificat Registratura Autoturismul recamat nu este în locație, o zi bună."}

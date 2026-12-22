@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282233</link>
+    <guid isPermaLink="false">CAS-0282233</guid>
+    <pubDate>Tue, 22 Dec 2026 10:51:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282216</link>
     <guid isPermaLink="false">CAS-0282216</guid>
@@ -580,18 +588,6 @@ Răspuns: La momentul verificarilor aspectele sesizate se confirma, asupra autve
     <description>Nu detine autorizatie; nu a achitat tarif parcare
 
 Răspuns: La data si ora efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autovehiculului indicat fiind dispuse masurile legale in consecinta.</description>
-  </item>
-  <item>
-    <title>Străzi · Declinat competenţa · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281404</link>
-    <guid isPermaLink="false">CAS-0281404</guid>
-    <pubDate>Thu, 17 Dec 2026 21:29:37 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Gropi apărute pe banda 3 aproape de intersecția cu pasajul Mihai Bravu.
-
-Răspuns: Trimis raspuns Vă informăm că documentul depus de dumneavoastră, înregistrat cu numărul 471324, a fost soluționat și se regăsește în atasament.
-
- Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

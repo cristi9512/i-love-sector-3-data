@@ -6,6 +6,39 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282234</link>
+    <guid isPermaLink="false">CAS-0282234</guid>
+    <pubDate>Tue, 22 Dec 2026 10:51:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282233</link>
+    <guid isPermaLink="false">CAS-0282233</guid>
+    <pubDate>Tue, 22 Dec 2026 10:51:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282232</link>
+    <guid isPermaLink="false">CAS-0282232</guid>
+    <pubDate>Tue, 22 Dec 2026 10:48:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Puteți închide sesizarea 476107
+Locul s-a eliberat.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282231</link>
+    <guid isPermaLink="false">CAS-0282231</guid>
+    <pubDate>Tue, 22 Dec 2026 10:47:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trecerea de pietoni. Poza este de pe 21 decembrie 2026, de la ora 14:47. Locatia langa Galeriile Titan</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282230</link>
     <guid isPermaLink="false">CAS-0282230</guid>
@@ -41,20 +74,24 @@ Aleea școlarilor 4</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282226</link>
     <guid isPermaLink="false">CAS-0282226</guid>
     <pubDate>Tue, 22 Dec 2026 10:18:18 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismului reclamat i s-a aplicat înștiințare. O zi bună.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282225</link>
     <guid isPermaLink="false">CAS-0282225</guid>
     <pubDate>Tue, 22 Dec 2026 10:17:52 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismul recamat nu este în locație, o zi bună.</description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Dudeşti</title>
@@ -524,40 +561,6 @@ Vă rog să faceți demersuri pentru înlocuirea cat mai rapidă a becului, pent
     <description>Buna ziua, 
 
 De cand a inceput santierul trotoarul din fata santierului este ocupat abuziv, din cate se observa a fost si distrus, acum in loc de trotoar este namol pe care masiniile domnilor si munitorii il mutat pe carosabil.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282174</link>
-    <guid isPermaLink="false">CAS-0282174</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate pe trotuar. Trebuie să ies cu căruciorul în stradă. Pe colț ar trebui montați 2 stâlpișori ca parchează o mașină galbenă iar pe toată lungimea blocului sunt parcate mașini.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282173</link>
-    <guid isPermaLink="false">CAS-0282173</guid>
-    <pubDate>Tue, 22 Dec 2026 05:57:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare pe trecere</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282172</link>
-    <guid isPermaLink="false">CAS-0282172</guid>
-    <pubDate>Tue, 22 Dec 2026 05:53:02 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare pe trecere de pietoni IF75ECS, Ion Minulescu 52</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282171</link>
-    <guid isPermaLink="false">CAS-0282171</guid>
-    <pubDate>Tue, 22 Dec 2026 05:09:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Duba pe trotuar
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA INSTIINTARE.</description>
   </item>
 </channel>
 </rss>
