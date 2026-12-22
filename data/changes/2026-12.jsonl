@@ -14442,3 +14442,5 @@
 {"at":"2026-12-22T06:45:50.232Z","ticket":"CAS-0282124","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T06:45:50.232Z","ticket":"CAS-0282124","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-22T06:45:50.232Z","ticket":"CAS-0282124","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
+{"at":"2026-12-22T07:01:32.886Z","ticket":"CAS-0282185","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-22T07:01:32.886Z","ticket":"CAS-0282184","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
