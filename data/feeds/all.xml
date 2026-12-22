@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Ozana</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282340</link>
+    <guid isPermaLink="false">CAS-0282340</guid>
+    <pubDate>Tue, 22 Dec 2026 21:42:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună seara! Mașina parcată ilegal pe trotuar, are cârligul de tractare băgat în parcare nominal și încurcă intrarea în parcare!!</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282339</link>
+    <guid isPermaLink="false">CAS-0282339</guid>
+    <pubDate>Tue, 22 Dec 2026 21:42:24 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>petrecere cu muzica in parcare la auchan langa altex. este 12 noaptea, avem bebelusi nu putem dormi</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282338</link>
+    <guid isPermaLink="false">CAS-0282338</guid>
+    <pubDate>Tue, 22 Dec 2026 21:40:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-10, precum și pentru zonele B-7,B-8,B-9,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282337</link>
     <guid isPermaLink="false">CAS-0282337</guid>
     <pubDate>Tue, 22 Dec 2026 21:30:26 GMT</pubDate>
@@ -561,40 +585,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA,  AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE , URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282274</link>
-    <guid isPermaLink="false">CAS-0282274</guid>
-    <pubDate>Tue, 22 Dec 2026 15:13:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282273</link>
-    <guid isPermaLink="false">CAS-0282273</guid>
-    <pubDate>Tue, 22 Dec 2026 15:05:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Revin cu o nouă sesizare privind autoturismul parcat neregulamentar în aceeași locație, pentru care am mai depus sesizarea nr. 0278940 din data de 07.12.2026, la care am primit răspunsul că au fost aplicate măsurile legale.
-
-Cu toate acestea, la două săptămâni distanță, același autoturism este parcat în continuare în același loc.
-
-Menționez că această parcare neregulamentară reprezintă un real pericol pentru participanții la trafic, deoarece obturează vizibilitatea șoferilor care vin din partea stângă și îngreunează, uneori blocând, accesul autoturismelor care intră sau ies de pe strada respectivă.
-
-Vă rog să îmi comunicați concret ce măsuri legale au fost luate în urma sesizării anterioare, în condițiile în care situația persistă, și să dispuneți măsurile necesare pentru remedierea acesteia.
-
-Consider că nu este suficientă constatarea și închiderea unei sesizări, dacă problema rămâne nerezolvată și pune în continuare în pericol siguranța rutieră.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282272</link>
-    <guid isPermaLink="false">CAS-0282272</guid>
-    <pubDate>Tue, 22 Dec 2026 14:58:29 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>În parcarea din bulevardul Theodor Pallady 24 de lângă liceul Nenitescu arborii plantați pe scuar îmbracă stâlpul de iluminat cu crengile. Vă rog să toaletati acești arbori ca stâlpul de iluminat să poată lumina parcarea pe care o plătim.</description>
   </item>
 </channel>
 </rss>
