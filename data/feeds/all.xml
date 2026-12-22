@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282326</link>
+    <guid isPermaLink="false">CAS-0282326</guid>
+    <pubDate>Tue, 22 Dec 2026 19:50:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282325</link>
     <guid isPermaLink="false">CAS-0282325</guid>
@@ -584,16 +592,6 @@ multumesc.</description>
     <pubDate>Tue, 22 Dec 2026 14:35:55 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Bloceaza intratea in bloc</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282260</link>
-    <guid isPermaLink="false">CAS-0282260</guid>
-    <pubDate>Tue, 22 Dec 2026 14:34:05 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>buna ziua.
-va rog respectuos sa plantati arbori pe str. matei basarab, intre str. romulus si str. parfumului. nu este absolut niciun copac pe aceasta portiune, chiar daca este spatiu suficient pentru crearea de noi alevole.
-multumesc.</description>
   </item>
 </channel>
 </rss>
