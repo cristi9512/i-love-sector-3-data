@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282174</link>
+    <guid isPermaLink="false">CAS-0282174</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:50 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Mașini parcate pe trotuar. Trebuie să ies cu căruciorul în stradă. Pe colț ar trebui montați 2 stâlpișori ca parchează o mașină galbenă iar pe toată lungimea blocului sunt parcate mașini.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282173</link>
+    <guid isPermaLink="false">CAS-0282173</guid>
+    <pubDate>Tue, 22 Dec 2026 05:57:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare pe trecere</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282172</link>
+    <guid isPermaLink="false">CAS-0282172</guid>
+    <pubDate>Tue, 22 Dec 2026 05:53:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare pe trecere de pietoni IF75ECS, Ion Minulescu 52</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282171</link>
     <guid isPermaLink="false">CAS-0282171</guid>
@@ -401,12 +425,14 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
 Doresc sa semnalez un comportament recurent de parcare neregulamentara.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282127</link>
     <guid isPermaLink="false">CAS-0282127</guid>
     <pubDate>Mon, 21 Dec 2026 16:45:55 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Autoturismul reclamat deține autorizație pentru loc nenominal.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -527,30 +553,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <pubDate>Mon, 21 Dec 2026 15:24:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe zina hasurata, blocheaza vizibilitatea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282114</link>
-    <guid isPermaLink="false">CAS-0282114</guid>
-    <pubDate>Mon, 21 Dec 2026 15:23:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza vizibilitatea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282113</link>
-    <guid isPermaLink="false">CAS-0282113</guid>
-    <pubDate>Mon, 21 Dec 2026 15:22:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcate neregulamentar, incurca circulatia</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282112</link>
-    <guid isPermaLink="false">CAS-0282112</guid>
-    <pubDate>Mon, 21 Dec 2026 15:18:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>duba parcata pe trotuarul de langa liftul de la gura de metrou costin georgian, ocupa tot trotuarul, trebuie ocolita pe carosabil</description>
   </item>
 </channel>
 </rss>

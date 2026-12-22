@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282172</link>
+    <guid isPermaLink="false">CAS-0282172</guid>
+    <pubDate>Tue, 22 Dec 2026 05:53:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare pe trecere de pietoni IF75ECS, Ion Minulescu 52</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282125</link>
     <guid isPermaLink="false">CAS-0282125</guid>
@@ -631,16 +639,6 @@ La momentul efectuarii verificarilor in locatia indicata, autoturismul reclamat 
     <pubDate>Thu, 17 Dec 2026 06:02:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>În fiecare dimineață, pe strada Ion Minulescu din sectorul 3, sunt aproximativ aceleași 10 mașini parcate neregulamentar, care blochează complet sensul de mers spre Bd Timpuri Noi. Circulația este blocată complet, la oră de vârf, fiind nevoiți să intrăm pe contrasens pentru înaintare. Rog verificare și măsuri. Mulțumesc anticipat!</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281189</link>
-    <guid isPermaLink="false">CAS-0281189</guid>
-    <pubDate>Thu, 17 Dec 2026 06:02:24 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Cameră de supraveghere este orientată greșit sau defectă.
-
-Răspuns: Informare camera a fost repozitionat  </description>
   </item>
 </channel>
 </rss>
