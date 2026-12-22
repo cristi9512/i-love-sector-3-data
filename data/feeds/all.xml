@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282306</link>
+    <guid isPermaLink="false">CAS-0282306</guid>
+    <pubDate>Tue, 22 Dec 2026 18:30:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282305</link>
+    <guid isPermaLink="false">CAS-0282305</guid>
+    <pubDate>Tue, 22 Dec 2026 18:26:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282304</link>
     <guid isPermaLink="false">CAS-0282304</guid>
@@ -51,12 +67,14 @@ Multumesc</description>
 Rugam eliberarea trotuarului.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282299</link>
     <guid isPermaLink="false">CAS-0282299</guid>
     <pubDate>Tue, 22 Dec 2026 17:31:08 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Aleea Iosif Hodos nr 2</description>
+    <description>Aleea Iosif Hodos nr 2
+
+Răspuns: Sesizarea dumnevoastră a fost verificată, dar, pentru autoturismul la care faceți referire a fost achitat tarif orar.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
@@ -552,27 +570,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <pubDate>Tue, 22 Dec 2026 12:46:22 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Tigani sau aurolaci mizerie mirosuri urate pe partea cealata mai sunt unii cu cortul</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282246</link>
-    <guid isPermaLink="false">CAS-0282246</guid>
-    <pubDate>Tue, 22 Dec 2026 12:44:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-11, precum și pentru zonele B-12,B-6,C-2,C-4,
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, pentru autoturismul la care faceți referire fiind eliberată autorizație de parcare pentru loc nenominal.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282245</link>
-    <guid isPermaLink="false">CAS-0282245</guid>
-    <pubDate>Tue, 22 Dec 2026 12:43:23 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Niște rromi sau aurolaci și-au făcut un cort pe spațiu public și mai mult ca sigur fură și curent de la stâlpul de iluminat
-
-Răspuns: AJUNSI LA FATA LOCULUI , NU AU FOST IDENTIFICATE PERSOANE CARE SA FACA OBIECTUL SESIZARI.
-LOCATIA ESTE DATA IN VEDEREA SALUBRIZARI .</description>
   </item>
 </channel>
 </rss>
