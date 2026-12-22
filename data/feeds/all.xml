@@ -6,7 +6,36 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282206</link>
+    <guid isPermaLink="false">CAS-0282206</guid>
+    <pubDate>Tue, 22 Dec 2026 08:43:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>duba parcata pe trotuarul de langa liftul de la gura de metrou costin georgian, ocupa tot trotuarul</description>
+  </item>
+  <item>
+    <title>Comerț stradal neautorizat · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282205</link>
+    <guid isPermaLink="false">CAS-0282205</guid>
+    <pubDate>Tue, 22 Dec 2026 08:41:56 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>Vanzatori ambulanti care ocupă trotuarul.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282204</link>
+    <guid isPermaLink="false">CAS-0282204</guid>
+    <pubDate>Tue, 22 Dec 2026 08:34:04 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Nr sesizare 467872 din 15.12.2026 am văzut ca este închisă/ rezolvată parțial.  Nu s-a întâmplat nimic. 
+Oare de ce mai există această pagină de sesizări,  dacă totul este de fațadă. 
+Suntem proștii celor care soluționează sesizările in primarie?
+Str. Burdujeni nr.6-8 bl.N11 - fațada blocului distrusă.
+Președinte asociație Anca Georgescu. 
+Tel 0770328869</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282203</link>
     <guid isPermaLink="false">CAS-0282203</guid>
     <pubDate>Tue, 22 Dec 2026 08:30:43 GMT</pubDate>
@@ -38,28 +67,34 @@
     <description>La 300m de lucrările firmelor lui Negoiță este praf pe străzi, acum transformat în noroi. Dirigintele de șantier spune ca nu e treaba lui, ca tot noi, locuitorii suntem de vina ca trecem cu mașinile și ducem pământul mai departe.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282199</link>
     <guid isPermaLink="false">CAS-0282199</guid>
     <pubDate>Tue, 22 Dec 2026 07:40:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282198</link>
     <guid isPermaLink="false">CAS-0282198</guid>
     <pubDate>Tue, 22 Dec 2026 07:39:46 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PVC/ INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282197</link>
     <guid isPermaLink="false">CAS-0282197</guid>
     <pubDate>Tue, 22 Dec 2026 07:39:15 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PVC/ INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -110,12 +145,14 @@ Răspuns: Verificare,constatare,au fost luate măsuri,aplicate 3 înştiinţări
 Răspuns: Lipsă detalii(poză). O zi bună.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282191</link>
     <guid isPermaLink="false">CAS-0282191</guid>
     <pubDate>Tue, 22 Dec 2026 07:13:37 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 10.25 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCGMB 124/2008.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -497,36 +534,6 @@ O SEARĂ BUNĂ VĂ DORIM !</description>
     <pubDate>Mon, 21 Dec 2026 18:08:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Blocheaza accesul pietonal in bloc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282146</link>
-    <guid isPermaLink="false">CAS-0282146</guid>
-    <pubDate>Mon, 21 Dec 2026 18:07:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe aleea pietonală dintre blocul B6 de pe Campia libertății nr.31 si casa de pe Intrarea Sabiței nr. 3 sunt masini care blochează 24/24 accesul pietonal dar si accesul auto la garajul din spatele casei. 
-Vă rog să instalați niște stâlpișori pentru a descuraja blocarea accesului pietonal dar si auto spre garaj.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282145</link>
-    <guid isPermaLink="false">CAS-0282145</guid>
-    <pubDate>Mon, 21 Dec 2026 18:03:08 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Sar bucăți din asfalt și ne facem praf mașinile. nu se poate așa ceva.
-Eu cum îmi repar acum problemele?</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282144</link>
-    <guid isPermaLink="false">CAS-0282144</guid>
-    <pubDate>Mon, 21 Dec 2026 17:57:35 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara, 
-Este un om al strazii aici ce de altfel se si drogheaza. Nu as fi trimis daca nu as fi vrezut ca este o problema reala.
-Multumesc pt ajutorul dvs.
-
-Răspuns: PERSOANA LA CARE SE FACE REFERIRE NU ESTE IN ZONA INDICATA.</description>
   </item>
 </channel>
 </rss>
