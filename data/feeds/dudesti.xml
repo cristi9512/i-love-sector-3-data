@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
-    <title>Trasare parcare · Noua · Dudeşti</title>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282226</link>
+    <guid isPermaLink="false">CAS-0282226</guid>
+    <pubDate>Tue, 22 Dec 2026 10:18:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282225</link>
+    <guid isPermaLink="false">CAS-0282225</guid>
+    <pubDate>Tue, 22 Dec 2026 10:17:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282224</link>
     <guid isPermaLink="false">CAS-0282224</guid>
     <pubDate>Tue, 22 Dec 2026 10:15:37 GMT</pubDate>
@@ -578,24 +594,6 @@ Răspuns: La momentul efectuarii verificarilor aspectele sesizate se confirma, a
     <pubDate>Fri, 18 Dec 2026 09:30:16 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>trotuar ocupat de masini visavis de kta market</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281476</link>
-    <guid isPermaLink="false">CAS-0281476</guid>
-    <pubDate>Fri, 18 Dec 2026 09:28:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar
-
-Răspuns: se confirma, am aplicat doua somatii</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281475</link>
-    <guid isPermaLink="false">CAS-0281475</guid>
-    <pubDate>Fri, 18 Dec 2026 09:27:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar ocupat de masini</description>
   </item>
 </channel>
 </rss>

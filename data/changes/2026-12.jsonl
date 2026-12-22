@@ -14503,3 +14503,7 @@
 {"at":"2026-12-22T10:15:48.664Z","ticket":"CAS-0282217","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T10:15:48.664Z","ticket":"CAS-0282217","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-22T10:15:48.664Z","ticket":"CAS-0282217","field":"reply","from":"","to":"Nespecificat Registratura Au fost luate masuri legale."}
+{"at":"2026-12-22T10:31:23.618Z","ticket":"CAS-0282224","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-22T10:31:23.618Z","ticket":"CAS-0282171","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T10:31:23.618Z","ticket":"CAS-0282171","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T10:31:23.618Z","ticket":"CAS-0282171","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA INSTIINTARE."}
