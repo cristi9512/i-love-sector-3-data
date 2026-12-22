@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-22T12:15:46.803Z",
-  "lastChange": "2026-12-22T12:15:46.803Z",
+  "lastRun": "2026-12-22T12:31:00.425Z",
+  "lastChange": "2026-12-22T12:31:00.425Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2250,
-    "added": 2,
-    "updated": 38,
+    "fetched": 2063,
+    "added": 1,
+    "updated": 23,
     "removed": 0,
-    "changes": 114
+    "changes": 69
   },
   "totals": {
-    "incidents": 52803,
-    "open": 1844,
+    "incidents": 52804,
+    "open": 1822,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-22T12:15:46.803Z",
+    "asOf": "2026-12-22T12:31:00.425Z",
     "days": 30,
-    "open": 1844,
+    "open": 1822,
     "total": 212,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 41,
+        "open": 42,
         "n": 7
       },
       "3": {
@@ -53,12 +53,12 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 63,
+        "open": 61,
         "n": 8
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 39,
+        "open": 37,
         "n": 3
       },
       "9": {
@@ -68,12 +68,12 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 246,
+        "open": 244,
         "n": 29
       },
       "11": {
         "name": "Parcuri",
-        "open": 27,
+        "open": 26,
         "n": 3
       },
       "12": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 105,
+        "open": 92,
         "n": 1
       },
       "15": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 8,
+        "open": 7,
         "n": 1
       },
       "22": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 712,
+        "open": 710,
         "n": 2
       },
       "32": {
