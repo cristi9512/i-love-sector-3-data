@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282171</link>
+    <guid isPermaLink="false">CAS-0282171</guid>
+    <pubDate>Tue, 22 Dec 2026 05:09:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Duba pe trotuar</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282170</link>
     <guid isPermaLink="false">CAS-0282170</guid>
@@ -539,17 +547,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <pubDate>Mon, 21 Dec 2026 15:18:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>duba parcata pe trotuarul de langa liftul de la gura de metrou costin georgian, ocupa tot trotuarul, trebuie ocolita pe carosabil</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282111</link>
-    <guid isPermaLink="false">CAS-0282111</guid>
-    <pubDate>Mon, 21 Dec 2026 15:08:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ocupare abuziva a doua locuri de parcare
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.
-Vă mulțumim!</description>
   </item>
 </channel>
 </rss>
