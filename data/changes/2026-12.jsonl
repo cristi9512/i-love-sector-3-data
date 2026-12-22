@@ -14887,3 +14887,10 @@
 {"at":"2026-12-22T16:31:03.359Z","ticket":"CAS-0282258","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T16:31:03.359Z","ticket":"CAS-0282258","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-22T16:31:03.359Z","ticket":"CAS-0282258","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM INCHEIAT DOCUMENTATIA SPECIFICA IN VEDEREA SANCTIONARII PERSOANEI RESPONSABILA."}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282181","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282181","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282181","field":"reply","from":"","to":"Nespecificat Registratura auto sesizat nu se mai afla in locatie "}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282285","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282249","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282249","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T16:45:49.297Z","ticket":"CAS-0282249","field":"reply","from":"","to":"Nespecificat Registratura Auto a fost ridicat"}

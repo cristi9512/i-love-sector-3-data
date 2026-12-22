@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282287</link>
+    <guid isPermaLink="false">CAS-0282287</guid>
+    <pubDate>Tue, 22 Dec 2026 16:36:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 9</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282286</link>
+    <guid isPermaLink="false">CAS-0282286</guid>
+    <pubDate>Tue, 22 Dec 2026 16:34:22 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Deserturile blochează trotuarul</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282285</link>
     <guid isPermaLink="false">CAS-0282285</guid>
     <pubDate>Tue, 22 Dec 2026 16:30:45 GMT</pubDate>
@@ -346,12 +362,14 @@ Mulțumesc anticipat.</description>
     <description>Ploaie … vânt … soare… mașina aceasta își păstrează locul de parcare neregulamentar …Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 512 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!...........................</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282249</link>
     <guid isPermaLink="false">CAS-0282249</guid>
     <pubDate>Tue, 22 Dec 2026 13:17:45 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>IF11XXO parcata pe trotuar langa locul nenominal B19-26. sunt aproape trei saptamani de cand ati rezolvat o sesizarea pentru exact aceasta masina parcata exact la fel cu raspunsul &quot;favorabil am aplicat masurile legale&quot; si tot de atunci asa parcheaza in fiecare zi</description>
+    <description>IF11XXO parcata pe trotuar langa locul nenominal B19-26. sunt aproape trei saptamani de cand ati rezolvat o sesizarea pentru exact aceasta masina parcata exact la fel cu raspunsul &quot;favorabil am aplicat masurile legale&quot; si tot de atunci asa parcheaza in fiecare zi
+
+Răspuns: Auto a fost ridicat</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -563,26 +581,6 @@ Răspuns: Sesizare soluționată/închisă.O zi bună.</description>
     <pubDate>Tue, 22 Dec 2026 10:29:15 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282227</link>
-    <guid isPermaLink="false">CAS-0282227</guid>
-    <pubDate>Tue, 22 Dec 2026 10:28:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282226</link>
-    <guid isPermaLink="false">CAS-0282226</guid>
-    <pubDate>Tue, 22 Dec 2026 10:18:18 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismului reclamat i s-a aplicat înștiințare. O zi bună.</description>
   </item>
 </channel>
 </rss>
