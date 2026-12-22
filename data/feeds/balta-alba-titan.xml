@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Mediu/Calitatea Aerului · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282200</link>
+    <guid isPermaLink="false">CAS-0282200</guid>
+    <pubDate>Tue, 22 Dec 2026 08:07:17 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>La 300m de lucrările firmelor lui Negoiță este praf pe străzi, acum transformat în noroi. Dirigintele de șantier spune ca nu e treaba lui, ca tot noi, locuitorii suntem de vina ca trecem cu mașinile și ducem pământul mai departe.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282196</link>
     <guid isPermaLink="false">CAS-0282196</guid>
     <pubDate>Tue, 22 Dec 2026 07:31:11 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 09.55 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -564,16 +574,6 @@ Gunoiul locatarilor (Asociația de Proprietari) este ridicat în continuare doar
 Vă rog să-mi comunicați programul oficial de ridicare a gunoiului de la adresa Str. Liviu Rebreanu nr. 30F, Sector 3, atât pentru Asociația de Proprietari (titular de contract), cât și pentru agentul economic de la parter sau orice altă parte din condominiu.
 Informațiile sunt necesare pentru verificarea accesului pe drumul de acces (proprietate privată a condominiului), a frecvenței și a intervalelor orare, în contextul problemelor structurale ale drumului, posibil cauzate de tonajul și frecvența autospecialelor de salubritate.
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281739</link>
-    <guid isPermaLink="false">CAS-0281739</guid>
-    <pubDate>Sat, 19 Dec 2026 12:48:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU A FOST GASIT IN LOCATIE .  DIN FOTOGRAFIA INCARCATA IN SESIZARE TREBUIE SA SE OBSERVE  TIPUL PARCAJULUI </description>
   </item>
 </channel>
 </rss>
