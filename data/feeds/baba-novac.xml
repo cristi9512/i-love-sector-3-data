@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282296</link>
+    <guid isPermaLink="false">CAS-0282296</guid>
+    <pubDate>Tue, 22 Dec 2026 17:10:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282269</link>
     <guid isPermaLink="false">CAS-0282269</guid>
     <pubDate>Tue, 22 Dec 2026 14:47:36 GMT</pubDate>
@@ -22,12 +30,15 @@
     <description>Tigani sau aurolaci mizerie mirosuri urate pe partea cealata mai sunt unii cu cortul</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282245</link>
     <guid isPermaLink="false">CAS-0282245</guid>
     <pubDate>Tue, 22 Dec 2026 12:43:23 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Niște rromi sau aurolaci și-au făcut un cort pe spațiu public și mai mult ca sigur fură și curent de la stâlpul de iluminat</description>
+    <description>Niște rromi sau aurolaci și-au făcut un cort pe spațiu public și mai mult ca sigur fură și curent de la stâlpul de iluminat
+
+Răspuns: AJUNSI LA FATA LOCULUI , NU AU FOST IDENTIFICATE PERSOANE CARE SA FACA OBIECTUL SESIZARI.
+LOCATIA ESTE DATA IN VEDEREA SALUBRIZARI .</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -598,14 +609,6 @@ Răspuns: Sesizarea nu se confirma</description>
     <pubDate>Sun, 20 Dec 2026 09:51:21 GMT</pubDate>
     <category>Terenuri insalubre</category>
     <description>Gunoaie aruncate pe strada</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281875</link>
-    <guid isPermaLink="false">CAS-0281875</guid>
-    <pubDate>Sun, 20 Dec 2026 09:49:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina blochează trotuarul deși sunt locuri de parcare libere</description>
   </item>
 </channel>
 </rss>

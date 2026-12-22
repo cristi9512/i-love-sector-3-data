@@ -14900,3 +14900,12 @@
 {"at":"2026-12-22T17:01:13.775Z","ticket":"CAS-0282277","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T17:01:13.775Z","ticket":"CAS-0282277","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-22T17:01:13.775Z","ticket":"CAS-0282277","field":"reply","from":"","to":"Nespecificat Registratura IN MOMENTUL VERIFICARII AUTO RECLAMAT NU SE AFLA IN LOCATIE"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282186","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282186","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282186","field":"reply","from":"","to":"Nespecificat Registratura au fost aplicate sapte instiintari informative "}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282256","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282256","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282256","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află la fața locului"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T17:15:46.772Z","ticket":"CAS-0282245","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI , NU AU FOST IDENTIFICATE PERSOANE CARE SA FACA OBIECTUL SESIZARI.\nLOCATIA ESTE DATA IN VEDEREA SALUBRIZARI ."}
