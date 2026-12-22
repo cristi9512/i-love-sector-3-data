@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282217</link>
+    <guid isPermaLink="false">CAS-0282217</guid>
+    <pubDate>Tue, 22 Dec 2026 09:54:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar in statia stb policlinica vitan vis-a-vis de policlinica vitan</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282213</link>
     <guid isPermaLink="false">CAS-0282213</guid>
@@ -588,19 +596,6 @@ Răspuns: La data si ora efectuarii verificarilor in locatia indicata, aspectele
     <pubDate>Fri, 18 Dec 2026 07:26:30 GMT</pubDate>
     <category>Trasare parcare</category>
     <description>Buna ziua! Cand se traseaza locul meu de parcare nominal? Am mai facut o sesizare in septembrie si nu s-a intamplat nimic.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281444</link>
-    <guid isPermaLink="false">CAS-0281444</guid>
-    <pubDate>Fri, 18 Dec 2026 06:42:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Revin cu o sesizare privind ocuparea repetată, de către același autoturism, a zonei hașurate situate între locurile de parcare nr. 81 și 82, cod parcare 498_1, aferente adresei Bulevardul Unirii nr. 73-75, bloc H1-G3.
-
-Deși au mai fost formulate sesizări și dispuse măsuri, acestea nu au avut efectul scontat, situația continuând să se repete, cu blocarea accesului la ghena de gunoi.
-
-Vă solicit dispunerea unor măsuri eficiente, care să conducă la respectarea marcajelor și la menținerea permanentă a accesului liber la ghenă, nu doar la remedierea temporară a situației.
-Anexez fotografii justificative.</description>
   </item>
 </channel>
 </rss>
