@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282285</link>
+    <guid isPermaLink="false">CAS-0282285</guid>
+    <pubDate>Tue, 22 Dec 2026 16:30:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282277</link>
     <guid isPermaLink="false">CAS-0282277</guid>
@@ -608,14 +616,6 @@ autotursmul reclamat la momentul verificării nu se afla in locatia indicata.</d
 
 Răspuns: bună seara,
 auto reclamat a fost ridicat </description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281507</link>
-    <guid isPermaLink="false">CAS-0281507</guid>
-    <pubDate>Fri, 18 Dec 2026 11:18:32 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>A fost tăiat acum două săptămâni. A rămas tot aici</description>
   </item>
 </channel>
 </rss>
