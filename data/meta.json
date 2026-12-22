@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-22T12:31:00.425Z",
-  "lastChange": "2026-12-22T12:31:00.425Z",
+  "lastRun": "2026-12-22T12:45:46.307Z",
+  "lastChange": "2026-12-22T12:45:46.307Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2063,
-    "added": 1,
-    "updated": 23,
+    "fetched": 2442,
+    "added": 3,
+    "updated": 20,
     "removed": 0,
-    "changes": 69
+    "changes": 60
   },
   "totals": {
-    "incidents": 52804,
-    "open": 1822,
+    "incidents": 52807,
+    "open": 1805,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-22T12:31:00.425Z",
+    "asOf": "2026-12-22T12:45:46.307Z",
     "days": 30,
-    "open": 1822,
-    "total": 212,
+    "open": 1805,
+    "total": 194,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 42,
+        "open": 44,
         "n": 7
       },
       "3": {
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 110,
-        "n": 13
+        "open": 106,
+        "n": 9
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -58,23 +58,23 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 37,
+        "open": 36,
         "n": 3
       },
       "9": {
         "name": "Altele",
-        "open": 156,
-        "n": 9
+        "open": 151,
+        "n": 5
       },
       "10": {
         "name": "Străzi",
-        "open": 244,
-        "n": 29
+        "open": 237,
+        "n": 22
       },
       "11": {
         "name": "Parcuri",
-        "open": 26,
-        "n": 3
+        "open": 24,
+        "n": 1
       },
       "12": {
         "name": "Trasare parcare",
@@ -113,13 +113,13 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 16,
         "n": 4
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 27,
-        "n": 2
+        "open": 26,
+        "n": 1
       },
       "21": {
         "name": "Reabilitare blocuri",
