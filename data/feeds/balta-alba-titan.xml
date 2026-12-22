@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282316</link>
+    <guid isPermaLink="false">CAS-0282316</guid>
+    <pubDate>Tue, 22 Dec 2026 18:48:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282315</link>
     <guid isPermaLink="false">CAS-0282315</guid>
     <pubDate>Tue, 22 Dec 2026 18:44:38 GMT</pubDate>
@@ -14,12 +22,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282314</link>
     <guid isPermaLink="false">CAS-0282314</guid>
     <pubDate>Tue, 22 Dec 2026 18:42:40 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -557,14 +567,6 @@ Răspuns: In urma deplasarii echipajului (in teren) la coordonatele GPS oferite 
     <pubDate>Sun, 20 Dec 2026 09:13:25 GMT</pubDate>
     <category>Parcuri</category>
     <description>carucior in lac in ior, la instalatiile pe apa.</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281855</link>
-    <guid isPermaLink="false">CAS-0281855</guid>
-    <pubDate>Sun, 20 Dec 2026 08:28:34 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Copac aproape cazut este sustinut de catre gard, va rog daca se poate sa-l taiati.</description>
   </item>
 </channel>
 </rss>
