@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-22T17:45:47.657Z",
-  "lastChange": "2026-12-22T17:45:47.657Z",
+  "lastRun": "2026-12-22T18:01:29.122Z",
+  "lastChange": "2026-12-22T18:01:29.122Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2369,
-    "added": 0,
-    "updated": 3,
+    "fetched": 2476,
+    "added": 3,
+    "updated": 11,
     "removed": 0,
-    "changes": 5
+    "changes": 33
   },
   "totals": {
-    "incidents": 52860,
-    "open": 1819,
+    "incidents": 52863,
+    "open": 1811,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-22T17:45:47.657Z",
+    "asOf": "2026-12-22T18:01:29.122Z",
     "days": 30,
-    "open": 1819,
+    "open": 1811,
     "total": 197,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 40,
+        "open": 39,
         "n": 7
       },
       "3": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 154,
+        "open": 151,
         "n": 5
       },
       "10": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 93,
+        "open": 91,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 33,
+        "open": 30,
         "n": 0
       },
       "17": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 714,
+        "open": 715,
         "n": 2
       },
       "32": {

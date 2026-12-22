@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282301</link>
+    <guid isPermaLink="false">CAS-0282301</guid>
+    <pubDate>Tue, 22 Dec 2026 17:56:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara
+Autoturism parcat pe trotuar exact la semsn de oprire interzisa.
+Multumesc</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282283</link>
     <guid isPermaLink="false">CAS-0282283</guid>
@@ -338,12 +348,14 @@ Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , D
     <description>La iesirea din breteaua de parcare din Bd. Unirii 70 este de un an o groapa neastupata prin care trebuie sa trecem cu masina. Va rugam sa o asfaltati cat mai rapid ca sa nu ne rupem suspensiile</description>
   </item>
   <item>
-    <title>Altele · În lucru · Traian</title>
+    <title>Altele · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281583</link>
     <guid isPermaLink="false">CAS-0281583</guid>
     <pubDate>Fri, 18 Dec 2026 16:40:21 GMT</pubDate>
     <category>Altele</category>
-    <description>Nu sunt multumit de raspuns</description>
+    <description>Nu sunt multumit de raspuns
+
+Răspuns: Trimis raspuns petentul nu a specificat la ce sesizare se refera nemultumirea. </description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
@@ -354,7 +366,7 @@ Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , D
     <description>Nu am primit raspunsul</description>
   </item>
   <item>
-    <title>Altele · În lucru · Traian</title>
+    <title>Altele · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281530</link>
     <guid isPermaLink="false">CAS-0281530</guid>
     <pubDate>Fri, 18 Dec 2026 12:33:39 GMT</pubDate>
@@ -363,7 +375,9 @@ Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , D
 
 Cctv si afis depozitarea interzisa..amenda.   
 
-Facut investigatie vine arunca si notificat</description>
+Facut investigatie vine arunca si notificat
+
+Răspuns: Trimis raspuns In urma verificarilor in locatie am constatat ca deseurile au fost ridicate de operatorul de salubritate. </description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Traian</title>
@@ -604,16 +618,6 @@ Serviciul Control Protecția Mediului
     <pubDate>Tue, 15 Dec 2026 18:39:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>PE MIJLOCUL DRUMULUI LA PROPRIU.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280885</link>
-    <guid isPermaLink="false">CAS-0280885</guid>
-    <pubDate>Tue, 15 Dec 2026 17:25:36 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara
-Autoturismele parcheaza in zona marcata oprire interzisa si blocheaza complet trotuarul.
-Multumesc</description>
   </item>
 </channel>
 </rss>
