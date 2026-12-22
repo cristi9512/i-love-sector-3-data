@@ -6,6 +6,27 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282213</link>
+    <guid isPermaLink="false">CAS-0282213</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:10 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282207</link>
+    <guid isPermaLink="false">CAS-0282207</guid>
+    <pubDate>Tue, 22 Dec 2026 08:47:36 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Vă transmitem o sesizare privind acumularea frecventă a deșeurilor în zona containerelor de reciclare de pe Str. Elena Teodorini, Sector 3 (langa centrala Electrica). Deșeurile depășesc spațiul actual și ajung până în carosabil, creând disconfort și riscuri de trafic/igienă.
+Înțeleg ca au ajuns membri angajați ai salubrității și au dezafectat zona, dar dacă containerele sunt sunt golite în câteva ore o să fie la fel. Vă rog să analizați o soluție structurală: extinderea zonei de colectare (suplimentarea capacității/frecvenței de ridicare) sau montarea unor containere îngropate.
+Totodată sunt persoane care nu locuiesc în zonă și vin să arunce gunoaie. Observăm și oameni ai străzii care vin zilnic și răscolesc prin deșeuri făcând foarte multă mizerie.
+Camera video a primăriei, montată pe acel stâlp nu este eficientă. Recomand mai multe anunțuri lipite în zona de colectare prin care să se atenționeze amendarea și să se și efectueze. Se pot identifica în primul rând mașinile care opresc acolo și descarcă deșeuri voluminoase. 
+Ar ajuta mult comunitatea să conviețuiască în condiții mai bune. 
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282199</link>
     <guid isPermaLink="false">CAS-0282199</guid>
@@ -578,26 +599,6 @@ Deși au mai fost formulate sesizări și dispuse măsuri, acestea nu au avut ef
 
 Vă solicit dispunerea unor măsuri eficiente, care să conducă la respectarea marcajelor și la menținerea permanentă a accesului liber la ghenă, nu doar la remedierea temporară a situației.
 Anexez fotografii justificative.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281418</link>
-    <guid isPermaLink="false">CAS-0281418</guid>
-    <pubDate>Fri, 18 Dec 2026 04:16:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La data si ora efectuarii verificarilor aspectele sesizate se confrima, asupra autovehiculului indicat fiind dispuse masurile legale in consecinta.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281394</link>
-    <guid isPermaLink="false">CAS-0281394</guid>
-    <pubDate>Thu, 17 Dec 2026 19:54:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
