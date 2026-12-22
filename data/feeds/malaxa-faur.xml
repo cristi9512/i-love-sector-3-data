@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282258</link>
+    <guid isPermaLink="false">CAS-0282258</guid>
+    <pubDate>Tue, 22 Dec 2026 14:12:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282249</link>
     <guid isPermaLink="false">CAS-0282249</guid>
@@ -559,16 +567,6 @@ in Parcarea de pe Intrarea Titan, este a doua lună consecutiv în care nu se in
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND IDENTIFICAT IN ZONA,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280477</link>
-    <guid isPermaLink="false">CAS-0280477</guid>
-    <pubDate>Mon, 14 Dec 2026 06:20:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B901RLK parcat in intersectie, blocheaza accesul masinii de gunoi si ingreunaza vizibilitatea si accesul auto.
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
   </item>
 </channel>
 </rss>
