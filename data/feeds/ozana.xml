@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282242</link>
+    <guid isPermaLink="false">CAS-0282242</guid>
+    <pubDate>Tue, 22 Dec 2026 12:12:03 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,
+
+De câteva zile iluminatul public pe toate străzile din zona selectată pe hartă funcționează mon stop.
+
+
+Mulțumesc,
+Cătălin</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282227</link>
     <guid isPermaLink="false">CAS-0282227</guid>
@@ -569,14 +583,6 @@ Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehic
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:11, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281598</link>
-    <guid isPermaLink="false">CAS-0281598</guid>
-    <pubDate>Fri, 18 Dec 2026 17:31:29 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Buna seara, Parcare in sectorul 3 pentru 24 ore cat Costa si daca se poate achita prin sms ? Pe placut ele alea de plata parcare resedinta se intelege ca 24 de ore ori 5 lei (care si astia 5 lei nu mai sunt 5 lei pt ca este 1.21x5 rezultata peste 6 lei) rezultata peste 120 lei pe zi. Eu daca vreau sa achit pentru o ruda care vine sa ma viziteze si vrea sa stea 2 zile ar trebui sa platesc peste 240 lei? Vi se pare normal asa ceva? Locurile alea pentru vizitatori nu exista pe nicaieri in acest sector, in nici o parcare, si oricum nu se intelege cine are dreptul sa parcheze pe ele, si cum iti dai sema ca e vizitatori sau unul care inca nu vrea sa plateasca parcare. La primaria generala de exemplu pentru 24 ore se aplica un tariff de 30 lei pe zi. In acest sector cat este taxa pe 24 ore? Si unde anume se gaseste aceasta informatie, ca eu in regulamentul de parcare nu am gasit-o. Locatia alasa nu are legatura cu intrebarea, pt ca nu trebuie sa veniti sa vedeti placuta de parcare, si nu ma lasa sa trimit intrebarea fara o locate, ceea ce e o prostie.</description>
   </item>
 </channel>
 </rss>
