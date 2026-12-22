@@ -14835,3 +14835,9 @@
 {"at":"2026-12-22T14:31:03.032Z","ticket":"CAS-0282243","field":"status","from":"O","to":"C"}
 {"at":"2026-12-22T14:31:03.032Z","ticket":"CAS-0282243","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-22T14:31:03.032Z","ticket":"CAS-0282243","field":"reply","from":"","to":"Nespecificat Registratura AM ANALIZAT SESIZAREA DUMNEAVOASTRA SI AM CONSTATAT CA NU AU FOST ATASATE FOTOGRAFII ALE AUTOTURISMULUI SI ALE PARCAJULUI LA CARE FACETI REFERIRE. VA RUGAM SA REVENITI CU O NOUA SESIZARE LA CARE SA ATASATI FOTOGRAFII PENTRU O MAI BUNA IDENTIFICARE A SITUATIEI DE FAPT SI A LOCATIEI EXACTE."}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282215","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282215","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282215","field":"reply","from":"","to":"Nespecificat Registratura Au fost luate masurile legale conform RAOUG195/2002"}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282190","field":"status","from":"O","to":"C"}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282190","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-22T14:45:47.495Z","ticket":"CAS-0282190","field":"reply","from":"","to":"Nespecificat Registratura In urma verificaeilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie"}

@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282265</link>
+    <guid isPermaLink="false">CAS-0282265</guid>
+    <pubDate>Tue, 22 Dec 2026 14:39:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>2 masini parcate necorespunzator. Locatia Liviu Rebreanu 8a</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282262</link>
+    <guid isPermaLink="false">CAS-0282262</guid>
+    <pubDate>Tue, 22 Dec 2026 14:36:01 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>2 masini parcate pe o parte din trotuar si carosabil, pe spatii care nu sunt locuri de parcare. Locatia este Liviu Rebreanu 8a</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282234</link>
     <guid isPermaLink="false">CAS-0282234</guid>
@@ -98,12 +114,14 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 09.55
 Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282190</link>
     <guid isPermaLink="false">CAS-0282190</guid>
     <pubDate>Tue, 22 Dec 2026 07:12:06 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina oe trotuar</description>
+    <description>Masina oe trotuar
+
+Răspuns: In urma verificaeilor efectuate la fata locului, auto sesizat nu a fost depistat in locatie</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -550,26 +568,6 @@ Răspuns: La momentul verificarii in teren nu au fost depistate persoane care sa
     <description>2 adolescenti alearga prin parcul Titanel si arunca petarde puternice in ochiurile de apa, dar si spre oameni
 
 Răspuns: La momentul verificarii in teren nu au fost depistate persoane care sa faca obiectul sesizarii . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281771</link>
-    <guid isPermaLink="false">CAS-0281771</guid>
-    <pubDate>Sat, 19 Dec 2026 16:04:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA SE AFLA IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROCES VERBAL DE CONSTATARE IN VEDEREA SANCTIONARII PROPRIETARULUI . NR. DE INMATRICULARE DIN POZA NU CORESPUNDE CU NR. DE INMATRICULARE VERIFICAT IN APLICATIE </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281770</link>
-    <guid isPermaLink="false">CAS-0281770</guid>
-    <pubDate>Sat, 19 Dec 2026 15:53:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA SE AFLA IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROCES VERBAL DE CONSTATARE IN VEDEREA SANCTIONARII PROPRIETARULUI . NR. DE INMATRICULARE DIN POZA NU CORESPUNDE CU NR. DE INMATRICULARE VERIFICAT IN APLICATIE </description>
   </item>
 </channel>
 </rss>

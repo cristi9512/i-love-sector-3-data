@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282261</link>
+    <guid isPermaLink="false">CAS-0282261</guid>
+    <pubDate>Tue, 22 Dec 2026 14:35:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bloceaza intratea in bloc</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282250</link>
     <guid isPermaLink="false">CAS-0282250</guid>
@@ -36,12 +44,14 @@ Cătălin</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282215</link>
     <guid isPermaLink="false">CAS-0282215</guid>
     <pubDate>Tue, 22 Dec 2026 09:18:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentară</description>
+    <description>Stationare neregulamentară
+
+Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
@@ -574,17 +584,6 @@ Vă mulțumim!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține tarif orar achitat  </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281615</link>
-    <guid isPermaLink="false">CAS-0281615</guid>
-    <pubDate>Fri, 18 Dec 2026 18:18:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașina cu nr de înmatriculare B108NTX parchează frecvent pe locurile de parcare nenominale zona C7 în spatele blocurilor PM75 și PM76 fără a avea taxa de parcare aferentă plătită.
-
-Răspuns: Lipsa fotografiei necesare verificării și soluționării sesizării.
-Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului (de reședință).</description>
   </item>
 </channel>
 </rss>
