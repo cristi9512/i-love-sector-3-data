@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282192</link>
+    <guid isPermaLink="false">CAS-0282192</guid>
+    <pubDate>Tue, 22 Dec 2026 07:23:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282175</link>
     <guid isPermaLink="false">CAS-0282175</guid>
@@ -630,17 +638,6 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
 
 Răspuns: Buna ziua,
 La momentul efectuarii verificarilor, aspectele sesizate se confirma, asupra autoturismului reclamat au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281223</link>
-    <guid isPermaLink="false">CAS-0281223</guid>
-    <pubDate>Thu, 17 Dec 2026 08:26:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe spatiu verde de aproximativ 2 luni nu a fost miscata B80PPX
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, autoturismul reclamat nu incalca prevderile legale, spatiul mentionat de dvs.nefiind un spatiu verde amenajat.</description>
   </item>
 </channel>
 </rss>

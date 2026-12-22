@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282195</link>
+    <guid isPermaLink="false">CAS-0282195</guid>
+    <pubDate>Tue, 22 Dec 2026 07:30:26 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Va rog sa imi comunicati ce inseamna raspunsul primit “nespecificat registratura” din sesizarile Cas-0278220, Cas-0280559, Cas-0268796. Sa nu mai spun ca am primit sms sambata ca un echipaj se deplaseaza spre solicitarea cand rugasem sa vina lunea si joia la orele 7 ca doar atunci se face galagie…..</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282179</link>
     <guid isPermaLink="false">CAS-0282179</guid>
@@ -190,14 +198,17 @@ Autoturismul parcheaza zilnic pe trotuar, acesta a fost complet reabilitat de nu
 Va multumesc!</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Traian</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0281761</link>
     <guid isPermaLink="false">CAS-0281761</guid>
     <pubDate>Sat, 19 Dec 2026 15:18:22 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Buna ziua,
 
-Va rog sa imi explicati si mie la ce se refera inchiderea solicitarilor cu “ nespecificat registratura”. Am deja 3 sesizari inchise asa. Multumesc</description>
+Va rog sa imi explicati si mie la ce se refera inchiderea solicitarilor cu “ nespecificat registratura”. Am deja 3 sesizari inchise asa. Multumesc
+
+Răspuns: Trimis raspuns Buna dimineata,
+Va rugam să ne comunicați despre ce sesizări sunt închise așa cum specificați dumneavoastră. (nr/ data/ conținut).Mulțumim </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
@@ -598,15 +609,6 @@ Răspuns: Informare e-mail Raspunsul a fost trimis prin email catre cetatean.</d
     <category>Stationare neregulamentara</category>
     <description>Acest Seat negru a blocat accesul în parcare. 
 Nu se mai poate ieși.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280713</link>
-    <guid isPermaLink="false">CAS-0280713</guid>
-    <pubDate>Mon, 14 Dec 2026 21:44:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aici, pe ambele părți se parchează mereu și e aproape imposibil să virezi. Faceți ceva cu aceste mașini parcate neregulamentar.
-Mulțumesc</description>
   </item>
 </channel>
 </rss>
