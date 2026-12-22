@@ -6,7 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282214</link>
+    <guid isPermaLink="false">CAS-0282214</guid>
+    <pubDate>Tue, 22 Dec 2026 09:03:48 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Soferul masinii cu numarul B177AKT a intrat pe contrasens pe Aleea Lunca Muresului in dreptul numarulu 5-7 L-am atentionat si mi-a spus ca el nu ocoleste ca trebuie sa ajunga in capatul strazii si a demarat in tromba ca sa nu am timp sa ii fac poza. 
+Va rog respectuos sa il sanctionati contraventional pentru intrarea si circulatia pe contrasens.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282213</link>
     <guid isPermaLink="false">CAS-0282213</guid>
     <pubDate>Tue, 22 Dec 2026 09:00:10 GMT</pubDate>
@@ -193,12 +202,14 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 09.55
     <description>Va rog sa imi comunicati ce inseamna raspunsul primit “nespecificat registratura” din sesizarile Cas-0278220, Cas-0280559, Cas-0268796. Sa nu mai spun ca am primit sms sambata ca un echipaj se deplaseaza spre solicitarea cand rugasem sa vina lunea si joia la orele 7 ca doar atunci se face galagie…..</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282194</link>
     <guid isPermaLink="false">CAS-0282194</guid>
     <pubDate>Tue, 22 Dec 2026 07:29:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA ORA VERIFICARII AUTO NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Cartierul Evreiesc</title>
@@ -543,16 +554,6 @@ Răspuns: Nu ați specificat numărul locului de parcare și nici nu ați răspu
 Răspuns: BUNĂ SEARA!
 PENTRU A PRELUA ȘI VERIFICA SESIZAREA DUMNEAVOASTRĂ
 ESTE NECESAR SĂ TRIMITEȚI CEL PUȚIN O FOTOGRAFIE CU AUTOTURISMUL RECLAMAT.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282154</link>
-    <guid isPermaLink="false">CAS-0282154</guid>
-    <pubDate>Mon, 21 Dec 2026 18:58:02 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Muzica data mult prea tare,se ayde la blocurile de langă
-
-Răspuns: Nu se aude nicio o ``muzică dată tare la blocurile vecine``. O zi bună.</description>
   </item>
 </channel>
 </rss>
