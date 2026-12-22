@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282179</link>
+    <guid isPermaLink="false">CAS-0282179</guid>
+    <pubDate>Tue, 22 Dec 2026 06:18:13 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Mașini parcate necorespunzător care blochează accesul mașinilor care circulă pe stadă.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282177</link>
+    <guid isPermaLink="false">CAS-0282177</guid>
+    <pubDate>Tue, 22 Dec 2026 06:17:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism staționează neregulamentar pe trotuar, obligând pietonii, inclusiv părinții cu copii, să meargă pe carosabil. Vă rog să veniți și să amendați sau să ridicați mașina.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282101</link>
     <guid isPermaLink="false">CAS-0282101</guid>
@@ -591,31 +607,6 @@ Nu se mai poate ieși.</description>
     <category>Stationare neregulamentara</category>
     <description>Aici, pe ambele părți se parchează mereu și e aproape imposibil să virezi. Faceți ceva cu aceste mașini parcate neregulamentar.
 Mulțumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280688</link>
-    <guid isPermaLink="false">CAS-0280688</guid>
-    <pubDate>Mon, 14 Dec 2026 19:17:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO A FOST GASIT IN LOCATIE SA INTOCMIT DOCUMENTATIA PENTRU A FI SANCTIONAT </description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280662</link>
-    <guid isPermaLink="false">CAS-0280662</guid>
-    <pubDate>Mon, 14 Dec 2026 18:02:37 GMT</pubDate>
-    <category>Altele</category>
-    <description>Art. 39 alin. (1) lit. o) îl obligă pe titular să parcheze exclusiv autoturismul pentru care a fost emisă autorizația.
-Art. 39 alin. (5) prevede încetarea de drept a autorizației în cazul încălcării acestei obligații. 
-
-Am parcat pe acest loc de parcare și am fost sunat de &quot; proprietar &quot; să mut mașina, dar când am verificat dacă are autorizație pentru acel loc, reieșea ca nu are. L-am întrebat și a zis ca nu îl interesează, ca e locul lui.
-
-Răspuns: Trimis raspuns Buna ziua, 
-Pentru a verifica  sesizarea vă rugăm să ne transmiteti toate detaliile .  Paragraful legislativ la care faceti referire nu este suficient pentru o verificare a problemei dumneavoastră. Nu au fost selectate fisiere de trimis la cetatean, din urmatorul motiv: Buna ziua, 
-Pentru a verifica sesizarea vă rugăm să ne transmiteti toate detaliile .  Paragraful legislativ la care faceti referire nu este suficient pentru o verificare a problemei dumneavoastră.</description>
   </item>
 </channel>
 </rss>
