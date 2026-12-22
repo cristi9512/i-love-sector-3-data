@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282304</link>
+    <guid isPermaLink="false">CAS-0282304</guid>
+    <pubDate>Tue, 22 Dec 2026 18:09:09 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna seara, in urma asfaltarii de strada Condrii Neantului nr 70 la bloc annumai exista marcaj cu locurile de parcare  si asfel se parcheaza haotic (sunt blocate accesul in scarile blocurilor ca de ex azi 22.12.2026) ,rog trasare inclusiv numerotare .Multumim</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282299</link>
     <guid isPermaLink="false">CAS-0282299</guid>
@@ -14,12 +22,14 @@
     <description>Aleea Iosif Hodos nr 2</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282298</link>
     <guid isPermaLink="false">CAS-0282298</guid>
     <pubDate>Tue, 22 Dec 2026 17:30:12 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Aleea Iosif Hodos nr 2 sunt doua mașini care ne ocupa locurile de parcare neplatind parcarea</description>
+    <description>Aleea Iosif Hodos nr 2 sunt doua mașini care ne ocupa locurile de parcare neplatind parcarea
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Ozana</title>
@@ -571,16 +581,6 @@ Mai grav este ca daca ar fi o situatie de urgenta in bloc, precum un incendiu sa
 Va rog sa luati in calcul 2 variante:
 Fie amplasati un semn de circulatie &quot;Parcarea interzisa&quot;, fie mutati gardul si bordura, cu 1 metru in spatele masinilor din parcarea de resedinta 1-7, catre gradina blocului, ca sa avem spatiu de manevra.
 Va rog mult sa gasiti o solutie cat mai urgent, multumesc anticipat.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281705</link>
-    <guid isPermaLink="false">CAS-0281705</guid>
-    <pubDate>Sat, 19 Dec 2026 09:27:58 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Colindatori cu boxă pe bd 1 dec 64a
-
-Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 12:05 . In momentul verificarilor efectuate , aspectele reclamate nu se confirma. Nu au fost identificate persoane care sa faca obiectul sesizarii. Locatia va ramane in atentia Politiei Locale. Va multumim!</description>
   </item>
 </channel>
 </rss>
