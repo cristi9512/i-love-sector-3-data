@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282315</link>
+    <guid isPermaLink="false">CAS-0282315</guid>
+    <pubDate>Tue, 22 Dec 2026 18:44:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282314</link>
+    <guid isPermaLink="false">CAS-0282314</guid>
+    <pubDate>Tue, 22 Dec 2026 18:42:40 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona A-4, precum și pentru zonele A-3,A-5,A-6,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282313</link>
+    <guid isPermaLink="false">CAS-0282313</guid>
+    <pubDate>Tue, 22 Dec 2026 18:38:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282292</link>
     <guid isPermaLink="false">CAS-0282292</guid>
@@ -541,33 +565,6 @@ Răspuns: In urma deplasarii echipajului (in teren) la coordonatele GPS oferite 
     <pubDate>Sun, 20 Dec 2026 08:28:34 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Copac aproape cazut este sustinut de catre gard, va rog daca se poate sa-l taiati.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281843</link>
-    <guid isPermaLink="false">CAS-0281843</guid>
-    <pubDate>Sun, 20 Dec 2026 06:57:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna dimineața! 
-Aceasta masina blocheaza accesul pietonilor, al persoanelor cu dizabilități si al oamenilor cu cărucior de copii.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281823</link>
-    <guid isPermaLink="false">CAS-0281823</guid>
-    <pubDate>Sat, 19 Dec 2026 21:24:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuarul pietonal din fata blocului G10. Obstructioneaza / a obstructionat accesul pietonal.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281797</link>
-    <guid isPermaLink="false">CAS-0281797</guid>
-    <pubDate>Sat, 19 Dec 2026 18:51:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Auto nu se afla in locatie</description>
   </item>
 </channel>
 </rss>
