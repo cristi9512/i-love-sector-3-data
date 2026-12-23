@@ -15798,3 +15798,15 @@
 {"at":"2026-12-23T19:01:10.161Z","ticket":"CAS-0282475","field":"status","from":"O","to":"C"}
 {"at":"2026-12-23T19:01:10.161Z","ticket":"CAS-0282475","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-23T19:01:10.161Z","ticket":"CAS-0282475","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 20:45. LA FATA LOCULUI AM CONSTATAT CA AUTOVEHICULUL PARASISE LOCATIA."}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282477","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282477","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282477","field":"reply","from":"","to":"Nespecificat Registratura SESEIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII."}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282378","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282378","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282378","field":"reply","from":"","to":"Nespecificat Registratura Documentul a fost transferat automat la instanta DGITL (652600/23.12.2026) <a href=\"http://192.168.32.203/dgitl3/registratura/detaliu_document.php?An=2026&NrInreg=652600&ro=da\" target=\"_blank\">Detaliu</a>"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282478","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282478","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282478","field":"reply","from":"","to":"Nespecificat Registratura SESEIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII."}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282420","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282420","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-23T19:15:50.513Z","ticket":"CAS-0282420","field":"reply","from":"","to":"Nespecificat Registratura Buna seara! Au fost aplicate masurile legale."}
