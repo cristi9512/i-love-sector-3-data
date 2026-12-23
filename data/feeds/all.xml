@@ -6,7 +6,47 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282454</link>
+    <guid isPermaLink="false">CAS-0282454</guid>
+    <pubDate>Wed, 23 Dec 2026 15:14:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocat trotuar. Si aici si mai in spate</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282453</link>
+    <guid isPermaLink="false">CAS-0282453</guid>
+    <pubDate>Wed, 23 Dec 2026 15:10:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282452</link>
+    <guid isPermaLink="false">CAS-0282452</guid>
+    <pubDate>Wed, 23 Dec 2026 15:08:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282451</link>
+    <guid isPermaLink="false">CAS-0282451</guid>
+    <pubDate>Wed, 23 Dec 2026 15:03:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282450</link>
+    <guid isPermaLink="false">CAS-0282450</guid>
+    <pubDate>Wed, 23 Dec 2026 15:02:07 GMT</pubDate>
+    <category>Altele</category>
+    <description>bine ca ati facut frumos si pe octavian goga, bd unirii, plin de luminite, treaba serioqsa bravo!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282449</link>
     <guid isPermaLink="false">CAS-0282449</guid>
     <pubDate>Wed, 23 Dec 2026 15:01:02 GMT</pubDate>
@@ -541,47 +581,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <pubDate>Wed, 23 Dec 2026 10:27:07 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcare în intersecție (anterior în acest loc au avut loc accidente cu victime pe fondul vizibilității scăzute)</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282393</link>
-    <guid isPermaLink="false">CAS-0282393</guid>
-    <pubDate>Wed, 23 Dec 2026 10:21:26 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Buna ziua,
-Ma ocup de administrarea Asociatiei de Proprietari bloc G25 din strada Gura Vadului, nr4. Avem o speta la bloc cu ap.8, etaj 3, de la scara 1, dl. Dobrica Costin , care a fost actionat in instanta si este obligat sa isi igienizeze apartamentul. Problema e ca nu s-a apucat de igineizare , ci a inceput sa sparga pereti, mi-au transmis locatarii ca se aude cum da cu barosul in pereti. Ne puteti ajuta cu o verificare a apartamentului, va rog?Multumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282392</link>
-    <guid isPermaLink="false">CAS-0282392</guid>
-    <pubDate>Wed, 23 Dec 2026 10:12:44 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar. O mama cu copilul in carut sau o persoana cu disabilitati e nevoie sa iasa pe carosabil. Mai e si intr-o curba cu vizibilitate redus, deci un mare pericol pentru pietoni.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282391</link>
-    <guid isPermaLink="false">CAS-0282391</guid>
-    <pubDate>Wed, 23 Dec 2026 10:01:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar blocat de scutere</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282390</link>
-    <guid isPermaLink="false">CAS-0282390</guid>
-    <pubDate>Wed, 23 Dec 2026 09:34:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>pozele vorbesc de la sine.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282389</link>
-    <guid isPermaLink="false">CAS-0282389</guid>
-    <pubDate>Wed, 23 Dec 2026 09:29:48 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe Gura Crivatului la trecerea de pietoni din fața patiseriei Vlaicu există o denivelare mare cauzata de un șantier care a fost în zona în noiembrie. Se vede foarte greu dar are o adâncime mare. Vă rugăm să interveniți.</description>
   </item>
 </channel>
 </rss>

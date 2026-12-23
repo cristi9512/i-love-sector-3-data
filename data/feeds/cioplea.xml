@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282454</link>
+    <guid isPermaLink="false">CAS-0282454</guid>
+    <pubDate>Wed, 23 Dec 2026 15:14:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocat trotuar. Si aici si mai in spate</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282451</link>
+    <guid isPermaLink="false">CAS-0282451</guid>
+    <pubDate>Wed, 23 Dec 2026 15:03:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282425</link>
     <guid isPermaLink="false">CAS-0282425</guid>
@@ -585,24 +601,6 @@ Răspuns: AUTO LA CARE SE FACE REFERIRE NU FACE OBIECTUL SESIZARII,DETINE AUTORI
     <description>Autovehiculul cu numarul W........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: ASUPRA AUTO LA CARE SE FACE REFERIRE AU FOST DISPUSE MASURILE LEGALE IN DATA DE 18.12.2026,VOM REVERIFICA LOCATIA DUPA 24 ORE DE LA APLICAREA PRIMEI MASURI.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281666</link>
-    <guid isPermaLink="false">CAS-0281666</guid>
-    <pubDate>Sat, 19 Dec 2026 03:15:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 13
-
-Răspuns: CONFIRMAM ASPECTELE SESIZATE,AUTO DETINE AUTORIZATIE VALABILA.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281665</link>
-    <guid isPermaLink="false">CAS-0281665</guid>
-    <pubDate>Fri, 18 Dec 2026 23:19:29 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua,este a treia solicitare pe care o fac ... chiar nu se poate remedia panta din față intrării în imobil ?</description>
   </item>
 </channel>
 </rss>
