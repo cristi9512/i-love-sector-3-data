@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282495</link>
+    <guid isPermaLink="false">CAS-0282495</guid>
+    <pubDate>Wed, 23 Dec 2026 21:41:14 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>Scuze!
+a aparut panoul cu idwntificarea o. s. pe strada Chitarei!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282494</link>
     <guid isPermaLink="false">CAS-0282494</guid>
@@ -185,7 +194,7 @@ Răspuns: SESEIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A F
 Răspuns: SESEIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE, MOTIV PENTRU CARE S A APLICAT INSTIINTARE, URMAND A SE APLICA MASURILE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282476</link>
     <guid isPermaLink="false">CAS-0282476</guid>
     <pubDate>Wed, 23 Dec 2026 18:16:39 GMT</pubDate>
@@ -198,7 +207,9 @@ Solicit:
 - Luarea măsurilor legale care se impun pentru prevenirea și sancționarea acestor fapte;
 - Monitorizarea zonei, astfel încât situația să nu continue și în perioada următoare.
 Menționez că nu este vorba despre un incident ocazional, ci despre un comportament repetitiv.
-Vă mulțumesc!</description>
+Vă mulțumesc!
+
+Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.La momentul verificarii ,nu au fost depistate persoane care sa faca obiectul sesizarii.Locatia va ramane in atentia nostra.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
@@ -542,12 +553,14 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PERSOANA A FOST PREDATA UNU
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARILOR, PERSOANELE LA CARE FACETI REFERIRE PRIVIND CONSUMUL DE BAUTURI ALCOOLICE , NU SE MAI AFLAU IN LOCATIE . ZONA RAMANE IN ATENTIA POLITISTILOR LOCALI DIN CADRUL D.G.P.L. S3 PENTRU VERIFICARI ULTERIOARE . </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282439</link>
     <guid isPermaLink="false">CAS-0282439</guid>
     <pubDate>Wed, 23 Dec 2026 13:41:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AJUNSI LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI  ESTE IN LOCATIE.NU SE POT LUA MASURI LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR.</description>
   </item>
   <item>
     <title>Comerț stradal neautorizat · În lucru · Baba Novac</title>
@@ -578,16 +591,6 @@ Pavelele din jurul gurii de canal de pe splaiul Dâmboviței de lângă Bibliote
     <description>Bună ziua ! 
 
 Pe Splaiul Dâmboviței, lângă Pasajul Mărășești se află constant cantități mari de deșeuri și pare că cineva locuiește în vecinătatea unor conducte de termoficare din care ies aburi!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Declinat competenţa · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282435</link>
-    <guid isPermaLink="false">CAS-0282435</guid>
-    <pubDate>Wed, 23 Dec 2026 13:27:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . </description>
   </item>
 </channel>
 </rss>
