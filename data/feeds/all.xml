@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282496</link>
+    <guid isPermaLink="false">CAS-0282496</guid>
+    <pubDate>Wed, 23 Dec 2026 21:54:57 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Deseurindim cosntructii lasate pe spatiu public</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282495</link>
     <guid isPermaLink="false">CAS-0282495</guid>
@@ -509,12 +517,14 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care 
     <description>multiple masini care blocheaza trotuarul</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282444</link>
     <guid isPermaLink="false">CAS-0282444</guid>
     <pubDate>Wed, 23 Dec 2026 13:50:56 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe loc de motocicleta (B 82 JKR)</description>
+    <description>Masina parcata pe loc de motocicleta (B 82 JKR)
+
+Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCGMB124/2008.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -581,16 +591,6 @@ Pe bulevardul Decebal, stâlpii de iluminat au fost împânziți de afișe publi
     <description>Bună ziua ! 
 
 Pavelele din jurul gurii de canal de pe splaiul Dâmboviței de lângă Biblioteca Națională trebuie reparate!</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282436</link>
-    <guid isPermaLink="false">CAS-0282436</guid>
-    <pubDate>Wed, 23 Dec 2026 13:28:47 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Bună ziua ! 
-
-Pe Splaiul Dâmboviței, lângă Pasajul Mărășești se află constant cantități mari de deșeuri și pare că cineva locuiește în vecinătatea unor conducte de termoficare din care ies aburi!</description>
   </item>
 </channel>
 </rss>
