@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282421</link>
+    <guid isPermaLink="false">CAS-0282421</guid>
+    <pubDate>Wed, 23 Dec 2026 12:13:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcate pe trotuar pe str drumul murgului exact in fata trecerii de la intersectia cu Blvd camil ressu</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282400</link>
     <guid isPermaLink="false">CAS-0282400</guid>
@@ -631,14 +639,6 @@ Răspuns: auto a fost ridicat</description>
     <description>tobe, fluiere, urlete in orele de liniste publica
 
 Răspuns: BUNA ZIUA,LA DATA SI ORA VERIFICARILOR IN LOCATIA INDICATA,NU AU FOST IDENTIFICATE PERSOANE CARE SA TULBURE LINISTEA LOCUITORILOR </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281506</link>
-    <guid isPermaLink="false">CAS-0281506</guid>
-    <pubDate>Fri, 18 Dec 2026 11:06:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Intersectia asta arata mai rau ca traficul din Asia foarte saraca, in Bangladesh arata mai bine. Aveti avize de la Rutiera de 5-6 ani aici sa faceti o trecere, sa puneti stalpisori, sa ai pe unde merge. Macar mergeti zilnic si amendati daca altceva nu sunteti in stare.</description>
   </item>
 </channel>
 </rss>
