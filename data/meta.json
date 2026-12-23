@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-23T11:46:06.110Z",
-  "lastChange": "2026-12-23T11:46:06.110Z",
+  "lastRun": "2026-12-23T12:01:09.745Z",
+  "lastChange": "2026-12-23T12:01:09.745Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2336,
-    "added": 4,
-    "updated": 5,
+    "fetched": 2369,
+    "added": 2,
+    "updated": 17,
     "removed": 0,
-    "changes": 15
+    "changes": 51
   },
   "totals": {
-    "incidents": 52969,
-    "open": 1803,
+    "incidents": 52971,
+    "open": 1788,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-23T11:46:06.110Z",
+    "asOf": "2026-12-23T12:01:09.745Z",
     "days": 30,
-    "open": 1803,
-    "total": 200,
+    "open": 1788,
+    "total": 201,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 36,
+        "open": 38,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 112,
+        "open": 107,
         "n": 10
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 61,
+        "open": 59,
         "n": 9
       },
       "7": {
@@ -63,17 +63,17 @@
       },
       "9": {
         "name": "Altele",
-        "open": 154,
+        "open": 150,
         "n": 5
       },
       "10": {
         "name": "Străzi",
         "open": 241,
-        "n": 23
+        "n": 24
       },
       "11": {
         "name": "Parcuri",
-        "open": 24,
+        "open": 23,
         "n": 1
       },
       "12": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 87,
+        "open": 86,
         "n": 1
       },
       "15": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 27,
+        "open": 23,
         "n": 2
       },
       "21": {
