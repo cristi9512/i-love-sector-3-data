@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282449</link>
+    <guid isPermaLink="false">CAS-0282449</guid>
+    <pubDate>Wed, 23 Dec 2026 15:01:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282448</link>
+    <guid isPermaLink="false">CAS-0282448</guid>
+    <pubDate>Wed, 23 Dec 2026 14:54:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto fără sa plătească parcare . Parchează în fiecare seara. 
+Aleea  Iosif  Hodos nr 2</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282447</link>
     <guid isPermaLink="false">CAS-0282447</guid>
@@ -197,12 +214,14 @@ Rog luarea de masuri.
 Va multumesc.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282427</link>
     <guid isPermaLink="false">CAS-0282427</guid>
     <pubDate>Wed, 23 Dec 2026 12:55:32 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -563,29 +582,6 @@ Ma ocup de administrarea Asociatiei de Proprietari bloc G25 din strada Gura Vadu
     <pubDate>Wed, 23 Dec 2026 09:29:48 GMT</pubDate>
     <category>Străzi</category>
     <description>Pe Gura Crivatului la trecerea de pietoni din fața patiseriei Vlaicu există o denivelare mare cauzata de un șantier care a fost în zona în noiembrie. Se vede foarte greu dar are o adâncime mare. Vă rugăm să interveniți.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282388</link>
-    <guid isPermaLink="false">CAS-0282388</guid>
-    <pubDate>Wed, 23 Dec 2026 09:26:06 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>aceasta platforma este parcata aici de peste 24h in zona de acțiune a indicatorului de oprirea interzisa. nu vad de el sa ies din parcare si blochează o bandă de circulație. am vazut 3 mașini de politie locala trecând pe lângă ea fara sa se autosesizeze. trebuie sa existe accident?
-
-Răspuns: VERIFICARE,CONSTATARE,AUTO A PARASIT LOCATIA.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282387</link>
-    <guid isPermaLink="false">CAS-0282387</guid>
-    <pubDate>Wed, 23 Dec 2026 09:19:40 GMT</pubDate>
-    <category>Altele</category>
-    <description>Vă sesizez faptul că, pe strada Chiparosului, în dreptul imobilului nr. 28, Sector 3, sunt amplasate conuri de parcare pe trotuarul public, sugerând rezervarea abuzivă a unor spații de parcare.
-
-În temeiul art. 1 lit. h) și art. 4 alin. (6) din HCLS3 nr. 567/27.11.2017, solicit
-- Verificarea situației la fața locului, 
-- Luarea măsurilor corespunzătoare și ridicarea fără preaviz a obiectelor amplasate nelegal pe domeniul public,
-- Luarea măsurilor necesare pentru prevenirea repetării acestei situații.</description>
   </item>
 </channel>
 </rss>

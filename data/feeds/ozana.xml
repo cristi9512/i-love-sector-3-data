@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282448</link>
+    <guid isPermaLink="false">CAS-0282448</guid>
+    <pubDate>Wed, 23 Dec 2026 14:54:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto fără sa plătească parcare . Parchează în fiecare seara. 
+Aleea  Iosif  Hodos nr 2</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282416</link>
     <guid isPermaLink="false">CAS-0282416</guid>
@@ -569,16 +578,6 @@ Rog luare urgent masuri.</description>
     <description>Autovehiculul cu numarul R........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație. Nu am putut identifica utilziatorul autoturismului in cauza. A fost dispusa ridicarea .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281813</link>
-    <guid isPermaLink="false">CAS-0281813</guid>
-    <pubDate>Sat, 19 Dec 2026 20:19:48 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul H........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE ,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
