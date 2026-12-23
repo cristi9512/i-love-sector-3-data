@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-23T13:31:05.596Z",
-  "lastChange": "2026-12-23T13:31:05.596Z",
+  "lastRun": "2026-12-23T13:45:50.064Z",
+  "lastChange": "2026-12-23T13:45:50.064Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2218,
-    "added": 6,
-    "updated": 2,
+    "fetched": 2440,
+    "added": 4,
+    "updated": 1,
     "removed": 0,
-    "changes": 4
+    "changes": 1
   },
   "totals": {
-    "incidents": 52989,
-    "open": 1728,
+    "incidents": 52993,
+    "open": 1732,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-23T13:31:05.596Z",
+    "asOf": "2026-12-23T13:45:50.064Z",
     "days": 30,
-    "open": 1728,
+    "open": 1732,
     "total": 191,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 41,
+        "open": 42,
         "n": 7
       },
       "3": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 4,
+        "open": 5,
         "n": 0
       },
       "18": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 17,
+        "open": 19,
         "n": 4
       },
       "20": {

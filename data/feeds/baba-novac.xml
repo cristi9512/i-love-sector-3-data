@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282439</link>
+    <guid isPermaLink="false">CAS-0282439</guid>
+    <pubDate>Wed, 23 Dec 2026 13:41:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Comerț stradal neautorizat · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282438</link>
+    <guid isPermaLink="false">CAS-0282438</guid>
+    <pubDate>Wed, 23 Dec 2026 13:33:13 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>Bună ziua ! 
+
+Pe bulevardul Decebal, stâlpii de iluminat au fost împânziți de afișe publicitare și reclame neautorizate.</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282417</link>
     <guid isPermaLink="false">CAS-0282417</guid>
@@ -586,26 +604,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIE
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022
 </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281961</link>
-    <guid isPermaLink="false">CAS-0281961</guid>
-    <pubDate>Sun, 20 Dec 2026 17:01:36 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ocupare loc parcare nominal , fara numar de telefon.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281960</link>
-    <guid isPermaLink="false">CAS-0281960</guid>
-    <pubDate>Sun, 20 Dec 2026 16:55:14 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
   </item>
 </channel>
 </rss>
