@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282447</link>
+    <guid isPermaLink="false">CAS-0282447</guid>
+    <pubDate>Wed, 23 Dec 2026 14:39:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dacă veți considera potrivit ca unii cetateni sa parcheze regulamentar, cu achitarea costului aferent, iar alții sa parcheze efectiv pe strada, ocupând banda de mers în mod abuziv și creând premise pentru accidentarea pietonilor, puteți ignora aceasta sesizare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282446</link>
+    <guid isPermaLink="false">CAS-0282446</guid>
+    <pubDate>Wed, 23 Dec 2026 14:36:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașina staționata pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282445</link>
     <guid isPermaLink="false">CAS-0282445</guid>
@@ -259,12 +275,15 @@ Va multumim pentru intelegere si va asiguram de inregul nostru suport!</descript
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 15:12 . AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE, LOCUL DE PARCARE FIIND LIBER.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282418</link>
     <guid isPermaLink="false">CAS-0282418</guid>
     <pubDate>Wed, 23 Dec 2026 11:51:56 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: bună ziua!
+am luat măsurile legale cu privire la autoturismul reclamat.</description>
   </item>
   <item>
     <title>Taxe şi impozite · În lucru · Baba Novac</title>
@@ -567,30 +586,6 @@ Răspuns: VERIFICARE,CONSTATARE,AUTO A PARASIT LOCATIA.</description>
 - Verificarea situației la fața locului, 
 - Luarea măsurilor corespunzătoare și ridicarea fără preaviz a obiectelor amplasate nelegal pe domeniul public,
 - Luarea măsurilor necesare pentru prevenirea repetării acestei situații.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282386</link>
-    <guid isPermaLink="false">CAS-0282386</guid>
-    <pubDate>Wed, 23 Dec 2026 09:16:40 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Nu se face curatenie si pe langa recipientele de selectare.
-
-Răspuns: Trimis raspuns Referitor la aspectele sesizate privind lipsa curățeniei în zona recipientelor de colectare selectivă, vă informăm că sesizarea a fost transmisă echipelor operative din teren, în vederea verificării situației semnalate și efectuării operațiunilor necesare de salubrizare.
-
-În acest sens, se va acorda atenție atât zonei din jurul recipientelor, cât și spațiului adiacent, astfel încât să fie asigurate condiții corespunzătoare de curățenie și igienă.
-
-Vă asigurăm că Direcția Generală de Salubritate Sector 3 urmărește menținerea curățeniei în spațiile publice și intervine, prin echipele operative, pentru remedierea situațiilor semnalate. </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282385</link>
-    <guid isPermaLink="false">CAS-0282385</guid>
-    <pubDate>Wed, 23 Dec 2026 09:16:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La momentul verificarilor auto nu a mai fost identificat in locatie.</description>
   </item>
 </channel>
 </rss>
