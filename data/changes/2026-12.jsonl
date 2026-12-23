@@ -15283,3 +15283,7 @@
 {"at":"2026-12-23T10:01:12.959Z","ticket":"CAS-0282381","field":"status","from":"O","to":"C"}
 {"at":"2026-12-23T10:01:12.959Z","ticket":"CAS-0282381","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-23T10:01:12.959Z","ticket":"CAS-0282381","field":"reply","from":"","to":"Nespecificat Registratura Am preluat si verificat sesizarea dvs.Auto a fost identificat in locatie,confirmandu-se cele sesizate.Au fost luate masurile legale ce se impun."}
+{"at":"2026-12-23T10:16:04.606Z","ticket":"CAS-0282391","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-23T10:16:04.606Z","ticket":"CAS-0282380","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T10:16:04.606Z","ticket":"CAS-0282380","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-23T10:16:04.606Z","ticket":"CAS-0282380","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 12.05 constatându-se faptul că autoturismul la care faceți referire nu se mai află în locație. Pe locul evidențiat în planșele foto atașate sesizării - nominal nr.10 din bateria 2014_4 sistematizată în str. Miniș nr.10 - era parcat un alt autoturism ce deține autorizație valabilă pentru acel loc."}
