@@ -15240,3 +15240,7 @@
 {"at":"2026-12-23T08:31:15.591Z","ticket":"CAS-0282352","field":"status","from":"O","to":"C"}
 {"at":"2026-12-23T08:31:15.591Z","ticket":"CAS-0282352","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-23T08:31:15.591Z","ticket":"CAS-0282352","field":"reply","from":"","to":"Nespecificat Registratura 10:20 Verificare sesizare infocet nr 477176/23.12.2026 din Bd Th Pallady/Armenis unde se reclama ca\n  nu detine autorizatie de parcare nenominala . In momentul verificarior auto in cauza nu a mai \nfost identificat in locatia reclamata.\nVa multumesc!"}
+{"at":"2026-12-23T08:45:58.786Z","ticket":"CAS-0282373","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-23T08:45:58.786Z","ticket":"CAS-0281848","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T08:45:58.786Z","ticket":"CAS-0281848","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-23T08:45:58.786Z","ticket":"CAS-0281848","field":"reply","from":"","to":"Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean."}
