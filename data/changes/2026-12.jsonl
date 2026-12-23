@@ -15771,3 +15771,21 @@
 {"at":"2026-12-23T18:31:01.618Z","ticket":"CAS-0277670","field":"status","from":"O","to":"C"}
 {"at":"2026-12-23T18:31:01.618Z","ticket":"CAS-0277670","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-23T18:31:01.618Z","ticket":"CAS-0277670","field":"reply","from":"","to":"Trimis raspuns deficienta semnalata remediata Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0282455","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0282455","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0282455","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276443","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276443","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276443","field":"reply","from":"","to":"Trimis raspuns . Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276555","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276555","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276555","field":"reply","from":"","to":"Trimis raspuns . Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276623","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276623","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Declinat competenţa"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276623","field":"reply","from":"","to":"Declinat competenta Trimis catre ASPMB. Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276448","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276448","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276448","field":"reply","from":"","to":"Trimis raspuns . Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276460","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276460","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Parţial"}
+{"at":"2026-12-23T18:45:47.914Z","ticket":"CAS-0276460","field":"reply","from":"","to":"Trimis raspuns . Raspunsul a fost trimis prin email catre cetatean."}
