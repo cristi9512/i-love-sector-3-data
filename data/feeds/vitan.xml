@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282461</link>
+    <guid isPermaLink="false">CAS-0282461</guid>
+    <pubDate>Wed, 23 Dec 2026 16:18:09 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pe strada Mugur Mugurel nu funcționează iluminatul public de aproape două luni vă rog să remediați problema .</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282460</link>
+    <guid isPermaLink="false">CAS-0282460</guid>
+    <pubDate>Wed, 23 Dec 2026 16:17:20 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Buna ziua,
+
+La parterul blocului s-a stabilit un om al strazii. Prezenta acestuia pune in pericol siguranta locatorilor si a persoanelor din zona.
+
+Va multumesc pentru sprijinul acordat.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282443</link>
     <guid isPermaLink="false">CAS-0282443</guid>
@@ -575,22 +595,6 @@ La momentul efectuarii verificarilor in locatia indicata,aspectele sesizate nu s
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: BUNA SEARA,AUTOTURISMUL RECLAMAT A FOST IDENTIFICAT IN LOCATIE,S-A APLICAT INSTIINTARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281563</link>
-    <guid isPermaLink="false">CAS-0281563</guid>
-    <pubDate>Fri, 18 Dec 2026 14:37:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Inca sunt masinile parcte aici si au trecut doua ore nu a venit niciun echipaj</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281562</link>
-    <guid isPermaLink="false">CAS-0281562</guid>
-    <pubDate>Fri, 18 Dec 2026 14:37:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Inca sunt masinile parcte aici si au trecut doua ore nu a venit niciun echipaj</description>
   </item>
 </channel>
 </rss>
