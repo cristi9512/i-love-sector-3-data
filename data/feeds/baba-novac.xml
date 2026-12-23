@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282350</link>
+    <guid isPermaLink="false">CAS-0282350</guid>
+    <pubDate>Wed, 23 Dec 2026 04:55:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282349</link>
+    <guid isPermaLink="false">CAS-0282349</guid>
+    <pubDate>Wed, 23 Dec 2026 04:54:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282341</link>
     <guid isPermaLink="false">CAS-0282341</guid>
@@ -607,24 +623,6 @@ Răspuns: NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
     <pubDate>Sun, 20 Dec 2026 12:06:32 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281900</link>
-    <guid isPermaLink="false">CAS-0281900</guid>
-    <pubDate>Sun, 20 Dec 2026 12:05:16 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281897</link>
-    <guid isPermaLink="false">CAS-0281897</guid>
-    <pubDate>Sun, 20 Dec 2026 11:49:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe spațiul verde din zona parcare blocurilor S2 si S3, langa gardul secției de Politie.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.LG. 24/2007.</description>
   </item>
 </channel>
 </rss>
