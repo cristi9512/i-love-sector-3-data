@@ -15598,3 +15598,7 @@
 {"at":"2026-12-23T13:15:52.011Z","ticket":"CAS-0282064","field":"status","from":"O","to":"C"}
 {"at":"2026-12-23T13:15:52.011Z","ticket":"CAS-0282064","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-23T13:15:52.011Z","ticket":"CAS-0282064","field":"reply","from":"","to":"Trimis raspuns Urmare a sesizării dumneavoastră vă comunicăm faptul că au fost efectuate verificări în locația indicată. A fost înștiințată Direcția Generală de Salubritate Sector 3 în vederea remedieriii aspectelor semnalate. Raspunsul a fost trimis prin email catre cetatean."}
+{"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282419","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282419","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282419","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 15:12 . AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE, LOCUL DE PARCARE FIIND LIBER."}
+{"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282431","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
