@@ -6,7 +6,17 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282364</link>
+    <guid isPermaLink="false">CAS-0282364</guid>
+    <pubDate>Wed, 23 Dec 2026 07:31:23 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua,
+
+Acest automobil este parcat ilegal pe trotuarul nou construit. Rog liarea masurilor legale. Multumesc!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282363</link>
     <guid isPermaLink="false">CAS-0282363</guid>
     <pubDate>Wed, 23 Dec 2026 07:31:01 GMT</pubDate>
@@ -605,16 +615,6 @@ Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE.</descr
     <description>Aleea Iosif Hodos nr 2
 
 Răspuns: Sesizarea dumnevoastră a fost verificată, dar, pentru autoturismul la care faceți referire a fost achitat tarif orar.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282298</link>
-    <guid isPermaLink="false">CAS-0282298</guid>
-    <pubDate>Tue, 22 Dec 2026 17:30:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aleea Iosif Hodos nr 2 sunt doua mașini care ne ocupa locurile de parcare neplatind parcarea
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
   </item>
 </channel>
 </rss>
