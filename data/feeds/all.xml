@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282489</link>
+    <guid isPermaLink="false">CAS-0282489</guid>
+    <pubDate>Wed, 23 Dec 2026 20:31:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282488</link>
+    <guid isPermaLink="false">CAS-0282488</guid>
+    <pubDate>Wed, 23 Dec 2026 20:23:53 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Bună ziua,
+Capacul de canalizare de langa Mega Image Ambriziei este instabil.
+
+Mulțumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282487</link>
     <guid isPermaLink="false">CAS-0282487</guid>
@@ -575,28 +594,6 @@ Consider că această măsură ar contribui la reducerea vitezei de deplasare a 
 Vă rog să analizați situația la fața locului și să dispuneți măsurile necesare pentru instalarea unui limitator de viteză.
 
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282429</link>
-    <guid isPermaLink="false">CAS-0282429</guid>
-    <pubDate>Wed, 23 Dec 2026 13:06:49 GMT</pubDate>
-    <category>Altele</category>
-    <description>Nu detine autorizatie pentru B19</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282428</link>
-    <guid isPermaLink="false">CAS-0282428</guid>
-    <pubDate>Wed, 23 Dec 2026 13:02:52 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-
-Va atasez o poza din fata ANAP, str. Foisorului in care sunt aceste crengi ce dau un aspect insalubru.
-
-Rog luarea de masuri.
-
-Va multumesc.</description>
   </item>
 </channel>
 </rss>
