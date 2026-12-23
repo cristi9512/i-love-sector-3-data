@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282391</link>
+    <guid isPermaLink="false">CAS-0282391</guid>
+    <pubDate>Wed, 23 Dec 2026 10:01:14 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar blocat de scutere</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282390</link>
     <guid isPermaLink="false">CAS-0282390</guid>
@@ -51,12 +59,14 @@
     <description>Nu se face curatenie si pe langa recipientele de selectare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282385</link>
     <guid isPermaLink="false">CAS-0282385</guid>
     <pubDate>Wed, 23 Dec 2026 09:16:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: La momentul verificarilor auto nu a mai fost identificat in locatie.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
@@ -87,12 +97,14 @@ Răspuns: In urma verificarilor efectuate in teren am constatat ca locurile de p
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282381</link>
     <guid isPermaLink="false">CAS-0282381</guid>
     <pubDate>Wed, 23 Dec 2026 09:13:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat si verificat sesizarea dvs.Auto a fost identificat in locatie,confirmandu-se cele sesizate.Au fost luate masurile legale ce se impun.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -575,16 +587,6 @@ Răspuns: IN LOCATIA INDICATA PE HARTA NU EXISTA TROTUAR PIETONAL. </description
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282330</link>
     <guid isPermaLink="false">CAS-0282330</guid>
     <pubDate>Tue, 22 Dec 2026 20:24:04 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Autoturismul reclamat ,la momentul verificarii nu se mai afla in locatie.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282329</link>
-    <guid isPermaLink="false">CAS-0282329</guid>
-    <pubDate>Tue, 22 Dec 2026 20:23:33 GMT</pubDate>
     <category>Parcari ocupate</category>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
