@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282491</link>
+    <guid isPermaLink="false">CAS-0282491</guid>
+    <pubDate>Wed, 23 Dec 2026 20:39:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate ilegal pe prima banda in fiecare seara</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282490</link>
     <guid isPermaLink="false">CAS-0282490</guid>
@@ -578,16 +586,6 @@ Faceti cumva sa-i prindeti si eventual sa-i trimiteti in Rusia sa auda zilnic bu
 Mersi, stiu ca sunteti putini, dar stiu ca va faceti treaba cum trebuie!
 
 Răspuns: conexată al sesizarea cu nr.478521. A fost întocmit un singur răspuns.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282431</link>
-    <guid isPermaLink="false">CAS-0282431</guid>
-    <pubDate>Wed, 23 Dec 2026 13:15:28 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua ! 
-
-La intersecția dintre Matei Basarab și Popa Nan este un indicator rutier înclinat care necesită reparat.</description>
   </item>
 </channel>
 </rss>
