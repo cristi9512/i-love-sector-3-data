@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-23T10:31:03.806Z",
-  "lastChange": "2026-12-23T10:31:03.806Z",
+  "lastRun": "2026-12-23T10:46:03.543Z",
+  "lastChange": "2026-12-23T10:46:03.543Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2321,
-    "added": 3,
+    "fetched": 2439,
+    "added": 7,
     "updated": 1,
     "removed": 0,
-    "changes": 3
+    "changes": 1
   },
   "totals": {
-    "incidents": 52948,
-    "open": 1790,
+    "incidents": 52955,
+    "open": 1797,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-23T10:31:03.806Z",
+    "asOf": "2026-12-23T10:46:03.543Z",
     "days": 30,
-    "open": 1790,
+    "open": 1797,
     "total": 200,
     "byCategory": {
       "2": {
@@ -38,12 +38,12 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 27,
+        "open": 28,
         "n": 4
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 109,
+        "open": 112,
         "n": 10
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 152,
+        "open": 153,
         "n": 5
       },
       "10": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 15,
+        "open": 17,
         "n": 4
       },
       "20": {
