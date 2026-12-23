@@ -15603,3 +15603,9 @@
 {"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282419","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 15:12 . AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE, LOCUL DE PARCARE FIIND LIBER."}
 {"at":"2026-12-23T13:31:05.596Z","ticket":"CAS-0282431","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-23T13:45:50.064Z","ticket":"CAS-0282437","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282432","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282432","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282432","field":"reply","from":"","to":"Nespecificat Registratura conexată al sesizarea cu nr.478521. A fost întocmit un singur răspuns."}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282433","field":"status","from":"O","to":"C"}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282433","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-23T14:01:24.401Z","ticket":"CAS-0282433","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost verificată, zona indicată de dumneavoastră fiind monitorizată, ca și znele adiacente, dar nu am constatat aspecte de genul ceor din sesizare. \nCu stimă,"}
