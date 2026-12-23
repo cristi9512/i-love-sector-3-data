@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282390</link>
+    <guid isPermaLink="false">CAS-0282390</guid>
+    <pubDate>Wed, 23 Dec 2026 09:34:41 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>pozele vorbesc de la sine.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282387</link>
     <guid isPermaLink="false">CAS-0282387</guid>
@@ -595,17 +603,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA  NU SE  CONFIRMA , PERSOANA CE FACEA 
     <pubDate>Sun, 20 Dec 2026 16:44:04 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Era și la prânz , e și acum, blochează colțul.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281931</link>
-    <guid isPermaLink="false">CAS-0281931</guid>
-    <pubDate>Sun, 20 Dec 2026 14:28:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU SUNT IN LOCATIE.
-</description>
   </item>
 </channel>
 </rss>
