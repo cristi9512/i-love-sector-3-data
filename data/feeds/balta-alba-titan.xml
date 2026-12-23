@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282456</link>
+    <guid isPermaLink="false">CAS-0282456</guid>
+    <pubDate>Wed, 23 Dec 2026 15:22:39 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Str blocată de un palet și un semn, pus agresiv și ilegal pe stradă de ce de la pompe funebre</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282450</link>
     <guid isPermaLink="false">CAS-0282450</guid>
@@ -14,12 +22,14 @@
     <description>bine ca ati facut frumos si pe octavian goga, bd unirii, plin de luminite, treaba serioqsa bravo!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282449</link>
     <guid isPermaLink="false">CAS-0282449</guid>
     <pubDate>Wed, 23 Dec 2026 15:01:02 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA NU ESTE INSOTITA DE FOTOGRAFII, MOTIV PENTRU CARE NU SE POATE STABILI DACA AUTOVEHICULUL SE AFLA PARCAT INTR-O PARCARE DE RESEDINTA. VA RUGAM SA REVENITI CU O NOUA SESIZARE INSOTITA DE FOTOGRAFII RELEVANTE ATAT ALE AUTOVEHICULULUI CAT SI ALA PARCAJULUI LA CARE FACETI REFERIRE.</description>
   </item>
   <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
@@ -564,16 +574,6 @@ Răspuns: BUNA SEARA ,LA MOMENTUL VERIFICARILOR AUTOTURISMUL RECLAMAT FIGUREAZA 
     <pubDate>Sun, 20 Dec 2026 16:24:51 GMT</pubDate>
     <category>Comerț stradal neautorizat</category>
     <description>Tarabe , chioșcuri de tot felul , din lemn din prefabricate unde se comercializează haine de tot felul .O adunatura de talcioc de prost gust. Estetica zonei este afectată de existența acestor comercianți de  prost gust. O construcție, un chioșc din metal și sticlă ( a funcționat o florărie ) este abandonat.Puteți verifica va rog legitimitatea acestor puncte comerciale?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281948</link>
-    <guid isPermaLink="false">CAS-0281948</guid>
-    <pubDate>Sun, 20 Dec 2026 16:23:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,LA MOMENTUL VERIFICARILOR AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE</description>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Străzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282456</link>
+    <guid isPermaLink="false">CAS-0282456</guid>
+    <pubDate>Wed, 23 Dec 2026 15:22:39 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Str blocată de un palet și un semn, pus agresiv și ilegal pe stradă de ce de la pompe funebre</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282455</link>
+    <guid isPermaLink="false">CAS-0282455</guid>
+    <pubDate>Wed, 23 Dec 2026 15:22:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282454</link>
     <guid isPermaLink="false">CAS-0282454</guid>
     <pubDate>Wed, 23 Dec 2026 15:14:40 GMT</pubDate>
@@ -46,21 +62,25 @@
     <description>bine ca ati facut frumos si pe octavian goga, bd unirii, plin de luminite, treaba serioqsa bravo!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282449</link>
     <guid isPermaLink="false">CAS-0282449</guid>
     <pubDate>Wed, 23 Dec 2026 15:01:02 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA NU ESTE INSOTITA DE FOTOGRAFII, MOTIV PENTRU CARE NU SE POATE STABILI DACA AUTOVEHICULUL SE AFLA PARCAT INTR-O PARCARE DE RESEDINTA. VA RUGAM SA REVENITI CU O NOUA SESIZARE INSOTITA DE FOTOGRAFII RELEVANTE ATAT ALE AUTOVEHICULULUI CAT SI ALA PARCAJULUI LA CARE FACETI REFERIRE.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282448</link>
     <guid isPermaLink="false">CAS-0282448</guid>
     <pubDate>Wed, 23 Dec 2026 14:54:49 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto fără sa plătească parcare . Parchează în fiecare seara. 
-Aleea  Iosif  Hodos nr 2</description>
+Aleea  Iosif  Hodos nr 2
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -563,24 +583,6 @@ Va multumesc</description>
     <pubDate>Wed, 23 Dec 2026 10:37:16 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Fiti cu noi, nu fiti gunoi!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282395</link>
-    <guid isPermaLink="false">CAS-0282395</guid>
-    <pubDate>Wed, 23 Dec 2026 10:30:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar, pe dalele abia montate. toate locurile nenominale din parcare sunt libere, dar se parcheaza asa pentru a nu plati parcare. va rog sa ridicati aceste masini si sa luati masuri. instiintarile puse in parbriz, fara amenda, nu au niciun efect. multumesc.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282394</link>
-    <guid isPermaLink="false">CAS-0282394</guid>
-    <pubDate>Wed, 23 Dec 2026 10:27:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare în intersecție (anterior în acest loc au avut loc accidente cu victime pe fondul vizibilității scăzute)</description>
   </item>
 </channel>
 </rss>
