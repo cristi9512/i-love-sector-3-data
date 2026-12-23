@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282346</link>
+    <guid isPermaLink="false">CAS-0282346</guid>
+    <pubDate>Wed, 23 Dec 2026 00:06:53 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Pubele pline si fara a se respecta depozitarea deseurilor diferentiate.
+In plus, in fiecare zi este gunoi pe trotuar.
+Va rog sa luati masuri sa nu se mai repete, nu doar sa adunati gunoiul.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282345</link>
     <guid isPermaLink="false">CAS-0282345</guid>
@@ -593,16 +603,6 @@ Auzit ca ati cerut filmarile de pe camerele de filmare ale vecinilor</descriptio
     <category>Străzi</category>
     <description>Buna ziua
 Va rugam sa ne ajutati cu asfaltarea de pe langa tomberoanele de colectare,dupa introducerea acestor tomberoane in pamant pe langa ele nu sa mai asfaltat iar pamantul a inceput sa se lase</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282280</link>
-    <guid isPermaLink="false">CAS-0282280</guid>
-    <pubDate>Tue, 22 Dec 2026 15:27:07 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA , INSA FOTOGRAFIA ATASATA LA SESIZARE NU ESTE CONCLUDENTA. REVENITI CU SESIZARE ATASAND O FOTOGRAFIE DIN CARE SA REIASA ATAT NR DE INMATRICULARE, CAT SI TIPUL DE PARCAJ.</description>
   </item>
 </channel>
 </rss>
