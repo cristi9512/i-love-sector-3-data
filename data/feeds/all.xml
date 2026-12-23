@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282427</link>
+    <guid isPermaLink="false">CAS-0282427</guid>
+    <pubDate>Wed, 23 Dec 2026 12:55:32 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282426</link>
+    <guid isPermaLink="false">CAS-0282426</guid>
+    <pubDate>Wed, 23 Dec 2026 12:50:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto cu nr. B828GGG parcat in dreptul semnului de &quot;oprire interzisa&quot;</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282425</link>
     <guid isPermaLink="false">CAS-0282425</guid>
@@ -566,29 +582,6 @@ Augustin Szocs</description>
     <description>Buna ziua,
 
 Acest automobil este parcat ilegal pe trotuarul nou construit. Va rog sa liati masurile legale. Multumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282364</link>
-    <guid isPermaLink="false">CAS-0282364</guid>
-    <pubDate>Wed, 23 Dec 2026 07:31:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-
-Acest automobil este parcat ilegal pe trotuarul nou construit. Rog liarea masurilor legale. Multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282363</link>
-    <guid isPermaLink="false">CAS-0282363</guid>
-    <pubDate>Wed, 23 Dec 2026 07:31:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
-Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.
-Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
   </item>
 </channel>
 </rss>
