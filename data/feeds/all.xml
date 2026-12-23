@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282354</link>
+    <guid isPermaLink="false">CAS-0282354</guid>
+    <pubDate>Wed, 23 Dec 2026 06:13:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate recurent pe carosabil. Nu este loc de parcare. blocheaza trotuarul.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282353</link>
     <guid isPermaLink="false">CAS-0282353</guid>
@@ -611,16 +619,6 @@ Răspuns: Au fost luate masurile legale conform RAOUG195/2002. Auto a parasit lo
     <pubDate>Tue, 22 Dec 2026 16:46:55 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Bună ziua, vă semnalez că trotuarul din această zonă este frecvent ocupat de autovehicule parcate în spic sau paralel cu gardul. Circulația pietonilor este îngreunată, iar parcarea se face neregulamentar. Vă rog să trimiteți un echipaj pentru a aplica măsurile legale care se impun.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282288</link>
-    <guid isPermaLink="false">CAS-0282288</guid>
-    <pubDate>Tue, 22 Dec 2026 16:46:12 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara ! Autoturismul cu numărul de înmatriculare B 33 WNG blochează accesul in scara 2 din str. Istrie, nr. 12, bloc 19D. De asemenea, staționează pe marcajul destinat Moto și nu deține autorizație de parcare B7. 
-
-Vă mulțumesc,</description>
   </item>
 </channel>
 </rss>
