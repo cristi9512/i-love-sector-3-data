@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282457</link>
+    <guid isPermaLink="false">CAS-0282457</guid>
+    <pubDate>Wed, 23 Dec 2026 15:49:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282448</link>
     <guid isPermaLink="false">CAS-0282448</guid>
@@ -570,16 +578,6 @@ Rog luare urgent masuri.</description>
     <pubDate>Sun, 20 Dec 2026 08:32:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>buna ziua. rog sa ridicați autoturism parcat pe trotuar. pune in pericol viata pietonilor si traficul pietonal. mulțumesc</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281839</link>
-    <guid isPermaLink="false">CAS-0281839</guid>
-    <pubDate>Sun, 20 Dec 2026 02:45:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul R........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație. Nu am putut identifica utilziatorul autoturismului in cauza. A fost dispusa ridicarea .</description>
   </item>
 </channel>
 </rss>
