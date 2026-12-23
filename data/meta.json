@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-23T16:01:16.997Z",
-  "lastChange": "2026-12-23T16:01:16.997Z",
+  "lastRun": "2026-12-23T16:15:52.127Z",
+  "lastChange": "2026-12-23T16:15:52.127Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2347,
-    "added": 1,
-    "updated": 1,
+    "fetched": 2281,
+    "added": 2,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 53009,
-    "open": 1734,
+    "incidents": 53011,
+    "open": 1736,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-23T16:01:16.997Z",
+    "asOf": "2026-12-23T16:15:52.127Z",
     "days": 30,
-    "open": 1734,
+    "open": 1736,
     "total": 192,
     "byCategory": {
       "2": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 148,
+        "open": 149,
         "n": 4
       },
       "10": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 688,
+        "open": 689,
         "n": 2
       },
       "32": {

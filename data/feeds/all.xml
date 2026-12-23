@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282459</link>
+    <guid isPermaLink="false">CAS-0282459</guid>
+    <pubDate>Wed, 23 Dec 2026 16:09:32 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B.70.FZV stationeaza sus pe trotoar fix langa semn de stationare interzisa. Impiedica vizibitate acces complex residental. Deja este un obicei sa parcheze aici</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282458</link>
+    <guid isPermaLink="false">CAS-0282458</guid>
+    <pubDate>Wed, 23 Dec 2026 16:02:30 GMT</pubDate>
+    <category>Altele</category>
+    <description>Iluminat stradal.
+Nu funcționează stalpii inalti pe toata portiunea dintre Mircea Voda si Splai pe Cerna Voda si toata bucata de Splai de la Timpuri Noi la Pasajul Marasesti</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282457</link>
     <guid isPermaLink="false">CAS-0282457</guid>
@@ -576,24 +593,6 @@ sa faca obiectul sesizarii.</description>
     <pubDate>Wed, 23 Dec 2026 10:40:16 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>balti pe pavele, v-am mai semnalat zona asta si ati raspuns ca le-ati reparat.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282398</link>
-    <guid isPermaLink="false">CAS-0282398</guid>
-    <pubDate>Wed, 23 Dec 2026 10:38:46 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>pavele puse acum 2 saptamani pe grigorescu deja s-a format o groapa. verfica cineva de la ps3 lucrarile astea?</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282397</link>
-    <guid isPermaLink="false">CAS-0282397</guid>
-    <pubDate>Wed, 23 Dec 2026 10:37:56 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua, 
-La adresa Str. Liviu Reberanu 10 se planteaza copaci. Angajatii dumneavoastra nu au fost lasati sa plateze copaci in gradina mica din fata scarii 1a blocului A2 de cineva din blocul K2 care nu are nici o legatura cu gradina blocului A2. Oamenii dvs au spus ca li s-a vorbit trivial. Si exista masini care parcheaza pe saptiul verd. Va rugam, daca tot sunt oamenii cu plantatul, sa se planteze copacei si in gradina aceea mica. 
-Va multumesc</description>
   </item>
 </channel>
 </rss>

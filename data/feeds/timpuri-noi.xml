@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282458</link>
+    <guid isPermaLink="false">CAS-0282458</guid>
+    <pubDate>Wed, 23 Dec 2026 16:02:30 GMT</pubDate>
+    <category>Altele</category>
+    <description>Iluminat stradal.
+Nu funcționează stalpii inalti pe toata portiunea dintre Mircea Voda si Splai pe Cerna Voda si toata bucata de Splai de la Timpuri Noi la Pasajul Marasesti</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282447</link>
     <guid isPermaLink="false">CAS-0282447</guid>
@@ -650,16 +659,6 @@ Vă mulţumim pentru implicarea dumneavoastră ȋn asigurarea unui climat civili
 Cu deosebită considerație,
 Directia Generala de Salubritate Sector 3
  </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281381</link>
-    <guid isPermaLink="false">CAS-0281381</guid>
-    <pubDate>Thu, 17 Dec 2026 19:11:09 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
