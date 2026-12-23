@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Malaxa - Faur</title>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282468</link>
+    <guid isPermaLink="false">CAS-0282468</guid>
+    <pubDate>Wed, 23 Dec 2026 16:58:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282467</link>
+    <guid isPermaLink="false">CAS-0282467</guid>
+    <pubDate>Wed, 23 Dec 2026 16:57:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282466</link>
+    <guid isPermaLink="false">CAS-0282466</guid>
+    <pubDate>Wed, 23 Dec 2026 16:47:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 6</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282465</link>
     <guid isPermaLink="false">CAS-0282465</guid>
     <pubDate>Wed, 23 Dec 2026 16:44:59 GMT</pubDate>
@@ -550,42 +574,6 @@ Răspuns: Vă rog să ne comunicaţi , dacă sunt pe domeniul privat / public.</
     <description>Buna ziua,
 Va rugam sa ne ajutati cu inlocuirea gardului de la gradina blocului U26, str. Becatei nr.8, conform cererii atasate. Cu multumiri,
 Emilia Ghita - Administrator</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282407</link>
-    <guid isPermaLink="false">CAS-0282407</guid>
-    <pubDate>Wed, 23 Dec 2026 10:53:54 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Buna ziua,
-Va rugam sa ne ajutati cu eliberarea accesului catre rampa , acces care este ingreunat de locul de parcare situat foarte aproape de rampa, conform cererii atasate, pentru Asociatia de Proprietari Bloc U26 din strada Becatei nr.8.
-Cu multumiri,
-Emilia Ghita - Administrator</description>
-  </item>
-  <item>
-    <title>Comerț stradal neautorizat · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282406</link>
-    <guid isPermaLink="false">CAS-0282406</guid>
-    <pubDate>Wed, 23 Dec 2026 10:53:20 GMT</pubDate>
-    <category>Comerț stradal neautorizat</category>
-    <description>Buna ziua, exista vreo posibilitate de verificare a autorizatiei de comert pentru materiale pirotehnice a celor care vand in parcarea din incinta magazinului Auchan?
-Sau de verificare a stocului acestora, din moment ce compercializeaza materiale posibil ilegale.
-
-in zona blocului M32A, se aud din 10 in 10 minute bubuituri ingrozitoare si singurul loc unde se vand petarde e in parcarea Auchan, cu taraba, cu bannere.. fara nici o jena.
-
-conform legii nr 92/2025 din 9 August 2025 comercializarea de petarde categoria F2 sau mai puternice este interzisa pentru posesia de catre persoane publice sau profesionale.
-
-Răspuns: AM EFECTUAT VERIFICARI IN ZONA INDICATA DE DUMNEAVOASTRA - BLOC M32A, NU AM CONSTATAT CA SE FOLOSESC MATERIALE PIROTEHNICE (PETARDE). 
-REFERITOR LA VERIFICARILE PE CARE LE SOLICITATI, RESPECTIV EXISTENTA AUTORIZATIEI DE COMERT PENTRU MATERIALE PIROTEHNICE SI A STOCULUI ACESTORA DETINUTE DE CATRE CEI CARE VAND IN PARCAREA MAGAZINULUI AUCHAN, VA INDRUMAM SA VA ADRESATI SECTIEI 13 POLITIE DEOARECE ARTICOLEE PIROTEHICE AU REGIM JURIDIC SPECIAL.
-</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282405</link>
-    <guid isPermaLink="false">CAS-0282405</guid>
-    <pubDate>Wed, 23 Dec 2026 10:52:32 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 515 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!..............................</description>
   </item>
 </channel>
 </rss>
