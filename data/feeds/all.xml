@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Verificări construcții/Lucrări neautorizate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282518</link>
+    <guid isPermaLink="false">CAS-0282518</guid>
+    <pubDate>Thu, 24 Dec 2026 08:35:03 GMT</pubDate>
+    <category>Verificări construcții/Lucrări neautorizate</category>
+    <description>planse reclama aproape sigur neautorizate. am vazut deja in intersectie la timpuri noi in sensul de mers spre camera de comert , si in intersectie la camera de comert cu pasajul marasesti .</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282517</link>
     <guid isPermaLink="false">CAS-0282517</guid>
@@ -14,12 +22,14 @@
     <description>masini parcate in fata trecerii de pietoni si pe trotuar, B30SIE este aproape in fiecare zi acolo si am mai facut o multime de sesizari pentru ea</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282516</link>
     <guid isPermaLink="false">CAS-0282516</guid>
     <pubDate>Thu, 24 Dec 2026 08:14:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
@@ -581,15 +591,6 @@ Va multumim pentru intelegere si va asiguram de intregul nostru suport!</descrip
     <description>B.70.FZV stationeaza sus pe trotoar fix langa semn de stationare interzisa. Impiedica vizibitate acces complex residental. Deja este un obicei sa parcheze aici
 
 Răspuns: Buna seara! În momentul verificarii petitiei,autoturismul care facea obiectul sesizarii a parasit locatia,zona este libera.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282458</link>
-    <guid isPermaLink="false">CAS-0282458</guid>
-    <pubDate>Wed, 23 Dec 2026 16:02:30 GMT</pubDate>
-    <category>Altele</category>
-    <description>Iluminat stradal.
-Nu funcționează stalpii inalti pe toata portiunea dintre Mircea Voda si Splai pe Cerna Voda si toata bucata de Splai de la Timpuri Noi la Pasajul Marasesti</description>
   </item>
 </channel>
 </rss>

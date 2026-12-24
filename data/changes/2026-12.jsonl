@@ -15961,3 +15961,6 @@
 {"at":"2026-12-24T08:31:04.024Z","ticket":"CAS-0282508","field":"status","from":"O","to":"C"}
 {"at":"2026-12-24T08:31:04.024Z","ticket":"CAS-0282508","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-24T08:31:04.024Z","ticket":"CAS-0282508","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 10.25,AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE PT.OCUPARE LOC DE PARCARE NENOMINAL.MENTIONM FAPTUL CA NR.DE INMATRICULARE DAT DE DUMNEVOASTRA B31 NWA ,ESTE GRESIT.NUMARUL CORECT FIIND B 311 NWA.VA MULTUMIM."}
+{"at":"2026-12-24T08:45:46.605Z","ticket":"CAS-0282516","field":"status","from":"O","to":"C"}
+{"at":"2026-12-24T08:45:46.605Z","ticket":"CAS-0282516","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-24T08:45:46.605Z","ticket":"CAS-0282516","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII."}
