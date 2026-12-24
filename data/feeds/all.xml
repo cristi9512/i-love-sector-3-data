@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282588</link>
+    <guid isPermaLink="false">CAS-0282588</guid>
+    <pubDate>Thu, 24 Dec 2026 18:22:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Stationare neregulamentara pe aleea calistrat hogas 37 cu o latime mai mica de 6 metri si obstructionarea intrarii in curte</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282587</link>
+    <guid isPermaLink="false">CAS-0282587</guid>
+    <pubDate>Thu, 24 Dec 2026 18:20:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282586</link>
     <guid isPermaLink="false">CAS-0282586</guid>
@@ -561,33 +577,6 @@ Răspuns: In urma verificarilor efectuate la fata locului, nu au fost depistate 
 Răspuns: Buna ziua,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra conducatorului autoturismului reclamat au fost aplicate masurile legale in consecinta.
 Va multumim pentru intelegere si va asiguram de intregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282528</link>
-    <guid isPermaLink="false">CAS-0282528</guid>
-    <pubDate>Thu, 24 Dec 2026 10:02:31 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>buna ziua, 
-
-va rog sa vedeți pe Aleea Fetești 6-12 și Aleea Buhuși așa zisele cere de colindători cu boxa, stau în blocul I26 și îi văd și aud și în fața și în spatele blocului. 
-
-acum se îndreaptă spre ieșirea din careul blocului I26, dar dacă veniți ii găsiți cu siguranță. 
-
-Mulțumesc, sărbători fericite!
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, GRUPUL DE COLINDATORI LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIA DIN STR. BUHUSI. A FOST APLICATA SANCTIUNE CONTRAVENTIONALA, PERSOANELE FIIND TOTODATA INDEPARTATE DIN ZONA. VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282527</link>
-    <guid isPermaLink="false">CAS-0282527</guid>
-    <pubDate>Thu, 24 Dec 2026 09:58:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua, 
-Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.
-
-Răspuns: a fost demarata procedura de identificare si sanctionare a cond, auto.</description>
   </item>
 </channel>
 </rss>
