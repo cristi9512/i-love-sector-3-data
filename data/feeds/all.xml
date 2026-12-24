@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Traian</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282581</link>
+    <guid isPermaLink="false">CAS-0282581</guid>
+    <pubDate>Thu, 24 Dec 2026 17:09:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar blocat de 2 ore !!!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282580</link>
+    <guid isPermaLink="false">CAS-0282580</guid>
+    <pubDate>Thu, 24 Dec 2026 17:07:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>de zile intregi stationeaza pe zona hasurata ....</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282579</link>
     <guid isPermaLink="false">CAS-0282579</guid>
     <pubDate>Thu, 24 Dec 2026 16:59:40 GMT</pubDate>
@@ -591,26 +607,6 @@ https://drive.google.com/file/d/1l5tBiAQMY38Zm70P79WyFdQ1tmghd1X5/view?usp=shari
 https://drive.google.com/file/d/1dOwgpW0ZylXFbjjUiQ1JHxwZmWY1wm5W/view?usp=sharing
 https://drive.google.com/file/d/1GjgFn9gQLG0RnZZWimTpt7o83xtqsAN1/view?usp=sharing
 https://drive.google.com/file/d/1Th8OzslxxNpD1DyJUJaqA-oHqY2BFV_x/view?usp=sharing</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282521</link>
-    <guid isPermaLink="false">CAS-0282521</guid>
-    <pubDate>Thu, 24 Dec 2026 09:09:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>ingreuneaza iesirea/intrarea din/in parcare.
-
-Răspuns: A FOST IDENTIFICAT CONDUCATORUL AUTO SI AVERTIVAT. AUTO A FOST MUTAT</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282520</link>
-    <guid isPermaLink="false">CAS-0282520</guid>
-    <pubDate>Thu, 24 Dec 2026 08:51:40 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Cineva a aruncat 2 pungi cu fecale umane in spațiul verde de lângă o alee pietonala. va rugam sa investigați si sa curățați. Aleea dinspre parculetul Venus si scoala 200.
-
-Mulțumesc!</description>
   </item>
 </channel>
 </rss>
