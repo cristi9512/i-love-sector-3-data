@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282572</link>
+    <guid isPermaLink="false">CAS-0282572</guid>
+    <pubDate>Thu, 24 Dec 2026 16:19:39 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282511</link>
     <guid isPermaLink="false">CAS-0282511</guid>
@@ -630,16 +638,6 @@ Directia Generala de Salubritate Sector 3
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AU FOST LUATE MASURILE LEGALE IN VIGOARE</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281811</link>
-    <guid isPermaLink="false">CAS-0281811</guid>
-    <pubDate>Sat, 19 Dec 2026 20:07:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara, autoturismul Passat, cu Nr. B208DEV blocheaza strada in fiecare zi. Blocheaza masinile parcate si accestul la proprietatatea si parcarea din capatul strazii. Va rog sa luati masuri legale. Multumesc,
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
   </item>
 </channel>
 </rss>

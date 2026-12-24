@@ -16649,3 +16649,6 @@
 {"at":"2026-12-24T16:16:07.811Z","ticket":"CAS-0282541","field":"status","from":"O","to":"C"}
 {"at":"2026-12-24T16:16:07.811Z","ticket":"CAS-0282541","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-24T16:16:07.811Z","ticket":"CAS-0282541","field":"reply","from":"","to":"Nespecificat Registratura sesizarea se confirma , au fost aplicate sapte instiintari informative "}
+{"at":"2026-12-24T16:28:35.583Z","ticket":"CAS-0282562","field":"status","from":"O","to":"C"}
+{"at":"2026-12-24T16:28:35.583Z","ticket":"CAS-0282562","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-24T16:28:35.583Z","ticket":"CAS-0282562","field":"reply","from":"","to":"Nespecificat Registratura acelas raspuns ca in sesizarea cu nr 90647."}
