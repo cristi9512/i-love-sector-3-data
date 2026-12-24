@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282514</link>
+    <guid isPermaLink="false">CAS-0282514</guid>
+    <pubDate>Thu, 24 Dec 2026 07:56:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Limitatorul de viteză deteriorat, se desprind bucăți de asfalt de sub el și sunt șuruburi expuse. strada Rotundă nr 8. bloc Y2C în fața scării 2.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282513</link>
+    <guid isPermaLink="false">CAS-0282513</guid>
+    <pubDate>Thu, 24 Dec 2026 07:52:50 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua. Aceasta masina blocheaza intrarea in parc si in acelasi timp acopera tot trotuarul. Va rog sa veniti de urgenta!
+Nu este prima oara cand il gasim parcat aici
+
+BC91MBN</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282512</link>
     <guid isPermaLink="false">CAS-0282512</guid>
@@ -30,12 +49,14 @@
     <description>Auto din poza blocheaza trotuarul de doua zile. S-au mai facut sesizari cu poza tot pentru acelasi auto. Va rugam sanctionati oprirea ilegala pe trotuar. Daca nu se dau amenzi, vor parca in continuare la fel!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată intern · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282509</link>
     <guid isPermaLink="false">CAS-0282509</guid>
     <pubDate>Thu, 24 Dec 2026 07:35:52 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: INTRUCAT NUMARUL DE INMATRICULARE ESTE INCOMPLET S-A LUAT LEGATURA TELEFONIC CU PETENTUL ACESTA SUSTINAD FAPTUL CA NU A INTENTIONAT INREGISTRAREA UNEI SESIZARI IN ACEST SENS.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
@@ -569,26 +590,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282454</link>
-    <guid isPermaLink="false">CAS-0282454</guid>
-    <pubDate>Wed, 23 Dec 2026 15:14:40 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocat trotuar. Si aici si mai in spate
-
-Răspuns: NU SE CONFIRMA LA MOMETUL VERIFICARILOR IN TEREN.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282453</link>
-    <guid isPermaLink="false">CAS-0282453</guid>
-    <pubDate>Wed, 23 Dec 2026 15:10:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
