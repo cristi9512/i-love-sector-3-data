@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-24T07:31:11.447Z",
-  "lastChange": "2026-12-24T07:31:11.447Z",
+  "lastRun": "2026-12-24T07:45:46.525Z",
+  "lastChange": "2026-12-24T07:45:46.525Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2167,
-    "added": 1,
-    "updated": 0,
+    "fetched": 2398,
+    "added": 6,
+    "updated": 4,
     "removed": 0,
-    "changes": 0
+    "changes": 12
   },
   "totals": {
-    "incidents": 53058,
-    "open": 1688,
+    "incidents": 53064,
+    "open": 1690,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-24T07:31:11.447Z",
+    "asOf": "2026-12-24T07:45:46.525Z",
     "days": 30,
-    "open": 1688,
+    "open": 1690,
     "total": 194,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 33,
+        "open": 35,
         "n": 7
       },
       "3": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 140,
+        "open": 139,
         "n": 4
       },
       "10": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 22,
+        "open": 20,
         "n": 3
       },
       "19": {
@@ -143,12 +143,12 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 676,
+        "open": 680,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 7,
+        "open": 6,
         "n": 1
       }
     }

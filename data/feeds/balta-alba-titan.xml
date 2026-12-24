@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282508</link>
+    <guid isPermaLink="false">CAS-0282508</guid>
+    <pubDate>Thu, 24 Dec 2026 07:33:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282505</link>
     <guid isPermaLink="false">CAS-0282505</guid>
@@ -580,14 +588,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEP
     <description>Staționare în zona hașurată
 
 Răspuns: a fost aplicata instiintare informativa </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282007</link>
-    <guid isPermaLink="false">CAS-0282007</guid>
-    <pubDate>Mon, 21 Dec 2026 06:15:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto PH94SRD se afla parcat pe trotuar, fiind si pe contrasens.</description>
   </item>
 </channel>
 </rss>
