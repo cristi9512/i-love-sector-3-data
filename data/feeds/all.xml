@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282516</link>
+    <guid isPermaLink="false">CAS-0282516</guid>
+    <pubDate>Thu, 24 Dec 2026 08:14:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282515</link>
+    <guid isPermaLink="false">CAS-0282515</guid>
+    <pubDate>Thu, 24 Dec 2026 08:09:37 GMT</pubDate>
+    <category>Altele</category>
+    <description>Sarbatori fericite, cu liniste și pace! Multumim pentru efortul depus! Asociatia de locatari Bloc H8.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282514</link>
     <guid isPermaLink="false">CAS-0282514</guid>
@@ -89,12 +105,14 @@ In urma ploilor se strange apa in zona locurilor de parcare din cauza ca nu s-a 
 Multumesc!</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282505</link>
     <guid isPermaLink="false">CAS-0282505</guid>
     <pubDate>Thu, 24 Dec 2026 07:13:29 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina in scara blocului</description>
+    <description>Masina in scara blocului
+
+Răspuns: A fost aplicata sanctiune</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -572,24 +590,6 @@ Nu funcționează stalpii inalti pe toata portiunea dintre Mircea Voda si Splai 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282456</link>
-    <guid isPermaLink="false">CAS-0282456</guid>
-    <pubDate>Wed, 23 Dec 2026 15:22:39 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Str blocată de un palet și un semn, pus agresiv și ilegal pe stradă de ce de la pompe funebre</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282455</link>
-    <guid isPermaLink="false">CAS-0282455</guid>
-    <pubDate>Wed, 23 Dec 2026 15:22:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
 </channel>
 </rss>

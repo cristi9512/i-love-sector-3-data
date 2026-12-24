@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282515</link>
+    <guid isPermaLink="false">CAS-0282515</guid>
+    <pubDate>Thu, 24 Dec 2026 08:09:37 GMT</pubDate>
+    <category>Altele</category>
+    <description>Sarbatori fericite, cu liniste și pace! Multumim pentru efortul depus! Asociatia de locatari Bloc H8.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282508</link>
     <guid isPermaLink="false">CAS-0282508</guid>
@@ -14,12 +22,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282505</link>
     <guid isPermaLink="false">CAS-0282505</guid>
     <pubDate>Thu, 24 Dec 2026 07:13:29 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina in scara blocului</description>
+    <description>Masina in scara blocului
+
+Răspuns: A fost aplicata sanctiune</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -580,16 +590,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 9
 
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282008</link>
-    <guid isPermaLink="false">CAS-0282008</guid>
-    <pubDate>Mon, 21 Dec 2026 06:17:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare în zona hașurată
-
-Răspuns: a fost aplicata instiintare informativa </description>
   </item>
 </channel>
 </rss>
