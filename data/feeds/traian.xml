@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282526</link>
+    <guid isPermaLink="false">CAS-0282526</guid>
+    <pubDate>Thu, 24 Dec 2026 09:44:48 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282502</link>
     <guid isPermaLink="false">CAS-0282502</guid>
@@ -608,21 +616,6 @@ Răspuns: Ajunsi in locatie am constatat ca locul de parcare se eliberase</descr
 ocupa abuziv 2 locuri de parcare
 
 Răspuns: Auto nu încalcă prevederile RAOUG 195/2002 r.</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281264</link>
-    <guid isPermaLink="false">CAS-0281264</guid>
-    <pubDate>Thu, 17 Dec 2026 12:08:02 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Buna ziua,
-
-Fetita noastra are certificat de handicap emis de DGASPC Sector 3, imi puteti spune, va rog, cum putem beneficia de loc de parcare gratuit pe durata valabilitatii acestui certificat?
-
-In prezent detinem locul de parcare nr. 28, in spatele Blocului K3, Bd. Unirii 66, la care nu dorim sa renuntam. Se poate corela acest loc de parcare cu certificatul de handicap emis astfel incat sa beneficiem de gratuitatea acestuia?
-
-Va multumesc,
-Alexandra Musat</description>
   </item>
 </channel>
 </rss>
