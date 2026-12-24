@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282540</link>
+    <guid isPermaLink="false">CAS-0282540</guid>
+    <pubDate>Thu, 24 Dec 2026 11:14:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina de Prahova, marca BMW, neagra, parcata aproape in minlocul  strazii. incurca circulatia si parcarea!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282452</link>
     <guid isPermaLink="false">CAS-0282452</guid>
@@ -584,14 +592,6 @@ Răspuns: Neconcordanță înter numărul de înmatriculare din conținutul sesi
     <pubDate>Mon, 14 Dec 2026 19:01:13 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>mașini pe trotuar de fiecare parte a intersecției – îngreunează circulația și pentru pietoni și pentru ceilalți șoferi</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280680</link>
-    <guid isPermaLink="false">CAS-0280680</guid>
-    <pubDate>Mon, 14 Dec 2026 18:59:53 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>capac de canal spart pe trotuar</description>
   </item>
 </channel>
 </rss>
