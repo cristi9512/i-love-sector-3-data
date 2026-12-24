@@ -6,21 +6,33 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282549</link>
+    <guid isPermaLink="false">CAS-0282549</guid>
+    <pubDate>Thu, 24 Dec 2026 13:17:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282527</link>
     <guid isPermaLink="false">CAS-0282527</guid>
     <pubDate>Thu, 24 Dec 2026 09:58:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna ziua, 
-Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.</description>
+Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.
+
+Răspuns: a fost demarata procedura de identificare si sanctionare a cond, auto.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282525</link>
     <guid isPermaLink="false">CAS-0282525</guid>
     <pubDate>Thu, 24 Dec 2026 09:41:44 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina ocupa tot trotuarul.</description>
+    <description>Masina ocupa tot trotuarul.
+
+Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto .</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
@@ -601,18 +613,6 @@ La momentul efectuarii verificarilor in locatia indicata,aspectele sesizate nu s
 
 Răspuns: Buna seara,
 La momentul efectuarii verificarilor in locatia indicata,aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia indicata.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281595</link>
-    <guid isPermaLink="false">CAS-0281595</guid>
-    <pubDate>Fri, 18 Dec 2026 17:24:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol care semnalizeaza locul de parcare ca fiind nenominal, lipseste.
-Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
   </item>
 </channel>
 </rss>
