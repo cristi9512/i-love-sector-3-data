@@ -6,12 +6,32 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282574</link>
+    <guid isPermaLink="false">CAS-0282574</guid>
+    <pubDate>Thu, 24 Dec 2026 16:43:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Revin cu o sesizare legat de parcarile neregulamentare de pe strada Marului, sector 3. Mai exact pe trotuar si in dreptul semnului de optirea interzisa.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282573</link>
+    <guid isPermaLink="false">CAS-0282573</guid>
+    <pubDate>Thu, 24 Dec 2026 16:36:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282572</link>
     <guid isPermaLink="false">CAS-0282572</guid>
     <pubDate>Thu, 24 Dec 2026 16:19:39 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: La momentul efectuarii verificarilor aspectele sesizate nu se confirma, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -32,12 +52,14 @@
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE FIIND IDENTIFICAT IN ZONA.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282569</link>
     <guid isPermaLink="false">CAS-0282569</guid>
     <pubDate>Thu, 24 Dec 2026 15:40:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Buna seara. Automobil pe trotuar</description>
+    <description>Buna seara. Automobil pe trotuar
+
+Răspuns: a fost aplicata instiintare informativa</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
@@ -593,25 +615,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
     <description>Sarbatori fericite, cu liniste și pace! Multumim pentru efortul depus! Asociatia de locatari Bloc H8.
 
 Răspuns: Luat la cunostinta Luat la cunostinta</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282514</link>
-    <guid isPermaLink="false">CAS-0282514</guid>
-    <pubDate>Thu, 24 Dec 2026 07:56:09 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Limitatorul de viteză deteriorat, se desprind bucăți de asfalt de sub el și sunt șuruburi expuse. strada Rotundă nr 8. bloc Y2C în fața scării 2.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282513</link>
-    <guid isPermaLink="false">CAS-0282513</guid>
-    <pubDate>Thu, 24 Dec 2026 07:52:50 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua. Aceasta masina blocheaza intrarea in parc si in acelasi timp acopera tot trotuarul. Va rog sa veniti de urgenta!
-Nu este prima oara cand il gasim parcat aici
-
-BC91MBN</description>
   </item>
 </channel>
 </rss>
