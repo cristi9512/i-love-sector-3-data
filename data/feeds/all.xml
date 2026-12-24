@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282586</link>
+    <guid isPermaLink="false">CAS-0282586</guid>
+    <pubDate>Thu, 24 Dec 2026 18:07:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282585</link>
     <guid isPermaLink="false">CAS-0282585</guid>
@@ -57,20 +65,24 @@ In dreptul gunoiului e semn de stationarea interzisa dar nu i pasa ca stie ca pe
     <description>de zile intregi stationeaza pe zona hasurata ....</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282579</link>
     <guid isPermaLink="false">CAS-0282579</guid>
     <pubDate>Thu, 24 Dec 2026 16:59:40 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282578</link>
     <guid isPermaLink="false">CAS-0282578</guid>
     <pubDate>Thu, 24 Dec 2026 16:58:59 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
@@ -131,12 +143,14 @@ Răspuns: SESIZAREA A FOST VERIFICATĂ.IAR NUMARUL DE INMATRICULARE DIN SESIZARE
 Răspuns: La momentul efectuarii verificarilor aspectele sesizate nu se confirma, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282571</link>
     <guid isPermaLink="false">CAS-0282571</guid>
     <pubDate>Thu, 24 Dec 2026 15:54:24 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar (B 51 CRN, B 332 GMC)</description>
+    <description>Masini parcate pe trotuar (B 51 CRN, B 332 GMC)
+
+Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -574,16 +588,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, GRUPUL DE COLINDATORI LA CARE FACETI 
 Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.
 
 Răspuns: a fost demarata procedura de identificare si sanctionare a cond, auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282526</link>
-    <guid isPermaLink="false">CAS-0282526</guid>
-    <pubDate>Thu, 24 Dec 2026 09:44:48 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: In urma verificarilor, autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>
 </channel>
 </rss>
