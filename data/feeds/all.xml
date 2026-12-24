@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282563</link>
+    <guid isPermaLink="false">CAS-0282563</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:15 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>pate faceti o plimbare sa vedeti baltile de pe trotuarele de pe bd. pallady, intre intersectia cu grigorescu si xea cu 1 decembrie, pe ambele sensuri.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282562</link>
+    <guid isPermaLink="false">CAS-0282562</guid>
+    <pubDate>Thu, 24 Dec 2026 14:54:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat pe Intrarea Ceaus Radu. Rog eliberarea spatiului. Conform OUG nr. 195/2002 și Regulamentului de aplicare (art. 141–142), ocuparea trotuarului este interzisă dacă blochează sau îngreunează circulația pietonilor.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282561</link>
     <guid isPermaLink="false">CAS-0282561</guid>
@@ -47,12 +63,14 @@ Macar in ziua de Craciun sa avem si noi gunoiul ridicat daca in timpul anului nu
     <description>Astazi,un copac din spatele Blocului S35A,din strada Rm Valcea nr7,a cazut in mijlocul drumului,si a avariat o masina,din cauza ploii s a intamplat asta,fiind la radacina prea multa umiditate...Varugam ca toti copacii din fata blocului S35 A,din strada Ramnicu Valcea,nr 7,cei aplecati,sa fie taiati caci se poaye intampla oricand asta!Tine ti cont caci este panta foarte mare,copaci multi aplecati,si deasemeni masini multe in parcare!!!Faceti va treaba!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282556</link>
     <guid isPermaLink="false">CAS-0282556</guid>
     <pubDate>Thu, 24 Dec 2026 14:14:31 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
   </item>
   <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
@@ -598,26 +616,6 @@ Răspuns: A fost aplicata sanctiune</description>
     <description>Vehiculul cu nr BC 77 Ekl ingreumeaza trecerea mașinilor .
 
 Răspuns: a fost aplicata instiintare informativa </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282503</link>
-    <guid isPermaLink="false">CAS-0282503</guid>
-    <pubDate>Thu, 24 Dec 2026 04:51:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282502</link>
-    <guid isPermaLink="false">CAS-0282502</guid>
-    <pubDate>Thu, 24 Dec 2026 04:28:13 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Str ceaus radu nr 4. Nu pot iesi cu masina din curte!!! Ridicati-o. Nu are nr de telefon.
-
-Răspuns: SESIZAREA NU SE MAI CONFIRMA</description>
   </item>
 </channel>
 </rss>
