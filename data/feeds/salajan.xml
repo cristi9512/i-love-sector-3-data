@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282503</link>
+    <guid isPermaLink="false">CAS-0282503</guid>
+    <pubDate>Thu, 24 Dec 2026 04:51:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282493</link>
     <guid isPermaLink="false">CAS-0282493</guid>
@@ -607,16 +615,6 @@ Va aduc la cunostinta modul de parcare ilegal pe trotuar al unor conducatori aut
     <pubDate>Mon, 21 Dec 2026 07:28:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat neregulamentar de mai mult de 8h</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281995</link>
-    <guid isPermaLink="false">CAS-0281995</guid>
-    <pubDate>Sun, 20 Dec 2026 22:08:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,CONDUCATORUL AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT SI SANCTIONAT CONTRAVENTIONAL IAR LOCUL DE PARCARE A FOST ELIBERAT. VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
