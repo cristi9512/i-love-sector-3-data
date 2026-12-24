@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282594</link>
+    <guid isPermaLink="false">CAS-0282594</guid>
+    <pubDate>Thu, 24 Dec 2026 20:50:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Strada cu banda blocata complet de masini parcate ilegal.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282573</link>
     <guid isPermaLink="false">CAS-0282573</guid>
@@ -608,16 +616,6 @@ Vă rog să înregistrați prezenta reclamație și să</description>
     <pubDate>Tue, 15 Dec 2026 11:36:03 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Mașina abandonata de cel puțin un an si jumatate. In degradare continua</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280789</link>
-    <guid isPermaLink="false">CAS-0280789</guid>
-    <pubDate>Tue, 15 Dec 2026 11:34:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Hiunday de culoare gri sedan parcat pe un loc nenominal ,desii are loc nominal. tind sa cred ca nici nu plateste cei 5 ron pe ora. Va rog verificati daca plateste acest loc nenominal,eu am verificat pe primaria sector 3 si apare doar platit loc nominal. multunesc!
-
-Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT IN ZONĂ.AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
 </channel>
 </rss>
