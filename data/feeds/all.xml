@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282535</link>
+    <guid isPermaLink="false">CAS-0282535</guid>
+    <pubDate>Thu, 24 Dec 2026 10:45:39 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Culoarea rosie a semaforului - bec ars</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282534</link>
+    <guid isPermaLink="false">CAS-0282534</guid>
+    <pubDate>Thu, 24 Dec 2026 10:34:07 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate neregulamentar pe trotuar si sub semnul de oprire interzisa. ZILNIC este aceeasi situatia. va rog sa le ridicati. multumesc.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282533</link>
     <guid isPermaLink="false">CAS-0282533</guid>
@@ -70,12 +86,14 @@ Mulțumesc, sărbători fericite!</description>
 Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282526</link>
     <guid isPermaLink="false">CAS-0282526</guid>
     <pubDate>Thu, 24 Dec 2026 09:44:48 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: In urma verificarilor, autoturismul a fost identificat in locatie fiind intocmita documentatia in vederea luarii masurilor legale.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Vitan</title>
@@ -591,24 +609,6 @@ Menționez că nu este vorba despre un incident ocazional, ci despre un comporta
 Vă mulțumesc!
 
 Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.La momentul verificarii ,nu au fost depistate persoane care sa faca obiectul sesizarii.Locatia va ramane in atentia nostra.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282475</link>
-    <guid isPermaLink="false">CAS-0282475</guid>
-    <pubDate>Wed, 23 Dec 2026 18:04:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORELE 20:45. LA FATA LOCULUI AM CONSTATAT CA AUTOVEHICULUL PARASISE LOCATIA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282474</link>
-    <guid isPermaLink="false">CAS-0282474</guid>
-    <pubDate>Wed, 23 Dec 2026 17:32:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocare stradă prin staționare</description>
   </item>
 </channel>
 </rss>
