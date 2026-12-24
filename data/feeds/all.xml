@@ -6,7 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Traian</title>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282527</link>
+    <guid isPermaLink="false">CAS-0282527</guid>
+    <pubDate>Thu, 24 Dec 2026 09:58:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua, 
+Auto Skoda gri cu B308GPR, parchez des in scara blocului blocand accessul si intrare in bloc.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282526</link>
     <guid isPermaLink="false">CAS-0282526</guid>
     <pubDate>Thu, 24 Dec 2026 09:44:48 GMT</pubDate>
@@ -602,16 +611,6 @@ am luat măsurile legale cu privire la autoturismul reclamat de dumneavoastră.<
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost identificat conducătorul auto, au fost luate măsurile ce se impun în astfel de situații, iar locul de parcare a fost eliberat.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282467</link>
-    <guid isPermaLink="false">CAS-0282467</guid>
-    <pubDate>Wed, 23 Dec 2026 16:57:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 45
-
-Răspuns: conexată la sesizarea cu nr.478808, a fost întocmit un singur răspuns.</description>
   </item>
 </channel>
 </rss>
