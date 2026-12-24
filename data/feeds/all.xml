@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282571</link>
+    <guid isPermaLink="false">CAS-0282571</guid>
+    <pubDate>Thu, 24 Dec 2026 15:54:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate pe trotuar (B 51 CRN, B 332 GMC)</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282570</link>
+    <guid isPermaLink="false">CAS-0282570</guid>
+    <pubDate>Thu, 24 Dec 2026 15:46:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282569</link>
     <guid isPermaLink="false">CAS-0282569</guid>
@@ -580,26 +596,6 @@ BC91MBN</description>
     <description>masini parcate in fata caii de acces pe trotuar
 
 Răspuns: au fost aplicate doua instiintari</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282511</link>
-    <guid isPermaLink="false">CAS-0282511</guid>
-    <pubDate>Thu, 24 Dec 2026 07:39:45 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar blocat. In zona exista parcari cu plata libere, dar prefera sa ne blocheze trotuarul, din cauza ca nu se dau sanctiuni!!!!
-
-Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282510</link>
-    <guid isPermaLink="false">CAS-0282510</guid>
-    <pubDate>Thu, 24 Dec 2026 07:38:25 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto din poza blocheaza trotuarul de doua zile. S-au mai facut sesizari cu poza tot pentru acelasi auto. Va rugam sanctionati oprirea ilegala pe trotuar. Daca nu se dau amenzi, vor parca in continuare la fel!
-
-Răspuns: a fost demarata procedura de identificare si sanctionare a cond auto .</description>
   </item>
 </channel>
 </rss>
