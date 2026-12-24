@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282561</link>
+    <guid isPermaLink="false">CAS-0282561</guid>
+    <pubDate>Thu, 24 Dec 2026 14:41:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocheaza trotuarul</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282560</link>
+    <guid isPermaLink="false">CAS-0282560</guid>
+    <pubDate>Thu, 24 Dec 2026 14:39:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar, obliga pietonii sa iasa in starda</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282559</link>
+    <guid isPermaLink="false">CAS-0282559</guid>
+    <pubDate>Thu, 24 Dec 2026 14:37:11 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism blocheaza trotuarul. Nr inmatriculare B111TTW. Strada Intrarea Ceaus Radu colt cu strada Ceaus Radu.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282558</link>
     <guid isPermaLink="false">CAS-0282558</guid>
@@ -532,14 +556,16 @@ Răspuns: INTRUCAT NUMARUL DE INMATRICULARE ESTE INCOMPLET S-A LUAT LEGATURA TEL
 Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 10.25,AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE PT.OCUPARE LOC DE PARCARE NENOMINAL.MENTIONM FAPTUL CA NR.DE INMATRICULARE DAT DE DUMNEVOASTRA B31 NWA ,ESTE GRESIT.NUMARUL CORECT FIIND B 311 NWA.VA MULTUMIM.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282507</link>
     <guid isPermaLink="false">CAS-0282507</guid>
     <pubDate>Thu, 24 Dec 2026 07:32:57 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna ziua,
 
-Doresc sa semnalez cateva parcari neregulamentare pe trotuar de pe strada Marului, Sector 3.</description>
+Doresc sa semnalez cateva parcari neregulamentare pe trotuar de pe strada Marului, Sector 3.
+
+Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
@@ -592,36 +618,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
     <description>Str ceaus radu nr 4. Nu pot iesi cu masina din curte!!! Ridicati-o. Nu are nr de telefon.
 
 Răspuns: SESIZAREA NU SE MAI CONFIRMA</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282501</link>
-    <guid isPermaLink="false">CAS-0282501</guid>
-    <pubDate>Thu, 24 Dec 2026 04:26:53 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Nu pot sa ies cu masina din curte. Un nissan alb suv blocheaza iesirea. Ceaus radu nr 4
-
-Răspuns: SESIZAREA NU SE MAI CONFIRMA</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282500</link>
-    <guid isPermaLink="false">CAS-0282500</guid>
-    <pubDate>Thu, 24 Dec 2026 04:14:00 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mi se blocheaza iesirea din curte de un nissan sib alb
-
-Răspuns: SESIZAREA NU SE MAI CONFIRMA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282499</link>
-    <guid isPermaLink="false">CAS-0282499</guid>
-    <pubDate>Wed, 23 Dec 2026 23:04:24 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VEERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
