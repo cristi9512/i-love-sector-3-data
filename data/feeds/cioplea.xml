@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282523</link>
+    <guid isPermaLink="false">CAS-0282523</guid>
+    <pubDate>Thu, 24 Dec 2026 09:25:55 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Rog desfundare canalizare - avem 3 in proximitate și dupa cum se poate observa in poza doua sunt deja înfundate . Rog sa ne ajutați cu aceasta rezolvarea .
+ Ca punct de reper este pe aleea Moreni nr 2 . Lângă blocul nou la rampa de acces în parcare subterană. Sunt 3 scurgeri pe strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282499</link>
     <guid isPermaLink="false">CAS-0282499</guid>
@@ -603,16 +612,6 @@ Vă mulțumim!</description>
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră , însă, autoturismul în cauză nu a mai fost identificat în locație.
 Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281694</link>
-    <guid isPermaLink="false">CAS-0281694</guid>
-    <pubDate>Sat, 19 Dec 2026 08:31:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: CONFORM ADRESEI INDICATE AUTO LA CARE SE FACE REFERIRE NU A FOST DEPISTAT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
