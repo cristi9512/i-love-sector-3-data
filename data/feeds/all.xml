@@ -6,6 +6,35 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282553</link>
+    <guid isPermaLink="false">CAS-0282553</guid>
+    <pubDate>Thu, 24 Dec 2026 13:57:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Subiect: Sesizare privind blocarea abuzivă a unui loc de parcare nenominal – Strada Șapte Drumuri nr. 47
+
+
+Vă aduc la cunoștință faptul că proprietarul/utilizatorul autoturismului cu numărul de înmatriculare B-01-EXG, domiciliat la adresa menționată,atunci când pleacă cu autoturismul, acesta amplasează un tomberon pe respectivul loc de parcare, blocându-l în mod intenționat și rezervându-și astfel un spațiu de parcare pe domeniul public.
+
+Această practică împiedică ceilalți conducători auto să utilizeze în mod liber un loc de parcare nenominal, care ar trebui să fie disponibil tuturor în condiții de egalitate.
+
+Solicit:
+
+1. Verificarea situației semnalate la adresa menționată.
+2. Verificarea legalității amplasării tomberonului pe domeniul public în scopul rezervării unui loc de parcare.
+3. Identificarea persoanei responsabile și dispunerea măsurilor legale pentru încetarea acestei practici.
+4. Comunicarea în scris a rezultatului verificărilor și a măsurilor întreprinse.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282552</link>
+    <guid isPermaLink="false">CAS-0282552</guid>
+    <pubDate>Thu, 24 Dec 2026 13:47:36 GMT</pubDate>
+    <category>Străzi</category>
+    <description>buna ziua am o sesizare în parcare pe strada Patriotilor Nr 4 se strânge apa și nu putem urca în mașină nu există un canal se scurgere a apei cum putem rezolva această situație? vă mulțumesc 
+sărbători fericite!!</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282551</link>
     <guid isPermaLink="false">CAS-0282551</guid>
@@ -107,12 +136,14 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Va rog sa eliberati trotuarul si sa dispuneti montarea de stalpi pentru eliberare permanenta.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282540</link>
     <guid isPermaLink="false">CAS-0282540</guid>
     <pubDate>Thu, 24 Dec 2026 11:14:37 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina de Prahova, marca BMW, neagra, parcata aproape in minlocul  strazii. incurca circulatia si parcarea!</description>
+    <description>Masina de Prahova, marca BMW, neagra, parcata aproape in minlocul  strazii. incurca circulatia si parcarea!
+
+Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -592,24 +623,6 @@ a aparut panoul cu idwntificarea o. s. pe strada Chitarei!</description>
     <description>Doresc să sesizez faptul că autoturismul Daewoo Matiz, cu numărul de înmatriculare B-65-DCL, parchează în mod repetat pe o suprafață nemarcată, deși proprietarul deține un loc de parcare nominal, achitat și atribuit.
 Prin această practică ocupă suplimentar spațiul comun și îngreunează manevrele și accesul celorlalți proprietari de autoturisme din zonă.
 Solicit verificarea situației la fața locului și luarea măsurilor legale pentru remedierea acesteia și prevenirea repetării.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282493</link>
-    <guid isPermaLink="false">CAS-0282493</guid>
-    <pubDate>Wed, 23 Dec 2026 21:12:09 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Bună ziua!Rog montarea câtorva bompere de limitare a vitezei pe Str.Sold Ștefan Constantin la limita blocului de la nr 19 b deoarece deși este limita de 30 km/h pe toată strada mașinile trec cu viteză și când plouă se formează bălți și sunt stropiți pietonii,proptetățile și mașinile parcate regulamentar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282492</link>
-    <guid isPermaLink="false">CAS-0282492</guid>
-    <pubDate>Wed, 23 Dec 2026 20:51:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 23:13, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>
