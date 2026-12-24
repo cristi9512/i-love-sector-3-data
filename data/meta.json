@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-24T11:45:45.386Z",
-  "lastChange": "2026-12-24T11:45:45.386Z",
+  "lastRun": "2026-12-24T12:01:20.607Z",
+  "lastChange": "2026-12-24T12:01:20.607Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2396,
-    "added": 1,
-    "updated": 0,
+    "fetched": 2272,
+    "added": 0,
+    "updated": 94,
     "removed": 0,
-    "changes": 0
+    "changes": 280
   },
   "totals": {
     "incidents": 53093,
-    "open": 1697,
+    "open": 1604,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-24T11:45:45.386Z",
+    "asOf": "2026-12-24T12:01:20.607Z",
     "days": 30,
-    "open": 1697,
+    "open": 1604,
     "total": 194,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 34,
+        "open": 31,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 98,
+        "open": 95,
         "n": 6
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 139,
+        "open": 137,
         "n": 4
       },
       "10": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 82,
+        "open": 81,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 28,
+        "open": 27,
         "n": 0
       },
       "17": {
@@ -123,7 +123,7 @@
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 7,
+        "open": 6,
         "n": 1
       },
       "22": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 681,
+        "open": 599,
         "n": 2
       },
       "32": {
