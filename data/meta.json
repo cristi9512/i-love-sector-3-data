@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-24T11:31:01.191Z",
-  "lastChange": "2026-12-24T11:31:01.191Z",
+  "lastRun": "2026-12-24T11:45:45.386Z",
+  "lastChange": "2026-12-24T11:45:45.386Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2093,
-    "added": 0,
-    "updated": 6,
+    "fetched": 2396,
+    "added": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 16
+    "changes": 0
   },
   "totals": {
-    "incidents": 53092,
-    "open": 1696,
+    "incidents": 53093,
+    "open": 1697,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-24T11:31:01.191Z",
+    "asOf": "2026-12-24T11:45:45.386Z",
     "days": 30,
-    "open": 1696,
+    "open": 1697,
     "total": 194,
     "byCategory": {
       "2": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 680,
+        "open": 681,
         "n": 2
       },
       "32": {
