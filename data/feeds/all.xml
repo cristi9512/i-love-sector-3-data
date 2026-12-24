@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282569</link>
+    <guid isPermaLink="false">CAS-0282569</guid>
+    <pubDate>Thu, 24 Dec 2026 15:40:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara. Automobil pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282568</link>
+    <guid isPermaLink="false">CAS-0282568</guid>
+    <pubDate>Thu, 24 Dec 2026 15:37:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282567</link>
     <guid isPermaLink="false">CAS-0282567</guid>
@@ -584,26 +600,6 @@ Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto 
     <description>Auto din poza blocheaza trotuarul de doua zile. S-au mai facut sesizari cu poza tot pentru acelasi auto. Va rugam sanctionati oprirea ilegala pe trotuar. Daca nu se dau amenzi, vor parca in continuare la fel!
 
 Răspuns: a fost demarata procedura de identificare si sanctionare a cond auto .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată intern · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282509</link>
-    <guid isPermaLink="false">CAS-0282509</guid>
-    <pubDate>Thu, 24 Dec 2026 07:35:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: INTRUCAT NUMARUL DE INMATRICULARE ESTE INCOMPLET S-A LUAT LEGATURA TELEFONIC CU PETENTUL ACESTA SUSTINAD FAPTUL CA NU A INTENTIONAT INREGISTRAREA UNEI SESIZARI IN ACEST SENS.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282508</link>
-    <guid isPermaLink="false">CAS-0282508</guid>
-    <pubDate>Thu, 24 Dec 2026 07:33:30 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 10.25,AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE PT.OCUPARE LOC DE PARCARE NENOMINAL.MENTIONM FAPTUL CA NR.DE INMATRICULARE DAT DE DUMNEVOASTRA B31 NWA ,ESTE GRESIT.NUMARUL CORECT FIIND B 311 NWA.VA MULTUMIM.</description>
   </item>
 </channel>
 </rss>
