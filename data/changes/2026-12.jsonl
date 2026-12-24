@@ -15883,3 +15883,12 @@
 {"at":"2026-12-24T01:16:06.438Z","ticket":"CAS-0282255","field":"status","from":"O","to":"C"}
 {"at":"2026-12-24T01:16:06.438Z","ticket":"CAS-0282255","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-24T01:16:06.438Z","ticket":"CAS-0282255","field":"reply","from":"","to":"Nespecificat Registratura NU SE CONFIRMA LA MOMETUL VERIFICARILOR IN TEREN."}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282498","field":"status","from":"O","to":"C"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282498","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282498","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST PRELUATA ASPECTELE SESIZATE NU S-AU CONFIRMAT IN MOMENTUL VERIFICARII"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282499","field":"status","from":"O","to":"C"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282499","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282499","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VEERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282497","field":"status","from":"O","to":"C"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282497","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-24T01:45:44.309Z","ticket":"CAS-0282497","field":"reply","from":"","to":"Nespecificat Registratura LOCATIA A FOST VERIFICATA ASPECTELE SEMNALATE SE CONFIRMA. S-A TRANSMIS CATRE DEPARTAMENTUL COMPETENT IN VEDEREA REMEDIERII."}
