@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282517</link>
+    <guid isPermaLink="false">CAS-0282517</guid>
+    <pubDate>Thu, 24 Dec 2026 08:22:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate in fata trecerii de pietoni si pe trotuar, B30SIE este aproape in fiecare zi acolo si am mai facut o multime de sesizari pentru ea</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282516</link>
     <guid isPermaLink="false">CAS-0282516</guid>
@@ -75,12 +83,14 @@ BC91MBN</description>
 Răspuns: INTRUCAT NUMARUL DE INMATRICULARE ESTE INCOMPLET S-A LUAT LEGATURA TELEFONIC CU PETENTUL ACESTA SUSTINAD FAPTUL CA NU A INTENTIONAT INREGISTRAREA UNEI SESIZARI IN ACEST SENS.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282508</link>
     <guid isPermaLink="false">CAS-0282508</guid>
     <pubDate>Thu, 24 Dec 2026 07:33:30 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA,ORELE 10.25,AUTO LA CARE FACETI REFERIRE DETINE AUTORIZATIE PT.OCUPARE LOC DE PARCARE NENOMINAL.MENTIONM FAPTUL CA NR.DE INMATRICULARE DAT DE DUMNEVOASTRA B31 NWA ,ESTE GRESIT.NUMARUL CORECT FIIND B 311 NWA.VA MULTUMIM.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -580,16 +590,6 @@ Răspuns: Buna seara! În momentul verificarii petitiei,autoturismul care facea 
     <category>Altele</category>
     <description>Iluminat stradal.
 Nu funcționează stalpii inalti pe toata portiunea dintre Mircea Voda si Splai pe Cerna Voda si toata bucata de Splai de la Timpuri Noi la Pasajul Marasesti</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282457</link>
-    <guid isPermaLink="false">CAS-0282457</guid>
-    <pubDate>Wed, 23 Dec 2026 15:49:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie sancționat proprietarul/conducătorul auto.</description>
   </item>
 </channel>
 </rss>
