@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282554</link>
+    <guid isPermaLink="false">CAS-0282554</guid>
+    <pubDate>Thu, 24 Dec 2026 14:07:21 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Oare poliția locală tranzitează această zonă să observe mașini parcate în stradă conform poză atașată</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282546</link>
     <guid isPermaLink="false">CAS-0282546</guid>
@@ -588,14 +596,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 18:36, însă
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281922</link>
-    <guid isPermaLink="false">CAS-0281922</guid>
-    <pubDate>Sun, 20 Dec 2026 13:11:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>de 5 ore am sesizat poliția locală si nu s-a întâmplat nimic. rog urgentare</description>
   </item>
 </channel>
 </rss>
