@@ -6,6 +6,18 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282506</link>
+    <guid isPermaLink="false">CAS-0282506</guid>
+    <pubDate>Thu, 24 Dec 2026 07:16:44 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Buna ziua,
+
+In urma ploilor se strange apa in zona locurilor de parcare din cauza ca nu s-a implementat un sistem de drenaj. Va rugam sa evaluati situatia si gasiti o solutie pentru remedierea problemei.
+
+Multumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282503</link>
     <guid isPermaLink="false">CAS-0282503</guid>
@@ -609,14 +621,6 @@ Răspuns: SESIZAREA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE</descr
     <description>Buna ziua,
 
 Va aduc la cunostinta modul de parcare ilegal pe trotuar al unor conducatori auto de pe strada marului, sector 3</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282019</link>
-    <guid isPermaLink="false">CAS-0282019</guid>
-    <pubDate>Mon, 21 Dec 2026 07:28:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar de mai mult de 8h</description>
   </item>
 </channel>
 </rss>
