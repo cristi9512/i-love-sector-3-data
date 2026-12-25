@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282616</link>
+    <guid isPermaLink="false">CAS-0282616</guid>
+    <pubDate>Fri, 25 Dec 2026 12:45:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282557</link>
     <guid isPermaLink="false">CAS-0282557</guid>
@@ -646,14 +654,6 @@ La data si ora efectuarii verificarilor in locatia indicata, aspectele sesizate 
     <description>Auto B15ENA parcat pe trotuar CAMIL RESSU 8 SPATE BLOC
 
 Răspuns: SESIZAREA NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281699</link>
-    <guid isPermaLink="false">CAS-0281699</guid>
-    <pubDate>Sat, 19 Dec 2026 09:02:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationari ilegale pe o banda de mers. Erau cel putin 6 masini. Piata Ramnicu Sarat</description>
   </item>
 </channel>
 </rss>
