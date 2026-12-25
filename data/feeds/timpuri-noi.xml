@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282602</link>
+    <guid isPermaLink="false">CAS-0282602</guid>
+    <pubDate>Fri, 25 Dec 2026 08:27:21 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>In groapa min justiției între bd Octavian Goga și bd Unirii! Focul de la gunoaiele aruncate de o săptămână!</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282601</link>
+    <guid isPermaLink="false">CAS-0282601</guid>
+    <pubDate>Fri, 25 Dec 2026 08:18:40 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>S-a dat foc la gunoiul din groapa ministerului justiției dintre bd Octavian Goga și bd Unirii! Urgență!</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282585</link>
     <guid isPermaLink="false">CAS-0282585</guid>
@@ -630,24 +646,6 @@ Răspuns: BUNA ZIUA,AM DAT CURS SESIZARII DUMNEAVOASTRA,IN URMA EFECTUARII VERIF
     <description>Buna ziua,
 
 Va scriu referitor la Constructia ilegala amplasata pe trotuar, langa trecere de pietoni si vis a vis de scoala 81. Deja este a doua sesizare (dupa solicitarea  347190 / 12.09.2026) si vad ca nu s-a eliminat inca constructia de acolo, desi au trecut 3 luni. Multumesc!</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281509</link>
-    <guid isPermaLink="false">CAS-0281509</guid>
-    <pubDate>Fri, 18 Dec 2026 11:28:23 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Pe strada Morilor la nr.41 si 41 odata cu trasarea parcarii nu s-a trasat linii de parcare interzisa in fata portilor de acces auto. Solicit trasarea si marcarea clara pentru ca soferii sa nu mai confunde accesul auto cu un loc liberde parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281471</link>
-    <guid isPermaLink="false">CAS-0281471</guid>
-    <pubDate>Fri, 18 Dec 2026 09:01:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare neregulamentara zilnica in curba, blocheaza vizibilitatea si creeaza pericol de accident
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
   </item>
 </channel>
 </rss>
