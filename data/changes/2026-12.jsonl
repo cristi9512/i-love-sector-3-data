@@ -16780,3 +16780,6 @@
 {"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"status","from":"O","to":"C"}
 {"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
+{"at":"2026-12-25T15:01:31.267Z","ticket":"CAS-0282617","field":"status","from":"O","to":"C"}
+{"at":"2026-12-25T15:01:31.267Z","ticket":"CAS-0282617","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-25T15:01:31.267Z","ticket":"CAS-0282617","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}

@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282621</link>
+    <guid isPermaLink="false">CAS-0282621</guid>
+    <pubDate>Fri, 25 Dec 2026 14:53:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>e a nu stiu cata sesizare si nu se face nimic. nu avem loc sa trecem cu masinile. masinile din poza din dreapta blocheaza strada. masinile de pompieri, salvare, gunoi nu au loc sa treaca. masinile din stanga au locurile platite. rog rezolvare problema. 
+multumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282620</link>
     <guid isPermaLink="false">CAS-0282620</guid>
@@ -30,12 +39,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282617</link>
     <guid isPermaLink="false">CAS-0282617</guid>
     <pubDate>Fri, 25 Dec 2026 13:48:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>B811LDG parcata pe trotuar si pe trecerea de pietoni la intersectia str istriei cu str fizicienilor</description>
+    <description>B811LDG parcata pe trotuar si pe trecerea de pietoni la intersectia str istriei cu str fizicienilor
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
@@ -568,16 +579,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AU
     <description>Trotuar blocat pe Intrarea Ceaus Radu. Rog eliberarea spatiului. Conform OUG nr. 195/2002 și Regulamentului de aplicare (art. 141–142), ocuparea trotuarului este interzisă dacă blochează sau îngreunează circulația pietonilor.
 
 Răspuns: acelas raspuns ca in sesizarea cu nr 90647.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282561</link>
-    <guid isPermaLink="false">CAS-0282561</guid>
-    <pubDate>Thu, 24 Dec 2026 14:41:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocheaza trotuarul
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
   </item>
 </channel>
 </rss>
