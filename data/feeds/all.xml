@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282615</link>
+    <guid isPermaLink="false">CAS-0282615</guid>
+    <pubDate>Fri, 25 Dec 2026 12:42:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282614</link>
+    <guid isPermaLink="false">CAS-0282614</guid>
+    <pubDate>Fri, 25 Dec 2026 12:37:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto Opel Astra B31DRF îmi ocupă abuziv locul de parcare nominal nr. 15, baterie B-11.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282613</link>
     <guid isPermaLink="false">CAS-0282613</guid>
@@ -557,22 +573,6 @@ Macar in ziua de Craciun sa avem si noi gunoiul ridicat daca in timpul anului nu
     <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282555</link>
-    <guid isPermaLink="false">CAS-0282555</guid>
-    <pubDate>Thu, 24 Dec 2026 14:13:03 GMT</pubDate>
-    <category>Altele</category>
-    <description>parcare neplătită</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282554</link>
-    <guid isPermaLink="false">CAS-0282554</guid>
-    <pubDate>Thu, 24 Dec 2026 14:07:21 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Oare poliția locală tranzitează această zonă să observe mașini parcate în stradă conform poză atașată</description>
   </item>
 </channel>
 </rss>
