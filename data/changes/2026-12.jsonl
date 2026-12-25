@@ -16774,3 +16774,9 @@
 {"at":"2026-12-25T13:15:45.082Z","ticket":"CAS-0282609","field":"status","from":"O","to":"C"}
 {"at":"2026-12-25T13:15:45.082Z","ticket":"CAS-0282609","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-25T13:15:45.082Z","ticket":"CAS-0282609","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate masurile legale."}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282616","field":"status","from":"O","to":"C"}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282616","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282616","field":"reply","from":"","to":"Nespecificat Registratura La data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.\nPentru o mai buna operativitate va recomandam sa folositi toate optiunile puse la dispozitie de aplicatia de sesizari a DGPL S3 (atasare foto clara cu auto in cauza de unde sa se poata distinge contraventia savarsita), adresa exacta, date de contact si orice informatie utila care poate fi de folos echipajului din teren in vederea solutionarii sesizarii dvs.\nPe aceasta cale, dorim sa va multumim pentru intelegere, sa va asiguram de intregul nostru suport si sa va uram un sincer Craciun fericit!"}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"status","from":"O","to":"C"}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-25T13:45:48.436Z","ticket":"CAS-0282615","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
