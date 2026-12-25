@@ -16743,3 +16743,6 @@
 {"at":"2026-12-25T10:01:13.062Z","ticket":"CAS-0282603","field":"status","from":"O","to":"C"}
 {"at":"2026-12-25T10:01:13.062Z","ticket":"CAS-0282603","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-25T10:01:13.062Z","ticket":"CAS-0282603","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SESIZAREA DUNEAVOASTRA,ORELE 11.50,MENTIONAM FAPTUL CA NU AVETI ATASATA POZA LA RECLAMATIE DIN CARE SA REIASA CELE RECLAMATE,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.VA MULTUMIM."}
+{"at":"2026-12-25T10:30:57.556Z","ticket":"CAS-0282604","field":"status","from":"O","to":"C"}
+{"at":"2026-12-25T10:30:57.556Z","ticket":"CAS-0282604","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-25T10:30:57.556Z","ticket":"CAS-0282604","field":"reply","from":"","to":"Nespecificat Registratura BUNA ZIUA,AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE."}
