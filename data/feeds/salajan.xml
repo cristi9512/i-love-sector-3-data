@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282605</link>
+    <guid isPermaLink="false">CAS-0282605</guid>
+    <pubDate>Fri, 25 Dec 2026 10:44:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare str. Stelian Mihale, bloc X10
+Nu putem sa intram/iesim din parcare, se ingusteaza spatiul. Propietarul masinii nu are loc de parcare si parcheaza de multe ori pe un loc netrasat!!</description>
+  </item>
+  <item>
     <title>Verificări construcții/Lucrări neautorizate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282592</link>
     <guid isPermaLink="false">CAS-0282592</guid>
@@ -603,30 +612,6 @@ Va multumesc!</description>
     <pubDate>Tue, 22 Dec 2026 10:10:22 GMT</pubDate>
     <category>Mediu/Calitatea Aerului</category>
     <description>Tomberon de textile plin</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282211</link>
-    <guid isPermaLink="false">CAS-0282211</guid>
-    <pubDate>Tue, 22 Dec 2026 08:51:26 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Vă rog să verificați în teren dacă au fost respectate specificațiile tehnice și dimensiunile prevăzute pentru aleea de pe strada Lotrioara nr. 17, bloc M31 B, in fata blocului (pe partea cu Liceul Dante).
-
-Solicit comunicarea următoarelor documente și informații:
-
-Proiectul tehnic sau documentația tehnică în baza căreia se execută lucrarea, inclusiv lățimea prevăzută pentru alee.
-
-Eventualele dispoziții de șantier sau modificări ale documentației care au condus la schimbarea dimensiunilor.
-
-Documentele de recepție și măsurătorile care atestă dimensiunile efectiv executate.
-
-Menționez că angajații care execută lucrările mi-au comunicat că aleea a fost îngustată deoarece „s-au plâns oamenii că nu mai au unde să parcheze”.
-
-Solicit să mi se comunice explicit dacă există o alee prevăzută în documentația aprobată, care sunt dimensiunile acesteia și în baza căror documente se execută lucrarea.
-
-Vă rog să efectuați o verificare la fața locului și să îmi transmiteți rezultatul acesteia.
-
-Multumesc!</description>
   </item>
 </channel>
 </rss>

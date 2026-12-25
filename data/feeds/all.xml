@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282605</link>
+    <guid isPermaLink="false">CAS-0282605</guid>
+    <pubDate>Fri, 25 Dec 2026 10:44:04 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare str. Stelian Mihale, bloc X10
+Nu putem sa intram/iesim din parcare, se ingusteaza spatiul. Propietarul masinii nu are loc de parcare si parcheaza de multe ori pe un loc netrasat!!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282604</link>
     <guid isPermaLink="false">CAS-0282604</guid>
@@ -576,19 +585,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Parcajul a fost verificat la ora 15.30, vehiculul la care faceți referire fiind găsit parcat pe un loc de parcare nominal, respectiv locul nr.3, bateria 2524; potrivit prevederilor art.37 alin.(1) din regulamentul aprobat prin HCLS3 nr.346/2022, un loc de parcare nominal poate fi ocupat de orice persoană care tranzitează zona cu condiția afișării la loc vizibil a unui număr de telefon pentru a putea fi contactat, iar în maxim 5 minute de la momentul contactării de către titularul locului de parcare, este obligat să elibereze locul. Vă mulțumim!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282545</link>
-    <guid isPermaLink="false">CAS-0282545</guid>
-    <pubDate>Thu, 24 Dec 2026 12:59:12 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Colindători cu boxă 1 dec petre Ionescu radu ghe
-
-Răspuns: 15:20 Verificare sesizare infocet nr479724/24.12.2026 din str Petre D Ionescu 13 unde se re
-clam tulburarea linistii publice(colindatori). Ajunsi la fata locului orele 15:25, a fost depistat un grup de 3 colindatori cu o boxa muzicala. Acestia au fost avertizati verbal sa respecte pre
-vederile lg.61/1991 si au redus muzica la minim.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
