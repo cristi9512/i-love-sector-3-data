@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282622</link>
+    <guid isPermaLink="false">CAS-0282622</guid>
+    <pubDate>Fri, 25 Dec 2026 15:32:13 GMT</pubDate>
+    <category>Altele</category>
+    <description>Montati cctv si afise</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282621</link>
     <guid isPermaLink="false">CAS-0282621</guid>
@@ -578,16 +586,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AU
     <pubDate>Thu, 24 Dec 2026 15:00:15 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>pate faceti o plimbare sa vedeti baltile de pe trotuarele de pe bd. pallady, intre intersectia cu grigorescu si xea cu 1 decembrie, pe ambele sensuri.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282562</link>
-    <guid isPermaLink="false">CAS-0282562</guid>
-    <pubDate>Thu, 24 Dec 2026 14:54:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar blocat pe Intrarea Ceaus Radu. Rog eliberarea spatiului. Conform OUG nr. 195/2002 și Regulamentului de aplicare (art. 141–142), ocuparea trotuarului este interzisă dacă blochează sau îngreunează circulația pietonilor.
-
-Răspuns: acelas raspuns ca in sesizarea cu nr 90647.</description>
   </item>
 </channel>
 </rss>
