@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282618</link>
+    <guid isPermaLink="false">CAS-0282618</guid>
+    <pubDate>Fri, 25 Dec 2026 13:50:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282617</link>
+    <guid isPermaLink="false">CAS-0282617</guid>
+    <pubDate>Fri, 25 Dec 2026 13:48:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B811LDG parcata pe trotuar si pe trecerea de pietoni la intersectia str istriei cu str fizicienilor</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282616</link>
     <guid isPermaLink="false">CAS-0282616</guid>
@@ -566,23 +582,6 @@ Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
     <description>Autoturism blocheaza trotuarul. Nr inmatriculare B111TTW. Strada Intrarea Ceaus Radu colt cu strada Ceaus Radu.
 
 Răspuns: au fost aplicate cinci instiintari informative </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282558</link>
-    <guid isPermaLink="false">CAS-0282558</guid>
-    <pubDate>Thu, 24 Dec 2026 14:25:06 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Gunoiul de 2 zile este neridicat pe Drumul Gura Putnei 86-90.  
-Macar in ziua de Craciun sa avem si noi gunoiul ridicat daca in timpul anului nu….</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282557</link>
-    <guid isPermaLink="false">CAS-0282557</guid>
-    <pubDate>Thu, 24 Dec 2026 14:18:41 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Astazi,un copac din spatele Blocului S35A,din strada Rm Valcea nr7,a cazut in mijlocul drumului,si a avariat o masina,din cauza ploii s a intamplat asta,fiind la radacina prea multa umiditate...Varugam ca toti copacii din fata blocului S35 A,din strada Ramnicu Valcea,nr 7,cei aplecati,sa fie taiati caci se poaye intampla oricand asta!Tine ti cont caci este panta foarte mare,copaci multi aplecati,si deasemeni masini multe in parcare!!!Faceti va treaba!</description>
   </item>
 </channel>
 </rss>
