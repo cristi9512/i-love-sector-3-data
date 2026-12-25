@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282620</link>
+    <guid isPermaLink="false">CAS-0282620</guid>
+    <pubDate>Fri, 25 Dec 2026 14:19:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282619</link>
+    <guid isPermaLink="false">CAS-0282619</guid>
+    <pubDate>Fri, 25 Dec 2026 14:18:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282618</link>
     <guid isPermaLink="false">CAS-0282618</guid>
@@ -562,26 +578,6 @@ Răspuns: acelas raspuns ca in sesizarea cu nr 90647.</description>
     <description>Blocheaza trotuarul
 
 Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282560</link>
-    <guid isPermaLink="false">CAS-0282560</guid>
-    <pubDate>Thu, 24 Dec 2026 14:39:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar, obliga pietonii sa iasa in starda
-
-Răspuns: au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282559</link>
-    <guid isPermaLink="false">CAS-0282559</guid>
-    <pubDate>Thu, 24 Dec 2026 14:37:11 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism blocheaza trotuarul. Nr inmatriculare B111TTW. Strada Intrarea Ceaus Radu colt cu strada Ceaus Radu.
-
-Răspuns: au fost aplicate cinci instiintari informative </description>
   </item>
 </channel>
 </rss>
