@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Malaxa - Faur</title>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282628</link>
+    <guid isPermaLink="false">CAS-0282628</guid>
+    <pubDate>Fri, 25 Dec 2026 20:43:22 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Niște persoane, în aparență, ale străzii, au aprins un foc în spatele blocului și îl folosesc pentru țigări. Ora 22:42</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282627</link>
     <guid isPermaLink="false">CAS-0282627</guid>
     <pubDate>Fri, 25 Dec 2026 20:30:53 GMT</pubDate>
@@ -585,16 +593,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN S
     <description>Buna seara. Automobil pe trotuar
 
 Răspuns: a fost aplicata instiintare informativa</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282568</link>
-    <guid isPermaLink="false">CAS-0282568</guid>
-    <pubDate>Thu, 24 Dec 2026 15:37:43 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN ZONA INDICATA . </description>
   </item>
 </channel>
 </rss>
