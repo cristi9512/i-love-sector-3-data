@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-26T11:15:47.277Z",
-  "lastChange": "2026-12-26T11:15:47.277Z",
+  "lastRun": "2026-12-26T11:31:23.655Z",
+  "lastChange": "2026-12-26T11:31:23.655Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2414,
-    "added": 0,
-    "updated": 1,
+    "fetched": 1854,
+    "added": 8,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 53198,
-    "open": 1491,
+    "incidents": 53206,
+    "open": 1499,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-26T11:15:47.277Z",
+    "asOf": "2026-12-26T11:31:23.655Z",
     "days": 30,
-    "open": 1491,
+    "open": 1499,
     "total": 206,
     "byCategory": {
       "2": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 206,
+        "open": 207,
         "n": 24
       },
       "11": {
@@ -138,7 +138,7 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 9,
+        "open": 16,
         "n": 1
       },
       "27": {
