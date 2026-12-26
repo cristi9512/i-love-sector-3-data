@@ -6,12 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282663</link>
+    <guid isPermaLink="false">CAS-0282663</guid>
+    <pubDate>Sat, 26 Dec 2026 13:34:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Persoana care locuiește la această adresă sapte drumuri nr 47, utilizator al autoturismului cu numărul de înmatriculare B-01-EXG, recurge la o practică prin care își rezervă în mod nejustificat un loc de parcare nenominal.
+Concret, atunci când părăsește locul de parcare cu autoturismul, amplasează un tomberon în spațiul respectiv, împiedicând astfel parcarea altor autovehicule. Prin această acțiune, persoana își atribuie în mod unilateral dreptul de utilizare exclusivă a unui loc de parcare public, fără a avea un drept de rezervare asupra acestuia.
+Consider că această conduită reprezintă o utilizare necorespunzătoare a domeniului public și creează o situație inechitabilă pentru ceilalți locuitori ai zonei.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282662</link>
     <guid isPermaLink="false">CAS-0282662</guid>
     <pubDate>Sat, 26 Dec 2026 13:08:52 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>auto parcate pe trotuar</description>
+    <description>auto parcate pe trotuar
+
+Răspuns: AU FOST APLICATE DOUA SOMATII PENTRU IDENTIFICAREA CONDUCATORILOR AUTO SI SANCTIONAREA LOR</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
@@ -574,16 +586,6 @@ Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,SESIZAREA NU SE CONFIRA</descript
     <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: BUNA ZIUA,AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282603</link>
-    <guid isPermaLink="false">CAS-0282603</guid>
-    <pubDate>Fri, 25 Dec 2026 08:46:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SESIZAREA DUNEAVOASTRA,ORELE 11.50,MENTIONAM FAPTUL CA NU AVETI ATASATA POZA LA RECLAMATIE DIN CARE SA REIASA CELE RECLAMATE,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.VA MULTUMIM.</description>
   </item>
 </channel>
 </rss>
