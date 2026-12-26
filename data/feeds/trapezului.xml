@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282697</link>
+    <guid isPermaLink="false">CAS-0282697</guid>
+    <pubDate>Sat, 26 Dec 2026 19:25:31 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Dobrică Costin își abandonează autoturismul care nu deține ITP și nici asigurare pe toate locurile de parcare din zona Gura Vadului. Va rog sa i ridicați autoturismul care nu poate ocupa domeniul public din moment ce nu are ITP și asigurare conf legii.Este a treia sesizare pe care o fac, în trecut parcă un Opel Vectra alb abandonat în parcarea Penny Pallady.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282694</link>
+    <guid isPermaLink="false">CAS-0282694</guid>
+    <pubDate>Sat, 26 Dec 2026 19:16:29 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282687</link>
     <guid isPermaLink="false">CAS-0282687</guid>
@@ -580,22 +596,6 @@ Bld. Theodor Pallady nr. 46, ap. 14</description>
     <pubDate>Tue, 15 Dec 2026 07:24:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>pe trotuar în fiecare zi sunt parcate 4-5 mașini.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280744</link>
-    <guid isPermaLink="false">CAS-0280744</guid>
-    <pubDate>Tue, 15 Dec 2026 07:23:43 GMT</pubDate>
-    <category>Altele</category>
-    <description>3-4 stâlpi de iluminat nu merg</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280743</link>
-    <guid isPermaLink="false">CAS-0280743</guid>
-    <pubDate>Tue, 15 Dec 2026 07:23:04 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>sunt câteva mașini fără număr de înmatriculare ce blochează locurile de parcare. De asemenea în fiecare zi sunt mașini parcate pe colt ce obliga pietonii să iasă în stradă.</description>
   </item>
 </channel>
 </rss>
