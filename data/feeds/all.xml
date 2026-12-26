@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Toaletare/Tăiere arbori · Noua · Balta Albă - Titan</title>
+    <title>Animale de companie · Noua · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282643</link>
+    <guid isPermaLink="false">CAS-0282643</guid>
+    <pubDate>Sat, 26 Dec 2026 10:29:18 GMT</pubDate>
+    <category>Animale de companie</category>
+    <description>Câini maidanezi ce umblă pe străzi. Nu par să atace sau să facă vreun semn către oameni; dar mai bine e să fie preveniți;</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282642</link>
     <guid isPermaLink="false">CAS-0282642</guid>
     <pubDate>Sat, 26 Dec 2026 10:14:20 GMT</pubDate>
@@ -16,12 +24,14 @@ Pe Bulevardul Nicolae Grigorescu în dreptul blocului H11 (care are intrările d
 Mulțumesc</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282641</link>
     <guid isPermaLink="false">CAS-0282641</guid>
     <pubDate>Sat, 26 Dec 2026 09:59:12 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
   <item>
     <title>Mașini abandonate · În lucru · Cioplea</title>
@@ -580,16 +590,6 @@ Am adaugat documentele primite si cartea identitate de cand m-am mutat.Va multum
     <description>parcat pe loc platit fara numar in geam
 
 Răspuns: LOCATIA A FOST VERIFICATĂ, AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT,ACESTA INCALCA PREVEDERILE LEGALE.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008 SI A FOST APLICATĂ INSTIINTARE IN PARBRIZ.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282583</link>
-    <guid isPermaLink="false">CAS-0282583</guid>
-    <pubDate>Thu, 24 Dec 2026 17:38:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata neregulamentar in fata caii de acces in bloc.
-
-Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </description>
   </item>
 </channel>
 </rss>
