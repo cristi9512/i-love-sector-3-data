@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Animale de companie · Noua · Gurilor</title>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282644</link>
+    <guid isPermaLink="false">CAS-0282644</guid>
+    <pubDate>Sat, 26 Dec 2026 10:37:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Revin cu sesizarea făcută în urma cu câteva zile despre mașina din poza ce staționează neregulamentar și blochează accesul pe trotoar cat și în locurile de parcare amenajate. Este în același loc.</description>
+  </item>
+  <item>
+    <title>Animale de companie · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282643</link>
     <guid isPermaLink="false">CAS-0282643</guid>
     <pubDate>Sat, 26 Dec 2026 10:29:18 GMT</pubDate>
@@ -580,16 +588,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50
     <description>Buna ziua
 Va rog sa analizati si sa actualizati situatia locului de parcare pe numele Patru George Augustin cu Rol nr.1031368 , care ar trebui desfiintat , deoarece eu nu mau locuiesc de 9 ani in sectorul 3.Propietarul care s-a mutat in locul meu de 9 ani trebuia sa-si actualizeze situatia acestui loc de parcare si sa-si plateasca taxele.Nu putem figura amandoi pe acelasi loc de parcare.
 Am adaugat documentele primite si cartea identitate de cand m-am mutat.Va multumesc si va rog sa analizati situatia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282584</link>
-    <guid isPermaLink="false">CAS-0282584</guid>
-    <pubDate>Thu, 24 Dec 2026 17:49:37 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcat pe loc platit fara numar in geam
-
-Răspuns: LOCATIA A FOST VERIFICATĂ, AUTOTURISMUL MENTIONAT IN SESIZARE FIIND DEPISTAT,ACESTA INCALCA PREVEDERILE LEGALE.AM INTOCMIT DOCUMENTATIA CONFORM HCGMB 124/2008 SI A FOST APLICATĂ INSTIINTARE IN PARBRIZ.</description>
   </item>
 </channel>
 </rss>
