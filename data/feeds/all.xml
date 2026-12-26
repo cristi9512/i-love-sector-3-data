@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282634</link>
+    <guid isPermaLink="false">CAS-0282634</guid>
+    <pubDate>Sat, 26 Dec 2026 04:58:27 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcată în zona Moto</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282633</link>
+    <guid isPermaLink="false">CAS-0282633</guid>
+    <pubDate>Sat, 26 Dec 2026 04:58:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcată în zona Moto</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282632</link>
     <guid isPermaLink="false">CAS-0282632</guid>
@@ -575,28 +591,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACET
 Doresc sa fac o sesizare pentru autotuismele parcare ilegal pe trotuar desi au posibilitatea de a parca in curtile proprii.
 
 Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282574</link>
-    <guid isPermaLink="false">CAS-0282574</guid>
-    <pubDate>Thu, 24 Dec 2026 16:43:56 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-Revin cu o sesizare legat de parcarile neregulamentare de pe strada Marului, sector 3. Mai exact pe trotuar si in dreptul semnului de optirea interzisa.
-
-Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282573</link>
-    <guid isPermaLink="false">CAS-0282573</guid>
-    <pubDate>Thu, 24 Dec 2026 16:36:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATĂ.IAR NUMARUL DE INMATRICULARE DIN SESIZARE NU CORESPUNDE CU NUMARUL DE INMATRICULARE DIN FOTOGRAFIA ATAȘATĂ SESIZARII,AUTOTURISMUL MENTIONAT AVÂND AUTORIZAȚIE DE PARCARE PE LOC NENOMINAL.PE VIITOR VĂ RUGĂM SĂ FIȚI MAI ATENT CÂND FACEȚI SESIZARI , DEOARECE ECHIPAJUL SE DEPLASEAZĂ LA SESIZARE ȘI RISCAȚI A FI SANCȚIONAT CONTRAVENTIONAL PENTRU APELARE NEFONDATĂ. VĂ MULȚUMIM PENTRU INȚELEGERE, SĂRBĂTORI FERICITE.</description>
   </item>
 </channel>
 </rss>
