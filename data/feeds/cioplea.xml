@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282658</link>
+    <guid isPermaLink="false">CAS-0282658</guid>
+    <pubDate>Sat, 26 Dec 2026 12:43:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282640</link>
     <guid isPermaLink="false">CAS-0282640</guid>
@@ -602,16 +610,6 @@ Răspuns: BUNA ZIUA,CONFORM ADRESEI INDICATE AUTOTURISMUL LA CARE FACETI REFERIR
     <pubDate>Sun, 20 Dec 2026 08:47:36 GMT</pubDate>
     <category>Altele</category>
     <description>constructie fara panou informativ. posibil ilegala. strada inventiei nr 20</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281853</link>
-    <guid isPermaLink="false">CAS-0281853</guid>
-    <pubDate>Sun, 20 Dec 2026 07:47:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 13
-
-Răspuns: BUNĂ ZIUA, PT. A PUTEA DA CURS SESIZĂRII DVS. ÎN MOD EFICIENT, VĂ RUGĂM CA, PE VIITOR, SĂ NE FURNIZAȚI FOTOGRAFII CONCLUDE TE VIZÂND ELEMENTELE DE INDIVIDUALIZARE, ALE LOCULUI DE PARCARE MARCAT CORESPUNZĂTOR LA SOL DAR ȘI ADRESA EXACTĂ A LOCULUI LA CARE FACEȚI REFERIRE, ÎN VEDEREA VERIFICĂRILOR ÎN TIMP UTIL ȘI CU RESPECTAREA ATRIBUȚIILOR LEGALE.</description>
   </item>
 </channel>
 </rss>
