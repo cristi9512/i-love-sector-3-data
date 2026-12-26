@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282656</link>
+    <guid isPermaLink="false">CAS-0282656</guid>
+    <pubDate>Sat, 26 Dec 2026 11:39:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282653</link>
     <guid isPermaLink="false">CAS-0282653</guid>
@@ -573,19 +581,6 @@ Vă mulțumim!</description>
     <description>Colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu-ghita serban
 
 Răspuns: Locatia a fost verificata si monitorizata . Aspectele reclamate nu se confirma. S-a efectuat patrula pe Strazile Plt Radu Gheorghe ; Str petre Ionescu ; Stelian N Mihale ; Varfureni ; Bd 1 Dec 1918.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282068</link>
-    <guid isPermaLink="false">CAS-0282068</guid>
-    <pubDate>Mon, 21 Dec 2026 11:50:04 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua, 
-In urma lucrarilor de inlocuire a conductelor de gaze din zona str. Campineanca a ramas foarte mult pamant si noroi in parcarea blocului 3T.
-Acest noroi il ducem in casele noastre in ajun de sarbatori . Va rog sa trimiteti echipele de curatenie si cele de refacere a marcajelor de parcare .
-Vremea va permite sa reluati si programul lunar de curatenie .
-Multumesc , sarbatori linistite !
-Presedinte bloc 3T , Campineanca nr 8 , sect3.</description>
   </item>
 </channel>
 </rss>

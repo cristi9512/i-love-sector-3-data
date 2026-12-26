@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282656</link>
+    <guid isPermaLink="false">CAS-0282656</guid>
+    <pubDate>Sat, 26 Dec 2026 11:39:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282655</link>
+    <guid isPermaLink="false">CAS-0282655</guid>
+    <pubDate>Sat, 26 Dec 2026 11:34:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>buna ziua, este a doua oara cand fac sesizare pt aceasta masina, este parcata neregulamentar, este fix pe mijlocul strazii parcata, locatia se afla in spatele blocului F11C care are intrarea din str Foisorului nr 16, va multumim!</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282654</link>
     <guid isPermaLink="false">CAS-0282654</guid>
@@ -70,12 +86,14 @@
     <description>Muna ziua am fost blocat in parcare de DB21TOF TELEFON e in poza am sunat de mai multe ori si mi a inchis de mai multe ori, de altfel nu achitat plata orara iar locuri libere nenominale exista libere</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282646</link>
     <guid isPermaLink="false">CAS-0282646</guid>
     <pubDate>Sat, 26 Dec 2026 10:53:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>parcare neregulamentara trotuar B321 MAN</description>
+    <description>parcare neregulamentara trotuar B321 MAN
+
+Răspuns: Auto a parasit locatia.</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
@@ -556,23 +574,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 07.05,UTO LA CAR
     <pubDate>Thu, 24 Dec 2026 23:30:47 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Parcare pe trotuar cand sunt locuri de parcare pe strada.str.Nicolae Pascu intersectie cu Barbu Lazareanu.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282596</link>
-    <guid isPermaLink="false">CAS-0282596</guid>
-    <pubDate>Thu, 24 Dec 2026 22:26:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara ! Aceasta masina B 65 DCL deține loc de parcare nominal si de cateva luni este parcat într-o zona care nu reprezinta parcare si incurca intrarea si ieșirea si parcarile plătite 
-Am tot facut sesizări pe aceasta tema dar nu sa rezolvat nimic ,masina este  stationata/ parcata in acelasi loc de cateva luni</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282595</link>
-    <guid isPermaLink="false">CAS-0282595</guid>
-    <pubDate>Thu, 24 Dec 2026 22:04:11 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Deseuri lasate pe spatiul public in zilele de sarbatoare legala nu este prima data cand pubelele sunt pe trotuar si nu e singura locatie pe aceasta strada care are astfel de obiceiuri</description>
   </item>
 </channel>
 </rss>
