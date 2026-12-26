@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282680</link>
+    <guid isPermaLink="false">CAS-0282680</guid>
+    <pubDate>Sat, 26 Dec 2026 15:06:18 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Buna seara, cum ne-am obisnuit deja 5 blocuri, s-a facut ora 17:00 si au inceput petardele iar aici
+ de data asta si articii care explofeaza fix in geamul meu. mai dati o tura va rog si daca ii prindeti faceti-le dosar penal, conform legii in vigoare articolele pirotehnice mai puternice de F1 sunt interzise prin lege</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282679</link>
+    <guid isPermaLink="false">CAS-0282679</guid>
+    <pubDate>Sat, 26 Dec 2026 15:02:18 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare neregulamentară ce îngreunează traficul auto.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282678</link>
     <guid isPermaLink="false">CAS-0282678</guid>
@@ -30,14 +47,16 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282675</link>
     <guid isPermaLink="false">CAS-0282675</guid>
     <pubDate>Sat, 26 Dec 2026 14:52:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna ziua,
 
-Acest autoturism a parca pe trotuarul nou construit. Va rog sa luati masurile legale. Multumeec!</description>
+Acest autoturism a parca pe trotuarul nou construit. Va rog sa luati masurile legale. Multumeec!
+
+Răspuns: A ost aplicata instiintare</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -156,12 +175,14 @@ Consider că această conduită reprezintă o utilizare necorespunzătoare a dom
 Răspuns: AU FOST APLICATE DOUA SOMATII PENTRU IDENTIFICAREA CONDUCATORILOR AUTO SI SANCTIONAREA LOR</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282661</link>
     <guid isPermaLink="false">CAS-0282661</guid>
     <pubDate>Sat, 26 Dec 2026 13:04:35 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
@@ -539,28 +560,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
 multumesc
 
 Răspuns: AU FOST APLICATE INSTIINTARI.ZONA RAMANE IN ATENTIE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282620</link>
-    <guid isPermaLink="false">CAS-0282620</guid>
-    <pubDate>Fri, 25 Dec 2026 14:19:15 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 17:30 Verificare sesizare infocet nr 480018/25.12.2026 din strada Radu Gheorghe nr 5 unde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala. in moment ul verificarilor orele 17:38, speta se confirma iar in cauza s-a intocmit documentatia in veder
-ea sanctionarii contraventioanale conform Hcls3.346/2022.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282619</link>
-    <guid isPermaLink="false">CAS-0282619</guid>
-    <pubDate>Fri, 25 Dec 2026 14:18:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 17:25 Verificare sesizare infocet nr 480016/25.12.2026, fara poza cu auto reclamat, motiv p 
-entru care nu se pot lua masuri.</description>
   </item>
 </channel>
 </rss>
