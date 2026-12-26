@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282636</link>
+    <guid isPermaLink="false">CAS-0282636</guid>
+    <pubDate>Sat, 26 Dec 2026 08:16:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282635</link>
     <guid isPermaLink="false">CAS-0282635</guid>
@@ -622,14 +630,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>Auto parcat pe zina hasurata, blocheaza vizibilitatea
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282114</link>
-    <guid isPermaLink="false">CAS-0282114</guid>
-    <pubDate>Mon, 21 Dec 2026 15:23:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza vizibilitatea</description>
   </item>
 </channel>
 </rss>
