@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282667</link>
+    <guid isPermaLink="false">CAS-0282667</guid>
+    <pubDate>Sat, 26 Dec 2026 14:13:51 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar pe str drumul murgului la intersectia cu Blvd camil ressu</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282616</link>
     <guid isPermaLink="false">CAS-0282616</guid>
@@ -648,16 +656,6 @@ Răspuns: SESIZAREA NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </desc
 
 Răspuns: Buna ziua,
 La data si ora efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, nu au fost depistate persoane care sa tulbure linistea ori ordinea publica.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281730</link>
-    <guid isPermaLink="false">CAS-0281730</guid>
-    <pubDate>Sat, 19 Dec 2026 12:17:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto B15ENA parcat pe trotuar CAMIL RESSU 8 SPATE BLOC
-
-Răspuns: SESIZAREA NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
   </item>
 </channel>
 </rss>
