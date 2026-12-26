@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282646</link>
+    <guid isPermaLink="false">CAS-0282646</guid>
+    <pubDate>Sat, 26 Dec 2026 10:53:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare neregulamentara trotuar B321 MAN</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282645</link>
+    <guid isPermaLink="false">CAS-0282645</guid>
+    <pubDate>Sat, 26 Dec 2026 10:47:12 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>multumim ps3 ca ne da ocazia sa mai exersam mersul piticului pe trotuarele pe care le face!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282644</link>
     <guid isPermaLink="false">CAS-0282644</guid>
@@ -568,26 +584,6 @@ Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </desc
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282586</link>
-    <guid isPermaLink="false">CAS-0282586</guid>
-    <pubDate>Thu, 24 Dec 2026 18:07:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
-  </item>
-  <item>
-    <title>Taxe şi impozite · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282585</link>
-    <guid isPermaLink="false">CAS-0282585</guid>
-    <pubDate>Thu, 24 Dec 2026 17:52:44 GMT</pubDate>
-    <category>Taxe şi impozite</category>
-    <description>Buna ziua
-Va rog sa analizati si sa actualizati situatia locului de parcare pe numele Patru George Augustin cu Rol nr.1031368 , care ar trebui desfiintat , deoarece eu nu mau locuiesc de 9 ani in sectorul 3.Propietarul care s-a mutat in locul meu de 9 ani trebuia sa-si actualizeze situatia acestui loc de parcare si sa-si plateasca taxele.Nu putem figura amandoi pe acelasi loc de parcare.
-Am adaugat documentele primite si cartea identitate de cand m-am mutat.Va multumesc si va rog sa analizati situatia.</description>
   </item>
 </channel>
 </rss>
