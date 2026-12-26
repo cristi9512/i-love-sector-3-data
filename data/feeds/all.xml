@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282662</link>
+    <guid isPermaLink="false">CAS-0282662</guid>
+    <pubDate>Sat, 26 Dec 2026 13:08:52 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>auto parcate pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282661</link>
+    <guid isPermaLink="false">CAS-0282661</guid>
+    <pubDate>Sat, 26 Dec 2026 13:04:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282660</link>
     <guid isPermaLink="false">CAS-0282660</guid>
@@ -15,12 +31,14 @@
 sunt sobolani/soareci in parc,zone apropiate .am rugamintea sa gasiti solutii (pisici,capcane etc) pt oprirea lor.Multumesc!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282659</link>
     <guid isPermaLink="false">CAS-0282659</guid>
     <pubDate>Sat, 26 Dec 2026 12:46:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LOCATIA A FOST VERIFICATĂ,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRĂ IN SESIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTAȚIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -43,12 +61,14 @@ Cum se poate folosi trotuarul ce apare in poza 3?
  Atasez poze si va rog sa remediati problema.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282656</link>
     <guid isPermaLink="false">CAS-0282656</guid>
     <pubDate>Sat, 26 Dec 2026 11:39:39 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.</description>
+    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
@@ -559,22 +579,6 @@ Răspuns: BUNA ZIUA,AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SESIZAREA DUNEAVOASTRA,ORELE 11.50,MENTIONAM FAPTUL CA NU AVETI ATASATA POZA LA RECLAMATIE DIN CARE SA REIASA CELE RECLAMATE,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282602</link>
-    <guid isPermaLink="false">CAS-0282602</guid>
-    <pubDate>Fri, 25 Dec 2026 08:27:21 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>In groapa min justiției între bd Octavian Goga și bd Unirii! Focul de la gunoaiele aruncate de o săptămână!</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282601</link>
-    <guid isPermaLink="false">CAS-0282601</guid>
-    <pubDate>Fri, 25 Dec 2026 08:18:40 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>S-a dat foc la gunoiul din groapa ministerului justiției dintre bd Octavian Goga și bd Unirii! Urgență!</description>
   </item>
 </channel>
 </rss>

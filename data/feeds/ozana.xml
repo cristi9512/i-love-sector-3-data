@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282661</link>
+    <guid isPermaLink="false">CAS-0282661</guid>
+    <pubDate>Sat, 26 Dec 2026 13:04:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282656</link>
     <guid isPermaLink="false">CAS-0282656</guid>
     <pubDate>Sat, 26 Dec 2026 11:39:39 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.</description>
+    <description>Auto parcat neregulamentar, impiedica vizibilitatea si iesirea pe contrasens.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Mașini ridicate · În lucru · Ozana</title>
@@ -571,16 +581,6 @@ Vă mulțumim!</description>
     <pubDate>Mon, 21 Dec 2026 14:32:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>indiferent de ora e parcat aici</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282086</link>
-    <guid isPermaLink="false">CAS-0282086</guid>
-    <pubDate>Mon, 21 Dec 2026 13:40:19 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Colindători cu boxă in zona 1 dec-radu gheorghe-petre ionescu-ghita serban
-
-Răspuns: Locatia a fost verificata si monitorizata . Aspectele reclamate nu se confirma. S-a efectuat patrula pe Strazile Plt Radu Gheorghe ; Str petre Ionescu ; Stelian N Mihale ; Varfureni ; Bd 1 Dec 1918.</description>
   </item>
 </channel>
 </rss>
