@@ -6,7 +6,17 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Ozana</title>
+    <title>Toaletare/Tăiere arbori · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282642</link>
+    <guid isPermaLink="false">CAS-0282642</guid>
+    <pubDate>Sat, 26 Dec 2026 10:14:20 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Bună ziua și Sărbători Fericite, 
+Pe Bulevardul Nicolae Grigorescu în dreptul blocului H11 (care are intrările de pe Aleea Stănilă 4) sunt 3 copaci lângă prima bandă care s-au înclinat și pot să se prăbușească peste mașini și oameni (locurile de parcare 134, 138 și 157). Puteți, vă rog, să îi îndreptați și susțineți?
+Mulțumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282641</link>
     <guid isPermaLink="false">CAS-0282641</guid>
     <pubDate>Sat, 26 Dec 2026 09:59:12 GMT</pubDate>
@@ -22,12 +32,14 @@
     <description>Autoturismul din imagine parchează neregulamentar în proximitatea locuinței, acum blochează accesul pt ridicarea containelor în mod intenționat și am mai reclamat acest aspect. Semnul de interdicție nu este respectat. Dealtfel parchează neregulamentar în proximitatea locuinței ori de cate ori , este un mod abuziv obișnuit.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282639</link>
     <guid isPermaLink="false">CAS-0282639</guid>
     <pubDate>Sat, 26 Dec 2026 09:13:16 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AU FOST LUATE MASURILE LEGALE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -578,17 +590,6 @@ Răspuns: LOCATIA A FOST VERIFICATĂ, AUTOTURISMUL MENTIONAT IN SESIZARE FIIND D
     <description>Masina parcata neregulamentar in fata caii de acces in bloc.
 
 Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282582</link>
-    <guid isPermaLink="false">CAS-0282582</guid>
-    <pubDate>Thu, 24 Dec 2026 17:34:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Drumul gura putnei 86
-In dreptul gunoiului e semn de stationarea interzisa dar nu i pasa ca stie ca pe aici nu vine politia. Asa ca noi stam cu gunoiul pe afara ca nu poate fi ridicat
-
-Răspuns: NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
   </item>
 </channel>
 </rss>
