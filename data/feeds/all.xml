@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282632</link>
+    <guid isPermaLink="false">CAS-0282632</guid>
+    <pubDate>Sat, 26 Dec 2026 04:17:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282631</link>
     <guid isPermaLink="false">CAS-0282631</guid>
@@ -589,16 +597,6 @@ Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </desc
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA A FOST VERIFICATĂ.IAR NUMARUL DE INMATRICULARE DIN SESIZARE NU CORESPUNDE CU NUMARUL DE INMATRICULARE DIN FOTOGRAFIA ATAȘATĂ SESIZARII,AUTOTURISMUL MENTIONAT AVÂND AUTORIZAȚIE DE PARCARE PE LOC NENOMINAL.PE VIITOR VĂ RUGĂM SĂ FIȚI MAI ATENT CÂND FACEȚI SESIZARI , DEOARECE ECHIPAJUL SE DEPLASEAZĂ LA SESIZARE ȘI RISCAȚI A FI SANCȚIONAT CONTRAVENTIONAL PENTRU APELARE NEFONDATĂ. VĂ MULȚUMIM PENTRU INȚELEGERE, SĂRBĂTORI FERICITE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282572</link>
-    <guid isPermaLink="false">CAS-0282572</guid>
-    <pubDate>Thu, 24 Dec 2026 16:19:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: La momentul efectuarii verificarilor aspectele sesizate nu se confirma, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.</description>
   </item>
 </channel>
 </rss>
