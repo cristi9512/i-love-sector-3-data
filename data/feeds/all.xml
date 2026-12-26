@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282700</link>
+    <guid isPermaLink="false">CAS-0282700</guid>
+    <pubDate>Sat, 26 Dec 2026 20:39:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282699</link>
     <guid isPermaLink="false">CAS-0282699</guid>
@@ -577,14 +585,6 @@ Mulțumesc</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282640</link>
-    <guid isPermaLink="false">CAS-0282640</guid>
-    <pubDate>Sat, 26 Dec 2026 09:29:14 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Autoturismul din imagine parchează neregulamentar în proximitatea locuinței, acum blochează accesul pt ridicarea containelor în mod intenționat și am mai reclamat acest aspect. Semnul de interdicție nu este respectat. Dealtfel parchează neregulamentar în proximitatea locuinței ori de cate ori , este un mod abuziv obișnuit.</description>
   </item>
 </channel>
 </rss>
