@@ -17355,3 +17355,6 @@
 {"at":"2026-12-26T15:15:51.098Z","ticket":"CAS-0282675","field":"status","from":"O","to":"C"}
 {"at":"2026-12-26T15:15:51.098Z","ticket":"CAS-0282675","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-26T15:15:51.098Z","ticket":"CAS-0282675","field":"reply","from":"","to":"Nespecificat Registratura A ost aplicata instiintare"}
+{"at":"2026-12-26T15:31:03.172Z","ticket":"CAS-0282665","field":"status","from":"O","to":"C"}
+{"at":"2026-12-26T15:31:03.172Z","ticket":"CAS-0282665","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-26T15:31:03.172Z","ticket":"CAS-0282665","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTOTURISMUL LA CARE FACETI REFERIRE ESTE PARCAT PE UN LOC DE PARCARE NENOMINAL PENTRU CARE DETINE AUTORIZATIE. VA MULTUMIM!"}
