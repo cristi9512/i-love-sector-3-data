@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282782</link>
+    <guid isPermaLink="false">CAS-0282782</guid>
+    <pubDate>Sun, 27 Dec 2026 19:05:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>oprita exact in fata trecerii de pietoni pe zona hasurata la intersectia str soldat tanase polosca cu str istriei</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282781</link>
     <guid isPermaLink="false">CAS-0282781</guid>
@@ -46,12 +54,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282776</link>
     <guid isPermaLink="false">CAS-0282776</guid>
     <pubDate>Sun, 27 Dec 2026 18:25:50 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: ASPECTELE SESIZATE SE CONFIRMĂ. LA FAȚA LOCULUI A FOST ÎNTOCMITĂ DOCUMENTAȚIA ÎN VEDEREA SANCȚIONĂRII.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cartierul Evreiesc</title>
@@ -91,12 +101,14 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUNEAVOASTRA,ORELE 20.21 ,AUTO LA CA
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE, LOCUL DE PARCARE FIIND OCUPAT DE AUTOTURISMUL PENTRU CARE A FOST EMISA AUTORIZATIE DE PARCARE LOC NOMINAL 61.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282771</link>
     <guid isPermaLink="false">CAS-0282771</guid>
     <pubDate>Sun, 27 Dec 2026 17:28:21 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 21.00,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Trapezului</title>
@@ -581,14 +593,6 @@ Răspuns: Auto a eliberat locatia.</description>
     <pubDate>Sun, 27 Dec 2026 10:02:03 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Aceasta masina e abandonata de minim 6 luni.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282722</link>
-    <guid isPermaLink="false">CAS-0282722</guid>
-    <pubDate>Sun, 27 Dec 2026 10:00:53 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Aceasta masina e abandonata de minim 4 luni.</description>
   </item>
 </channel>
 </rss>
