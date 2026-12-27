@@ -17697,3 +17697,6 @@
 {"at":"2026-12-27T14:45:47.024Z","ticket":"CAS-0282724","field":"status","from":"O","to":"C"}
 {"at":"2026-12-27T14:45:47.024Z","ticket":"CAS-0282724","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-27T14:45:47.024Z","ticket":"CAS-0282724","field":"reply","from":"","to":"Nespecificat Registratura Auto a eliberat locatia."}
+{"at":"2026-12-27T15:01:11.620Z","ticket":"CAS-0282749","field":"status","from":"O","to":"C"}
+{"at":"2026-12-27T15:01:11.620Z","ticket":"CAS-0282749","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-27T15:01:11.620Z","ticket":"CAS-0282749","field":"reply","from":"","to":"Nespecificat Registratura Conducatorul autoturismului reclamat a fost sanctionat contraventional."}

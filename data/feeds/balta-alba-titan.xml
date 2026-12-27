@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282757</link>
+    <guid isPermaLink="false">CAS-0282757</guid>
+    <pubDate>Sun, 27 Dec 2026 14:59:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Comerț stradal neautorizat · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282729</link>
     <guid isPermaLink="false">CAS-0282729</guid>
@@ -596,14 +604,6 @@ Răspuns: Au fost luate masurile legale conform RAOUG195/2002. Auto a parasit lo
     <pubDate>Tue, 22 Dec 2026 14:39:02 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>2 masini parcate necorespunzator. Locatia Liviu Rebreanu 8a</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282262</link>
-    <guid isPermaLink="false">CAS-0282262</guid>
-    <pubDate>Tue, 22 Dec 2026 14:36:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>2 masini parcate pe o parte din trotuar si carosabil, pe spatii care nu sunt locuri de parcare. Locatia este Liviu Rebreanu 8a</description>
   </item>
 </channel>
 </rss>
