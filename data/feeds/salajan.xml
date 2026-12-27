@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282746</link>
+    <guid isPermaLink="false">CAS-0282746</guid>
+    <pubDate>Sun, 27 Dec 2026 13:31:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282738</link>
     <guid isPermaLink="false">CAS-0282738</guid>
@@ -22,12 +30,14 @@
     <description>Masina parcata neregulamentar de 2 zile.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282717</link>
     <guid isPermaLink="false">CAS-0282717</guid>
     <pubDate>Sun, 27 Dec 2026 09:43:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina blocheaza trotuarul</description>
+    <description>Masina blocheaza trotuarul
+
+Răspuns: Auto a parasit locatia.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -595,19 +605,6 @@ Emilia Ghita - Administrator</description>
 Vă rog să reveniți cu o verificare și să dispuneți măsurile necesare pentru eliberarea accesului.
 
 Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Parţial · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282402</link>
-    <guid isPermaLink="false">CAS-0282402</guid>
-    <pubDate>Wed, 23 Dec 2026 10:44:09 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua,
-Va rugam sa ne ajutati cu refacerea treptelor pentru Asociatia de Proprietari Bloc U24 din strada Becatei nr.31, conform cererii atasate. 
-Cu multumiri,
-Emilia Ghita - Administrator
-
-Răspuns: Trimis raspuns TRIMIS RASPUNS Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

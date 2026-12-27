@@ -17683,3 +17683,9 @@
 {"at":"2026-12-27T13:30:59.549Z","ticket":"CAS-0282731","field":"status","from":"O","to":"C"}
 {"at":"2026-12-27T13:30:59.549Z","ticket":"CAS-0282731","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-27T13:30:59.549Z","ticket":"CAS-0282731","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARILOR,AUTOTURISMUL RECLAMAT NU SE MAI AFLA IN LOCATIE."}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282717","field":"status","from":"O","to":"C"}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282717","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282717","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282743","field":"status","from":"O","to":"C"}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282743","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-27T13:45:44.456Z","ticket":"CAS-0282743","field":"reply","from":"","to":"Nespecificat Registratura IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII."}
