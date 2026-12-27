@@ -7,6 +7,31 @@
   <language>ro</language>
   <item>
     <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282735</link>
+    <guid isPermaLink="false">CAS-0282735</guid>
+    <pubDate>Sun, 27 Dec 2026 11:58:33 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Carosabil reasflatat odios. De ce sunt gropi și cine se ocupa de verificările de calitate ulterioare?</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282734</link>
+    <guid isPermaLink="false">CAS-0282734</guid>
+    <pubDate>Sun, 27 Dec 2026 11:56:45 GMT</pubDate>
+    <category>Străzi</category>
+    <description>După ce carosabilul a fost spart pentru a se instala ceva, lucrările de reasfaltare făcute sunt oribile. Carosabilul este plin de gropi, și aparent nu s a folosit asfalt, ci ciment. Arată oribil. De ce este calitatea acestor lucrări atât de joasa și cine se ocupa de verificările de calitate? Mulțumesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282733</link>
+    <guid isPermaLink="false">CAS-0282733</guid>
+    <pubDate>Sun, 27 Dec 2026 11:53:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturismul B613SOF este parcat pe jumatate din trotuar, blocand jumatate din rampa de acces a trotuarului.
+Va log sa luati masuri</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282732</link>
     <guid isPermaLink="false">CAS-0282732</guid>
     <pubDate>Sun, 27 Dec 2026 11:35:09 GMT</pubDate>
@@ -349,12 +374,14 @@ Solicit verificarea situației la fața locului și luarea măsurilor legale pen
 Ieri a fost și mai rău decât în pozele atașate</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282480</link>
     <guid isPermaLink="false">CAS-0282480</guid>
     <pubDate>Wed, 23 Dec 2026 18:26:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Chear nu se mai poate asa,soferii nu se pot asigura din cauza masinilor parcate pe coltul intersectiei chear daca este hasurat,daca scoti botul masii in banda te poti asigura si aceeasta manevra este foarte riscanta.</description>
+    <description>Chear nu se mai poate asa,soferii nu se pot asigura din cauza masinilor parcate pe coltul intersectiei chear daca este hasurat,daca scoti botul masii in banda te poti asigura si aceeasta manevra este foarte riscanta.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
@@ -553,36 +580,6 @@ De câteva zile iluminatul public pe toate străzile din zona selectată pe hart
 
 Mulțumesc,
 Cătălin</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282227</link>
-    <guid isPermaLink="false">CAS-0282227</guid>
-    <pubDate>Tue, 22 Dec 2026 10:28:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282215</link>
-    <guid isPermaLink="false">CAS-0282215</guid>
-    <pubDate>Tue, 22 Dec 2026 09:18:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentară
-
-Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282202</link>
-    <guid isPermaLink="false">CAS-0282202</guid>
-    <pubDate>Tue, 22 Dec 2026 08:20:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul 8........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 12.55 autovehiculul la care faceți referire fiind depistat în locație parcat pe un alt loc de parcare, însă nominal. Locul de parcare evidențiat prin planșa foto - nenominal nr.31 din bateria 530_1 - era liber.</description>
   </item>
 </channel>
 </rss>
