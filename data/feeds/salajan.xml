@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282709</link>
+    <guid isPermaLink="false">CAS-0282709</guid>
+    <pubDate>Sun, 27 Dec 2026 07:56:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trasaj pentru oprirea/stationarea interzisa. Fix la limita parcarii moto care este in panta, fiind nevoit sa imping 200 de kg la deal ca sa ies din parcare neavand marsarrier la motocicleta. nr auto B 921 SXP</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282704</link>
     <guid isPermaLink="false">CAS-0282704</guid>
@@ -600,16 +608,6 @@ Răspuns: NU SE CONFIRMA LA MOMETUL VERIFICARILOR IN TEREN.</description>
     <description>aceasta platforma este parcata aici de peste 24h in zona de acțiune a indicatorului de oprirea interzisa. nu vad de el sa ies din parcare si blochează o bandă de circulație. am vazut 3 mașini de politie locala trecând pe lângă ea fara sa se autosesizeze. trebuie sa existe accident?
 
 Răspuns: VERIFICARE,CONSTATARE,AUTO A PARASIT LOCATIA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282380</link>
-    <guid isPermaLink="false">CAS-0282380</guid>
-    <pubDate>Wed, 23 Dec 2026 09:12:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 12.05 constatându-se faptul că autoturismul la care faceți referire nu se mai află în locație. Pe locul evidențiat în planșele foto atașate sesizării - nominal nr.10 din bateria 2014_4 sistematizată în str. Miniș nr.10 - era parcat un alt autoturism ce deține autorizație valabilă pentru acel loc.</description>
   </item>
 </channel>
 </rss>
