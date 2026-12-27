@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282771</link>
+    <guid isPermaLink="false">CAS-0282771</guid>
+    <pubDate>Sun, 27 Dec 2026 17:28:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282770</link>
+    <guid isPermaLink="false">CAS-0282770</guid>
+    <pubDate>Sun, 27 Dec 2026 17:20:13 GMT</pubDate>
+    <category>Străzi</category>
+    <description>iluminatul stradal pe aceasta strada, Aleea Tornadei, nu funcționează. Exista stalpi de lumina, dar sunt opriti pe toată strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282769</link>
     <guid isPermaLink="false">CAS-0282769</guid>
@@ -212,12 +228,14 @@ Răspuns: Conducatorul autoturismului reclamat a fost sanctionat contraventional
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282747</link>
     <guid isPermaLink="false">CAS-0282747</guid>
     <pubDate>Sun, 27 Dec 2026 13:44:50 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Pe Strada prevederii 21, sunt mașinile parcare pe trotuar , nu poți merge pe trotuar</description>
+    <description>Pe Strada prevederii 21, sunt mașinile parcare pe trotuar , nu poți merge pe trotuar
+
+Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,AU FOST EFECTUATE PLANSE FOTO IN VEDEREA SANCTIONARII CONDUCATORILOR AUTO.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -569,29 +587,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <description>mașina parcată neregulamentar pe strada plutonier maj.Marin Pazon nr.43 are nr de telefon am sunat dar văd că nu au venit blochează doua garaje vă rog să mă anunțați, mulțumesc
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282711</link>
-    <guid isPermaLink="false">CAS-0282711</guid>
-    <pubDate>Sun, 27 Dec 2026 08:22:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aceeasi masina in scara blocului
-
-Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282710</link>
-    <guid isPermaLink="false">CAS-0282710</guid>
-    <pubDate>Sun, 27 Dec 2026 08:18:58 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Bună ziua,
-Sesizarea Dvs. a fost preluată și verificată la ora 12:27 ,aspectele sesizate se confirmă,a fost urmată procedura legală care se impune,urmând să fie aplicată sancțiune contravențională conducătorului autoturismului.
-
-O zi bună!</description>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282770</link>
+    <guid isPermaLink="false">CAS-0282770</guid>
+    <pubDate>Sun, 27 Dec 2026 17:20:13 GMT</pubDate>
+    <category>Străzi</category>
+    <description>iluminatul stradal pe aceasta strada, Aleea Tornadei, nu funcționează. Exista stalpi de lumina, dar sunt opriti pe toată strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282768</link>
     <guid isPermaLink="false">CAS-0282768</guid>
@@ -22,12 +30,14 @@
     <description>iluminatul nu funcționează in acest loc de joaca si nici pe trotuarul paralel cu acesta. Exista stalpii de la lumina, dar nu sunt porniti seara</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282747</link>
     <guid isPermaLink="false">CAS-0282747</guid>
     <pubDate>Sun, 27 Dec 2026 13:44:50 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Pe Strada prevederii 21, sunt mașinile parcare pe trotuar , nu poți merge pe trotuar</description>
+    <description>Pe Strada prevederii 21, sunt mașinile parcare pe trotuar , nu poți merge pe trotuar
+
+Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,AU FOST EFECTUATE PLANSE FOTO IN VEDEREA SANCTIONARII CONDUCATORILOR AUTO.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
@@ -586,18 +596,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
     <pubDate>Tue, 15 Dec 2026 16:39:13 GMT</pubDate>
     <category>Altele</category>
     <description>La intersectia strazii Mizil cu Aleea Mizil chiar in dreptul trecerii de piwtoni este un capac de canal spart al unui operator de comunicatii sau Netcity.Trimite-ti sesizarea catre cei in drept sa o rezolve.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280870</link>
-    <guid isPermaLink="false">CAS-0280870</guid>
-    <pubDate>Tue, 15 Dec 2026 16:38:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 21:23 Verificare sesizare infocet nr 467832/15.12.2026 din al Mizil nr 6 unde se reclama ca auto cu nr.IF09YMZ nu detine autorizatie de parcare nenominala, in momentul verificarilor 
-auto in cauza nu a mai fost identificat in locatia reclamata, locul de parcare fiind eliberat.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
