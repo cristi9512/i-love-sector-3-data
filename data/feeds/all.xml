@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282769</link>
+    <guid isPermaLink="false">CAS-0282769</guid>
+    <pubDate>Sun, 27 Dec 2026 17:08:48 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282768</link>
+    <guid isPermaLink="false">CAS-0282768</guid>
+    <pubDate>Sun, 27 Dec 2026 17:07:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282767</link>
     <guid isPermaLink="false">CAS-0282767</guid>
@@ -48,12 +64,14 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUNEAVOASTRA,ORELE 18.45,AUTO LA CAR
     <description>Iluminatul public nu funcționează pe strada de peste o luna. Va rugam sa rezolvați cu prioritate acest lucru</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282762</link>
     <guid isPermaLink="false">CAS-0282762</guid>
     <pubDate>Sun, 27 Dec 2026 15:41:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul A........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: LA MOMENTUL VERIFICARILOR EFECTUATE AUTOTURISMUL RECLAMAT ,NU SE MAI AFLA IN LOCATIE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -574,26 +592,6 @@ Răspuns: Bună ziua,
 Sesizarea Dvs. a fost preluată și verificată la ora 12:27 ,aspectele sesizate se confirmă,a fost urmată procedura legală care se impune,urmând să fie aplicată sancțiune contravențională conducătorului autoturismului.
 
 O zi bună!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282709</link>
-    <guid isPermaLink="false">CAS-0282709</guid>
-    <pubDate>Sun, 27 Dec 2026 07:56:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trasaj pentru oprirea/stationarea interzisa. Fix la limita parcarii moto care este in panta, fiind nevoit sa imping 200 de kg la deal ca sa ies din parcare neavand marsarrier la motocicleta. nr auto B 921 SXP
-
-Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282708</link>
-    <guid isPermaLink="false">CAS-0282708</guid>
-    <pubDate>Sun, 27 Dec 2026 07:39:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe strada Marin Pazon,  la numărul 42A, un vehicul parcat îmi blochează calea de acces auto. Nu a lăsat  niciun numar de telefon. Va rog sa ma ajutați.
-
-Răspuns: Au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>

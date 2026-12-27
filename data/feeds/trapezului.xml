@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282768</link>
+    <guid isPermaLink="false">CAS-0282768</guid>
+    <pubDate>Sun, 27 Dec 2026 17:07:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282767</link>
     <guid isPermaLink="false">CAS-0282767</guid>
@@ -590,16 +598,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A F
 Răspuns: 21:23 Verificare sesizare infocet nr 467832/15.12.2026 din al Mizil nr 6 unde se reclama ca auto cu nr.IF09YMZ nu detine autorizatie de parcare nenominala, in momentul verificarilor 
 auto in cauza nu a mai fost identificat in locatia reclamata, locul de parcare fiind eliberat.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280858</link>
-    <guid isPermaLink="false">CAS-0280858</guid>
-    <pubDate>Tue, 15 Dec 2026 15:52:04 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>masina abandonata pe un loc nenominal
-
-Răspuns: Trimis raspuns La data de 17.12.2026, ora 01:00, vehiculul a fost ridicat și transportat la locul de depozitare vehicule ridicate de pe domeniul public. </description>
   </item>
 </channel>
 </rss>
