@@ -17561,3 +17561,6 @@
 {"at":"2026-12-27T10:01:09.809Z","ticket":"CAS-0282714","field":"status","from":"O","to":"C"}
 {"at":"2026-12-27T10:01:09.809Z","ticket":"CAS-0282714","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-27T10:01:09.809Z","ticket":"CAS-0282714","field":"reply","from":"","to":"Nespecificat Registratura Așa cum am discutat telefonic, ați întocmit în mod eronat sesizarea de mai sus. Sesizare închisă , o zi bună."}
+{"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282720","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282722","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282721","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
