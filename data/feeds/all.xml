@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282801</link>
+    <guid isPermaLink="false">CAS-0282801</guid>
+    <pubDate>Sun, 27 Dec 2026 21:29:05 GMT</pubDate>
+    <category>Altele</category>
+    <description>Începând cu data de 25.12.2026 si pana in seara de azi 27.12.2026, iluminatul public pe strada Drm. Lunca Tarnavei nu mai funcționează. Locuiesc la nr. 37A si pe toată strada este bezna, nu am ce poză sa va trimit pentru ca nu se vede nimic. Va rugam aprindeți iluminatul public pe strada, cu mulțumiri!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282800</link>
+    <guid isPermaLink="false">CAS-0282800</guid>
+    <pubDate>Sun, 27 Dec 2026 21:26:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul X........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282799</link>
     <guid isPermaLink="false">CAS-0282799</guid>
@@ -172,12 +188,14 @@ Multumesc</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282783</link>
     <guid isPermaLink="false">CAS-0282783</guid>
     <pubDate>Sun, 27 Dec 2026 19:23:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea</description>
+    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea
+
+Răspuns: ASPECTELE SESIZATE SE CONFIRMA , A FOST APLICATA O INSTIINTARE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
@@ -581,26 +599,6 @@ Va multumesc,
 Buburuz Elena-Mihaela
 tel 0722287843
 Email: mihaelabuburuz@yahoo.com</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282741</link>
-    <guid isPermaLink="false">CAS-0282741</guid>
-    <pubDate>Sun, 27 Dec 2026 12:33:03 GMT</pubDate>
-    <category>Altele</category>
-    <description>Vandalizare fațadă bloc U6, sc A, Rășinari nr 1.
-În interval 24-26 decembrie a fost vandalizată fațada laterală a blocului, cea dinspre blocul U2, prin desenarea cu spray.
-Vă rog să verificați pe camerele de supraveghere din zonă dacă se pot depista autorii. Vă mulțumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282740</link>
-    <guid isPermaLink="false">CAS-0282740</guid>
-    <pubDate>Sun, 27 Dec 2026 12:30:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar, blocheaza coborarea de pe trotuar
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
