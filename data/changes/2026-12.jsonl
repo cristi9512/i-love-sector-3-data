@@ -17564,3 +17564,6 @@
 {"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282720","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282722","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-27T10:15:48.052Z","ticket":"CAS-0282721","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-27T10:31:02.786Z","ticket":"CAS-0282715","field":"status","from":"O","to":"C"}
+{"at":"2026-12-27T10:31:02.786Z","ticket":"CAS-0282715","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-27T10:31:02.786Z","ticket":"CAS-0282715","field":"reply","from":"","to":"Nespecificat Registratura Auto a parasit locatia."}

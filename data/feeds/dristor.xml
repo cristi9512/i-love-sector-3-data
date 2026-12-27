@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282728</link>
+    <guid isPermaLink="false">CAS-0282728</guid>
+    <pubDate>Sun, 27 Dec 2026 10:23:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282700</link>
     <guid isPermaLink="false">CAS-0282700</guid>
@@ -654,14 +662,6 @@ Va recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmat
     <description>Mașina parcata pe trotuar. Ar fi ideal sa puneți stâlpișori
 
 Răspuns: SESIZAREA NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281747</link>
-    <guid isPermaLink="false">CAS-0281747</guid>
-    <pubDate>Sat, 19 Dec 2026 13:30:20 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Masina cu nr B-51-CXV abandonata pe carosabil. Roata sparta. Masina este aici de 3 luni</description>
   </item>
 </channel>
 </rss>

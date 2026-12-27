@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282726</link>
+    <guid isPermaLink="false">CAS-0282726</guid>
+    <pubDate>Sun, 27 Dec 2026 10:17:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Spații verzi · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282693</link>
     <guid isPermaLink="false">CAS-0282693</guid>
@@ -632,18 +640,6 @@ Răspuns: BUNA SEARA, AUTOTURISMUL RECLAMAT A PARASIT LOCATIA INDICATA ,</descri
     <pubDate>Fri, 18 Dec 2026 18:18:19 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>mașini parcate pe trotuar, pietonii circulă cu dificultate pe trotuar. ce caută mașinile pe trotuar dacă nu sunt parcări amenajate și de ce nu se aplică amenzi?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281564</link>
-    <guid isPermaLink="false">CAS-0281564</guid>
-    <pubDate>Fri, 18 Dec 2026 14:43:25 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite (fotografia atasata sesizarii) detine autorizatie de parcare nenominala pentru zona A-7.
-Va recomandam, ca pe viitor, sa verificati cu mai multa atentie numarul de inmatriculare al autovehiculelor asupra carora doriti sa intervenim, in caz contrar vor fi dispuse masuri sanctionare cf.Lg.61/1991, pentru alarmarea nejustificata a organelor de ordine publica.</description>
   </item>
 </channel>
 </rss>
