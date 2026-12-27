@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282714</link>
+    <guid isPermaLink="false">CAS-0282714</guid>
+    <pubDate>Sun, 27 Dec 2026 09:22:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 19.01.2027 18:00.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282713</link>
+    <guid isPermaLink="false">CAS-0282713</guid>
+    <pubDate>Sun, 27 Dec 2026 09:18:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Vă aduc la cunoștință o situație care afectează în mod direct desfășurarea normală și în condiții de siguranță a circulației pe strada Spiești,numarul 54,sector 3. După cum se poate observa și în fotografiile atașate, mai multe autovehicule sunt parcate pe carosabil, pe o porțiune de drum cu lățime redusă, ocupând o parte semnificativă din spațiul destinat circulației. Din cauza acestor autovehicule, circulația devine extrem de dificilă, în special pentru autovehiculele cu gabarit mai mare, care nu pot tranzita în condiții normale această porțiune de drum. De asemenea, efectuarea manevrelor de întoarcere este practic imposibilă, iar accesul și deplasarea vehiculelor sunt serios îngreunate. Vă rog să tratați această sesizare cu seriozitate și să dispuneți verificările necesare, întrucât situația prezentată nu reprezintă doar un disconfort pentru conducătorii auto, ci o problemă reală privind utilizarea normală și în siguranță a drumului public. Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282712</link>
     <guid isPermaLink="false">CAS-0282712</guid>
@@ -585,22 +601,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <description>buna ziua, este a doua oara cand fac sesizare pt aceasta masina, este parcata neregulamentar, este fix pe mijlocul strazii parcata, locatia se afla in spatele blocului F11C care are intrarea din str Foisorului nr 16, va multumim!
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,AU FOST EFECTUATE PLANSE FOTO IN VEDEREA IDENTIFICARII SI SANCTIONARII CONDUCATORILOR AUTO</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282654</link>
-    <guid isPermaLink="false">CAS-0282654</guid>
-    <pubDate>Sat, 26 Dec 2026 11:28:04 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapa</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282653</link>
-    <guid isPermaLink="false">CAS-0282653</guid>
-    <pubDate>Sat, 26 Dec 2026 11:24:02 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Muna ziua am fost blocat in parcare de DB21TOF TELEFON e in poza am sunat de mai multe ori si mi a inchis de mai multe ori, de altfel nu achitat plata orara iar locuri libere nenominale exista libere</description>
   </item>
 </channel>
 </rss>
