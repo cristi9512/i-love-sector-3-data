@@ -17905,3 +17905,5 @@
 {"at":"2026-12-27T18:31:00.777Z","ticket":"CAS-0282773","field":"status","from":"O","to":"C"}
 {"at":"2026-12-27T18:31:00.777Z","ticket":"CAS-0282773","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-27T18:31:00.777Z","ticket":"CAS-0282773","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUNEAVOASTRA,ORELE 20.21 ,AUTO LA CARE FACETI REFERIRE FIIND IDENTIFICAT IN LOCATIE.AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ ,CONF.346/2022."}
+{"at":"2026-12-27T18:45:49.310Z","ticket":"CAS-0282778","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-27T18:45:49.310Z","ticket":"CAS-0282777","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
