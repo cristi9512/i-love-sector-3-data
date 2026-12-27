@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282711</link>
+    <guid isPermaLink="false">CAS-0282711</guid>
+    <pubDate>Sun, 27 Dec 2026 08:22:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceeasi masina in scara blocului</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282701</link>
     <guid isPermaLink="false">CAS-0282701</guid>
@@ -579,16 +587,6 @@ Răspuns: Documentul a fost transferat automat la instanta DGITL (651208/22.12.2
     <category>Străzi</category>
     <description>Soferul masinii cu numarul B177AKT a intrat pe contrasens pe Aleea Lunca Muresului in dreptul numarulu 5-7 L-am atentionat si mi-a spus ca el nu ocoleste ca trebuie sa ajunga in capatul strazii si a demarat in tromba ca sa nu am timp sa ii fac poza. 
 Va rog respectuos sa il sanctionati contraventional pentru intrarea si circulatia pe contrasens.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282212</link>
-    <guid isPermaLink="false">CAS-0282212</guid>
-    <pubDate>Tue, 22 Dec 2026 08:57:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
 </channel>
 </rss>
