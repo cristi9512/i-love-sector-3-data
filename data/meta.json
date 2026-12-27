@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-27T14:30:58.449Z",
-  "lastChange": "2026-12-27T14:30:58.449Z",
+  "lastRun": "2026-12-27T14:45:47.024Z",
+  "lastChange": "2026-12-27T14:45:47.024Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1974,
-    "added": 2,
-    "updated": 0,
+    "fetched": 2008,
+    "added": 4,
+    "updated": 3,
     "removed": 0,
-    "changes": 0
+    "changes": 7
   },
   "totals": {
-    "incidents": 53304,
-    "open": 1359,
+    "incidents": 53308,
+    "open": 1361,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-27T14:30:58.449Z",
+    "asOf": "2026-12-27T14:45:47.024Z",
     "days": 30,
-    "open": 1359,
+    "open": 1361,
     "total": 215,
     "byCategory": {
       "2": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 32,
+        "open": 33,
         "n": 0
       },
       "17": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 14,
+        "open": 15,
         "n": 4
       },
       "20": {

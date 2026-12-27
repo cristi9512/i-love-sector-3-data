@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282755</link>
+    <guid isPermaLink="false">CAS-0282755</guid>
+    <pubDate>Sun, 27 Dec 2026 14:39:54 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto cu numarul de inmatriculare CL 86 BUS incurca circulatia pe strada, masinile nu mai pot trece una pe langa alta, trebuie sa treaca pe rand din cauza lui si a celorlalti parcati pe coltul strazii.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282754</link>
+    <guid isPermaLink="false">CAS-0282754</guid>
+    <pubDate>Sun, 27 Dec 2026 14:37:07 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Auto cu numarul GR 76 YMA este abandonat in acel loc de cel putin 6 luni, auto n-a fost mutat niciodata la spalarea lunara a strazii.</description>
+  </item>
+  <item>
     <title>Taxe şi impozite · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282742</link>
     <guid isPermaLink="false">CAS-0282742</guid>
@@ -605,25 +621,6 @@ Seara buna!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: BUNA SEARA,AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLCATE MASURILE LEGALE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281973</link>
-    <guid isPermaLink="false">CAS-0281973</guid>
-    <pubDate>Sun, 20 Dec 2026 18:04:08 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentară în dreptul recent instalatelor semne de oprire interzisă 
-Aleea Fizicienilor 6-11
-
-Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serviciului de Circulatie pe Drumurile Publice au luat la cunostinta despre aspectele prezentate in cauza facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile O.U.G 195 / 2002 r privind circulatia pe drumurile publice.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281934</link>
-    <guid isPermaLink="false">CAS-0281934</guid>
-    <pubDate>Sun, 20 Dec 2026 14:50:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocat trotuar</description>
   </item>
 </channel>
 </rss>
