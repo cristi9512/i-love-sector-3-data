@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282705</link>
+    <guid isPermaLink="false">CAS-0282705</guid>
+    <pubDate>Sun, 27 Dec 2026 06:51:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282702</link>
     <guid isPermaLink="false">CAS-0282702</guid>
@@ -624,18 +632,6 @@ Răspuns: LOCATIA A FOST VERIFICATA SI MONITORIZATA PENTRU PREVENIREA FAPTELOR M
 Vă rog să instalați niște stâlpișori pentru a descuraja blocarea accesului pietonal dar si auto spre garaj.
 
 Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282144</link>
-    <guid isPermaLink="false">CAS-0282144</guid>
-    <pubDate>Mon, 21 Dec 2026 17:57:35 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara, 
-Este un om al strazii aici ce de altfel se si drogheaza. Nu as fi trimis daca nu as fi vrezut ca este o problema reala.
-Multumesc pt ajutorul dvs.
-
-Răspuns: PERSOANA LA CARE SE FACE REFERIRE NU ESTE IN ZONA INDICATA.</description>
   </item>
 </channel>
 </rss>

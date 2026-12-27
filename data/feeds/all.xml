@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282705</link>
+    <guid isPermaLink="false">CAS-0282705</guid>
+    <pubDate>Sun, 27 Dec 2026 06:51:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza strada</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282704</link>
     <guid isPermaLink="false">CAS-0282704</guid>
@@ -585,14 +593,6 @@ Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,AU
     <description>parcare neregulamentara trotuar B321 MAN
 
 Răspuns: Auto a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282645</link>
-    <guid isPermaLink="false">CAS-0282645</guid>
-    <pubDate>Sat, 26 Dec 2026 10:47:12 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>multumim ps3 ca ne da ocazia sa mai exersam mersul piticului pe trotuarele pe care le face!</description>
   </item>
 </channel>
 </rss>
