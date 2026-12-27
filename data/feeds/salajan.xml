@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282704</link>
+    <guid isPermaLink="false">CAS-0282704</guid>
+    <pubDate>Sun, 27 Dec 2026 04:31:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282688</link>
     <guid isPermaLink="false">CAS-0282688</guid>
@@ -600,16 +608,6 @@ Răspuns: VERIFICARE,CONSTATARE,AUTO A PARASIT LOCATIA.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 12.05 constatându-se faptul că autoturismul la care faceți referire nu se mai află în locație. Pe locul evidențiat în planșele foto atașate sesizării - nominal nr.10 din bateria 2014_4 sistematizată în str. Miniș nr.10 - era parcat un alt autoturism ce deține autorizație valabilă pentru acel loc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282354</link>
-    <guid isPermaLink="false">CAS-0282354</guid>
-    <pubDate>Wed, 23 Dec 2026 06:13:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate recurent pe carosabil. Nu este loc de parcare. blocheaza trotuarul.
-
-Răspuns: au fost aplicate trei instiintari informative </description>
   </item>
 </channel>
 </rss>
