@@ -17919,3 +17919,6 @@
 {"at":"2026-12-27T19:15:52.349Z","ticket":"CAS-0282776","field":"status","from":"O","to":"C"}
 {"at":"2026-12-27T19:15:52.349Z","ticket":"CAS-0282776","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-27T19:15:52.349Z","ticket":"CAS-0282776","field":"reply","from":"","to":"Nespecificat Registratura ASPECTELE SESIZATE SE CONFIRMĂ. LA FAȚA LOCULUI A FOST ÎNTOCMITĂ DOCUMENTAȚIA ÎN VEDEREA SANCȚIONĂRII."}
+{"at":"2026-12-27T19:31:03.529Z","ticket":"CAS-0282766","field":"status","from":"O","to":"C"}
+{"at":"2026-12-27T19:31:03.529Z","ticket":"CAS-0282766","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-27T19:31:03.529Z","ticket":"CAS-0282766","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARILOR IN LOCATIE,AUTO A PARASIT LOCATIA"}
