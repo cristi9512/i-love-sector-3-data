@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282763</link>
+    <guid isPermaLink="false">CAS-0282763</guid>
+    <pubDate>Sun, 27 Dec 2026 15:43:49 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Iluminatul public nu funcționează pe strada de peste o luna. Va rugam sa rezolvați cu prioritate acest lucru</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282760</link>
     <guid isPermaLink="false">CAS-0282760</guid>
@@ -592,18 +600,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <pubDate>Wed, 23 Dec 2026 12:50:15 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto cu nr. B828GGG parcat in dreptul semnului de &quot;oprire interzisa&quot;</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282412</link>
-    <guid isPermaLink="false">CAS-0282412</guid>
-    <pubDate>Wed, 23 Dec 2026 11:18:07 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>iar betarde si bubuituri.
-va rog, faceti ce puteti si prindeti ratatii astia care dau cu petarde
-
-Răspuns: 13:21 Verificare sesizare infocet nr 478195/23.12.2026 pe str Ticus nr 3 unde se reclama ca se da cu petarde. In momentul verificarilor orele 13:24, nu au fost depistate persoane suspecte care sa faca o
-biectul sesizarii.</description>
   </item>
 </channel>
 </rss>
