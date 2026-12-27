@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282732</link>
+    <guid isPermaLink="false">CAS-0282732</guid>
+    <pubDate>Sun, 27 Dec 2026 11:35:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>A trecut și Crăciunul în 2026 și aceeași mașină e tot acolo … Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 517 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!................................</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282721</link>
     <guid isPermaLink="false">CAS-0282721</guid>
     <pubDate>Sun, 27 Dec 2026 09:59:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentară alee pietonala</description>
+    <description>Stationare neregulamentară alee pietonala
+
+Răspuns: Auto a parasit locatia.</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
@@ -573,16 +583,6 @@ Răspuns: Au fost luate masurile legale conform RAOUG195/2002</description>
     <description>Autovehiculul cu numarul 8........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 12.55 autovehiculul la care faceți referire fiind depistat în locație parcat pe un alt loc de parcare, însă nominal. Locul de parcare evidențiat prin planșa foto - nenominal nr.31 din bateria 530_1 - era liber.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282191</link>
-    <guid isPermaLink="false">CAS-0282191</guid>
-    <pubDate>Tue, 22 Dec 2026 07:13:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 10.25 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCGMB 124/2008.</description>
   </item>
 </channel>
 </rss>

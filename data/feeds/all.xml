@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282732</link>
+    <guid isPermaLink="false">CAS-0282732</guid>
+    <pubDate>Sun, 27 Dec 2026 11:35:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>A trecut și Crăciunul în 2026 și aceeași mașină e tot acolo … Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 517 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!................................</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282731</link>
     <guid isPermaLink="false">CAS-0282731</guid>
@@ -117,12 +125,14 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AUTO LA CARE FACETI REFERIRE A FO
     <description>Aceasta masina e abandonata de minim 4 luni.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282721</link>
     <guid isPermaLink="false">CAS-0282721</guid>
     <pubDate>Sun, 27 Dec 2026 09:59:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentară alee pietonala</description>
+    <description>Stationare neregulamentară alee pietonala
+
+Răspuns: Auto a parasit locatia.</description>
   </item>
   <item>
     <title>Mașini abandonate · În lucru · Vitan</title>
@@ -210,12 +220,14 @@ Răspuns: Au fost aplicate masurile legale.</description>
 Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282711</link>
     <guid isPermaLink="false">CAS-0282711</guid>
     <pubDate>Sun, 27 Dec 2026 08:22:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Aceeasi masina in scara blocului</description>
+    <description>Aceeasi masina in scara blocului
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -604,16 +616,6 @@ Răspuns: AUTO A PARASIT LOCATIA</description>
     <pubDate>Sat, 26 Dec 2026 14:50:03 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Lipsa trotuar pe drumul Lunca priporului</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282672</link>
-    <guid isPermaLink="false">CAS-0282672</guid>
-    <pubDate>Sat, 26 Dec 2026 14:49:02 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
