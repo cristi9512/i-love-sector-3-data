@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282927</link>
+    <guid isPermaLink="false">CAS-0282927</guid>
+    <pubDate>Mon, 28 Dec 2026 19:43:58 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare subterana decebal, etaj -1 loc 283 (imediat dupa dispecerat pe partea dreapta spre piata muncii)
+A parcat pe 2 locuri nesimtitul asta. Va rog sa ii ridicati masina si amenda maxima!
+Tot el a mai parcat in halul asta in vara</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282926</link>
+    <guid isPermaLink="false">CAS-0282926</guid>
+    <pubDate>Mon, 28 Dec 2026 19:34:32 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Bună ziua,
+
+Prin prezenta, doresc să solicit retragerea tuturor sesizărilor formulate anterior cu privire la situația de la blocul Parkview Titan.
+
+Menționez că transmiterea mai multor sesizări a fost cauzată de o eroare (bug) a aplicației. Inițial, după transmiterea cererilor, acestea nu apărea ca fiind trimisa, motiv pentru care am încercat să le transmit din nou. Ulterior, după câteva minute, toate sesizările au apărut înregistrate.
+
+De asemenea, precizez că sesizările au fost formulate într-un context de tensiune și pe fondul unei comunicări mai puțin constructive cu ceilalți vecini. După ce am reevaluat situația, am ajuns la concluzia că nu doresc continuarea demersurilor și nici escaladarea acestui conflict.
+
+Totodată, doresc să clarific faptul că aspectele menționate în sesizările respective nu mai reflectă situația reală: există extinctoare, instalația de stingere a incendiilor este funcțională, iar problema referitoare la conducta fisurată a fost remediată.
+
+Prin urmare, vă rog să luați act de retragerea tuturor sesizărilor menționate în adresa nr. 476983/28.12.2026, respectiv nr. 476984, 476985, 476987, 476990 și 476991/2026, și să dispuneți închiderea acestora.
+
+Vă mulțumesc pentru înțelegere și îmi cer scuze pentru eventualele inconveniente create.
+
+Cu stimă,</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282925</link>
     <guid isPermaLink="false">CAS-0282925</guid>
@@ -553,26 +585,6 @@ Vă mulțumesc!</description>
     <category>Stationare neregulamentara</category>
     <description>Dublu sens
 Noi pe unde trecem?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282867</link>
-    <guid isPermaLink="false">CAS-0282867</guid>
-    <pubDate>Mon, 28 Dec 2026 14:11:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: bună seara,
-am luat măsurile legale cu privire la autoturimul reclamat.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282866</link>
-    <guid isPermaLink="false">CAS-0282866</guid>
-    <pubDate>Mon, 28 Dec 2026 14:06:18 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parchează fix în fața parcării subterane. Toți cei care plătesc parcarea subterană sunt idioti și doar ei 3 sunt deștepți?
-Rog identificarea și amendarea șoferilor!</description>
   </item>
 </channel>
 </rss>

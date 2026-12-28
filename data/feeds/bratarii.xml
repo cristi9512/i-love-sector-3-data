@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282926</link>
+    <guid isPermaLink="false">CAS-0282926</guid>
+    <pubDate>Mon, 28 Dec 2026 19:34:32 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>Bună ziua,
+
+Prin prezenta, doresc să solicit retragerea tuturor sesizărilor formulate anterior cu privire la situația de la blocul Parkview Titan.
+
+Menționez că transmiterea mai multor sesizări a fost cauzată de o eroare (bug) a aplicației. Inițial, după transmiterea cererilor, acestea nu apărea ca fiind trimisa, motiv pentru care am încercat să le transmit din nou. Ulterior, după câteva minute, toate sesizările au apărut înregistrate.
+
+De asemenea, precizez că sesizările au fost formulate într-un context de tensiune și pe fondul unei comunicări mai puțin constructive cu ceilalți vecini. După ce am reevaluat situația, am ajuns la concluzia că nu doresc continuarea demersurilor și nici escaladarea acestui conflict.
+
+Totodată, doresc să clarific faptul că aspectele menționate în sesizările respective nu mai reflectă situația reală: există extinctoare, instalația de stingere a incendiilor este funcțională, iar problema referitoare la conducta fisurată a fost remediată.
+
+Prin urmare, vă rog să luați act de retragerea tuturor sesizărilor menționate în adresa nr. 476983/28.12.2026, respectiv nr. 476984, 476985, 476987, 476990 și 476991/2026, și să dispuneți închiderea acestora.
+
+Vă mulțumesc pentru înțelegere și îmi cer scuze pentru eventualele inconveniente create.
+
+Cu stimă,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282855</link>
     <guid isPermaLink="false">CAS-0282855</guid>
@@ -699,16 +721,6 @@ Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. Va rugam 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Petentul reclama autoturisme stationate neregulamentar , care incurca traficul rutier in zona respectiva. Acesta precizeaza ca la anumite intervale de timp accesul se face foarte greu , uneori chiar fiind imposibil. A fost indrumat sa revina cu sesizare cand este necesar , catre Politia Locala Servicul Circulatie pe Drumurile Publice. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0277740</link>
-    <guid isPermaLink="false">CAS-0277740</guid>
-    <pubDate>Mon, 30 Nov 2026 20:29:52 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>a parcat pe locul de reședință Nr. 10  fără să lase nr. de telefon pentru a putea fi contactat. A trebuit să parchez pe locuri cu plata. A trecut o oră și proprietarul nu a apărut.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
