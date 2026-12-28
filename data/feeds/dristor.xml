@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282875</link>
+    <guid isPermaLink="false">CAS-0282875</guid>
+    <pubDate>Mon, 28 Dec 2026 14:23:04 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>sunt spatii de parcare create dar nu sunt amenajate, inclusiv o masina abandonata din ce pare langa pubele. Pubelele de gunoi trebuiesc date mai in stanga spre coltul strazii si trasate noi locuri de parcare deoarece spatiu este</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282873</link>
+    <guid isPermaLink="false">CAS-0282873</guid>
+    <pubDate>Mon, 28 Dec 2026 14:20:45 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe trotuar de-a lungul blocului inclusiv o toyota galbena in fata croitoriei. Va rog sa montati stalpisori sau sa treaca masina de politie. Trebuie sa ies cu caruciorul impreuna cu bebelusul in strada deoarece altii nu au bun simt.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282857</link>
     <guid isPermaLink="false">CAS-0282857</guid>
@@ -625,34 +641,6 @@ State Ioan-Ovidiu</description>
 Răspuns: Bună ziua,
 Sesizarea Dvs. a fost verificată la ora 12:40,autoturismul la care faceți referire nu a fost gasit in locația indicată
 O zi bună!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282040</link>
-    <guid isPermaLink="false">CAS-0282040</guid>
-    <pubDate>Mon, 21 Dec 2026 09:32:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate pe trotuar
-
-Răspuns: reveniti cu planse foto </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281992</link>
-    <guid isPermaLink="false">CAS-0281992</guid>
-    <pubDate>Sun, 20 Dec 2026 20:58:26 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>În jurul easyboxului de pe strada Laborator 14 este mereu gunoi. Nu știu dacă este problema blocului de lângă sau a primăriei dar vă rog să luați măsurile necesare în vederea curățării spațiului. Nu e normal să arate așa.
-
-Mulțumesc, 
-Ionela Matei
-
-Răspuns: Trimis raspuns Bună ziua,
-Vă aducem la cunoştinţă faptul că aspectele prezentate au fost transmise echipelor operaționale din teren pentru identificarea şi remedierea aspectelor sesizate, în sensul soluționării acestora.
-
-Cu deosebită consideratie,
-Direcţia Generală de Salubritate Sector 3
- </description>
   </item>
 </channel>
 </rss>
