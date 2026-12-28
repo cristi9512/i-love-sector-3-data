@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282813</link>
+    <guid isPermaLink="false">CAS-0282813</guid>
+    <pubDate>Mon, 28 Dec 2026 08:06:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trottuar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282791</link>
     <guid isPermaLink="false">CAS-0282791</guid>
@@ -649,20 +657,6 @@ Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circu
     <description>Buna ziua pe strada drumul murgului 5-8 s-au montat trotouare deoarece nu existau, se poate sa montati si de la bloc H1 si H2 pana in aceastea ? se reabiliteaza toata zona si daca nu se face acu cand sunt utilajele aici nu cred ca o sa se mai faca vreodata, este suficient 50 cm pe partea dreapta
 
 Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281841</link>
-    <guid isPermaLink="false">CAS-0281841</guid>
-    <pubDate>Sun, 20 Dec 2026 05:04:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Inteleg ca deranjez somnul de prin parcari dar va rog sa va faceti treaba macar si printre picaturi
-parcat de 2 zile total neregulamentar pe dale platite si de mine pe camil ressu 27 bloc N1 in dreptul scarii 2.
-inca aarept colegii dvs care mi au promis de acum 3 luni ca vin si amenajeaza locul cu banci, asa cum era inainte de santierul de reabilitare termica
-
-trimit si domnului primar, poate asa se intampla ceva
-
-Răspuns: Auto nu se mai afla in locatie</description>
   </item>
 </channel>
 </rss>
