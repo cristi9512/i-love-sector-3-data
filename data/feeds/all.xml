@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282810</link>
+    <guid isPermaLink="false">CAS-0282810</guid>
+    <pubDate>Mon, 28 Dec 2026 06:49:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masini parcate neregulamentar pe partea carosabila blocand accesul/iesirea masinilor 
+parcate in locurile cu plata. Nu se lasa nr de telefon in geam conform regulamentului de parcare in sectorul 3, blocheaza accesul spre scarile blocului G32 din strada Valea Buzaului nr. 8.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282809</link>
     <guid isPermaLink="false">CAS-0282809</guid>
@@ -17,12 +26,14 @@ Solicit verificarea situatiei din teren si dispunerea masurilor necesare, inclus
 Atasez poza din ziua de luni, data de 28.12.2026, ora 07:30.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282808</link>
     <guid isPermaLink="false">CAS-0282808</guid>
     <pubDate>Mon, 28 Dec 2026 05:47:41 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat si verificat sesizarea dumenavoastra. Aspectele reclamate se confirma. La fata locului s-a prezentat utilizatorul autoturismului in cauza . Acesta a fost sanctionat contraventional conform HCLS3 346/2022 M12. Locul de parcare a fost eliberat.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
@@ -595,20 +606,6 @@ Răspuns: LA MOMENTUL VERIFICARII ,MOTOSCUTERELE RECLAMATE NU SE MAI AFLA IN LOC
     <description>Personaje diverse care stau si urla ziua in parcul amenajat pentru caini.
 
 Răspuns: am preluat si verificat sesizarea dumneavoastra,orele 17.00,,din verificarile efectuate in locatia mentionata de dumneavoastra ,nu au fost gasite persoane care sa faca  obiectul sesizarii.va multumim.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282750</link>
-    <guid isPermaLink="false">CAS-0282750</guid>
-    <pubDate>Sun, 27 Dec 2026 14:06:14 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Prin prezenta, vă semnalez o situație repetitivă de încălcare a normelor rutiere și de degradare a domeniului public pe Strada Rotundă nr. 15. 
-Autoturismul marca Opel, de culoare verde închis, cu numărul de înmatriculare B 65 CSS, este urcat și staționat complet pe o zonă publică (insulă/scuar amenajat cu dale și placă de beton, delimitat cu borduri, fără destinație de parcare), exact peste capacul unui cămin de vizitare (canalizare/utilități), blocând accesul pietonilor și al echipelor de intervenție la infrastructura subterană.
-2. Distrugerea bordurilor și a pavajului domeniului public: Din cauza escaladării repetate a bordurilor de către autoturisme (în lipsa oricărei rampe de acces auto), bordurile au fost dislocate și deteriorate, iar pavajul din dale a început să se lase și să se distrugă sub greutatea mașinilor, producând pagube materiale domeniului public al Sectorului 3.
-3. Obstrucționarea vizibilității în zona curbei/intersecției: Prin poziționarea sa chiar în dreptul curbei și al aleii de acces, vehiculul reduce drastic vizibilitatea conducătorilor auto care ies de pe strada secundara sau circulă pe Strada Rotundă. 
-Deplasarea de urgență a unui echipaj al Poliției Locale Sector 3 la fața locului pentru constatarea contravențiilor (staționarea neregulamentară pe domeniul public / insulă de dirijare și în zona de vizibilitate redusă conform OUG nr. 195/2002 și regulamentelor locale privind protecția domeniului public), sancționarea conducătorului auto B 65 CSS.
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA O INSTIINTARE</description>
   </item>
 </channel>
 </rss>
