@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T08:15:49.400Z",
-  "lastChange": "2026-12-28T08:15:49.400Z",
+  "lastRun": "2026-12-28T08:31:10.868Z",
+  "lastChange": "2026-12-28T08:31:10.868Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2193,
+    "fetched": 2017,
     "added": 3,
-    "updated": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 53366,
-    "open": 1280,
+    "incidents": 53369,
+    "open": 1283,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T08:15:49.400Z",
+    "asOf": "2026-12-28T08:31:10.868Z",
     "days": 30,
-    "open": 1280,
+    "open": 1283,
     "total": 217,
     "byCategory": {
       "2": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 105,
+        "open": 106,
         "n": 9
       },
       "5": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 138,
+        "open": 139,
         "n": 14
       },
       "10": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 22,
+        "open": 23,
         "n": 2
       },
       "21": {

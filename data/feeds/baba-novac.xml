@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282817</link>
+    <guid isPermaLink="false">CAS-0282817</guid>
+    <pubDate>Mon, 28 Dec 2026 08:27:29 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Este un munte de crengi taiate depizitate pe spatiul verde de onluna de zile…</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282790</link>
     <guid isPermaLink="false">CAS-0282790</guid>
@@ -617,16 +625,6 @@ Răspuns: au fost aplicate trei instiintari informative </description>
     <description>Auto parcat pe trotuar
 
 Răspuns: AM APLICAT MASURIELE LEGALE </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282349</link>
-    <guid isPermaLink="false">CAS-0282349</guid>
-    <pubDate>Wed, 23 Dec 2026 04:54:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe zona hasurata, blocheaza vizibilitatea
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
