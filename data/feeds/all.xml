@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282863</link>
+    <guid isPermaLink="false">CAS-0282863</guid>
+    <pubDate>Mon, 28 Dec 2026 13:57:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282862</link>
+    <guid isPermaLink="false">CAS-0282862</guid>
+    <pubDate>Mon, 28 Dec 2026 13:48:15 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Acest teren este insalubru de ani de zile
+Se poate efectua o verificare și sesizare a proprietarului sau dacă este în subordinea primăriei amenajarea unui spațiu verde pentru copii</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282861</link>
     <guid isPermaLink="false">CAS-0282861</guid>
@@ -47,12 +64,14 @@ Multumesc anticipat!</description>
     <description>Sesizez o mașină albastra posibil abandonată, este foarte izinita de frunze, roti dezumflate și pe Aida apare ca Vehicul fără RCA activ.....</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282856</link>
     <guid isPermaLink="false">CAS-0282856</guid>
     <pubDate>Mon, 28 Dec 2026 13:02:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
@@ -583,26 +602,6 @@ Str.Burnitei și lista poate continua!!!!</description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282803</link>
-    <guid isPermaLink="false">CAS-0282803</guid>
-    <pubDate>Sun, 27 Dec 2026 23:13:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara! Mașina parcată ilegal pe trotuar, încurcă accesul în parcarea nominală și intrarea pe alee
-
-Răspuns: ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA O INSTIINTARE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282802</link>
-    <guid isPermaLink="false">CAS-0282802</guid>
-    <pubDate>Sun, 27 Dec 2026 21:57:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 00.20 autoturismul la care faceți referire fiind identificat parcat pe un loc de parcare nenominal din zona B-12, bateria 1034 sistematizată în str. Prisaca Dornei nr.2, fără a deține autorizație valabilă și fără a fi achitat tariful orar aferent. Autoturismul are deja aplicată pe parbriz o înștiințare din 27.12.2026, în acest moment nemaifiind necesare alte măsuri administrative. Utilizatorul autoturismului va fi identificat și sancționat contravențional conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>

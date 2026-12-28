@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T13:45:51.643Z",
-  "lastChange": "2026-12-28T13:45:51.643Z",
+  "lastRun": "2026-12-28T14:01:31.398Z",
+  "lastChange": "2026-12-28T14:01:31.398Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1898,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2261,
+    "added": 2,
+    "updated": 7,
     "removed": 0,
-    "changes": 3
+    "changes": 21
   },
   "totals": {
-    "incidents": 53413,
-    "open": 1204,
+    "incidents": 53415,
+    "open": 1199,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T13:45:51.643Z",
+    "asOf": "2026-12-28T14:01:31.398Z",
     "days": 30,
-    "open": 1204,
+    "open": 1199,
     "total": 211,
     "byCategory": {
       "2": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 20,
+        "open": 21,
         "n": 2
       },
       "21": {
@@ -138,7 +138,7 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 17,
+        "open": 11,
         "n": 1
       },
       "27": {
