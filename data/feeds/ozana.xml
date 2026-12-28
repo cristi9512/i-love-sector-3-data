@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282920</link>
+    <guid isPermaLink="false">CAS-0282920</guid>
+    <pubDate>Mon, 28 Dec 2026 18:37:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282917</link>
     <guid isPermaLink="false">CAS-0282917</guid>
     <pubDate>Mon, 28 Dec 2026 18:14:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Locul de parcare nr. 44 din bateria 207_1 este ocupat abuziv de auto Volkswagen Golf, culoarea alb, nr de înmatriculare B913RIA. La numărul de telefon afișat în bord nu răspunde nimeni, chiar și după apeluri repetate în decurs de 30 de minute.</description>
+    <description>Locul de parcare nr. 44 din bateria 207_1 este ocupat abuziv de auto Volkswagen Golf, culoarea alb, nr de înmatriculare B913RIA. La numărul de telefon afișat în bord nu răspunde nimeni, chiar și după apeluri repetate în decurs de 30 de minute.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA REFERITOARE LA OCUPAREA ABUZIVA A LOCULUI DE PARCARE DE RESEDINTA NOMINAL. IN URMA DISCUTIEI TELEFONICE PURTATE CU DUMNEAVOASTRA,NE-ATI COMUNICAT FAPTUL CA SITUATIA A FOST SOLUTIONATA ,IAR PREZENTA REPREZENTANTILOR NOSTRI LA FATA LOCULUI NU MAI ESTE NECESARA. `</description>
   </item>
   <item>
     <title>Mașini ridicate · În lucru · Ozana</title>
@@ -585,22 +595,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, GRUPUL DE COLINDATORI LA CARE FACETI 
     <description>Doresc să sesizez faptul că autoturismul Daewoo Matiz, cu numărul de înmatriculare B-65-DCL, parchează în mod repetat pe o suprafață nemarcată, deși proprietarul deține un loc de parcare nominal, achitat și atribuit.
 Prin această practică ocupă suplimentar spațiul comun și îngreunează manevrele și accesul celorlalți proprietari de autoturisme din zonă.
 Solicit verificarea situației la fața locului și luarea măsurilor legale pentru remedierea acesteia și prevenirea repetării.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Parţial · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282481</link>
-    <guid isPermaLink="false">CAS-0282481</guid>
-    <pubDate>Wed, 23 Dec 2026 18:27:20 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Bună ziua, la tomberoanele de gunoi de la locație  vine zi de zi un grup de oameni ai străzii sau ce sunt care fac dezastru. Am văzut ca sunt tomberoane care sunt monitorizate video, ar trebui monitorizate și acestea. În seara asta erau șapte persoane care s-au strâns.
-Ieri a fost și mai rău decât în pozele atașate
-
-Răspuns: Trimis raspuns Buna ziua,
-Referitor la sesizarea dumneavoastră privind situația creată în zona punctului de colectare a deșeurilor, vă comunicăm că aspectele care intră în competența Direcției Generale de Salubritate Sector 3 au fost transmise echipelor operative din teren, în vederea efectuării operațiunilor de salubrizare și igienizare a amplasamentului.
-
-Totodată, aspectele semnalate referitoare la prezența grupurilor de persoane și la situațiile de tulburare a ordinii și curățeniei în zonă au fost transmise Poliției Locale Sector 3, în vederea verificării și dispunerii măsurilor legale care se impun, potrivit competențelor.
-
-Vă mulțumim pentru sesizare și pentru sprijinul acordat în menținerea unui mediu curat și civilizat în Sectorul 3. </description>
   </item>
 </channel>
 </rss>

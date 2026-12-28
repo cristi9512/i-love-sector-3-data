@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282920</link>
+    <guid isPermaLink="false">CAS-0282920</guid>
+    <pubDate>Mon, 28 Dec 2026 18:37:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282919</link>
     <guid isPermaLink="false">CAS-0282919</guid>
@@ -25,12 +33,14 @@ In acesta seara am sesizat ca ea este cu obiectivul întors la 180 grade si acum
 Având in vedere ca in ultima vreme in acea parcare sunt tot mai des grupuri de persoane îndoielnice, cred ca remedierea cât mai rapida a situației ar fi extem de benefica noua (locatarilor blocului alaturat)</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282917</link>
     <guid isPermaLink="false">CAS-0282917</guid>
     <pubDate>Mon, 28 Dec 2026 18:14:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Locul de parcare nr. 44 din bateria 207_1 este ocupat abuziv de auto Volkswagen Golf, culoarea alb, nr de înmatriculare B913RIA. La numărul de telefon afișat în bord nu răspunde nimeni, chiar și după apeluri repetate în decurs de 30 de minute.</description>
+    <description>Locul de parcare nr. 44 din bateria 207_1 este ocupat abuziv de auto Volkswagen Golf, culoarea alb, nr de înmatriculare B913RIA. La numărul de telefon afișat în bord nu răspunde nimeni, chiar și după apeluri repetate în decurs de 30 de minute.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA REFERITOARE LA OCUPAREA ABUZIVA A LOCULUI DE PARCARE DE RESEDINTA NOMINAL. IN URMA DISCUTIEI TELEFONICE PURTATE CU DUMNEAVOASTRA,NE-ATI COMUNICAT FAPTUL CA SITUATIA A FOST SOLUTIONATA ,IAR PREZENTA REPREZENTANTILOR NOSTRI LA FATA LOCULUI NU MAI ESTE NECESARA. `</description>
   </item>
   <item>
     <title>Altele · În lucru · Trapezului</title>
@@ -559,16 +569,6 @@ Se poate efectua o verificare și sesizare a proprietarului sau dacă este în s
     <pubDate>Mon, 28 Dec 2026 13:40:47 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Stationare neregulamentara si blocarea caii de acces</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282860</link>
-    <guid isPermaLink="false">CAS-0282860</guid>
-    <pubDate>Mon, 28 Dec 2026 13:35:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
