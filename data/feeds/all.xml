@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282899</link>
+    <guid isPermaLink="false">CAS-0282899</guid>
+    <pubDate>Mon, 28 Dec 2026 16:20:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282898</link>
+    <guid isPermaLink="false">CAS-0282898</guid>
+    <pubDate>Mon, 28 Dec 2026 16:18:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282897</link>
+    <guid isPermaLink="false">CAS-0282897</guid>
+    <pubDate>Mon, 28 Dec 2026 16:18:00 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282896</link>
     <guid isPermaLink="false">CAS-0282896</guid>
@@ -30,20 +54,25 @@
     <description>blochează viabilitatea la iesirea din parcare. pericol mare de accident</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282893</link>
     <guid isPermaLink="false">CAS-0282893</guid>
     <pubDate>Mon, 28 Dec 2026 15:54:37 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Cioplea</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282892</link>
     <guid isPermaLink="false">CAS-0282892</guid>
     <pubDate>Mon, 28 Dec 2026 15:54:01 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Auto nu deține autorizație de parcare</description>
+    <description>Auto nu deține autorizație de parcare
+
+Răspuns: BUNĂ SEARA,
+AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -548,32 +577,6 @@ Doresc să aflu:
 Vă rog să-mi comunicați aceste informații cât mai repede, pentru a putea recupera autoturismul.
 
 Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282839</link>
-    <guid isPermaLink="false">CAS-0282839</guid>
-    <pubDate>Mon, 28 Dec 2026 11:11:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B30SIE in continuare parcat pe trotuar in fata trecerii de pietoni, am facut sesizari nenumarate ca parcheaza aici mereu de luni de zile</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282838</link>
-    <guid isPermaLink="false">CAS-0282838</guid>
-    <pubDate>Mon, 28 Dec 2026 11:10:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>nu am loc sa trec cu masina!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282837</link>
-    <guid isPermaLink="false">CAS-0282837</guid>
-    <pubDate>Mon, 28 Dec 2026 11:01:05 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>se ocupa neregulamentar o banda de circulatie, parcare fiind pe partea contralaterala
-
-Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>
