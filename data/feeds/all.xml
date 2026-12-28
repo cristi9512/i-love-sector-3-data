@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282806</link>
+    <guid isPermaLink="false">CAS-0282806</guid>
+    <pubDate>Mon, 28 Dec 2026 04:49:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282805</link>
     <guid isPermaLink="false">CAS-0282805</guid>
@@ -601,16 +609,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU 
     <description>Pe Strada prevederii 21, sunt mașinile parcare pe trotuar , nu poți merge pe trotuar
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,AU FOST EFECTUATE PLANSE FOTO IN VEDEREA SANCTIONARII CONDUCATORILOR AUTO.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282746</link>
-    <guid isPermaLink="false">CAS-0282746</guid>
-    <pubDate>Sun, 27 Dec 2026 13:31:26 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SESIZAREA DUMNEAVOASTRA ,ORELE 16.30,NU AVETI ATASATA POZA LA RECLAMATIE DIN CARE SA REIASA CELE SESIZATE ,RESPECTIV OCUPAREA UNUI LOC DE PARCARE NENOMINAL.,FARA A DETINE AUTORIZATIE.</description>
   </item>
 </channel>
 </rss>
