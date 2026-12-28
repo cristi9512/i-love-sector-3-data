@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T19:01:15.332Z",
-  "lastChange": "2026-12-28T19:01:15.332Z",
+  "lastRun": "2026-12-28T19:15:49.064Z",
+  "lastChange": "2026-12-28T19:15:49.064Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2261,
-    "added": 3,
-    "updated": 6,
+    "fetched": 2388,
+    "added": 0,
+    "updated": 4,
     "removed": 0,
-    "changes": 18
+    "changes": 10
   },
   "totals": {
     "incidents": 53475,
-    "open": 1178,
+    "open": 1175,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T19:01:15.332Z",
+    "asOf": "2026-12-28T19:15:49.064Z",
     "days": 30,
-    "open": 1178,
-    "total": 203,
+    "open": 1175,
+    "total": 201,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 97,
-        "n": 7
+        "open": 96,
+        "n": 6
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -73,8 +73,8 @@
       },
       "11": {
         "name": "Parcuri",
-        "open": 20,
-        "n": 1
+        "open": 19,
+        "n": 0
       },
       "12": {
         "name": "Trasare parcare",
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 12,
+        "open": 11,
         "n": 4
       },
       "20": {
