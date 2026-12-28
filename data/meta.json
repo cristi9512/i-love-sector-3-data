@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T09:31:05.376Z",
-  "lastChange": "2026-12-28T09:31:05.376Z",
+  "lastRun": "2026-12-28T09:45:49.720Z",
+  "lastChange": "2026-12-28T09:45:49.720Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1947,
-    "added": 4,
+    "fetched": 2132,
+    "added": 3,
     "updated": 0,
     "removed": 0,
     "changes": 0
   },
   "totals": {
-    "incidents": 53374,
-    "open": 1286,
+    "incidents": 53377,
+    "open": 1289,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T09:31:05.376Z",
+    "asOf": "2026-12-28T09:45:49.720Z",
     "days": 30,
-    "open": 1286,
+    "open": 1289,
     "total": 217,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 25,
+        "open": 26,
         "n": 7
       },
       "3": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 68,
+        "open": 69,
         "n": 10
       },
       "7": {
@@ -63,7 +63,7 @@
       },
       "9": {
         "name": "Altele",
-        "open": 139,
+        "open": 140,
         "n": 14
       },
       "10": {
