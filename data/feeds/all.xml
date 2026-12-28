@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282900</link>
+    <guid isPermaLink="false">CAS-0282900</guid>
+    <pubDate>Mon, 28 Dec 2026 16:43:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282899</link>
     <guid isPermaLink="false">CAS-0282899</guid>
@@ -554,29 +562,6 @@ Solicit verificarea încadrării juridice, a modului în care au fost verificate
     <pubDate>Mon, 28 Dec 2026 11:15:57 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>masina parcata pe trotuar langa oficiul postal</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282840</link>
-    <guid isPermaLink="false">CAS-0282840</guid>
-    <pubDate>Mon, 28 Dec 2026 11:12:44 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Bună ziua,
-
-Vă rog să-mi comunicați dacă autoturismul cu numărul de înmatriculare B98MPF , a fost ridicat de Poliția Locală Sector 3.
-
-Autovehiculul era parcat pe strada Brândușelor nr. 11, Sector 3, București.
-
-Doresc să aflu:
-
-* dacă autoturismul a fost ridicat;
-* locul unde se află în prezent;
-* motivul și temeiul legal al ridicării;
-* dacă a fost întocmit un proces-verbal de contravenție.
-
-Vă rog să-mi comunicați aceste informații cât mai repede, pentru a putea recupera autoturismul.
-
-Mulțumesc.</description>
   </item>
 </channel>
 </rss>
