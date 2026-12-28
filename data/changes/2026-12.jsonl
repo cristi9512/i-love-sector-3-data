@@ -18163,3 +18163,9 @@
 {"at":"2026-12-28T11:15:53.107Z","ticket":"CAS-0282837","field":"status","from":"O","to":"C"}
 {"at":"2026-12-28T11:15:53.107Z","ticket":"CAS-0282837","field":"statusLabel","from":"Noua","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-28T11:15:53.107Z","ticket":"CAS-0282837","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație."}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282834","field":"status","from":"O","to":"C"}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282834","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282834","field":"reply","from":"","to":"Nespecificat Registratura Verificare,constatare,au fost luate masuri,aplicata 1 înstiintare."}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"status","from":"O","to":"C"}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua, în urma verificării sesizării dvs,  autoturismul reclamat nu este în locație."}

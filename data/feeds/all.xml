@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282841</link>
+    <guid isPermaLink="false">CAS-0282841</guid>
+    <pubDate>Mon, 28 Dec 2026 11:15:57 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar langa oficiul postal</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282840</link>
     <guid isPermaLink="false">CAS-0282840</guid>
@@ -55,12 +63,14 @@ Mulțumesc.</description>
 Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282836</link>
     <guid isPermaLink="false">CAS-0282836</guid>
     <pubDate>Mon, 28 Dec 2026 10:48:36 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Bună ziua, în urma verificării sesizării dvs,  autoturismul reclamat nu este în locație.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
@@ -73,12 +83,14 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
 Răspuns: Bună ziua, în urma verificărilor, autoturismul reclamat nu este în locația oferită.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282834</link>
     <guid isPermaLink="false">CAS-0282834</guid>
     <pubDate>Mon, 28 Dec 2026 10:38:05 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>rog frumos să ridicați auto parcate pe trotuar. mulțumesc</description>
+    <description>rog frumos să ridicați auto parcate pe trotuar. mulțumesc
+
+Răspuns: Verificare,constatare,au fost luate masuri,aplicata 1 înstiintare.</description>
   </item>
   <item>
     <title>Mediu/Calitatea Aerului · În lucru · Gurilor</title>
@@ -635,16 +647,6 @@ Răspuns: ASPECTELE SESIZATE SE CONFIRMA , A FOST APLICATA O INSTIINTARE.</descr
     <description>oprita exact in fata trecerii de pietoni pe zona hasurata la intersectia str soldat tanase polosca cu str istriei
 
 Răspuns: ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA O INSTIINTARE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282781</link>
-    <guid isPermaLink="false">CAS-0282781</guid>
-    <pubDate>Sun, 27 Dec 2026 18:36:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Trotuar blocat complet de 5 masini parcate pe el! (B 332 GMC, B 184 GMG, B 873 MRS - imagini atasate in sesizarea anterioara) (TR 77 CWN, DFI5 SDY - imagini atasate in prezenta sesizare)
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,AU FOST APLICATE 4 INSTIINTARI</description>
   </item>
 </channel>
 </rss>
