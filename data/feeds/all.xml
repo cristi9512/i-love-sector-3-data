@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282877</link>
+    <guid isPermaLink="false">CAS-0282877</guid>
+    <pubDate>Mon, 28 Dec 2026 14:42:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282876</link>
+    <guid isPermaLink="false">CAS-0282876</guid>
+    <pubDate>Mon, 28 Dec 2026 14:37:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Nu eliberează locul de parcare, numărul de telefon din parbriz incorect.
+Parcata de ieri.</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282875</link>
     <guid isPermaLink="false">CAS-0282875</guid>
@@ -123,12 +140,16 @@ Răspuns: Lipsesc fotografiile necesare verificării și soluționării sesizăr
     <description>Rog identificarea șoferului și amendare</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Vitan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282863</link>
     <guid isPermaLink="false">CAS-0282863</guid>
     <pubDate>Mon, 28 Dec 2026 13:57:38 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA!
+LA MOMENTUL VERIFICĂRII,ORA 16:29,
+AUTOTURISMUL NU SE AFLA IN LOCAȚIA INDICATĂ .</description>
   </item>
   <item>
     <title>Terenuri insalubre · În lucru · Balta Albă - Titan</title>
@@ -211,12 +232,14 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE F
 Răspuns: Am preluat si verificat sesizarea dumneavoastra  insa autoturismul la care faceti referire nu se mai afla in locatie.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282853</link>
     <guid isPermaLink="false">CAS-0282853</guid>
     <pubDate>Mon, 28 Dec 2026 12:58:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AUTO IN CAUZA NU SE AFLA IN LOCATIE .DIN  POZA INCARCATA IN SESIZARE TREBUIE SA REIASA TIPUL PARCAJULUI </description>
   </item>
   <item>
     <title>Străzi · În lucru · Industriilor</title>
@@ -579,27 +602,6 @@ Răspuns: Bună ziua,în urma verificărilor efectuate,  autoturismul reclamat n
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE ARE IN BORD UN CERTIFICAT  PENTRU PERSOANE CU DIZABILITATI SI ARE VOIE SA PARCHEZE PE UN LOC NENOMINAL.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282817</link>
-    <guid isPermaLink="false">CAS-0282817</guid>
-    <pubDate>Mon, 28 Dec 2026 08:27:29 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Este un munte de crengi taiate depizitate pe spatiul verde de onluna de zile…</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282816</link>
-    <guid isPermaLink="false">CAS-0282816</guid>
-    <pubDate>Mon, 28 Dec 2026 08:23:00 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua.
-Am fost informat ca sesizarea nr.437236/20.11.2026 a fost solutionata si rezulatul transmis.
-Dar nu am primit nimic pana acum(nici pe e-mail,nici fizic).
-Va rog sa ma ajutati in rezolvarea problemei.
-Multumes.
-Adrian Adam</description>
   </item>
 </channel>
 </rss>
