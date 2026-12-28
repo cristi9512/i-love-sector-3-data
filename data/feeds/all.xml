@@ -6,6 +6,35 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282946</link>
+    <guid isPermaLink="false">CAS-0282946</guid>
+    <pubDate>Mon, 28 Dec 2026 22:10:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-5, precum și pentru zonele B-12,B-14,B-6,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282945</link>
+    <guid isPermaLink="false">CAS-0282945</guid>
+    <pubDate>Mon, 28 Dec 2026 22:03:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282944</link>
+    <guid isPermaLink="false">CAS-0282944</guid>
+    <pubDate>Mon, 28 Dec 2026 22:01:41 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună ziua,
+Vă aduc la cunoștință faptul că astăzi, 28.12.2026, deșeurile reciclabile nu au fost colectate de la adresa Strada Mărului nr. 119B, Sector 3, conform programului stabilit.
+Subliniez faptul că nu este prima dată când se întâmplă acest lucru, neridicarea deșeurilor la timp fiind o problemă recurentă la această adresă. Deși achităm regulat taxa de salubrizare, serviciul de colectare nu este prestat corespunzător, ceea ce duce la acumularea repetată a deșeurilor în zona punctului de colectare.
+Vă rog să dispuneți ridicarea de urgență a deșeurilor reciclabile și să îmi comunicați un termen clar pentru remedierea situației, precum și măsurile concrete luate pentru ca această situație să nu se mai repete pe viitor.
+
+Vă mulțumesc și aștept numărul de înregistrare și soluționarea sesizării.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282943</link>
     <guid isPermaLink="false">CAS-0282943</guid>
@@ -553,34 +582,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA C
     <description>buna ziua , pe str intr patinoarului 42 este plin de cioburi dupa ce masina de selectiv a trecut azi . astept sa ma contactati cand ajungeti in vederea sanctionarii celor responsabili .
 
 Răspuns: ZONA A FOST SALUBRIZATA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282886</link>
-    <guid isPermaLink="false">CAS-0282886</guid>
-    <pubDate>Mon, 28 Dec 2026 15:49:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul L........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282885</link>
-    <guid isPermaLink="false">CAS-0282885</guid>
-    <pubDate>Mon, 28 Dec 2026 15:44:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282884</link>
-    <guid isPermaLink="false">CAS-0282884</guid>
-    <pubDate>Mon, 28 Dec 2026 15:42:55 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar, blocheaza coborarea de pe trotuar
-
-Răspuns: Va rugam sa ne comunicati adresa</description>
   </item>
 </channel>
 </rss>
