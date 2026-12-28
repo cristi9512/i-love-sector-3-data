@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Taxe şi impozite · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282881</link>
+    <guid isPermaLink="false">CAS-0282881</guid>
+    <pubDate>Mon, 28 Dec 2026 15:07:05 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>In data de 07.07.2026 am efectuat o plata de 432.5 lei in contul primariei sector 3,reprezentand amenda circulatie.Aceasta s-a facut eronat deoarece trebuia platita la sectorul 4.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282880</link>
+    <guid isPermaLink="false">CAS-0282880</guid>
+    <pubDate>Mon, 28 Dec 2026 15:04:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Mașini ridicate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282879</link>
+    <guid isPermaLink="false">CAS-0282879</guid>
+    <pubDate>Mon, 28 Dec 2026 15:02:02 GMT</pubDate>
+    <category>Mașini ridicate</category>
+    <description>B13XKK VW albastru este parcat pe loc hașurat și blochează accesul în parcări. A fost apelat telefonic și a zis ca nu este in zona.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282878</link>
     <guid isPermaLink="false">CAS-0282878</guid>
@@ -577,36 +601,6 @@ Răspuns: Bună ziua, în urma verificării sesizării dvs, autoturismul reclama
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Bună ziua, în urma verificării sesizării dvs, autoturismul reclamat se află în locație, se vor lua măsurile legale. O zi bună.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282821</link>
-    <guid isPermaLink="false">CAS-0282821</guid>
-    <pubDate>Mon, 28 Dec 2026 09:24:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Bună ziua, în urma verificării sesizării dvs, autoturismul reclamat se află în locație, se vor lua măsurile legale. O zi bună.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282820</link>
-    <guid isPermaLink="false">CAS-0282820</guid>
-    <pubDate>Mon, 28 Dec 2026 09:22:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282819</link>
-    <guid isPermaLink="false">CAS-0282819</guid>
-    <pubDate>Mon, 28 Dec 2026 09:20:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 42
-
-Răspuns: Bună ziua,în urma verificărilor efectuate,  autoturismul reclamat nu este în locația oferită. O zi bună.</description>
   </item>
 </channel>
 </rss>
