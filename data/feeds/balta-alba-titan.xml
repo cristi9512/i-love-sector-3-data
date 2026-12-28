@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282849</link>
+    <guid isPermaLink="false">CAS-0282849</guid>
+    <pubDate>Mon, 28 Dec 2026 12:29:20 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționează în fiecare zi pe trotuar, locurile de parcare nenominale pentru asa ceva sunt , acest lucru se repeta fara a i se aplica vreo sancțiune</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282846</link>
+    <guid isPermaLink="false">CAS-0282846</guid>
+    <pubDate>Mon, 28 Dec 2026 12:18:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Stationare neregulamentara</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282837</link>
     <guid isPermaLink="false">CAS-0282837</guid>
@@ -591,24 +607,6 @@ Va multumesc</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 10.50,AUTO LA CARE FACETI REFERIRE FIIND IDENTICAT IN LOCATIEAM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTINTARE IN PARBRIZ CONF.346/2022.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282361</link>
-    <guid isPermaLink="false">CAS-0282361</guid>
-    <pubDate>Wed, 23 Dec 2026 07:17:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheqza accesul in ghena blocului GC7. In fiecare saptqmana avem aceeasi problema si ramanem cu gunoiul nepreluat de firma de salubruzare.
-
-Răspuns: Verificare,constatare,au fost luate măsuri legale.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282360</link>
-    <guid isPermaLink="false">CAS-0282360</guid>
-    <pubDate>Wed, 23 Dec 2026 07:04:28 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua, pe strada Papadiei s-au spart trotuarele ca să se puna pavele si sa nu se mai parcheze masinile doar ca cei care isi parcau mașinile pe trotuar si-au pus acum tomberoanele de gunoi iar trotuarele sunt blocate pe alocuri. Sunt oameni bătrâni jn zona care nu pot folosi trotuarele de ani de zile din cauza nepasarii proprietarilor de mașini care locuiesc la casele de pe strada Papadiei</description>
   </item>
 </channel>
 </rss>
