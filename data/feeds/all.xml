@@ -6,6 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282809</link>
+    <guid isPermaLink="false">CAS-0282809</guid>
+    <pubDate>Mon, 28 Dec 2026 05:53:16 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna ziua! Revin cu aceeasi problema inca o data. In bateria de parcari de pe Strada Istriei nr. 5, bloc H16, Sector 3, exista un spatiu marcat si hasurat, destinat manevrelor si accesului autospecialelor, unde parcarea este interzisa. De asemenea accesul in masina proprie imi este ingreunat vizibil iar intrarea si iesirea in spatiul de parcare este ingreunat blocandu-mi spatiul necesar manevrelor.
+Cu toate acestea, spatiul respectiv este ocupat frecvent.
+Solicit verificarea situatiei din teren si dispunerea masurilor necesare, inclusiv sesizarea Politiei Locale, astfel incat spatiul sa fie mentinut liber conform destinatiei sale si marcajele rutiere sa fie respectate.
+Atasez poza din ziua de luni, data de 28.12.2026, ora 07:30.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282808</link>
+    <guid isPermaLink="false">CAS-0282808</guid>
+    <pubDate>Mon, 28 Dec 2026 05:47:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282807</link>
     <guid isPermaLink="false">CAS-0282807</guid>
@@ -590,26 +609,6 @@ Autoturismul marca Opel, de culoare verde închis, cu numărul de înmatriculare
 Deplasarea de urgență a unui echipaj al Poliției Locale Sector 3 la fața locului pentru constatarea contravențiilor (staționarea neregulamentară pe domeniul public / insulă de dirijare și în zona de vizibilitate redusă conform OUG nr. 195/2002 și regulamentelor locale privind protecția domeniului public), sancționarea conducătorului auto B 65 CSS.
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA O INSTIINTARE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282749</link>
-    <guid isPermaLink="false">CAS-0282749</guid>
-    <pubDate>Sun, 27 Dec 2026 14:03:31 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Conducatorul autoturismului reclamat a fost sanctionat contraventional.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282748</link>
-    <guid isPermaLink="false">CAS-0282748</guid>
-    <pubDate>Sun, 27 Dec 2026 13:58:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
   </item>
 </channel>
 </rss>
