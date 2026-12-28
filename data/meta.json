@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T18:01:15.742Z",
-  "lastChange": "2026-12-28T18:01:15.742Z",
+  "lastRun": "2026-12-28T18:15:51.877Z",
+  "lastChange": "2026-12-28T18:15:51.877Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1728,
-    "added": 3,
-    "updated": 21,
+    "fetched": 2126,
+    "added": 1,
+    "updated": 8,
     "removed": 0,
-    "changes": 62
+    "changes": 24
   },
   "totals": {
-    "incidents": 53468,
-    "open": 1205,
+    "incidents": 53469,
+    "open": 1198,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T18:01:15.742Z",
+    "asOf": "2026-12-28T18:15:51.877Z",
     "days": 30,
-    "open": 1205,
+    "open": 1198,
     "total": 213,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 17,
+        "open": 15,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 99,
+        "open": 97,
         "n": 7
       },
       "5": {
@@ -58,7 +58,7 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 32,
+        "open": 31,
         "n": 4
       },
       "9": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 210,
+        "open": 208,
         "n": 27
       },
       "11": {
@@ -118,7 +118,7 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 17,
+        "open": 16,
         "n": 2
       },
       "21": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 282,
+        "open": 283,
         "n": 2
       },
       "32": {

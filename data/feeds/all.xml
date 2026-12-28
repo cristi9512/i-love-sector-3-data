@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282917</link>
+    <guid isPermaLink="false">CAS-0282917</guid>
+    <pubDate>Mon, 28 Dec 2026 18:14:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Locul de parcare nr. 44 din bateria 207_1 este ocupat abuziv de auto Volkswagen Golf, culoarea alb, nr de înmatriculare B913RIA. La numărul de telefon afișat în bord nu răspunde nimeni, chiar și după apeluri repetate în decurs de 30 de minute.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282916</link>
     <guid isPermaLink="false">CAS-0282916</guid>
@@ -83,12 +91,14 @@ In centrul Bucurestiului nu vad pe unde merg</description>
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282907</link>
     <guid isPermaLink="false">CAS-0282907</guid>
     <pubDate>Mon, 28 Dec 2026 17:26:44 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Spații verzi · În lucru · Balta Albă - Titan</title>
@@ -139,12 +149,14 @@ Răspuns: BUNĂ SEARA,
 AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ DEȚINE TARIFUL ORAR PLĂTIT.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282901</link>
     <guid isPermaLink="false">CAS-0282901</guid>
     <pubDate>Mon, 28 Dec 2026 17:05:54 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: VA RUGAM REVE-TI CU O NOUA SESIZARE IN CARE TREBUIE INCARCATA CEL PUTIN O FOTOGRAFIE DIN CARE SA REIASA TIPUL MARCAJULUI CAT SI NUMARL DE INMATRICULARE AL AUTOVEHICULULUI </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -553,14 +565,6 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</d
     <category>Străzi</category>
     <description>Pe strada Minis, nr.6, in spatele blocului PM90, langa gard sunt parcate mereu autoturisme. Am locul de parcare dintre Dacia si Toyota alba. Zilnic stationeaza langa gard (unde nu sunt trasate locuri de parcare) numeroase autoturisme. Latimea drumului ramas nu are nici 2.5m. Fac foarte multe manevre pentru a putea sa ies sau sa intru in locul de parcare. Pot preciza ca sunt dati cand nu pot utiliza masina. De asemenea latimea drumului nu are minim 3,8m latime asa cum ar trebui pentru a putea facilita accesul autospecialelor in cazul unui eveniment nefericit (pompieri, ambulante, etc) - aici putem sa citim articolul 2.6 din P118/1-2025. Va rog sa dispuneti analiza zonei si luarea unor masuri concrete precum: montarea de stalpisori antiparcare sau montarea unui indicator de Oprire interzisa dublat de monitorizarea zonei de catre Politia Locala.
 Multumesc anticipat!</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282857</link>
-    <guid isPermaLink="false">CAS-0282857</guid>
-    <pubDate>Mon, 28 Dec 2026 13:22:32 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Sesizez o mașină albastra posibil abandonată, este foarte izinita de frunze, roti dezumflate și pe Aida apare ca Vehicul fără RCA activ.....</description>
   </item>
 </channel>
 </rss>
