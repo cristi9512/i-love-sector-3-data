@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282883</link>
+    <guid isPermaLink="false">CAS-0282883</guid>
+    <pubDate>Mon, 28 Dec 2026 15:40:14 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe strada Aleea Mizil și Drumul Lunca Marcusului s au făcut lucrări de canalizare însă nu s-a asfaltat la loc, sa se facă cum era înainte. 
+Se poate vă rog să se asfalteze la loc? Cu pământ și pietrișul actual deja s au făcut gropi adânci.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282876</link>
     <guid isPermaLink="false">CAS-0282876</guid>
@@ -597,14 +606,6 @@ Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENI
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Fotografia nu este concludenta, in sensul ca, nu rezulta ca autoturismul reclamat este parcat pe un loc de parcare sistematizat corespunzator.   Va rugam sa reveniti cu fotografii de detaliu si ansamblu de la fata locului din care sa rezulte ce tip de parcaj este.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281024</link>
-    <guid isPermaLink="false">CAS-0281024</guid>
-    <pubDate>Wed, 16 Dec 2026 10:06:43 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>aceste auto sunt lasate in acest loc nemiscate de mai multe luni, avand si prelata pe ele confirma ca sunt lasate acolo pe termen lung. acolo nu sunt locuri de parcare. Se pot face acolo locuri de parcare nenominale la fel ca pe strada Marin Pazon, ca sa putem parca si noi cei ce platim loc de parcare nenominal.</description>
   </item>
 </channel>
 </rss>
