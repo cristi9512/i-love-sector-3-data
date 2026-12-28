@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282878</link>
+    <guid isPermaLink="false">CAS-0282878</guid>
+    <pubDate>Mon, 28 Dec 2026 14:51:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcar neregulamentar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282866</link>
     <guid isPermaLink="false">CAS-0282866</guid>
     <pubDate>Mon, 28 Dec 2026 14:06:18 GMT</pubDate>
@@ -31,12 +39,14 @@ Rog identificarea și amendarea șoferilor!</description>
     <description>Stationare neregulamentara si blocarea caii de acces</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282859</link>
     <guid isPermaLink="false">CAS-0282859</guid>
     <pubDate>Mon, 28 Dec 2026 13:31:26 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -618,19 +628,6 @@ PENTRU ACTUALIZAREA/ SCHIMBAREA UNEI AUTORIZATII DE PARCARE VA RUGAM SA VA ADRES
     <pubDate>Wed, 23 Dec 2026 09:34:41 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>pozele vorbesc de la sine.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282387</link>
-    <guid isPermaLink="false">CAS-0282387</guid>
-    <pubDate>Wed, 23 Dec 2026 09:19:40 GMT</pubDate>
-    <category>Altele</category>
-    <description>Vă sesizez faptul că, pe strada Chiparosului, în dreptul imobilului nr. 28, Sector 3, sunt amplasate conuri de parcare pe trotuarul public, sugerând rezervarea abuzivă a unor spații de parcare.
-
-În temeiul art. 1 lit. h) și art. 4 alin. (6) din HCLS3 nr. 567/27.11.2017, solicit
-- Verificarea situației la fața locului, 
-- Luarea măsurilor corespunzătoare și ridicarea fără preaviz a obiectelor amplasate nelegal pe domeniul public,
-- Luarea măsurilor necesare pentru prevenirea repetării acestei situații.</description>
   </item>
 </channel>
 </rss>

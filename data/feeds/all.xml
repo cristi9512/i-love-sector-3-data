@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282878</link>
+    <guid isPermaLink="false">CAS-0282878</guid>
+    <pubDate>Mon, 28 Dec 2026 14:51:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcar neregulamentar</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282877</link>
     <guid isPermaLink="false">CAS-0282877</guid>
@@ -105,12 +113,15 @@ Vă mulțumesc!</description>
 Noi pe unde trecem?</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282867</link>
     <guid isPermaLink="false">CAS-0282867</guid>
     <pubDate>Mon, 28 Dec 2026 14:11:21 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: bună seara,
+am luat măsurile legale cu privire la autoturimul reclamat.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -169,20 +180,24 @@ Se poate efectua o verificare și sesizare a proprietarului sau dacă este în s
     <description>Stationare neregulamentara si blocarea caii de acces</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282860</link>
     <guid isPermaLink="false">CAS-0282860</guid>
     <pubDate>Mon, 28 Dec 2026 13:35:56 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282859</link>
     <guid isPermaLink="false">CAS-0282859</guid>
     <pubDate>Mon, 28 Dec 2026 13:31:26 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Sălăjan</title>
@@ -592,16 +607,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FAC
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 42
 
 Răspuns: Bună ziua,în urma verificărilor efectuate,  autoturismul reclamat nu este în locația oferită. O zi bună.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282818</link>
-    <guid isPermaLink="false">CAS-0282818</guid>
-    <pubDate>Mon, 28 Dec 2026 08:52:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE ARE IN BORD UN CERTIFICAT  PENTRU PERSOANE CU DIZABILITATI SI ARE VOIE SA PARCHEZE PE UN LOC NENOMINAL.</description>
   </item>
 </channel>
 </rss>
