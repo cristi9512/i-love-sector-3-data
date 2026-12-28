@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T11:31:03.028Z",
-  "lastChange": "2026-12-28T11:31:03.028Z",
+  "lastRun": "2026-12-28T11:45:46.818Z",
+  "lastChange": "2026-12-28T11:45:46.818Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1959,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2046,
+    "added": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 53393,
-    "open": 1291,
+    "incidents": 53395,
+    "open": 1292,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T11:31:03.028Z",
+    "asOf": "2026-12-28T11:45:46.818Z",
     "days": 30,
-    "open": 1291,
+    "open": 1292,
     "total": 217,
     "byCategory": {
       "2": {
@@ -58,12 +58,12 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 33,
+        "open": 34,
         "n": 3
       },
       "9": {
         "name": "Altele",
-        "open": 140,
+        "open": 141,
         "n": 14
       },
       "10": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 3,
+        "open": 2,
         "n": 0
       },
       "16": {

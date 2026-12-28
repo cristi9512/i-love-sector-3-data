@@ -18169,3 +18169,6 @@
 {"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"status","from":"O","to":"C"}
 {"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-28T11:31:03.028Z","ticket":"CAS-0282836","field":"reply","from":"","to":"Nespecificat Registratura Bună ziua, în urma verificării sesizării dvs,  autoturismul reclamat nu este în locație."}
+{"at":"2026-12-28T11:45:46.818Z","ticket":"CAS-0282643","field":"status","from":"O","to":"C"}
+{"at":"2026-12-28T11:45:46.818Z","ticket":"CAS-0282643","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-28T11:45:46.818Z","ticket":"CAS-0282643","field":"reply","from":"","to":"Redirectionare extern Redirectionare catre ASPA Raspunsul a fost trimis prin email catre cetatean."}
