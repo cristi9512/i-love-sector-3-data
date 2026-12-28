@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282923</link>
+    <guid isPermaLink="false">CAS-0282923</guid>
+    <pubDate>Mon, 28 Dec 2026 18:59:57 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282922</link>
+    <guid isPermaLink="false">CAS-0282922</guid>
+    <pubDate>Mon, 28 Dec 2026 18:55:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 6</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282921</link>
+    <guid isPermaLink="false">CAS-0282921</guid>
+    <pubDate>Mon, 28 Dec 2026 18:53:12 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282920</link>
     <guid isPermaLink="false">CAS-0282920</guid>
@@ -540,35 +564,6 @@ Răspuns: Lipsesc fotografiile necesare verificării și soluționării sesizăr
     <pubDate>Mon, 28 Dec 2026 14:04:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Rog identificarea șoferului și amendare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282863</link>
-    <guid isPermaLink="false">CAS-0282863</guid>
-    <pubDate>Mon, 28 Dec 2026 13:57:38 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-LA MOMENTUL VERIFICĂRII,ORA 16:29,
-AUTOTURISMUL NU SE AFLA IN LOCAȚIA INDICATĂ .</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282862</link>
-    <guid isPermaLink="false">CAS-0282862</guid>
-    <pubDate>Mon, 28 Dec 2026 13:48:15 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Acest teren este insalubru de ani de zile
-Se poate efectua o verificare și sesizare a proprietarului sau dacă este în subordinea primăriei amenajarea unui spațiu verde pentru copii</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282861</link>
-    <guid isPermaLink="false">CAS-0282861</guid>
-    <pubDate>Mon, 28 Dec 2026 13:40:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara si blocarea caii de acces</description>
   </item>
 </channel>
 </rss>

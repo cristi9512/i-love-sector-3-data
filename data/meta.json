@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-28T18:45:50.239Z",
-  "lastChange": "2026-12-28T18:45:50.239Z",
+  "lastRun": "2026-12-28T19:01:15.332Z",
+  "lastChange": "2026-12-28T19:01:15.332Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1829,
-    "added": 1,
-    "updated": 12,
+    "fetched": 2261,
+    "added": 3,
+    "updated": 6,
     "removed": 0,
-    "changes": 36
+    "changes": 18
   },
   "totals": {
-    "incidents": 53472,
-    "open": 1181,
+    "incidents": 53475,
+    "open": 1178,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,20 +26,20 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-28T18:45:50.239Z",
+    "asOf": "2026-12-28T19:01:15.332Z",
     "days": 30,
-    "open": 1181,
-    "total": 209,
+    "open": 1178,
+    "total": 203,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 14,
+        "open": 17,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 27,
-        "n": 2
+        "open": 26,
+        "n": 1
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 55,
-        "n": 9
+        "open": 51,
+        "n": 5
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -118,8 +118,8 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 15,
-        "n": 2
+        "open": 14,
+        "n": 1
       },
       "21": {
         "name": "Reabilitare blocuri",
