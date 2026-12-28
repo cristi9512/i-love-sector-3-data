@@ -18514,3 +18514,9 @@
 {"at":"2026-12-28T14:01:31.398Z","ticket":"CAS-0282856","field":"status","from":"O","to":"C"}
 {"at":"2026-12-28T14:01:31.398Z","ticket":"CAS-0282856","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-28T14:01:31.398Z","ticket":"CAS-0282856","field":"reply","from":"","to":"Nespecificat Registratura AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!"}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282649","field":"status","from":"O","to":"C"}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282649","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282649","field":"reply","from":"","to":"Trimis raspuns Urmare a convorbirii telefonice pe care ați avut-o cu polițiștii locali, astăzi 28.12.2026, a reieșit că nu mai este necesar ca echipajul să se deplaseze în locație, întrcât nu mai sunt de actualitate aspectele sesizate. Pe viitor, pentru astfel de situații, apelați dispeceratul direcției noastre la telefon 021-9543. "}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282845","field":"status","from":"O","to":"C"}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282845","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-28T14:15:50.418Z","ticket":"CAS-0282845","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ ZIUA,\nLA MOMENTUL VERIFICĂRII,ORA 15:59 ,IN LOCAȚIA INDICATĂ, NU SE AFLAU PERSOANE FĂRĂ ADĂPOST."}
