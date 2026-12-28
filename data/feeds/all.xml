@@ -6,12 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282828</link>
+    <guid isPermaLink="false">CAS-0282828</guid>
+    <pubDate>Mon, 28 Dec 2026 10:15:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata fix pe rampa de la trotuar (plus nici nu sta pe loc de parcare pentru a evita plata), ingreunand urcarea carucioarelor (batrani sau bebelusi).</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282827</link>
+    <guid isPermaLink="false">CAS-0282827</guid>
+    <pubDate>Mon, 28 Dec 2026 10:11:23 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Nici o luna nu are de cand e pus pavajul asta! A lucrat Dorel aici de s-a lasat in halul asta???</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282826</link>
     <guid isPermaLink="false">CAS-0282826</guid>
     <pubDate>Mon, 28 Dec 2026 09:56:20 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua. Sesizarea dvs a fost preluata si verificata la ora 12:09. Autovehiculul reclamat nu mai oacupa locl de parcare indicat. 
+Va multumim. Sarbatori fericite!</description>
   </item>
   <item>
     <title>Altele · În lucru · Vitan</title>
@@ -612,24 +631,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 21.00,AUTO LA CA
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE NU SE MAI CONFIRMA</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282768</link>
-    <guid isPermaLink="false">CAS-0282768</guid>
-    <pubDate>Sun, 27 Dec 2026 17:07:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282767</link>
-    <guid isPermaLink="false">CAS-0282767</guid>
-    <pubDate>Sun, 27 Dec 2026 16:57:24 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>iluminatul nu funcționează in acest loc de joaca si nici pe trotuarul paralel cu acesta. Exista stalpii de la lumina, dar nu sunt porniti seara</description>
   </item>
 </channel>
 </rss>
