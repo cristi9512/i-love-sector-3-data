@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282904</link>
+    <guid isPermaLink="false">CAS-0282904</guid>
+    <pubDate>Mon, 28 Dec 2026 17:19:56 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism blocheaza acces in proprietate. Parcat in fata portilor</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282883</link>
     <guid isPermaLink="false">CAS-0282883</guid>
@@ -596,16 +604,6 @@ Răspuns: Redirectionare extern redirectionare ASPA Raspunsul a fost trimis prin
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICARII SI SOLUTIONARII SESIZARII;REVENITI CU SESIZAREA ATASAND MINIM O FOTOGRAFIE DIN CARE SA REIASA ATAT NUMARUL DE INMATRICULARE CAT SI TIPUL DE PARCAJ.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281076</link>
-    <guid isPermaLink="false">CAS-0281076</guid>
-    <pubDate>Wed, 16 Dec 2026 14:32:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Fotografia nu este concludenta, in sensul ca, nu rezulta ca autoturismul reclamat este parcat pe un loc de parcare sistematizat corespunzator.   Va rugam sa reveniti cu fotografii de detaliu si ansamblu de la fata locului din care sa rezulte ce tip de parcaj este.</description>
   </item>
 </channel>
 </rss>

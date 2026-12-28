@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282908</link>
+    <guid isPermaLink="false">CAS-0282908</guid>
+    <pubDate>Mon, 28 Dec 2026 17:29:22 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282906</link>
+    <guid isPermaLink="false">CAS-0282906</guid>
+    <pubDate>Mon, 28 Dec 2026 17:24:51 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>Buna seara, am marea rugăminte la dvs, dacă se poate sa se planteze 2-3 pomi în fața blocului din strada Sold Nicolae Sebe Nr 15, scara 6. Menționez că anul trecut au fost tăiați 3 pomi uscați și a rămas locul gol în grădinița blocului 
+Va mulțumesc și aștept cu interes un răspuns din partea dvs</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282901</link>
     <guid isPermaLink="false">CAS-0282901</guid>
@@ -102,12 +119,14 @@ Răspuns: AUTO IN CAUZA NU SE AFLA IN LOCATIE .DIN  POZA INCARCATA IN SESIZARE T
 Răspuns: NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282846</link>
     <guid isPermaLink="false">CAS-0282846</guid>
     <pubDate>Mon, 28 Dec 2026 12:18:28 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara</description>
+    <description>Stationare neregulamentara
+
+Răspuns: NU SE MAI CONFIRMA LA MOMENTUL VERIFICARILOR IN TEREN </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
@@ -595,32 +614,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 23:13, însă
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LIPSA FOTOGRAFIE NECESARA VERIFICCARII SI SOLUTIONARII SESIZARII. REVENITI CU SESIZARE ATASAND MINIM O FOTOGRAFIE CU VEHICULUL RECLAMAT DIN CARE SA REIASA ATAT NR DE INMATRICULARE , CAT SI TIPUL DE PARCAJ.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282476</link>
-    <guid isPermaLink="false">CAS-0282476</guid>
-    <pubDate>Wed, 23 Dec 2026 18:16:39 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Semnalez o situație care se repetă zilnic, de o lună, în zona parcului retrocedat Alexandru Ioan Cuza.
-În fiecare după-amiază și seară, în mod repetat se aud explozii de petarde, pe o perioadă îndelungată. Situația a devenit extrem de deranjantă pentru locuitorii din zonă, afectând liniștea și confortul acestora. Din păcate, efectele nu se limitează doar la disconfortul fonic. Am un câine care, la fiecare serie de explozii, manifestă reacții severe de panică: tremură necontrolat, gâfâie, devine extrem de agitat și pare să aibă palpitații. Starea în care ajunge este una alarmantă, iar pentru un animal de companie aceste episoade repetate reprezintă un stres major, ajungand cu el la medic. Consider că situația necesită intervenția autorităților, cu atât mai mult cu cât zona respectivă, fiind un teren retrocedat și aparent nesupravegheat, pare să fi devenit un loc în care aceste practici se repetă fără nicio măsură de prevenție sau control.
-Solicit:
-- Verificarea situației din zona menționată și identificarea persoanelor care utilizează în mod repetat materiale pirotehnice;
-- Intensificarea patrulărilor Poliției Locale în această zonă, în special după-amiaza și seara, când se produc aceste incidente;
-- Luarea măsurilor legale care se impun pentru prevenirea și sancționarea acestor fapte;
-- Monitorizarea zonei, astfel încât situația să nu continue și în perioada următoare.
-Menționez că nu este vorba despre un incident ocazional, ci despre un comportament repetitiv.
-Vă mulțumesc!
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra.La momentul verificarii ,nu au fost depistate persoane care sa faca obiectul sesizarii.Locatia va ramane in atentia nostra.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282474</link>
-    <guid isPermaLink="false">CAS-0282474</guid>
-    <pubDate>Wed, 23 Dec 2026 17:32:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocare stradă prin staționare</description>
   </item>
 </channel>
 </rss>
