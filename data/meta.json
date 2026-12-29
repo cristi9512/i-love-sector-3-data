@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T06:01:15.464Z",
-  "lastChange": "2026-12-29T06:01:15.464Z",
+  "lastRun": "2026-12-29T06:15:49.452Z",
+  "lastChange": "2026-12-29T06:15:49.452Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1536,
-    "added": 2,
-    "updated": 2,
+    "fetched": 2137,
+    "added": 0,
+    "updated": 12,
     "removed": 0,
-    "changes": 4
+    "changes": 34
   },
   "totals": {
     "incidents": 53511,
-    "open": 1159,
+    "open": 1148,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T06:01:15.464Z",
+    "asOf": "2026-12-29T06:15:49.452Z",
     "days": 30,
-    "open": 1159,
+    "open": 1148,
     "total": 203,
     "byCategory": {
       "2": {
@@ -38,7 +38,7 @@
       },
       "3": {
         "name": "Spații verzi",
-        "open": 26,
+        "open": 25,
         "n": 1
       },
       "4": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 205,
+        "open": 204,
         "n": 28
       },
       "11": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 23,
+        "open": 22,
         "n": 3
       },
       "19": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 265,
+        "open": 257,
         "n": 2
       },
       "32": {
