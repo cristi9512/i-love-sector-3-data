@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283072</link>
+    <guid isPermaLink="false">CAS-0283072</guid>
+    <pubDate>Tue, 29 Dec 2026 17:09:50 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Abia ce a refăcut trotuarul pentru pietoni și deja se parchează pe el.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283071</link>
+    <guid isPermaLink="false">CAS-0283071</guid>
+    <pubDate>Tue, 29 Dec 2026 17:09:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283070</link>
     <guid isPermaLink="false">CAS-0283070</guid>
     <pubDate>Tue, 29 Dec 2026 17:00:31 GMT</pubDate>
@@ -511,22 +527,6 @@ Răspuns: a fost demarata procedura de identificare si sanctionare a cond auto .
     <pubDate>Tue, 29 Dec 2026 13:18:19 GMT</pubDate>
     <category>Verificări construcții/Lucrări neautorizate</category>
     <description>Montarea gardurilor instabile pentru îngrădirea locului de parcare, str Liviu Rebreanu Nr 2.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283012</link>
-    <guid isPermaLink="false">CAS-0283012</guid>
-    <pubDate>Tue, 29 Dec 2026 13:16:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283011</link>
-    <guid isPermaLink="false">CAS-0283011</guid>
-    <pubDate>Tue, 29 Dec 2026 13:14:42 GMT</pubDate>
-    <category>Străzi</category>
-    <description>strada in loc sq se betoneze se pune sapa care se va lasa in timp . lucrare apa nova . rog sanctionare .</description>
   </item>
 </channel>
 </rss>
