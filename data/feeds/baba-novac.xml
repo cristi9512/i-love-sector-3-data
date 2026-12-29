@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283034</link>
+    <guid isPermaLink="false">CAS-0283034</guid>
+    <pubDate>Tue, 29 Dec 2026 15:08:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283033</link>
     <guid isPermaLink="false">CAS-0283033</guid>
     <pubDate>Tue, 29 Dec 2026 14:59:43 GMT</pubDate>
@@ -590,16 +598,6 @@ Răspuns: AU FOST LUATE MASURILE LEGALE .</description>
     <pubDate>Sat, 26 Dec 2026 08:10:26 GMT</pubDate>
     <category>Spații verzi</category>
     <description>Buna ziua, luna trecuta primaria a plantat copaci in toata zona iar unii au început deja sa dispară. Poate le explicati locatarilor blocurilor si celor care planteaza in gradina blocului ca aceasta nu e proprietatea lor si e proprietate publica. La blocul G13 de pe Baba Novac ai dispărut 2 copacei plantati</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282630</link>
-    <guid isPermaLink="false">CAS-0282630</guid>
-    <pubDate>Fri, 25 Dec 2026 23:27:13 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Manele/urlete
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. La momentul verificarii nu au fost constatate aspectele de tulburarea a linistii publice. Toata strada indicata a fost patrulata, fara  a se constata aspecte de tulburare a linistii publice.</description>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Baba Novac</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283035</link>
+    <guid isPermaLink="false">CAS-0283035</guid>
+    <pubDate>Tue, 29 Dec 2026 15:11:55 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283034</link>
+    <guid isPermaLink="false">CAS-0283034</guid>
+    <pubDate>Tue, 29 Dec 2026 15:08:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283033</link>
     <guid isPermaLink="false">CAS-0283033</guid>
     <pubDate>Tue, 29 Dec 2026 14:59:43 GMT</pubDate>
@@ -277,12 +293,14 @@ am  verificat autoturismul reclamat de dumneavoastră
 insă nu se afla in locația indicată la ora 15.30.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283002</link>
     <guid isPermaLink="false">CAS-0283002</guid>
     <pubDate>Tue, 29 Dec 2026 12:17:54 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe loc nenominal, nemiscata de o luna.</description>
+    <description>Masina parcata pe loc nenominal, nemiscata de o luna.
+
+Răspuns: AJUNSI LA FATA LOCULUI AM IDENTIFICAT AUTOVEHICULUL RECLAMAT ACESTA DETINE AUTORIZATIE PENTRU LOC DE PARCARE NENOMINAL , PRECIZAM CA  NU SE MAI AFLA PE LOCUL DE PARCARE INDICAT DE CATRE DUMNEAVOASTRA , ASTFEL NU POT FI DISPUSE MASURI LEGALE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
@@ -533,12 +551,14 @@ Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circu
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE NU SE MAI AFLA PARCAT IN ZONĂ.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282977</link>
     <guid isPermaLink="false">CAS-0282977</guid>
     <pubDate>Tue, 29 Dec 2026 09:17:40 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masini parcate pe trotuar</description>
+    <description>masini parcate pe trotuar
+
+Răspuns: auto a parasit locatia </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -549,26 +569,6 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN S
     <description>auto parcat neregulamentar in zona de acțiune a indicatorului de oprirea interzisa, blochează banda si vizibilitatea la ieșirea din parcare.
 
 Răspuns: LA MOMENTUL VERIFICARILOR IN TEREN, AUTO SESIZAT A PARASIT LOCATIA. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282975</link>
-    <guid isPermaLink="false">CAS-0282975</guid>
-    <pubDate>Tue, 29 Dec 2026 09:13:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar langa gardul gradinitei little princess
-
-Răspuns: a fost demarata procedura de indetificare si sanctionare a cond. auto </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282974</link>
-    <guid isPermaLink="false">CAS-0282974</guid>
-    <pubDate>Tue, 29 Dec 2026 09:07:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 INTRUCAT OCUPA UN LOC DE PARCARE NOMINAL . PENTRU OCUPAREA UNUI LOC DE PARCARE NOMINAL POATE FACE SESIZARE SI SOLICITA LUAREA MASURILOR CE SE IMPUN  DOAR  UTILIZATORUL DE DREPT AL LOCULUI DE PARCARE . </description>
   </item>
 </channel>
 </rss>
