@@ -19421,3 +19421,5 @@
 {"at":"2026-12-29T16:01:17.377Z","ticket":"CAS-0282989","field":"status","from":"O","to":"C"}
 {"at":"2026-12-29T16:01:17.377Z","ticket":"CAS-0282989","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-29T16:01:17.377Z","ticket":"CAS-0282989","field":"reply","from":"","to":"Nespecificat Registratura a fost demarata procedura de identificare si sanctionare a cond auto ."}
+{"at":"2026-12-29T16:16:01.897Z","ticket":"CAS-0283045","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-29T16:16:01.897Z","ticket":"CAS-0283044","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
