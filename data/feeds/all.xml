@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mașini abandonate · Noua · Cioplea</title>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282999</link>
+    <guid isPermaLink="false">CAS-0282999</guid>
+    <pubDate>Tue, 29 Dec 2026 11:22:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282998</link>
     <guid isPermaLink="false">CAS-0282998</guid>
     <pubDate>Tue, 29 Dec 2026 11:15:01 GMT</pubDate>
@@ -594,16 +602,6 @@ Răspuns: AUTO NU SE MAI AFLA IN LOCATIE</description>
     <description>Masina avariata asa de aproape o saptamana. Mai e si avariata, si de asemenea parcata intr-un loc unde nu e de parcat.
 
 Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282939</link>
-    <guid isPermaLink="false">CAS-0282939</guid>
-    <pubDate>Mon, 28 Dec 2026 21:21:19 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>A parcat langa trecerea de pietoni pe un loc nemarcat
-
-Răspuns: A FOST APLICATA INSTIINTARE</description>
   </item>
 </channel>
 </rss>
