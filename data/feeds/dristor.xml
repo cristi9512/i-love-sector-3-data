@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283055</link>
+    <guid isPermaLink="false">CAS-0283055</guid>
+    <pubDate>Tue, 29 Dec 2026 16:22:14 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Doresc să sesizez o situație repetată de blocare a accesului la autoturismul personal.
+
+Dețin un loc de parcare de reședință atribuit legal și achitat către Primăria Sectorului 3. O persoană parchează în mod intenționat în fața autoturismului meu, blocându-mi complet posibilitatea de a ieși din parcare.
+
+Deși i-am solicitat să mute autoturismul, persoana refuză să elibereze accesul.
+
+Vă solicit intervenția unui echipaj, constatarea situației și dispunerea măsurilor legale, inclusiv ridicarea autoturismului dacă sunt îndeplinite condițiile legale.
+
+Solicit, de asemenea, înregistrarea sesizării și comunicarea numărului de înregistrare.
+
+Vă mulțumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283049</link>
     <guid isPermaLink="false">CAS-0283049</guid>
@@ -599,16 +617,6 @@ Răspuns: auto a parasit locatia </description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN SESIZARE FIIND IDENTIFICAT IN ZONĂ,AM INTOCMIT DOCUMENTATIA CONFORM HCLS3 NR.346/2022M.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282174</link>
-    <guid isPermaLink="false">CAS-0282174</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:50 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașini parcate pe trotuar. Trebuie să ies cu căruciorul în stradă. Pe colț ar trebui montați 2 stâlpișori ca parchează o mașină galbenă iar pe toată lungimea blocului sunt parcate mașini.
-
-Răspuns: reveniti cu planse foto .</description>
   </item>
 </channel>
 </rss>

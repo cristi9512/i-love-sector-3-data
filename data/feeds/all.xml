@@ -6,7 +6,57 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283057</link>
+    <guid isPermaLink="false">CAS-0283057</guid>
+    <pubDate>Tue, 29 Dec 2026 16:29:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>nu am loc cu masina când virez. este parcat ilegal</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283056</link>
+    <guid isPermaLink="false">CAS-0283056</guid>
+    <pubDate>Tue, 29 Dec 2026 16:24:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina parcata pe trotuar!</description>
+  </item>
+  <item>
+    <title>Mașini abandonate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283055</link>
+    <guid isPermaLink="false">CAS-0283055</guid>
+    <pubDate>Tue, 29 Dec 2026 16:22:14 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Doresc să sesizez o situație repetată de blocare a accesului la autoturismul personal.
+
+Dețin un loc de parcare de reședință atribuit legal și achitat către Primăria Sectorului 3. O persoană parchează în mod intenționat în fața autoturismului meu, blocându-mi complet posibilitatea de a ieși din parcare.
+
+Deși i-am solicitat să mute autoturismul, persoana refuză să elibereze accesul.
+
+Vă solicit intervenția unui echipaj, constatarea situației și dispunerea măsurilor legale, inclusiv ridicarea autoturismului dacă sunt îndeplinite condițiile legale.
+
+Solicit, de asemenea, înregistrarea sesizării și comunicarea numărului de înregistrare.
+
+Vă mulțumesc</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283054</link>
+    <guid isPermaLink="false">CAS-0283054</guid>
+    <pubDate>Tue, 29 Dec 2026 16:17:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283053</link>
+    <guid isPermaLink="false">CAS-0283053</guid>
+    <pubDate>Tue, 29 Dec 2026 16:17:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283052</link>
     <guid isPermaLink="false">CAS-0283052</guid>
     <pubDate>Tue, 29 Dec 2026 16:15:35 GMT</pubDate>
@@ -14,7 +64,7 @@
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Vitan</title>
+    <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283051</link>
     <guid isPermaLink="false">CAS-0283051</guid>
     <pubDate>Tue, 29 Dec 2026 16:14:35 GMT</pubDate>
@@ -454,12 +504,14 @@ Răspuns: BUNA ZIUA !
 LA MOMENTUL VERIFICARII,AUTOTURISMUL NU SE AFLA IN LOCATIE.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283000</link>
     <guid isPermaLink="false">CAS-0283000</guid>
     <pubDate>Tue, 29 Dec 2026 11:58:53 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
+    <description>Masina parcata pe trotuar. Blochează accesul pietonal.
+
+Răspuns: a fost aplicata instiintare informativa.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
@@ -485,60 +537,6 @@ B678MXC,
 B02GRO
 Le poate ridica cineva?
 Multumesc</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282997</link>
-    <guid isPermaLink="false">CAS-0282997</guid>
-    <pubDate>Tue, 29 Dec 2026 11:11:24 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Buna ziua,
-Avem doua masini parcate ilegal pe banda de cateva zile si nimeni nu le ridica. 
-B75TIK B505YRG. 
-Se afla pe lateralul blocului de la adresa Strada Fizicienilor nr 20 bloc 20A. 
-Multumesc,</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282996</link>
-    <guid isPermaLink="false">CAS-0282996</guid>
-    <pubDate>Tue, 29 Dec 2026 11:09:06 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Dupa o anumita lucrare a ramas aruncat acest marcaj si sta asa de 2 luni minim. Il poate lua cineva?
-Se aflat pe lateralul blocului de la adresa Strada Fizicienilor nr 20 bloc 20A.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282995</link>
-    <guid isPermaLink="false">CAS-0282995</guid>
-    <pubDate>Tue, 29 Dec 2026 10:49:54 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>gunoi pe locurile de parcare
-
-Răspuns: Trimis raspuns Buan ziua,
-În urma verificărilor efectuate în teren, aspectele semnalate privind existența deșeurilor pe locurile de parcare nu s-au confirmat. </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282994</link>
-    <guid isPermaLink="false">CAS-0282994</guid>
-    <pubDate>Tue, 29 Dec 2026 10:48:22 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Locul unde se aeuncq gunoiul nu a fost salubrizat, igienizat, spalat de cand s-a construit si amplasat pubelele acolo. Se vad gunoaie si incaltaminte prinse intre metale, locul devenind un focar...</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282993</link>
-    <guid isPermaLink="false">CAS-0282993</guid>
-    <pubDate>Tue, 29 Dec 2026 10:42:26 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna ziua.
-
-Pe str. Matei Basarab 41 se afla loc de parcare blocat abuziv cu bidoane de plastic. va rog sa luati masuri. multumesc.
-
-directia generala de salubritate sector 3 mi a transmis ca este de competenta politiei locale.
-
-Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII OBIECTELE LA CARE FACETI REFERIRE ERAU RIDICATE DE PE DOMENIUL PUBLIC .</description>
   </item>
 </channel>
 </rss>
