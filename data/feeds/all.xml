@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mediu/Calitatea Aerului · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283136</link>
+    <guid isPermaLink="false">CAS-0283136</guid>
+    <pubDate>Tue, 29 Dec 2026 21:45:49 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Stationare neregulamentara pe trotuar a mai multor autovehicule</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283135</link>
     <guid isPermaLink="false">CAS-0283135</guid>
     <pubDate>Tue, 29 Dec 2026 21:30:38 GMT</pubDate>
@@ -563,14 +571,6 @@ Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RU
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Pentru soluționarea sesizării dumneavoastră în mod favorabil și pentru operativitatea echipajului în vederea aplicării măsurilor legale,avem rugămintea de a transmite fotografii de ansamblu din care să reiasă marcajul locului de parcare și numerotarea acestuia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283076</link>
-    <guid isPermaLink="false">CAS-0283076</guid>
-    <pubDate>Tue, 29 Dec 2026 17:26:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturismul cu nr de inmatriculare B 43 CCN si auturismul IF 60 TGC blocheza intrarea celorlalte autoturisme in siguranta,nu se poate lua virajul deoarece treci printre ele la milimetru din cauza parcarii acestora in intersecție pe Strada Dealul Poienii (in spatele Bdul Ramnicu Sarat nr 9) de peste 3 zile Rog de urgenta deblocarea benzii de circulatie Multumesc anticipat Atasat poze cu auto si implicit alta data respectiv 27.12.2026  de atunci in aceleasi locuri Rog luarea masurilor ce se impun si ridicarea acestor autoturisme</description>
   </item>
 </channel>
 </rss>
