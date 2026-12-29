@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Vitan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282953</link>
+    <guid isPermaLink="false">CAS-0282953</guid>
+    <pubDate>Tue, 29 Dec 2026 04:29:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Asa se parcheaza, mai nou. Politia localaa , aloo?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282945</link>
     <guid isPermaLink="false">CAS-0282945</guid>
@@ -640,17 +648,6 @@ Am dat curs sesizarii dumneavoastra, la momentul efectuarii verificarilor aspect
     <description>haideți să facem ceva cu parcările astea, nu ai loc sa treci cu un cărucior pe trotuar și pe strada sunt locuri libere de parcare dar cu plata ...
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281713</link>
-    <guid isPermaLink="false">CAS-0281713</guid>
-    <pubDate>Sat, 19 Dec 2026 10:47:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate nu se confirma, autoturismul reclamat a parasit locatia.</description>
   </item>
 </channel>
 </rss>

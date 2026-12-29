@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282954</link>
+    <guid isPermaLink="false">CAS-0282954</guid>
+    <pubDate>Tue, 29 Dec 2026 04:29:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282953</link>
+    <guid isPermaLink="false">CAS-0282953</guid>
+    <pubDate>Tue, 29 Dec 2026 04:29:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Asa se parcheaza, mai nou. Politia localaa , aloo?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282952</link>
     <guid isPermaLink="false">CAS-0282952</guid>
@@ -596,26 +612,6 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</d
     <description>asemenea
 
 Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282894</link>
-    <guid isPermaLink="false">CAS-0282894</guid>
-    <pubDate>Mon, 28 Dec 2026 16:04:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>blochează viabilitatea la iesirea din parcare. pericol mare de accident
-
-Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282893</link>
-    <guid isPermaLink="false">CAS-0282893</guid>
-    <pubDate>Mon, 28 Dec 2026 15:54:37 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>
