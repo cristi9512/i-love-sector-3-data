@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283012</link>
+    <guid isPermaLink="false">CAS-0283012</guid>
+    <pubDate>Tue, 29 Dec 2026 13:16:17 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282993</link>
     <guid isPermaLink="false">CAS-0282993</guid>
@@ -622,20 +630,6 @@ Răspuns: Trimis raspuns petentul nu a specificat la ce sesizare se refera nemul
     <pubDate>Fri, 18 Dec 2026 13:56:32 GMT</pubDate>
     <category>Deșeuri/Colectare selective/Salubritate</category>
     <description>Nu am primit raspunsul</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281530</link>
-    <guid isPermaLink="false">CAS-0281530</guid>
-    <pubDate>Fri, 18 Dec 2026 12:33:39 GMT</pubDate>
-    <category>Altele</category>
-    <description>Rezolvati cauza nu simptomele!!
-
-Cctv si afis depozitarea interzisa..amenda.   
-
-Facut investigatie vine arunca si notificat
-
-Răspuns: Trimis raspuns In urma verificarilor in locatie am constatat ca deseurile au fost ridicate de operatorul de salubritate. </description>
   </item>
 </channel>
 </rss>
