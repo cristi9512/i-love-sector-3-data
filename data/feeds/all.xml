@@ -6,7 +6,25 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282951</link>
+    <guid isPermaLink="false">CAS-0282951</guid>
+    <pubDate>Tue, 29 Dec 2026 00:23:38 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar , blocheaza accesul cărucioarelor si al bicicletelor! 
+Auto cu nr DB 09 jmb 
+in dreptul scarii 3 si 4 bloc c16, camill ressu nr 52, intrare din Plt Nedelcu Ion!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282950</link>
+    <guid isPermaLink="false">CAS-0282950</guid>
+    <pubDate>Tue, 29 Dec 2026 00:16:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282949</link>
     <guid isPermaLink="false">CAS-0282949</guid>
     <pubDate>Tue, 29 Dec 2026 00:02:47 GMT</pubDate>
@@ -16,7 +34,9 @@ Banda blocata de auto cu nr
 GL 63 RAY
 SB 019034
 ambele masini parcate atat in strada cat si pe trotuar!
-Blocheaza întreg coltul intersectiei Aleea Fizicienilor cu Aleea eprubetei</description>
+Blocheaza întreg coltul intersectiei Aleea Fizicienilor cu Aleea eprubetei
+
+Răspuns: Au fost aplicate instiintari. zona ramane in atentie</description>
   </item>
   <item>
     <title>Ordine și liniște publică · În lucru · Cartierul Evreiesc</title>
@@ -262,7 +282,7 @@ Cu stimă,</description>
     <description>4 Autovehicule blocheaza trotuarul, pietonii nu au pe unde trece. Femeile in carucior sunt nevoite sa ocoleasca pe carosabil</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282924</link>
     <guid isPermaLink="false">CAS-0282924</guid>
     <pubDate>Mon, 28 Dec 2026 19:24:14 GMT</pubDate>
@@ -270,7 +290,9 @@ Cu stimă,</description>
     <description>Buna seara ! vreau sa fac si eu o sesizare!  
 Domnul cu Loganul ne a opstructionat trecerea pe trotuar. Chiar va rog mult sa luati masuri. 
 Locatia este pe strada Adrian Carstea nr 3 in spatele blocului 33B scara 2. 
-Va multumim frumos!</description>
+Va multumim frumos!
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
@@ -583,22 +605,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
 
 Răspuns: BUNĂ SEARA,
 AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282891</link>
-    <guid isPermaLink="false">CAS-0282891</guid>
-    <pubDate>Mon, 28 Dec 2026 15:52:20 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282890</link>
-    <guid isPermaLink="false">CAS-0282890</guid>
-    <pubDate>Mon, 28 Dec 2026 15:51:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat neregulamentar, blocheaza strada</description>
   </item>
 </channel>
 </rss>

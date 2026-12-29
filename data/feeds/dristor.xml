@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282950</link>
+    <guid isPermaLink="false">CAS-0282950</guid>
+    <pubDate>Tue, 29 Dec 2026 00:16:33 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282947</link>
     <guid isPermaLink="false">CAS-0282947</guid>
@@ -34,7 +42,7 @@ Răspuns: A fost aplicata instiintare</description>
     <description>4 Autovehicule blocheaza trotuarul, pietonii nu au pe unde trece. Femeile in carucior sunt nevoite sa ocoleasca pe carosabil</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282924</link>
     <guid isPermaLink="false">CAS-0282924</guid>
     <pubDate>Mon, 28 Dec 2026 19:24:14 GMT</pubDate>
@@ -42,7 +50,9 @@ Răspuns: A fost aplicata instiintare</description>
     <description>Buna seara ! vreau sa fac si eu o sesizare!  
 Domnul cu Loganul ne a opstructionat trecerea pe trotuar. Chiar va rog mult sa luati masuri. 
 Locatia este pe strada Adrian Carstea nr 3 in spatele blocului 33B scara 2. 
-Va multumim frumos!</description>
+Va multumim frumos!
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
@@ -607,17 +617,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
     <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Autoturismul reclamat deține autorizație pentru loc nenominal.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282105</link>
-    <guid isPermaLink="false">CAS-0282105</guid>
-    <pubDate>Mon, 21 Dec 2026 14:39:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna ziua,
-Sunt aceste doua autoturisme ce blocheaza in intregime trotuarul. nu se poate circula pe acesta. nu e prima oara, va rog sa luati masurile necesare! Avem trotuare sa fim nevoiti sa mergem pe carosabil si sa riscam sa vim loviti de alte masini?
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
