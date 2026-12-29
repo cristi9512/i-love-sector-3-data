@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282957</link>
+    <guid isPermaLink="false">CAS-0282957</guid>
+    <pubDate>Tue, 29 Dec 2026 05:45:25 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>buna ziua. rog sa ridicați Auto părăsit.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282956</link>
+    <guid isPermaLink="false">CAS-0282956</guid>
+    <pubDate>Tue, 29 Dec 2026 05:43:10 GMT</pubDate>
+    <category>Altele</category>
+    <description>Pereți de bloc afectați de graffiti</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282955</link>
+    <guid isPermaLink="false">CAS-0282955</guid>
+    <pubDate>Tue, 29 Dec 2026 05:40:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>staționare auto neregulamentar pe spațiul verde</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282954</link>
     <guid isPermaLink="false">CAS-0282954</guid>
@@ -584,34 +608,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282897</link>
-    <guid isPermaLink="false">CAS-0282897</guid>
-    <pubDate>Mon, 28 Dec 2026 16:18:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282896</link>
-    <guid isPermaLink="false">CAS-0282896</guid>
-    <pubDate>Mon, 28 Dec 2026 16:12:11 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Obiecte voluminoase peste tomberoane</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282895</link>
-    <guid isPermaLink="false">CAS-0282895</guid>
-    <pubDate>Mon, 28 Dec 2026 16:05:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>asemenea
-
-Răspuns: A fost aplicata instiintare</description>
   </item>
 </channel>
 </rss>
