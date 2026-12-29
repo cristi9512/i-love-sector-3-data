@@ -6,7 +6,33 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Ozana</title>
+    <title>Ordine și liniște publică · Noua · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283139</link>
+    <guid isPermaLink="false">CAS-0283139</guid>
+    <pubDate>Tue, 29 Dec 2026 22:00:01 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Am văzut un om cu căciulă neagra înalt striga ceva rău și dădea foc la coșul de gunoi din metal.
+Nu am apucat sa filmez omul cu căciulă neagra</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283138</link>
+    <guid isPermaLink="false">CAS-0283138</guid>
+    <pubDate>Tue, 29 Dec 2026 21:57:54 GMT</pubDate>
+    <category>Altele</category>
+    <description>Vecini galagiosi</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283137</link>
+    <guid isPermaLink="false">CAS-0283137</guid>
+    <pubDate>Tue, 29 Dec 2026 21:57:00 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Este un om aici cu pantaloni Adidași și un sac roșu pe care scrie PS3 cu sticle goale, avea în mana un obiect din metal ca un cui lung și striga ceva despre eclipse și sfârșit...
+Mi a creat un sentiment de ne liniște. Locație : gangul de la Unirii între McDonald&apos;s și Noodle Pack.....</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283136</link>
     <guid isPermaLink="false">CAS-0283136</guid>
     <pubDate>Tue, 29 Dec 2026 21:45:49 GMT</pubDate>
@@ -545,32 +571,6 @@ Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RU
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR, SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283079</link>
-    <guid isPermaLink="false">CAS-0283079</guid>
-    <pubDate>Tue, 29 Dec 2026 17:40:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Bună seara! În spatele blocului M37, scara 3, de pe strada Nerva Traian nr.12, lângă locul de parcare nr.15, care este amplasat chiar în dreptul ușii de acces în scara 3 (spate), există un semn de circulație montat pe un stâlp din țeavă. Acum aprox 2 săptămâni, cineva l-a îndoit foarte mult (înclinație 35-40 grade), probabil o mașină de marfă care aprovizionează magazinul Roua. După aceea, după câteva zile, cineva l-a îndreptat, dar acum stâlpul din țeavă este rupt la nivelul asfaltului pe mai mult de jumătate din diametru și, mai mult ca sigur, fisurat pe cealaltă jumătate. Deoarece este posibil ca acesta să cadă pe mașinile parcate din cauza unui vânt puternic sau dacă iarăși este lovit de vreo mașină, vă rog să dispuneți sudarea țevii respective sau înlocuirea acesteia. Dacă nu primăria se ocupă cu instalarea semnelor de circulație, vă rog să direcționați solicitarea către instituția potrivită. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283078</link>
-    <guid isPermaLink="false">CAS-0283078</guid>
-    <pubDate>Tue, 29 Dec 2026 17:38:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Liviu Rebreanu 6a, galeriile titan, masini parcate pe trecere pietoni/in intersectie</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283077</link>
-    <guid isPermaLink="false">CAS-0283077</guid>
-    <pubDate>Tue, 29 Dec 2026 17:33:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pentru soluționarea sesizării dumneavoastră în mod favorabil și pentru operativitatea echipajului în vederea aplicării măsurilor legale,avem rugămintea de a transmite fotografii de ansamblu din care să reiasă marcajul locului de parcare și numerotarea acestuia.</description>
   </item>
 </channel>
 </rss>
