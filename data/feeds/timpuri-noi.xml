@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283079</link>
+    <guid isPermaLink="false">CAS-0283079</guid>
+    <pubDate>Tue, 29 Dec 2026 17:40:02 GMT</pubDate>
+    <category>Altele</category>
+    <description>Bună seara! În spatele blocului M37, scara 3, de pe strada Nerva Traian nr.12, lângă locul de parcare nr.15, care este amplasat chiar în dreptul ușii de acces în scara 3 (spate), există un semn de circulație montat pe un stâlp din țeavă. Acum aprox 2 săptămâni, cineva l-a îndoit foarte mult (înclinație 35-40 grade), probabil o mașină de marfă care aprovizionează magazinul Roua. După aceea, după câteva zile, cineva l-a îndreptat, dar acum stâlpul din țeavă este rupt la nivelul asfaltului pe mai mult de jumătate din diametru și, mai mult ca sigur, fisurat pe cealaltă jumătate. Deoarece este posibil ca acesta să cadă pe mașinile parcate din cauza unui vânt puternic sau dacă iarăși este lovit de vreo mașină, vă rog să dispuneți sudarea țevii respective sau înlocuirea acesteia. Dacă nu primăria se ocupă cu instalarea semnelor de circulație, vă rog să direcționați solicitarea către instituția potrivită. Mulțumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283007</link>
     <guid isPermaLink="false">CAS-0283007</guid>
@@ -616,16 +624,6 @@ Răspuns: NU SE MAI CONFIRMA </description>
     <description>Parcat pe trotuar
 
 Răspuns: va rugam sa ne comunicati adresa </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281845</link>
-    <guid isPermaLink="false">CAS-0281845</guid>
-    <pubDate>Sun, 20 Dec 2026 07:06:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Mașina parcată neregulamentar pe colț, incomodează atât virajul cat și locul de parcare de lângă rezultând în înghesuirea locurilor cu consecințele aferente (pagube în accesarea locului, conflicte între vecini).
-
-Răspuns: Au fost aplicate instiintari</description>
   </item>
 </channel>
 </rss>
