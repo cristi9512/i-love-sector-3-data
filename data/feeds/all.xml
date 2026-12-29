@@ -6,6 +6,48 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283021</link>
+    <guid isPermaLink="false">CAS-0283021</guid>
+    <pubDate>Tue, 29 Dec 2026 13:40:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283020</link>
+    <guid isPermaLink="false">CAS-0283020</guid>
+    <pubDate>Tue, 29 Dec 2026 13:39:31 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Deșeuri provenite de la Ms Laziz aruncate pe spațiul verde.
+Sunt sacii care îi strâng din locație cu resturile după mese.
+Spațiul verde din vecinătatea lor este insalubru.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283019</link>
+    <guid isPermaLink="false">CAS-0283019</guid>
+    <pubDate>Tue, 29 Dec 2026 13:39:05 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283018</link>
+    <guid isPermaLink="false">CAS-0283018</guid>
+    <pubDate>Tue, 29 Dec 2026 13:33:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Masina blocheaza acesul in scara blocului. Parcheaza penun loc nemarcat in mod uzual.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283017</link>
+    <guid isPermaLink="false">CAS-0283017</guid>
+    <pubDate>Tue, 29 Dec 2026 13:32:00 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Trotuar blocat de utilajele șantierului.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283016</link>
     <guid isPermaLink="false">CAS-0283016</guid>
@@ -103,20 +145,28 @@ Sunt președintele blocului Z 13vdin Aleea Barajul Bistriței nr.6  si anul aces
     <description>Vă sesizez o parcare neregulamentară IF 31 AAG pe loc marcat la sol ca fiind Oprire interzisă str.Agatha Bârsescu bloc V16-V17.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283004</link>
     <guid isPermaLink="false">CAS-0283004</guid>
     <pubDate>Tue, 29 Dec 2026 12:24:05 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: bună ziua,
+am  verificat autoturismul reclamat de dumneavoastră
+insă nu se afla in locația indicată la ora 15.31</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283003</link>
     <guid isPermaLink="false">CAS-0283003</guid>
     <pubDate>Tue, 29 Dec 2026 12:23:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: bună ziua,
+am  verificat autoturismul reclamat de dumneavoastră
+insă nu se afla in locația indicată la ora 15.30.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -143,12 +193,14 @@ Sunt președintele blocului Z 13vdin Aleea Barajul Bistriței nr.6  si anul aces
     <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282999</link>
     <guid isPermaLink="false">CAS-0282999</guid>
     <pubDate>Tue, 29 Dec 2026 11:22:42 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU FOST GASIT IN LOCATIE . IN SESIZARE TREBUIE INCARCATA CEL PUTIN O FOTOGRAFIE DIN CARE SA REIASA TIPUL PARCAJULUI CAT SI NUMARUL SI MARCA AUTOVEHICULULUI </description>
   </item>
   <item>
     <title>Mașini abandonate · În lucru · Cioplea</title>
@@ -530,52 +582,6 @@ Răspuns: Verificare,constatare,au fost luate masuri,aplicată  înştiinţare.<
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Dupa lucrarea de creare si reabilitare trotuar pe str Lotrioara, in zona de trotuar din fata terenului de sport Liceu Dante (aleea Fuiorului), au fost scoase pavelele mai vechi si nu au fost replasate peste tot.
 Pe langa partra de aspect, acum exista pericolul ca cineva care merge pe zona de langa terenul de sport sa se accidenteze.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282961</link>
-    <guid isPermaLink="false">CAS-0282961</guid>
-    <pubDate>Tue, 29 Dec 2026 06:19:34 GMT</pubDate>
-    <category>Altele</category>
-    <description>Gura de colectare a apelor pluviale</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Industriilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282960</link>
-    <guid isPermaLink="false">CAS-0282960</guid>
-    <pubDate>Tue, 29 Dec 2026 06:16:02 GMT</pubDate>
-    <category>Altele</category>
-    <description>Aquaventura sistemul de rezervari cu liste de asteptate nu functioneaza. M-am inregistrat pe lista de asteptaee pe 3 zile, primesc informare pe email ca s-au eliberat locuri dar, minune de fapt nu sunt locuri.......</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282959</link>
-    <guid isPermaLink="false">CAS-0282959</guid>
-    <pubDate>Tue, 29 Dec 2026 06:00:10 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua.
-Aceasta gradina dintre blocuri la care au &apos; acces &apos; cateva zeci de apartamente ,trebuie readusa la viata. Se poate amenaja cu un minim de efort doar sa fie curat si sa arate bine. De 2 ori pe an se strang frunzele superficial si se taie niste crengi. La ultima interventie copacii si bustenii taiati au ramas pe loc.
-Va rog sa interventi pt curatenie si cand timpul permite cu un mic proiect pt reamenajare. Multumim.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282958</link>
-    <guid isPermaLink="false">CAS-0282958</guid>
-    <pubDate>Tue, 29 Dec 2026 05:50:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare
-
-Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282957</link>
-    <guid isPermaLink="false">CAS-0282957</guid>
-    <pubDate>Tue, 29 Dec 2026 05:45:25 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>buna ziua. rog sa ridicați Auto părăsit.
-
-Răspuns: Trimis raspuns Verificare sesizare s-a efectuat astăzi, 29.12.2026, ora 10:00, parcajul sistematizat pe str. Buhuși nr. 2. La fața locului a fost găsit autoturismul reclamat, având afișat la vedere un număr de telefon. În urma contactării telefonice a utilizatorului, acestuia i s-a adus la cunoștință încetarea valabilității autorizației de parcare deținute anterior, asumându-și obligația de a elibera locul în termen de maximum 2 ore. Menționăm că, potrivit evidențelor GIS, locul de parcare 25 figurează ca fiind nenominal, fără a avea însă marcaj corespunzător la sol cu culoare galbenă. La ora 13:00 a fost reverificată locația, ocazie cu care s-a constatat faptul că locul de parcare este liber. </description>
   </item>
 </channel>
 </rss>
