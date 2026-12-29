@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283134</link>
+    <guid isPermaLink="false">CAS-0283134</guid>
+    <pubDate>Tue, 29 Dec 2026 21:21:19 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283133</link>
+    <guid isPermaLink="false">CAS-0283133</guid>
+    <pubDate>Tue, 29 Dec 2026 21:20:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283132</link>
     <guid isPermaLink="false">CAS-0283132</guid>
@@ -593,27 +609,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 06 50 ,INSA AUTOTURIS
 
 Răspuns: 17:30 Verificare sesizare infocet nr 480018/25.12.2026 din strada Radu Gheorghe nr 5 unde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala. in moment ul verificarilor orele 17:38, speta se confirma iar in cauza s-a intocmit documentatia in veder
 ea sanctionarii contraventioanale conform Hcls3.346/2022.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282619</link>
-    <guid isPermaLink="false">CAS-0282619</guid>
-    <pubDate>Fri, 25 Dec 2026 14:18:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 17:25 Verificare sesizare infocet nr 480016/25.12.2026, fara poza cu auto reclamat, motiv p 
-entru care nu se pot lua masuri.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282614</link>
-    <guid isPermaLink="false">CAS-0282614</guid>
-    <pubDate>Fri, 25 Dec 2026 12:37:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto Opel Astra B31DRF îmi ocupă abuziv locul de parcare nominal nr. 15, baterie B-11.
-
-Răspuns: S-a deplasat echipajul de pe seviciul 3 si a solutionat speta.(V-a eliberat locul de parcare).</description>
   </item>
 </channel>
 </rss>
