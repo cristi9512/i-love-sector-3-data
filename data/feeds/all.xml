@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282988</link>
+    <guid isPermaLink="false">CAS-0282988</guid>
+    <pubDate>Tue, 29 Dec 2026 10:24:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282987</link>
     <guid isPermaLink="false">CAS-0282987</guid>
@@ -126,12 +134,14 @@ Răspuns: LOCATIA A FOST VERIFICATA,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRA IN S
     <description>masina parcata pe trotuar langa gardul gradinitei little princess</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282974</link>
     <guid isPermaLink="false">CAS-0282974</guid>
     <pubDate>Tue, 29 Dec 2026 09:07:03 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 INTRUCAT OCUPA UN LOC DE PARCARE NOMINAL . PENTRU OCUPAREA UNUI LOC DE PARCARE NOMINAL POATE FACE SESIZARE SI SOLICITA LUAREA MASURILOR CE SE IMPUN  DOAR  UTILIZATORUL DE DREPT AL LOCULUI DE PARCARE . </description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
@@ -591,16 +601,6 @@ Răspuns: AU FOST LUATE MASURILE LEGALE IN VIGOARE</description>
 In urma raspunsulului atasat primit din partea Primariei sectorului 3 Bucuresti, va informez ca gunoiul recilcabil nu a fost ridicat de vineri, desi mi se comunica ca a fost ridicat.
 Atasaez in acest sens si poze cu tomberoanele neridicate de pe strada 7 Drumuri.
 Va rog sa investigati de ce s-a comunicat acest raspuns cat in fapt situatia este alta!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282928</link>
-    <guid isPermaLink="false">CAS-0282928</guid>
-    <pubDate>Mon, 28 Dec 2026 19:55:59 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara. Am preluat si verificat sesizarea dumneavoastra. S-a intocmit proces verbal de constatare si aplicat instiintare in parbrizul autovehiculului reclamat ,conform HCLS3 nr 346/2022. Ulterior identificarii proprietarului,i se va aplica sanctiunea prevazuta de actul normativ.</description>
   </item>
 </channel>
 </rss>

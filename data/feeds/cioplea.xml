@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282988</link>
+    <guid isPermaLink="false">CAS-0282988</guid>
+    <pubDate>Tue, 29 Dec 2026 10:24:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Animale de companie · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282970</link>
     <guid isPermaLink="false">CAS-0282970</guid>
@@ -626,16 +634,6 @@ Mulțumesc!</description>
     <description>Bună seara ! Autoturismul cu numărul de înmatriculare B 33 WNG blochează accesul in scara 2 din str. Istrie, nr. 12, bloc 19D. De asemenea, staționează pe marcajul destinat Moto și nu deține autorizație de parcare B7. 
 
 Vă mulțumesc,</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282287</link>
-    <guid isPermaLink="false">CAS-0282287</guid>
-    <pubDate>Tue, 22 Dec 2026 16:36:27 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 9
-
-Răspuns: SESIZARE INCOMPLETA-LIPSA FOTO AUTO RECLAMAT</description>
   </item>
 </channel>
 </rss>
