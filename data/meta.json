@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T07:01:18.556Z",
-  "lastChange": "2026-12-29T07:01:18.556Z",
+  "lastRun": "2026-12-29T07:15:47.442Z",
+  "lastChange": "2026-12-29T07:15:47.442Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2259,
-    "added": 3,
-    "updated": 3,
+    "fetched": 2410,
+    "added": 0,
+    "updated": 1,
     "removed": 0,
-    "changes": 9
+    "changes": 3
   },
   "totals": {
     "incidents": 53520,
-    "open": 1137,
+    "open": 1136,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T07:01:18.556Z",
+    "asOf": "2026-12-29T07:15:47.442Z",
     "days": 30,
-    "open": 1137,
+    "open": 1136,
     "total": 201,
     "byCategory": {
       "2": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 22,
+        "open": 21,
         "n": 3
       },
       "19": {
