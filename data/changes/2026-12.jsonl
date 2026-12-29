@@ -18923,3 +18923,5 @@
 {"at":"2026-12-29T03:15:51.675Z","ticket":"CAS-0282950","field":"status","from":"O","to":"C"}
 {"at":"2026-12-29T03:15:51.675Z","ticket":"CAS-0282950","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-29T03:15:51.675Z","ticket":"CAS-0282950","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022"}
+{"at":"2026-12-29T04:45:51.755Z","ticket":"CAS-0282954","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-29T04:45:51.755Z","ticket":"CAS-0282953","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
