@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283119</link>
+    <guid isPermaLink="false">CAS-0283119</guid>
+    <pubDate>Tue, 29 Dec 2026 19:42:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283118</link>
+    <guid isPermaLink="false">CAS-0283118</guid>
+    <pubDate>Tue, 29 Dec 2026 19:42:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283117</link>
+    <guid isPermaLink="false">CAS-0283117</guid>
+    <pubDate>Tue, 29 Dec 2026 19:40:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283116</link>
+    <guid isPermaLink="false">CAS-0283116</guid>
+    <pubDate>Tue, 29 Dec 2026 19:37:18 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283115</link>
     <guid isPermaLink="false">CAS-0283115</guid>
@@ -532,40 +564,6 @@ Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA A FOST GASIT IN LO
     <category>Stationare neregulamentara</category>
     <description>Staționare neregulamentară pe partea laterală în zona marcată Oprire Interzisă 
 Aleea Fizicienilor 6-11</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283059</link>
-    <guid isPermaLink="false">CAS-0283059</guid>
-    <pubDate>Tue, 29 Dec 2026 16:36:17 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19
-
-Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA A FOST GASIT IN LOCATIE FAPT PENTRU CARE A FOST INTOCMIT PROCES VERBAL DE CONSTATARE IN VEDEREA SNCTIONARII PROPRIETARULUI </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283058</link>
-    <guid isPermaLink="false">CAS-0283058</guid>
-    <pubDate>Tue, 29 Dec 2026 16:32:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul C........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283057</link>
-    <guid isPermaLink="false">CAS-0283057</guid>
-    <pubDate>Tue, 29 Dec 2026 16:29:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>nu am loc cu masina când virez. este parcat ilegal</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283056</link>
-    <guid isPermaLink="false">CAS-0283056</guid>
-    <pubDate>Tue, 29 Dec 2026 16:24:35 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar!</description>
   </item>
 </channel>
 </rss>
