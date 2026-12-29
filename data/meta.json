@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T12:45:47.889Z",
-  "lastChange": "2026-12-29T12:45:47.889Z",
+  "lastRun": "2026-12-29T13:01:11.850Z",
+  "lastChange": "2026-12-29T13:01:11.850Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1856,
-    "added": 1,
-    "updated": 7,
+    "fetched": 2298,
+    "added": 0,
+    "updated": 6,
     "removed": 0,
-    "changes": 21
+    "changes": 18
   },
   "totals": {
     "incidents": 53559,
-    "open": 1073,
+    "open": 1067,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T12:45:47.889Z",
+    "asOf": "2026-12-29T13:01:11.850Z",
     "days": 30,
-    "open": 1073,
-    "total": 194,
+    "open": 1067,
+    "total": 189,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 93,
-        "n": 5
+        "open": 92,
+        "n": 4
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -53,8 +53,8 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 53,
-        "n": 4
+        "open": 49,
+        "n": 1
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
@@ -68,8 +68,8 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 203,
-        "n": 26
+        "open": 202,
+        "n": 25
       },
       "11": {
         "name": "Parcuri",
