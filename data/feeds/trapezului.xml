@@ -6,7 +6,35 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Trapezului</title>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283111</link>
+    <guid isPermaLink="false">CAS-0283111</guid>
+    <pubDate>Tue, 29 Dec 2026 19:21:25 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Am depus o sesizare pe data de 14.11.2025, Sesizare #CAS-0190092. Aceasta a fost inchisa, dar in prezent, un an mai tarziu, indicatorul auto inca nu a fost amplasat la loc.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283108</link>
+    <guid isPermaLink="false">CAS-0283108</guid>
+    <pubDate>Tue, 29 Dec 2026 19:18:08 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Vă aduc la cunoștință existența unei situații care prezintă un risc major pentru siguranța pietonilor pe strada Mizil (intersecție cu aleea Mizil)
+Pe trotuar, în imediata apropiere a unei treceri de pietoni, se află un cămin de canalizare cu capacul deteriorat/deplasat, lăsând o deschidere neprotejată în carosabilul pietonal. Orificiul este suficient de mare pentru a provoca accidente grave, prin căderea sau împiedicarea persoanelor care circulă pe trotuar.
+
+Situația este cu atât mai periculoasă pe timpul nopții, când vizibilitatea este redusă, iar pericolul este dificil de observat. Amplasarea acestuia, într-o zonă de circulație pietonală, reprezintă un risc inclusiv pentru copii, persoane vârstnice și persoane cu mobilitate redusă.
+
+Solicit:
+
+1. Verificarea de urgență a amplasamentului;
+2. Securizarea imediată a deschiderii, prin montarea unei protecții corespunzătoare;
+3. Remedierea deficienței și montarea unui capac de canalizare corespunzător;
+4. Verificarea stării infrastructurii din jurul căminului, având în vedere deteriorarea pavajului.
+
+Vă rog să tratați această sesizare cu prioritate, întrucât situația reprezintă un pericol real pentru siguranța publică și poate conduce la producerea unor accidente.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283107</link>
     <guid isPermaLink="false">CAS-0283107</guid>
     <pubDate>Tue, 29 Dec 2026 19:15:50 GMT</pubDate>
@@ -580,22 +608,6 @@ ls3.346/2022.</description>
 
 Răspuns: 01:08 Verificare sesizare infocet nr 472683/18.12.2026 din str Marin Pazon nr 2 unde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala. Ajunsi la fata locului orele 01:10, auto in cauza nu amai fost identificat in locatia reclamata.
 Va multumesc!</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281605</link>
-    <guid isPermaLink="false">CAS-0281605</guid>
-    <pubDate>Fri, 18 Dec 2026 17:49:53 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Se da cu vopsea pe C3</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281604</link>
-    <guid isPermaLink="false">CAS-0281604</guid>
-    <pubDate>Fri, 18 Dec 2026 17:47:49 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Se tot dă cu vopsea pe C3</description>
   </item>
 </channel>
 </rss>
