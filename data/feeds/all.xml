@@ -6,6 +6,19 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282949</link>
+    <guid isPermaLink="false">CAS-0282949</guid>
+    <pubDate>Tue, 29 Dec 2026 00:02:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcate pe trotuar inclusiv in strada
+Banda blocata de auto cu nr
+GL 63 RAY
+SB 019034
+ambele masini parcate atat in strada cat si pe trotuar!
+Blocheaza întreg coltul intersectiei Aleea Fizicienilor cu Aleea eprubetei</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282948</link>
     <guid isPermaLink="false">CAS-0282948</guid>
@@ -14,12 +27,14 @@
     <description>Este un om aici cu geaca neagra și 2 cutii de plastic... A început sa injure după mine când am trecut prin zona cu bicicleta electrica apoi tipa tare ceva gen versuri de Rap... Mi a creat o stare de frică și am fugit repede. Da.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282947</link>
     <guid isPermaLink="false">CAS-0282947</guid>
     <pubDate>Mon, 28 Dec 2026 23:36:58 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Buna seara .Cand aveti de gand sa veniti sa luati masuri? nu a venit nimeni ,nici un echipaj nici pana la ora asta. pe bune......</description>
+    <description>Buna seara .Cand aveti de gand sa veniti sa luati masuri? nu a venit nimeni ,nici un echipaj nici pana la ora asta. pe bune......
+
+Răspuns: A fost aplicata instiintare</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
@@ -584,16 +599,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL RECLAMAT DE DUMNEAVOASTRĂ</
     <pubDate>Mon, 28 Dec 2026 15:51:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Auto parcat neregulamentar, blocheaza strada</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282889</link>
-    <guid isPermaLink="false">CAS-0282889</guid>
-    <pubDate>Mon, 28 Dec 2026 15:51:00 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE DE PARCARE PENTRU LOCURILE NENOMINALE . VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
