@@ -6,13 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282969</link>
+    <guid isPermaLink="false">CAS-0282969</guid>
+    <pubDate>Tue, 29 Dec 2026 07:29:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 10</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282968</link>
     <guid isPermaLink="false">CAS-0282968</guid>
     <pubDate>Tue, 29 Dec 2026 06:56:26 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Stationare neregulamentara 
-B900WGH in pofida masurilor legale conform OGU 195 / 2002  aplicate zilele trecute, continuă să staționeze neregulamentar.</description>
+B900WGH in pofida masurilor legale conform OGU 195 / 2002  aplicate zilele trecute, continuă să staționeze neregulamentar.
+
+Răspuns: Verificare,constatare,au fost luate masuri legale.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Sălăjan</title>
@@ -601,16 +611,6 @@ In centrul Bucurestiului nu vad pe unde merg</description>
     <description>Autovehiculul cu numarul C........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Am preluat și verificat sesizarea dumneavoastră, autoturismul în cauză a fost identificat în locație, iar în urma verificărilor efectuate la fața locului am constatat faptul că acesta deține tarif orar achitat in intervalul 20:12 /08:12</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282909</link>
-    <guid isPermaLink="false">CAS-0282909</guid>
-    <pubDate>Mon, 28 Dec 2026 17:30:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:12, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
 </channel>
 </rss>
