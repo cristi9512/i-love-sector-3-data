@@ -19780,3 +19780,8 @@
 {"at":"2026-12-29T22:31:05.136Z","ticket":"CAS-0283137","field":"status","from":"O","to":"C"}
 {"at":"2026-12-29T22:31:05.136Z","ticket":"CAS-0283137","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-29T22:31:05.136Z","ticket":"CAS-0283137","field":"reply","from":"","to":"Nespecificat Registratura Buna seara, locatia a fost verificata, persoana nu a fost gasita in zona. O seara buna va doresc!"}
+{"at":"2026-12-29T22:45:48.277Z","ticket":"CAS-0283142","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-29T22:45:48.277Z","ticket":"CAS-0283141","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-29T22:45:48.277Z","ticket":"CAS-0283130","field":"status","from":"O","to":"C"}
+{"at":"2026-12-29T22:45:48.277Z","ticket":"CAS-0283130","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-29T22:45:48.277Z","ticket":"CAS-0283130","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
