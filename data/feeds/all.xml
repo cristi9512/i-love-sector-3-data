@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Terenuri insalubre · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282965</link>
+    <guid isPermaLink="false">CAS-0282965</guid>
+    <pubDate>Tue, 29 Dec 2026 06:40:40 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe zona hasurata</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282964</link>
     <guid isPermaLink="false">CAS-0282964</guid>
     <pubDate>Tue, 29 Dec 2026 06:30:50 GMT</pubDate>
@@ -471,14 +479,16 @@ Va rugam să veniți să-i îndepărtați
 Răspuns: PERSOANELE AU FOST INDEPARTATE DIN ZONA.</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Malaxa - Faur</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282918</link>
     <guid isPermaLink="false">CAS-0282918</guid>
     <pubDate>Mon, 28 Dec 2026 18:19:46 GMT</pubDate>
     <category>Ordine și liniște publică</category>
     <description>Bună seara, in aleea baraj Bicaz nr 7 pe gardul fostei scoli 94 se afla o camera de supraveghere care era îndreptată spre parcare (ghena de gunoi). 
 In acesta seara am sesizat ca ea este cu obiectivul întors la 180 grade si acum direcția este doar către stâlpul de care este ancorata. (vizibilitate 0 ).
-Având in vedere ca in ultima vreme in acea parcare sunt tot mai des grupuri de persoane îndoielnice, cred ca remedierea cât mai rapida a situației ar fi extem de benefica noua (locatarilor blocului alaturat)</description>
+Având in vedere ca in ultima vreme in acea parcare sunt tot mai des grupuri de persoane îndoielnice, cred ca remedierea cât mai rapida a situației ar fi extem de benefica noua (locatarilor blocului alaturat)
+
+Răspuns: Referitor la sesizarea dumneavoastră, vă comunicăm faptul că respectivele camere de supraveghere video au fost repoziționate, întrucât, în urma procesului de recalibrare automată, acestea s-au orientat către stâlpul pe care sunt montate.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
@@ -589,15 +599,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <category>Spații verzi</category>
     <description>Buna seara, am marea rugăminte la dvs, dacă se poate sa se planteze 2-3 pomi în fața blocului din strada Sold Nicolae Sebe Nr 15, scara 6. Menționez că anul trecut au fost tăiați 3 pomi uscați și a rămas locul gol în grădinița blocului 
 Va mulțumesc și aștept cu interes un răspuns din partea dvs</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282905</link>
-    <guid isPermaLink="false">CAS-0282905</guid>
-    <pubDate>Mon, 28 Dec 2026 17:23:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara 
-De aproximativ o săptămână această mașină îmi blochează mașina</description>
   </item>
 </channel>
 </rss>
