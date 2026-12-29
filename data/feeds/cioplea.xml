@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283030</link>
+    <guid isPermaLink="false">CAS-0283030</guid>
+    <pubDate>Tue, 29 Dec 2026 14:51:08 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>autovehicule parcate in zoja de stationare interzisa</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283021</link>
     <guid isPermaLink="false">CAS-0283021</guid>
@@ -620,16 +628,6 @@ Va multumim penru intelegere si va asiguram de intregul nostru suport!</descript
 Răspuns: Buna ziua, 
 In urma verificarilor efectuate conform elementelor de identificare oferite (foto + locatie), confirmam aspectele sesizate - auto intr-adevar detine autorizatie pentru zona B-10, precum si pentru zonele B-7,B-8,B-9.
 Va multumim pentru intelegere si va asiguram de inregul nostru suport!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282424</link>
-    <guid isPermaLink="false">CAS-0282424</guid>
-    <pubDate>Wed, 23 Dec 2026 12:34:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 24b
-
-Răspuns: NU SE CONFIRMA LA MOMETUL VERIFICARILOR IN TEREN.</description>
   </item>
 </channel>
 </rss>
