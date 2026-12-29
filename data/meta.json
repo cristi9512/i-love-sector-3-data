@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T17:58:05.457Z",
-  "lastChange": "2026-12-29T17:58:05.457Z",
+  "lastRun": "2026-12-29T18:01:13.376Z",
+  "lastChange": "2026-12-29T18:01:13.376Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2284,
-    "added": 12,
-    "updated": 5,
+    "fetched": 1670,
+    "added": 0,
+    "updated": 10,
     "removed": 0,
-    "changes": 11
+    "changes": 28
   },
   "totals": {
     "incidents": 53645,
-    "open": 1115,
+    "open": 1106,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T17:58:05.457Z",
+    "asOf": "2026-12-29T18:01:13.376Z",
     "days": 30,
-    "open": 1115,
+    "open": 1106,
     "total": 189,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 40,
+        "open": 39,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 92,
+        "open": 90,
         "n": 4
       },
       "5": {
@@ -53,17 +53,17 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 52,
+        "open": 50,
         "n": 1
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 30,
+        "open": 29,
         "n": 3
       },
       "9": {
         "name": "Altele",
-        "open": 117,
+        "open": 116,
         "n": 5
       },
       "10": {
@@ -108,7 +108,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 21,
+        "open": 19,
         "n": 3
       },
       "19": {
