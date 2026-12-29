@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283126</link>
+    <guid isPermaLink="false">CAS-0283126</guid>
+    <pubDate>Tue, 29 Dec 2026 20:01:16 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Vă sesizez o neconcordanță între numerotarea locurilor de parcare din platforma GIS și marcajele existente în teren, în parcarea cod 1202, Intrarea Horbotei nr. 12, blocurile 1-2-3-4.
+
+Pe harta GIS, cele 9 perechi de locuri sunt numerotate de la 2a/2b la 10a/10b, în timp ce în teren numerotarea începe de la 4a/4b și se termină la 12a/12b.
+
+Această diferență generează neînțelegeri între titularii autorizațiilor de parcare, întrucât locurile marcate fizic cu 7a și 7b, pentru care deținem autorizații, corespund pozițiilor indicate în GIS drept 5a și 5b.
+
+Vă solicit să verificați situația în teren, să remediați neconcordanța dintre platforma GIS și marcajele fizice și să ne comunicați, cu celeritate, pe ce locuri avem dreptul să parcăm până la remedierea acestei situații.
+
+Menționez că nu solicităm relocarea sau modificarea autorizațiilor existente, ci exclusiv clarificarea și remedierea neconcordanței constatate.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283109</link>
     <guid isPermaLink="false">CAS-0283109</guid>
@@ -612,16 +630,6 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 00.20
 Acest autoturism a parca pe trotuarul nou construit. Va rog sa luati masurile legale. Multumeec!
 
 Răspuns: A ost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282674</link>
-    <guid isPermaLink="false">CAS-0282674</guid>
-    <pubDate>Sat, 26 Dec 2026 14:51:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina scara blocului
-
-Răspuns: AUTO A PARASIT LOCATIA</description>
   </item>
 </channel>
 </rss>

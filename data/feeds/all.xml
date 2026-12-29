@@ -6,6 +6,48 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283129</link>
+    <guid isPermaLink="false">CAS-0283129</guid>
+    <pubDate>Tue, 29 Dec 2026 20:14:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283128</link>
+    <guid isPermaLink="false">CAS-0283128</guid>
+    <pubDate>Tue, 29 Dec 2026 20:05:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283127</link>
+    <guid isPermaLink="false">CAS-0283127</guid>
+    <pubDate>Tue, 29 Dec 2026 20:04:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283126</link>
+    <guid isPermaLink="false">CAS-0283126</guid>
+    <pubDate>Tue, 29 Dec 2026 20:01:16 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Vă sesizez o neconcordanță între numerotarea locurilor de parcare din platforma GIS și marcajele existente în teren, în parcarea cod 1202, Intrarea Horbotei nr. 12, blocurile 1-2-3-4.
+
+Pe harta GIS, cele 9 perechi de locuri sunt numerotate de la 2a/2b la 10a/10b, în timp ce în teren numerotarea începe de la 4a/4b și se termină la 12a/12b.
+
+Această diferență generează neînțelegeri între titularii autorizațiilor de parcare, întrucât locurile marcate fizic cu 7a și 7b, pentru care deținem autorizații, corespund pozițiilor indicate în GIS drept 5a și 5b.
+
+Vă solicit să verificați situația în teren, să remediați neconcordanța dintre platforma GIS și marcajele fizice și să ne comunicați, cu celeritate, pe ce locuri avem dreptul să parcăm până la remedierea acestei situații.
+
+Menționez că nu solicităm relocarea sau modificarea autorizațiilor existente, ci exclusiv clarificarea și remedierea neconcordanței constatate.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283125</link>
     <guid isPermaLink="false">CAS-0283125</guid>
@@ -519,45 +561,6 @@ Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA A FOST GASIT IN LO
     <pubDate>Tue, 29 Dec 2026 17:00:31 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Masina parcata pe trotuar</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283069</link>
-    <guid isPermaLink="false">CAS-0283069</guid>
-    <pubDate>Tue, 29 Dec 2026 16:52:53 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ SEARA!
-AUTOTURISMUL RECLAMAT NU A FOST IDENTIFICAT IN LOCATIA INDICATA LA MOMENTUL VERIFICĂRII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283068</link>
-    <guid isPermaLink="false">CAS-0283068</guid>
-    <pubDate>Tue, 29 Dec 2026 16:51:50 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 30</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283067</link>
-    <guid isPermaLink="false">CAS-0283067</guid>
-    <pubDate>Tue, 29 Dec 2026 16:49:39 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-Doresc sa semnalez o parcare neregulamentara atat in dreptul semnului de oprirea interzisa cat si pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283066</link>
-    <guid isPermaLink="false">CAS-0283066</guid>
-    <pubDate>Tue, 29 Dec 2026 16:47:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-Doresc sa semnalez o parcare neregulamentara pe trotuar</description>
   </item>
 </channel>
 </rss>
