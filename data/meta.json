@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T18:01:13.376Z",
-  "lastChange": "2026-12-29T18:01:13.376Z",
+  "lastRun": "2026-12-29T18:15:52.145Z",
+  "lastChange": "2026-12-29T18:15:52.145Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1670,
-    "added": 0,
-    "updated": 10,
+    "fetched": 2273,
+    "added": 2,
+    "updated": 31,
     "removed": 0,
-    "changes": 28
+    "changes": 93
   },
   "totals": {
-    "incidents": 53645,
-    "open": 1106,
+    "incidents": 53647,
+    "open": 1077,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,19 +26,19 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T18:01:13.376Z",
+    "asOf": "2026-12-29T18:15:52.145Z",
     "days": 30,
-    "open": 1106,
+    "open": 1077,
     "total": 189,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 39,
+        "open": 26,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 25,
+        "open": 24,
         "n": 1
       },
       "4": {
@@ -58,12 +58,12 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 29,
+        "open": 28,
         "n": 3
       },
       "9": {
         "name": "Altele",
-        "open": 116,
+        "open": 113,
         "n": 5
       },
       "10": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 26,
+        "open": 25,
         "n": 1
       },
       "15": {
@@ -138,17 +138,17 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 11,
+        "open": 10,
         "n": 1
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 215,
+        "open": 208,
         "n": 2
       },
       "32": {
         "name": "Rampe de acces persoane cu dizabilitati",
-        "open": 4,
+        "open": 2,
         "n": 1
       }
     }
