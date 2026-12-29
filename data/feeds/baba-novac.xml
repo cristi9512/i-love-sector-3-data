@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282972</link>
+    <guid isPermaLink="false">CAS-0282972</guid>
+    <pubDate>Tue, 29 Dec 2026 09:04:26 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Masina parcata neregulamentar, blocheaza circulatia , masina de gunoi nu poate intra pe strada</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282965</link>
     <guid isPermaLink="false">CAS-0282965</guid>
@@ -611,16 +619,6 @@ Răspuns: a fost demarata prcedura de identifcare si sanctionare a cond , auto.<
     <description>de zile intregi stationeaza pe zona hasurata ....
 
 Răspuns: a fost demarata procedura de identificare si sanctionare a cond. auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282576</link>
-    <guid isPermaLink="false">CAS-0282576</guid>
-    <pubDate>Thu, 24 Dec 2026 16:50:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 INTRUCAT , CONFORM GIS , NU OCUPA UN LOC DE PARCARE SISTEMATIZAT . </description>
   </item>
 </channel>
 </rss>

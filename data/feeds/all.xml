@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282975</link>
+    <guid isPermaLink="false">CAS-0282975</guid>
+    <pubDate>Tue, 29 Dec 2026 09:13:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe trotuar langa gardul gradinitei little princess</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cartierul Evreiesc</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282974</link>
+    <guid isPermaLink="false">CAS-0282974</guid>
+    <pubDate>Tue, 29 Dec 2026 09:07:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282973</link>
+    <guid isPermaLink="false">CAS-0282973</guid>
+    <pubDate>Tue, 29 Dec 2026 09:06:12 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună ziua. Posesorul auto cu nr.B 508 PTR,parcat pe lacul 18 (persoane cu dizabilităti),înca o dată a dpozitat deseuri in sac ce are sigla primăriei sector 3 ,pe calea de acces dintre bl PM 11 și PM 11A. Va rog să luați măsurile legale ce se impun. Vă mulțumesc. EXACT acum la ora 11: 01 a fost ridicat de lucrătorii de la salubritate.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282972</link>
+    <guid isPermaLink="false">CAS-0282972</guid>
+    <pubDate>Tue, 29 Dec 2026 09:04:26 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Masina parcata neregulamentar, blocheaza circulatia , masina de gunoi nu poate intra pe strada</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282971</link>
     <guid isPermaLink="false">CAS-0282971</guid>
@@ -592,41 +624,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA REFERITOARE LA OCUPARE
     <pubDate>Mon, 28 Dec 2026 17:56:30 GMT</pubDate>
     <category>Altele</category>
     <description>Iluminatul stradal nu functioneaza pe strada Drumul Lunca Tarnavei si strazile adiacente.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282915</link>
-    <guid isPermaLink="false">CAS-0282915</guid>
-    <pubDate>Mon, 28 Dec 2026 17:54:22 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna seara. Va sesizez cu privire la lipsa iluminat public pe Drm. Lunca Tarnavei , sector 3, de câteva zile. Pe Lunca Sătească e lumina, pe Tarnavei nu.
-Va rog sa luați masuri. Mulțumesc.</description>
-  </item>
-  <item>
-    <title>Mașini ridicate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282914</link>
-    <guid isPermaLink="false">CAS-0282914</guid>
-    <pubDate>Mon, 28 Dec 2026 17:48:21 GMT</pubDate>
-    <category>Mașini ridicate</category>
-    <description>Parcare neregulamentară pe trotuarul pietonal. Au fost deja avizați de poliția locală, dar degeaba. Se parchează în continuare cu precădere după ora 19. Mulțumesc!</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282913</link>
-    <guid isPermaLink="false">CAS-0282913</guid>
-    <pubDate>Mon, 28 Dec 2026 17:37:43 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>De la Splaiul Unirii nr. 33 si pana in Camera de Comert (pasaj Marasesti) este bezna totala. Nu mai functioneaza iluminatul stradal.
-Este aceeasi problema si pe pietonala din spatele Teatrului national de Opereta pana in prima terasa tot de pe splai, este bezna. 
-In centrul Bucurestiului nu vad pe unde merg</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282912</link>
-    <guid isPermaLink="false">CAS-0282912</guid>
-    <pubDate>Mon, 28 Dec 2026 17:32:23 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Dupa lucrarile pentru extinderea canalizarii, gropile au fost acoperite cu pamant si piatra iar in urma ploilor au aparut gropi. Nu ar trebui sa se asfalteze? Vorbim de aleea mizil, lunca bisericii si lunca marcusului.</description>
   </item>
 </channel>
 </rss>
