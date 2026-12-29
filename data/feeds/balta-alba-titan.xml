@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283098</link>
+    <guid isPermaLink="false">CAS-0283098</guid>
+    <pubDate>Tue, 29 Dec 2026 18:19:24 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.12.2026 21:41.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283096</link>
+    <guid isPermaLink="false">CAS-0283096</guid>
+    <pubDate>Tue, 29 Dec 2026 18:18:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașini  parcate pe stradă nu poți trece între Nicolae Sebe si Tina petre pe lângă punctul termic</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283078</link>
     <guid isPermaLink="false">CAS-0283078</guid>
@@ -22,12 +38,14 @@
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 30</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283062</link>
     <guid isPermaLink="false">CAS-0283062</guid>
     <pubDate>Tue, 29 Dec 2026 16:41:55 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN LOCATIE.VA MULTUMIM!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -604,25 +622,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTOTURISMUL LA 
     <description>auto parcate pe trotuar
 
 Răspuns: AU FOST APLICATE DOUA SOMATII PENTRU IDENTIFICAREA CONDUCATORILOR AUTO SI SANCTIONAREA LOR</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282660</link>
-    <guid isPermaLink="false">CAS-0282660</guid>
-    <pubDate>Sat, 26 Dec 2026 12:53:50 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua !
-sunt sobolani/soareci in parc,zone apropiate .am rugamintea sa gasiti solutii (pisici,capcane etc) pt oprirea lor.Multumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282659</link>
-    <guid isPermaLink="false">CAS-0282659</guid>
-    <pubDate>Sat, 26 Dec 2026 12:46:47 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: LOCATIA A FOST VERIFICATĂ,AUTOTURISMUL MENTIONAT DE DUMNEAVOASTRĂ IN SESIZARE FIIND IDENTIFICAT IN ZONĂ.AM INTOCMIT DOCUMENTAȚIA CONFORM HCLS3 NR.346/2022M.</description>
   </item>
 </channel>
 </rss>

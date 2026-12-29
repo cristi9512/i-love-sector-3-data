@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283101</link>
+    <guid isPermaLink="false">CAS-0283101</guid>
+    <pubDate>Tue, 29 Dec 2026 18:21:14 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283100</link>
+    <guid isPermaLink="false">CAS-0283100</guid>
+    <pubDate>Tue, 29 Dec 2026 18:20:37 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona C-3, precum și pentru zonele C-10,C-2,C-4,C-5,D-2,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283099</link>
+    <guid isPermaLink="false">CAS-0283099</guid>
+    <pubDate>Tue, 29 Dec 2026 18:20:01 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-17, precum și pentru zonele B-14,B-16,B-18,B-19,</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283073</link>
     <guid isPermaLink="false">CAS-0283073</guid>
@@ -563,32 +587,6 @@ Răspuns: IN CORELATIE CU  SESIZAREA INFOCET NR. 479994 LA CARE S-A RASPUNS PETE
     <category>Stationare neregulamentara</category>
     <description>Buna seara ! Aceasta masina B 65 DCL deține loc de parcare nominal si de cateva luni este parcat într-o zona care nu reprezinta parcare si incurca intrarea si ieșirea si parcarile plătite 
 Am tot facut sesizări pe aceasta tema dar nu sa rezolvat nimic ,masina este  stationata/ parcata in acelasi loc de cateva luni</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282595</link>
-    <guid isPermaLink="false">CAS-0282595</guid>
-    <pubDate>Thu, 24 Dec 2026 22:04:11 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Deseuri lasate pe spatiul public in zilele de sarbatoare legala nu este prima data cand pubelele sunt pe trotuar si nu e singura locatie pe aceasta strada care are astfel de obiceiuri</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282589</link>
-    <guid isPermaLink="false">CAS-0282589</guid>
-    <pubDate>Thu, 24 Dec 2026 18:48:32 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Masina abandonata de luni de zile pe Aleea Lipanesti nr 1, aproape in dreptul scarii A, a blocului M1.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282586</link>
-    <guid isPermaLink="false">CAS-0282586</guid>
-    <pubDate>Thu, 24 Dec 2026 18:07:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 20.50 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
