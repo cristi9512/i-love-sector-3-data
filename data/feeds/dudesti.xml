@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Dudeşti</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283045</link>
+    <guid isPermaLink="false">CAS-0283045</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283023</link>
     <guid isPermaLink="false">CAS-0283023</guid>
@@ -66,12 +74,14 @@ insă nu se afla in locația indicată la ora 15.30.</description>
     <description>Masina parcata pe trotuar. Blochează accesul pietonal.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282983</link>
     <guid isPermaLink="false">CAS-0282983</guid>
     <pubDate>Tue, 29 Dec 2026 10:05:17 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Pe toata strada Cultul Patriei din sect 3 masinile parcheaza pe trotuar in loc de locurile marcate. Pietonii sunt nevoiti sa circule pe strada.</description>
+    <description>Pe toata strada Cultul Patriei din sect 3 masinile parcheaza pe trotuar in loc de locurile marcate. Pietonii sunt nevoiti sa circule pe strada.
+
+Răspuns: au fost aplicate instiintari informative </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dudeşti</title>
@@ -609,14 +619,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PVC/ INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN . </description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282158</link>
-    <guid isPermaLink="false">CAS-0282158</guid>
-    <pubDate>Mon, 21 Dec 2026 19:09:45 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Semn cazut</description>
   </item>
 </channel>
 </rss>

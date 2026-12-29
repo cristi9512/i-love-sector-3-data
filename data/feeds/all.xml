@@ -6,6 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283045</link>
+    <guid isPermaLink="false">CAS-0283045</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:26 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Comerț stradal neautorizat · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283044</link>
+    <guid isPermaLink="false">CAS-0283044</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:08 GMT</pubDate>
+    <category>Comerț stradal neautorizat</category>
+    <description>Comert stradal cu artificii</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283043</link>
+    <guid isPermaLink="false">CAS-0283043</guid>
+    <pubDate>Tue, 29 Dec 2026 15:51:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>B777 YFN precum si loganul alb de langa blocheaza total trotuarul. Pozele sunt miscate pentru ca aveam un bebelus un brate, neavand pe unde trece cu caruciorul.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283042</link>
+    <guid isPermaLink="false">CAS-0283042</guid>
+    <pubDate>Tue, 29 Dec 2026 15:49:21 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>trotuar blocat</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283041</link>
     <guid isPermaLink="false">CAS-0283041</guid>
@@ -112,12 +144,14 @@
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283028</link>
     <guid isPermaLink="false">CAS-0283028</guid>
     <pubDate>Tue, 29 Dec 2026 14:41:10 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA A ELIBERAT PARCAREA </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
@@ -469,20 +503,24 @@ Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII OBI
 Un punct de vedere, va rog. Unde se pune tomberonul in vederea ridicarii si golirii lui? Pe trotuar sau pe strada, foarte aproape de bordura, fara ca traficul sa fie restrictionat? Va multumesc</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282990</link>
     <guid isPermaLink="false">CAS-0282990</guid>
     <pubDate>Tue, 29 Dec 2026 10:39:32 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masini parcate neregulamentar pe prima banda, chiar daca in jur sunt zeci de locuri cu plata libere. va rog sa amendati. multumesc.</description>
+    <description>masini parcate neregulamentar pe prima banda, chiar daca in jur sunt zeci de locuri cu plata libere. va rog sa amendati. multumesc.
+
+Răspuns: auto sesizate nu se mai afla in locatie </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cartierul Evreiesc</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282989</link>
     <guid isPermaLink="false">CAS-0282989</guid>
     <pubDate>Tue, 29 Dec 2026 10:38:36 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masini parcate neregulamentar pe trotuar. in jur sunt zeci de locuri cu plata libere. va rog sa amendati. multumesc.</description>
+    <description>masini parcate neregulamentar pe trotuar. in jur sunt zeci de locuri cu plata libere. va rog sa amendati. multumesc.
+
+Răspuns: a fost demarata procedura de identificare si sanctionare a cond auto .</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
@@ -517,51 +555,6 @@ Răspuns: Referitor la sesizarea dumnevoastra, politistii locali din cadrul Serv
 ​2. Desfășurarea de acțiuni de control și sancționare a persoanelor care dețin, comercializează sau utilizează ilegal articole pirotehnice în zonă.
 ​3. Comunicarea în scris a măsurilor dispuse în urma acestei sesizări, conform termenului legal.
 ​Vă mulțumesc și aștept un răspuns și măsuri concrete în cel mai scurt timp.</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282985</link>
-    <guid isPermaLink="false">CAS-0282985</guid>
-    <pubDate>Tue, 29 Dec 2026 10:12:17 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Stimate domnule Primar,
-Stimați reprezentanți ai Poliției Locale Sector 3,
-​Prin prezenta, doresc să vă aduc la cunoștință o situație deosebit de gravă și persistentă care se desfășoară zilnic în parcul Titanii, de dimineața până noaptea târziu.
-​În fiecare zi, grupuri de persoane folosesc ilegal articole pirotehnice (petarde și artificii) în incinta și în imediata apropiere a parcului. Această situație depășește cu mult sfera unui simplu disconfort fonic și reprezintă un pericol real de incendiu pentru vegetație și mobilierul urban, dar mai ales un risc major pentru integritatea fizică și sănătatea cetățenilor care frecventează parcul (copii, vârstnici, persoane cu animale de companie). Menționez cu îngrijorare că am membri ai familiei care au suferit accidente în trecut din cauza utilizării acestor petarde, motiv pentru care această problemă reprezintă o amenințare directă și cât se poate de reală.
-​Vă reamintesc faptul că aceste fapte încalcă flagrant legislația în vigoare din România:
-​Legea nr. 126/1995 privind regimul materiilor explozive (cu modificările și completările ulterioare), care interzice categoric comercializarea către publicul larg și utilizarea articolelor pirotehnice de către persoane neautorizate (inclusiv a petardelor din categoriile periculoase, care nu pot fi deținute sau folosite de persoane fizice), fapte ce pot constitui infracțiuni pedepsite inclusiv cu închisoarea.
-​Legea nr. 61/1991 pentru sancționarea fap</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282984</link>
-    <guid isPermaLink="false">CAS-0282984</guid>
-    <pubDate>Tue, 29 Dec 2026 10:11:30 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua,
-Va rugam sa initiati demersurile necesare.
-Va multumim
-
-Răspuns: LA MOMENTUL VERIFICARILOR IN TEREN, AUTO SESIZAT A PARASIT LOCATIA. </description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282983</link>
-    <guid isPermaLink="false">CAS-0282983</guid>
-    <pubDate>Tue, 29 Dec 2026 10:05:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Pe toata strada Cultul Patriei din sect 3 masinile parcheaza pe trotuar in loc de locurile marcate. Pietonii sunt nevoiti sa circule pe strada.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282982</link>
-    <guid isPermaLink="false">CAS-0282982</guid>
-    <pubDate>Tue, 29 Dec 2026 10:04:26 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>am o mașină parcata pe locul.dw parcare nominal de ceva timp.si nu are nr de telefon
-
-Răspuns: Buna ziua. Sesizarea dvs a fost preluata la ora 13.01. Conform convorbirii telefonice purtate cu dvs autovehiculul reclamat nu mai ocupa locul de parcare indicat. 
-Va multumim. Sarbatori fericite!</description>
   </item>
 </channel>
 </rss>
