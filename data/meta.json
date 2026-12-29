@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-29T12:31:05.163Z",
-  "lastChange": "2026-12-29T12:31:05.163Z",
+  "lastRun": "2026-12-29T12:45:47.889Z",
+  "lastChange": "2026-12-29T12:45:47.889Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2046,
-    "added": 5,
-    "updated": 38,
+    "fetched": 1856,
+    "added": 1,
+    "updated": 7,
     "removed": 0,
-    "changes": 114
+    "changes": 21
   },
   "totals": {
-    "incidents": 53558,
-    "open": 1079,
+    "incidents": 53559,
+    "open": 1073,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,10 +26,10 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-29T12:31:05.163Z",
+    "asOf": "2026-12-29T12:45:47.889Z",
     "days": 30,
-    "open": 1079,
-    "total": 201,
+    "open": 1073,
+    "total": 194,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
@@ -43,8 +43,8 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 94,
-        "n": 6
+        "open": 93,
+        "n": 5
       },
       "5": {
         "name": "Taxe şi impozite",
@@ -63,13 +63,13 @@
       },
       "9": {
         "name": "Altele",
-        "open": 121,
-        "n": 8
+        "open": 118,
+        "n": 5
       },
       "10": {
         "name": "Străzi",
-        "open": 205,
-        "n": 28
+        "open": 203,
+        "n": 26
       },
       "11": {
         "name": "Parcuri",
@@ -118,8 +118,8 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 14,
-        "n": 1
+        "open": 13,
+        "n": 0
       },
       "21": {
         "name": "Reabilitare blocuri",
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 198,
+        "open": 199,
         "n": 2
       },
       "32": {

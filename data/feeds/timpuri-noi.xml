@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283007</link>
+    <guid isPermaLink="false">CAS-0283007</guid>
+    <pubDate>Tue, 29 Dec 2026 12:33:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare neregulamentara pe trotuar</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282994</link>
     <guid isPermaLink="false">CAS-0282994</guid>
@@ -616,14 +624,6 @@ Răspuns: va rugam sa ne comunicati adresa </description>
     <description>Mașina parcată neregulamentar pe colț, incomodează atât virajul cat și locul de parcare de lângă rezultând în înghesuirea locurilor cu consecințele aferente (pagube în accesarea locului, conflicte între vecini).
 
 Răspuns: Au fost aplicate instiintari</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281821</link>
-    <guid isPermaLink="false">CAS-0281821</guid>
-    <pubDate>Sat, 19 Dec 2026 21:03:31 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Malul Dambovita de pe Splaiul Unriii sector 3 este extraordinar de neingrijit si murdar! Rog a se imbunatati procesul de curatenie al cartierului, macar o data pe luna sa fie maturat</description>
   </item>
 </channel>
 </rss>
