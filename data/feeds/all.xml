@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282971</link>
+    <guid isPermaLink="false">CAS-0282971</guid>
+    <pubDate>Tue, 29 Dec 2026 08:32:00 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Depozitare deseuri la bloc d13</description>
+  </item>
+  <item>
     <title>Animale de companie · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282970</link>
     <guid isPermaLink="false">CAS-0282970</guid>
@@ -73,12 +81,16 @@ Solicit interventia de urgenta pentru stabilizarea terenului si refacerea integr
 Răspuns: Au fost luate masuri legale.</description>
   </item>
   <item>
-    <title>Terenuri insalubre · În lucru · Baba Novac</title>
+    <title>Terenuri insalubre · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282964</link>
     <guid isPermaLink="false">CAS-0282964</guid>
     <pubDate>Tue, 29 Dec 2026 06:30:50 GMT</pubDate>
     <category>Terenuri insalubre</category>
-    <description>Gunoaie pe trotuar</description>
+    <description>Gunoaie pe trotuar
+
+Răspuns: Trimis raspuns Buna ziua,
+Sesizarea dumneavoastra a fost transmisă echipelor operative din teren, în vederea verificării situației semnalate și efectuării operațiunilor de salubrizare necesare pentru igienizarea trotuarului.
+Cu consideratie, </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -178,12 +190,15 @@ Răspuns: Bună dimineața , în urma verificării sesizării dvs, autoturismul 
     <description>Asa se parcheaza, mai nou. Politia localaa , aloo?</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282952</link>
     <guid isPermaLink="false">CAS-0282952</guid>
     <pubDate>Tue, 29 Dec 2026 03:37:07 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.
+</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
@@ -608,14 +623,6 @@ In centrul Bucurestiului nu vad pe unde merg</description>
     <pubDate>Mon, 28 Dec 2026 17:32:23 GMT</pubDate>
     <category>Străzi</category>
     <description>Dupa lucrarile pentru extinderea canalizarii, gropile au fost acoperite cu pamant si piatra iar in urma ploilor au aparut gropi. Nu ar trebui sa se asfalteze? Vorbim de aleea mizil, lunca bisericii si lunca marcusului.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282911</link>
-    <guid isPermaLink="false">CAS-0282911</guid>
-    <pubDate>Mon, 28 Dec 2026 17:32:07 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>avem trotuar nou pe grigorescu, dar se pare ca tot pentru masini. la intrarea pe str. marului si aleea madarasi.</description>
   </item>
 </channel>
 </rss>
