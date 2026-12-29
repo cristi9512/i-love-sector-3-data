@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283027</link>
+    <guid isPermaLink="false">CAS-0283027</guid>
+    <pubDate>Tue, 29 Dec 2026 14:32:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Sensul de mers si trotuarul, blocate</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283024</link>
     <guid isPermaLink="false">CAS-0283024</guid>
@@ -602,15 +610,6 @@ Răspuns: SESIZARA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE. </desc
     <pubDate>Thu, 24 Dec 2026 15:00:15 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>pate faceti o plimbare sa vedeti baltile de pe trotuarele de pe bd. pallady, intre intersectia cu grigorescu si xea cu 1 decembrie, pe ambele sensuri.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282552</link>
-    <guid isPermaLink="false">CAS-0282552</guid>
-    <pubDate>Thu, 24 Dec 2026 13:47:36 GMT</pubDate>
-    <category>Străzi</category>
-    <description>buna ziua am o sesizare în parcare pe strada Patriotilor Nr 4 se strânge apa și nu putem urca în mașină nu există un canal se scurgere a apei cum putem rezolva această situație? vă mulțumesc 
-sărbători fericite!!</description>
   </item>
 </channel>
 </rss>
