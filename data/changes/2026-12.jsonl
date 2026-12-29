@@ -18851,3 +18851,9 @@
 {"at":"2026-12-28T23:46:10.055Z","ticket":"CAS-0282864","field":"status","from":"O","to":"C"}
 {"at":"2026-12-28T23:46:10.055Z","ticket":"CAS-0282864","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-28T23:46:10.055Z","ticket":"CAS-0282864","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282937","field":"status","from":"O","to":"C"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282937","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282937","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282922","field":"status","from":"O","to":"C"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282922","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-29T00:01:14.021Z","ticket":"CAS-0282922","field":"reply","from":"","to":"Nespecificat Registratura AJUNSI LA FATA LOCULUI SESIZAREA  NU SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI NU ESTE IN LOCATIE."}
