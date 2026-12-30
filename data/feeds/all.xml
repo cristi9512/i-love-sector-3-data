@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Vitan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283152</link>
+    <guid isPermaLink="false">CAS-0283152</guid>
+    <pubDate>Wed, 30 Dec 2026 06:31:06 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Desfintare sens unic si oprire interzisa pe strada Drumeagului deoarece ingreuneaza traficul in zona si accesul la proprietati. Creeaza probleme si la dezapezirea masinii personale, iar soferii sunt obligati iarna sa mearga prin frig de la masina la locuinta in mod nejustificat, implicit vara prin canicula. Fosta forma de organizare a strazii era mult mai functionala si logica.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283151</link>
+    <guid isPermaLink="false">CAS-0283151</guid>
+    <pubDate>Wed, 30 Dec 2026 06:20:17 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>se parchează pe strada Drumul Lunca Ozunului astfel incat blocheaza toata strada pentru mașinile cu lățime mai mare de1,8m. 
+Mentionez ca exista parcare organizata de către primărie la mai putin de 100m de locul unde funcționează ilegal un azil dar nu este folosita deoarece este oarcare cu plata.</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283150</link>
     <guid isPermaLink="false">CAS-0283150</guid>
@@ -14,12 +31,14 @@
     <description>Unde gasim containerele pentru deseuri textile? Pe site-ul primariei este o lista, dar containerele din baba novac, sau de la strandul Cara nu mai exista!? Ne plimbam cu sacii cu textile in masina! Unde se pot arunca ?!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283149</link>
     <guid isPermaLink="false">CAS-0283149</guid>
     <pubDate>Wed, 30 Dec 2026 05:28:23 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie identificat și sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
@@ -586,26 +605,6 @@ AM LUAT MĂSURILE LEGALE CU PRIVIRE LA AUTOTURISMUL PE CARE L-AȚI RECLAMAT.</de
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare nu se afla in locatie la momentul verificarilor. O seara buna va doresc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283092</link>
-    <guid isPermaLink="false">CAS-0283092</guid>
-    <pubDate>Tue, 29 Dec 2026 17:50:11 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 18
-
-Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR, SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283091</link>
-    <guid isPermaLink="false">CAS-0283091</guid>
-    <pubDate>Tue, 29 Dec 2026 17:49:13 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RUGAM CA,PE VIITOR, SA NE FURNIZATI FOTOGRAFII CONCLUDENTE VIZAND ELEMENTELE DE INDIVIDUALIZARE ALE LOCULUI DE PARCARE MARCAT CORESPUNZATOR LA SOL.VA MULTUMIM</description>
   </item>
 </channel>
 </rss>
