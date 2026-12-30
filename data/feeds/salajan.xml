@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283205</link>
+    <guid isPermaLink="false">CAS-0283205</guid>
+    <pubDate>Wed, 30 Dec 2026 12:48:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>din nou acest șofer folosește zona de oprirea interzisa ca pe propriul loc de parcare.</description>
+  </item>
+  <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283198</link>
     <guid isPermaLink="false">CAS-0283198</guid>
@@ -617,18 +625,6 @@ Răspuns: CA URMARE A SESIZARII DUMNEAVOASTRA, VA ADUCEM LA CUNOSTINTA FAPTUL CA
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 67
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282680</link>
-    <guid isPermaLink="false">CAS-0282680</guid>
-    <pubDate>Sat, 26 Dec 2026 15:06:18 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna seara, cum ne-am obisnuit deja 5 blocuri, s-a facut ora 17:00 si au inceput petardele iar aici
- de data asta si articii care explofeaza fix in geamul meu. mai dati o tura va rog si daca ii prindeti faceti-le dosar penal, conform legii in vigoare articolele pirotehnice mai puternice de F1 sunt interzise prin lege
-
-Răspuns: In momentul verificarilor, orele 17:35, nu au fost depisatate persoane care sa faca obiectul sesizarii.Locatia va fi monitorizata de echipajele de ordine publica din cadrul Politia Locala S3.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>

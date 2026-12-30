@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283207</link>
+    <guid isPermaLink="false">CAS-0283207</guid>
+    <pubDate>Wed, 30 Dec 2026 13:00:02 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Trasare parcare · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283206</link>
+    <guid isPermaLink="false">CAS-0283206</guid>
+    <pubDate>Wed, 30 Dec 2026 12:56:31 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Nu se mai vede numarul locului de parcare, numarul 25</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283205</link>
+    <guid isPermaLink="false">CAS-0283205</guid>
+    <pubDate>Wed, 30 Dec 2026 12:48:06 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>din nou acest șofer folosește zona de oprirea interzisa ca pe propriul loc de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283204</link>
     <guid isPermaLink="false">CAS-0283204</guid>
@@ -40,12 +64,14 @@ Mașina blochează trecerea de pietoni spre parcul IOR în spatele școlii 195.<
     <description>Bună ziua! Taraba de la întrarea în Piața Râmnicu Sărat vinde artificii. Pentru siguranța cetățenilor și a animalelor de companie, va rog sa verificați, dacă se poate, dacă are dreptul legal de a le comercializa. Va mulțumesc anticipat și la mulți ani!</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283200</link>
     <guid isPermaLink="false">CAS-0283200</guid>
     <pubDate>Wed, 30 Dec 2026 11:34:35 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 14:52, însă, autoturismul în cauză nu a mai fost identificat în locație.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Balta Albă - Titan</title>
@@ -119,12 +145,16 @@ Trebuie schimbat stâlpul deoarece o mișcă mașinile de mari dimensiuni iar no
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283191</link>
     <guid isPermaLink="false">CAS-0283191</guid>
     <pubDate>Wed, 30 Dec 2026 11:02:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul 8........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul 8........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna ziua. 
+Sesizarea dvs a fost preluata si verificata la ora 14:45. La ora verificarii autovehiculul reclamat are tarif orar aferent achitat. 
+Va multumim. Sarbatori fericite!</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
@@ -583,36 +613,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283147</link>
-    <guid isPermaLink="false">CAS-0283147</guid>
-    <pubDate>Wed, 30 Dec 2026 01:10:46 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>O mașină tip Mercedes staționată neregulamentar blochează banda tactilă dedicată nevăzătorilor și parțial trecerea spre trotuar...
-
-Răspuns: auto nu se mai afla in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283146</link>
-    <guid isPermaLink="false">CAS-0283146</guid>
-    <pubDate>Wed, 30 Dec 2026 00:50:32 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună seara este aici un Logan alb parcat în ambele rasteluri de biciclete de mai multe zile și un Duster alb parcat în intrarea blocului paralel cu stalpisorii metal, practic dacă vine cineva cu cărucior sau bicicleta nu are loc să treacă da. Eu eram cu bicicleta în noaptea asta nu am găsit loc...
-
-Răspuns: Au fost aplicate doua instiintari</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283145</link>
-    <guid isPermaLink="false">CAS-0283145</guid>
-    <pubDate>Wed, 30 Dec 2026 00:02:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
