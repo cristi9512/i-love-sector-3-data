@@ -20552,3 +20552,7 @@
 {"at":"2026-12-30T19:15:48.785Z","ticket":"CAS-0283278","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T19:15:48.785Z","ticket":"CAS-0283278","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-30T19:15:48.785Z","ticket":"CAS-0283278","field":"reply","from":"","to":"Nespecificat Registratura LA MOMENTUL VERIFICARII,NU AU FOST DEPISTATE PERSOANE CARE SA FACA OBIECTUL SESIZARII-ZONA RAMANE IN ATENTIE"}
+{"at":"2026-12-30T19:31:03.006Z","ticket":"CAS-0283281","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T19:31:03.006Z","ticket":"CAS-0283281","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T19:31:03.006Z","ticket":"CAS-0283281","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații."}
+{"at":"2026-12-30T19:31:03.006Z","ticket":"CAS-0283283","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}

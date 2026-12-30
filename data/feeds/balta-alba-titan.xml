@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Altele · Noua · Balta Albă - Titan</title>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283284</link>
+    <guid isPermaLink="false">CAS-0283284</guid>
+    <pubDate>Wed, 30 Dec 2026 19:23:24 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>In contextul lucrarilor neanuntate si probabil nefinalizate (nu a existat niciun preaviz/instiintare sau o solutie alternativa clara pentru imobilizarea voluntara a vehiculelor posesoare de autorizatii nominale si nu a fost expus un termen de finalizare) parcarea de resedinta a blocului C1, un recipient de colectare a deseurilor blocheaza accesul la un loc de parcare nenominal. Totodata, in fata noilor granite ale trotoarului exista o portiune sparta din locurile de parcare care nu a fost astupata corespunzator, ci este acoperita cu pietris si nisip. Resturile de nisip si noroi intarit acopera totalitatea locurilor de parcare, iar numerotarea este complet neinteligibla.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283283</link>
     <guid isPermaLink="false">CAS-0283283</guid>
     <pubDate>Wed, 30 Dec 2026 19:14:19 GMT</pubDate>
@@ -618,16 +626,6 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
     <description>auto Nr. B 573 AMC parcat ilegal pe trotuar
 
 Răspuns: Auto nu se mai afla in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282814</link>
-    <guid isPermaLink="false">CAS-0282814</guid>
-    <pubDate>Mon, 28 Dec 2026 08:13:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aceeasi masina de o saptamana
-
-Răspuns: Verificare,constatare,au fost efectuate planse foto,auto a parasit locatia.</description>
   </item>
 </channel>
 </rss>
