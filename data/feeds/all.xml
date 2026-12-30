@@ -6,6 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · Noua · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283196</link>
+    <guid isPermaLink="false">CAS-0283196</guid>
+    <pubDate>Wed, 30 Dec 2026 11:29:56 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua trebuia repoziționarea oglinzii retrovizoare la ieșire din complex 
+Trebuie schimbat stâlpul deoarece o mișcă mașinile de mari dimensiuni iar noi riscăm să accidentăm mașinile ce vor venii deoarece nu avem vizibilitate din cauza celor parcate</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283195</link>
+    <guid isPermaLink="false">CAS-0283195</guid>
+    <pubDate>Wed, 30 Dec 2026 11:25:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 27a</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283194</link>
+    <guid isPermaLink="false">CAS-0283194</guid>
+    <pubDate>Wed, 30 Dec 2026 11:17:47 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 23.01.2027 18:00.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283193</link>
     <guid isPermaLink="false">CAS-0283193</guid>
@@ -365,7 +390,7 @@ Vă mulțumesc!</description>
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
+    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată intern · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283157</link>
     <guid isPermaLink="false">CAS-0283157</guid>
     <pubDate>Wed, 30 Dec 2026 07:14:57 GMT</pubDate>
@@ -374,7 +399,9 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care 
 
 In gradina dintre blocuri in spate la F2 cu acces din parcarea laterala 
 trebue intervenit urgent pentru curatare. Au aparut sobolani care posibil sa intre la subsol. Sunt multe gunoaie iar noi cetatenii ne-am saturat sa strangem mereu. E un loc uitat de primarie , dar in schimb avem copacei plantati ,care au degerat deja. 
-Vreau un raspuns cat mai rapid. E a 3 sesizare de la asoc aleea fetesti</description>
+Vreau un raspuns cat mai rapid. E a 3 sesizare de la asoc aleea fetesti
+
+Răspuns: conex</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -597,32 +624,6 @@ Răspuns: Buna seara, locatia a fost verificata si monitorizata, persoana reclam
 Mi a creat un sentiment de ne liniște. Locație : gangul de la Unirii între McDonald&apos;s și Noodle Pack.....
 
 Răspuns: Buna seara, locatia a fost verificata, persoana nu a fost gasita in zona. O seara buna va doresc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283136</link>
-    <guid isPermaLink="false">CAS-0283136</guid>
-    <pubDate>Tue, 29 Dec 2026 21:45:49 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara pe trotuar a mai multor autovehicule</description>
-  </item>
-  <item>
-    <title>Mediu/Calitatea Aerului · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283135</link>
-    <guid isPermaLink="false">CAS-0283135</guid>
-    <pubDate>Tue, 29 Dec 2026 21:30:38 GMT</pubDate>
-    <category>Mediu/Calitatea Aerului</category>
-    <description>Miros puternic de carbid zona piata alba iulia</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283134</link>
-    <guid isPermaLink="false">CAS-0283134</guid>
-    <pubDate>Tue, 29 Dec 2026 21:21:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
