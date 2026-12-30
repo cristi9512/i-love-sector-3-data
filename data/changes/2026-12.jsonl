@@ -20324,3 +20324,6 @@
 {"at":"2026-12-30T14:45:49.044Z","ticket":"CAS-0283187","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T14:45:49.044Z","ticket":"CAS-0283187","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-30T14:45:49.044Z","ticket":"CAS-0283187","field":"reply","from":"","to":"Nespecificat Registratura zona sesizata se afla in modernizare , au fost aplicate instiintari informative "}
+{"at":"2026-12-30T15:01:18.002Z","ticket":"CAS-0283222","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T15:01:18.002Z","ticket":"CAS-0283222","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T15:01:18.002Z","ticket":"CAS-0283222","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .LA MOMENTUL VERIFICARII PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE ESTE ACHITAT TARIFUL ORAR . "}

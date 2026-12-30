@@ -7,11 +7,29 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283225</link>
+    <guid isPermaLink="false">CAS-0283225</guid>
+    <pubDate>Wed, 30 Dec 2026 14:49:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283223</link>
+    <guid isPermaLink="false">CAS-0283223</guid>
+    <pubDate>Wed, 30 Dec 2026 14:47:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283222</link>
     <guid isPermaLink="false">CAS-0283222</guid>
     <pubDate>Wed, 30 Dec 2026 14:43:11 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA .LA MOMENTUL VERIFICARII PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE ESTE ACHITAT TARIFUL ORAR . </description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -581,26 +599,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282841</link>
-    <guid isPermaLink="false">CAS-0282841</guid>
-    <pubDate>Mon, 28 Dec 2026 11:15:57 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>masina parcata pe trotuar langa oficiul postal
-
-Răspuns: Au fost aplicate instiintari</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282839</link>
-    <guid isPermaLink="false">CAS-0282839</guid>
-    <pubDate>Mon, 28 Dec 2026 11:11:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>B30SIE in continuare parcat pe trotuar in fata trecerii de pietoni, am facut sesizari nenumarate ca parcheaza aici mereu de luni de zile
-
-Răspuns: A fost aplicata instiintare</description>
   </item>
 </channel>
 </rss>

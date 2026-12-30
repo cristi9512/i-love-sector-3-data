@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283233</link>
+    <guid isPermaLink="false">CAS-0283233</guid>
+    <pubDate>Wed, 30 Dec 2026 14:58:03 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283226</link>
+    <guid isPermaLink="false">CAS-0283226</guid>
+    <pubDate>Wed, 30 Dec 2026 14:51:49 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 520 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!................................</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283221</link>
     <guid isPermaLink="false">CAS-0283221</guid>
@@ -573,26 +589,6 @@ Răspuns: Auto a parasit locatia.</description>
     <description>Rog foarte frumos verificarea camerelor de supraveghere. Mi se pare absolut inadmisibil asa ceva.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, LA FATA LOCULUI AM CONSTATAT CELE RECLAMATE , AU FOST EFECTUATE FOTOGRAFII SI TRANSMISE CATRE OPERATORUL DE SALUBRITATE IN VEDEREA IGIENIZARII. VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282681</link>
-    <guid isPermaLink="false">CAS-0282681</guid>
-    <pubDate>Sat, 26 Dec 2026 15:36:41 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Aleea Iosif Hodos nr 2
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIE.VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282665</link>
-    <guid isPermaLink="false">CAS-0282665</guid>
-    <pubDate>Sat, 26 Dec 2026 14:02:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTOTURISMUL LA CARE FACETI REFERIRE ESTE PARCAT PE UN LOC DE PARCARE NENOMINAL PENTRU CARE DETINE AUTORIZATIE. VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>

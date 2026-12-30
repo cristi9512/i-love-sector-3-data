@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-30T14:45:49.044Z",
-  "lastChange": "2026-12-30T14:45:49.044Z",
+  "lastRun": "2026-12-30T15:01:18.002Z",
+  "lastChange": "2026-12-30T15:01:18.002Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2347,
-    "added": 5,
-    "updated": 5,
+    "fetched": 2408,
+    "added": 12,
+    "updated": 1,
     "removed": 0,
-    "changes": 15
+    "changes": 3
   },
   "totals": {
-    "incidents": 53774,
-    "open": 969,
+    "incidents": 53786,
+    "open": 980,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-30T14:45:49.044Z",
+    "asOf": "2026-12-30T15:01:18.002Z",
     "days": 30,
-    "open": 969,
+    "open": 980,
     "total": 184,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 16,
+        "open": 26,
         "n": 7
       },
       "3": {
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 199,
+        "open": 200,
         "n": 23
       },
       "11": {
