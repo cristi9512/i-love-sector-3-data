@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-30T12:31:08.497Z",
-  "lastChange": "2026-12-30T12:31:08.497Z",
+  "lastRun": "2026-12-30T12:45:52.601Z",
+  "lastChange": "2026-12-30T12:45:52.601Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2172,
-    "added": 0,
-    "updated": 16,
+    "fetched": 1985,
+    "added": 1,
+    "updated": 6,
     "removed": 0,
-    "changes": 47
+    "changes": 18
   },
   "totals": {
-    "incidents": 53755,
-    "open": 977,
+    "incidents": 53756,
+    "open": 972,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-30T12:31:08.497Z",
+    "asOf": "2026-12-30T12:45:52.601Z",
     "days": 30,
-    "open": 977,
+    "open": 972,
     "total": 184,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 16,
+        "open": 17,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 84,
+        "open": 83,
         "n": 4
       },
       "5": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 108,
+        "open": 105,
         "n": 4
       },
       "10": {
         "name": "Străzi",
-        "open": 201,
+        "open": 199,
         "n": 23
       },
       "11": {
