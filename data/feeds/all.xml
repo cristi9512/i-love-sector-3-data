@@ -6,6 +6,33 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Altele · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283188</link>
+    <guid isPermaLink="false">CAS-0283188</guid>
+    <pubDate>Wed, 30 Dec 2026 10:38:50 GMT</pubDate>
+    <category>Altele</category>
+    <description>Buna ziua, va transmit o solicitare cu privire la o situatie, mai exact legat de atribuirea locului de parcare nr 60 din zona B12 cod parcare 1505_1 .
+Situația de fapt:
+1. La începutul lunii noiembrie 2026, locul de parcare nr 60 din bateria 1505_1 zona B11, menționat era marcat și semnalizat conform regulamentului ca loc de parcare de reședință nenominal (atașez dovadă foto din perioada respectivă) cand s a marcat locul nenominal.
+2. La acel moment, pe acest loc era staționat frecvent autoturismul cu numărul de înmatriculare [B 123 CAP ], al cărui deținător nu figura cu autorizație de parcare (nici nominală, nici nenominală) valabilă pentru zona respectivă (atașez dovadă foto).
+3. Ulterior, în mod surprinzător, exact același loc de parcare a devenit loc nominal, fiind atribuit fix autoturismului menționat mai sus B 123 CAP care anterior îl ocupa fără drept.
+Solicitări:
+Având în vedere suspiciunile rezonabile privind nerespectarea procedurii transparente de atribuire a locurilor de parcare de reședință (conform Regulamentului aprobat prin HCLS3), vă rog să dispuneți următoarele:
+1. Verificarea în teren de către un echipaj al Poliției Locale Sector 3 a conformității marcajelor rutiere și a dreptului de utilizare pentru locul de parcare indicat.
+2. Verificarea în Sistemul Informatic de Gestionare a Parcărilor (GIS) a istoricului acestui loc de parcare, a datei și a temeiului legal prin care s-a schimbat regimul din nenominal în nominal, precum și a legalității autorizației emise pentru autoturismul [Număr de înmatriculare].
+3. Aplicarea sancțiunilor legale și anularea autorizației / readucerea locului la statutul anterior, în cazul în care se constată că atribuirea sau marcarea s-a făcut cu încălcarea regulamentului în vigoare.
+Anexez prezentei sesizări fotografiile doveditoare realizate la începutul lunii noiembrie 2026, precum și fotografii cu situația actuală, deoarece conform regulament S3 atribuirea nominala se face doar persoanelor cu dizabilitati sau relocare loc parcare ( nu este niciunul din cazuzi)
+Solicit comunicarea unui răspuns scris în termenul legal prevăzut de O.G. nr. 27/2002.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283187</link>
+    <guid isPermaLink="false">CAS-0283187</guid>
+    <pubDate>Wed, 30 Dec 2026 10:36:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Virajul la stanga din Calea Calarasilor spre Str. Tiglina este blocat de masinile stationate pe sina de tramvai. Virajul este blocat zilnic.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283186</link>
     <guid isPermaLink="false">CAS-0283186</guid>
@@ -22,12 +49,15 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283184</link>
     <guid isPermaLink="false">CAS-0283184</guid>
     <pubDate>Wed, 30 Dec 2026 10:07:27 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Geolocația nu corespunde cu parcarea din care este efectuată fotografia atașată, Pe viitor, amplasați geolocația exact de lângă autoturism în vederea unei rezolvări favorabile a speței.
+Cu stimă,</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
@@ -597,26 +627,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE PENTRU PARCARE PE LOC NENOMINAL, NUMARUL DE INMATRICULARE FIIND INTRODUS GRESIT IN PLATFORMA PENTRU VERIFICARI GIS S3.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283128</link>
-    <guid isPermaLink="false">CAS-0283128</guid>
-    <pubDate>Tue, 29 Dec 2026 20:05:14 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DETINE AUTORIZATIE PENTRU PARCARE PE LOC NENOMINAL, NUMARUL DE INMATRICULARE FIIND INTRODUS GRESIT IN PLATFORMA PENTRU VERIFICARI GIS S3.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283127</link>
-    <guid isPermaLink="false">CAS-0283127</guid>
-    <pubDate>Tue, 29 Dec 2026 20:04:30 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
