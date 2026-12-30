@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283221</link>
+    <guid isPermaLink="false">CAS-0283221</guid>
+    <pubDate>Wed, 30 Dec 2026 14:38:09 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Bună ziua în parcarea Cod 563_2 pentru locurile de parcare de la 48 la 52 este dificil să parchezi. Gardul este aproape, locul îngust și mai merg și pietoni pe stradă. Ne puteți ajuta cu retrasarea locurilor pe diagonală? Așa au fost inițial. Vă mulțumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283207</link>
     <guid isPermaLink="false">CAS-0283207</guid>
@@ -585,18 +593,6 @@ Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,INSA AUTOTURISMUL LA C
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTOTURISMUL LA CARE FACETI REFERIRE ESTE PARCAT PE UN LOC DE PARCARE NENOMINAL PENTRU CARE DETINE AUTORIZATIE. VA MULTUMIM!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282664</link>
-    <guid isPermaLink="false">CAS-0282664</guid>
-    <pubDate>Sat, 26 Dec 2026 13:57:14 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Poza neconcludenta cu locul unde este parcat auto reclamat(nu se poate distinge daca auto este parcat pe un loc de parcare sistematizat)mo 
-iv pentru care nu se pot lua masuri de serviciu.
-Va multumec!</description>
   </item>
 </channel>
 </rss>
