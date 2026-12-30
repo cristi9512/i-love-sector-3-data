@@ -19815,3 +19815,15 @@
 {"at":"2026-12-30T00:15:50.384Z","ticket":"CAS-0283093","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T00:15:50.384Z","ticket":"CAS-0283093","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-30T00:15:50.384Z","ticket":"CAS-0283093","field":"reply","from":"","to":"Nespecificat Registratura Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare nu se afla in locatie la momentul verificarilor. O seara buna va doresc!"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283056","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283056","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283056","field":"reply","from":"","to":"Nespecificat Registratura Auto nu se mai afla in locatie"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283040","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283040","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0283040","field":"reply","from":"","to":"Nespecificat Registratura auto nu se mai afla in locatie"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278446","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278446","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278446","field":"reply","from":"","to":"Declinat competenta Trimis raspuns prin conex nr. 439291 "}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278445","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278445","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată intern"}
+{"at":"2026-12-30T00:31:01.493Z","ticket":"CAS-0278445","field":"reply","from":"","to":"Declinat competenta Trimis raspuns prin conex nr. 439291 "}
