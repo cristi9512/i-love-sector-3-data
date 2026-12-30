@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283185</link>
+    <guid isPermaLink="false">CAS-0283185</guid>
+    <pubDate>Wed, 30 Dec 2026 10:13:51 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283184</link>
+    <guid isPermaLink="false">CAS-0283184</guid>
+    <pubDate>Wed, 30 Dec 2026 10:07:27 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283183</link>
     <guid isPermaLink="false">CAS-0283183</guid>
@@ -607,25 +623,6 @@ Vă solicit să verificați situația în teren, să remediați neconcordanța d
 Menționez că nu solicităm relocarea sau modificarea autorizațiilor existente, ci exclusiv clarificarea și remedierea neconcordanței constatate.
 
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283125</link>
-    <guid isPermaLink="false">CAS-0283125</guid>
-    <pubDate>Tue, 29 Dec 2026 19:58:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masini parcate neregulamentar pe trotuar. Va rugam frumos sa aplicati masurile legale. 
-Numere de inmatriculare: B 80 KFM si B 870 ASR. 
-Locatia: Bd 1 Decembrie 1918, colt cu Str Becatei.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283124</link>
-    <guid isPermaLink="false">CAS-0283124</guid>
-    <pubDate>Tue, 29 Dec 2026 19:57:58 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Lipsa iluminat public bloc N5
-Bd.Camil Ressu nr.35!bloc N5</description>
   </item>
 </channel>
 </rss>
