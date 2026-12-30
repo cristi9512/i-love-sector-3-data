@@ -20344,3 +20344,10 @@
 {"at":"2026-12-30T16:01:11.418Z","ticket":"CAS-0283219","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T16:01:11.418Z","ticket":"CAS-0283219","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-30T16:01:11.418Z","ticket":"CAS-0283219","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN ."}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283241","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283241","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283241","field":"reply","from":"","to":"Nespecificat Registratura Am preluat și verificat sesizarea dumneavoastră la ora 18:10, însă, autoturismul în cauză nu a mai fost identificat în locație."}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283245","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283239","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283239","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T16:15:54.107Z","ticket":"CAS-0283239","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN ZONA INDICATA, INSA NU SE POT LUA MASURI LEGALE INTRUCAT LOCUL DE PARCARE NU ESTE MARCAT VIZIBIL LA SOL . "}
