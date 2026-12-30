@@ -19878,3 +19878,6 @@
 {"at":"2026-12-30T02:01:11.235Z","ticket":"CAS-0283068","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T02:01:11.235Z","ticket":"CAS-0283068","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-30T02:01:11.235Z","ticket":"CAS-0283068","field":"reply","from":"","to":"Nespecificat Registratura Va rugam sa ne comunicati adresa"}
+{"at":"2026-12-30T02:16:16.493Z","ticket":"CAS-0283147","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T02:16:16.493Z","ticket":"CAS-0283147","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T02:16:16.493Z","ticket":"CAS-0283147","field":"reply","from":"","to":"Nespecificat Registratura auto nu se mai afla in locatie"}
