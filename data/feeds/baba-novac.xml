@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283217</link>
+    <guid isPermaLink="false">CAS-0283217</guid>
+    <pubDate>Wed, 30 Dec 2026 14:26:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283213</link>
     <guid isPermaLink="false">CAS-0283213</guid>
     <pubDate>Wed, 30 Dec 2026 14:02:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-8, precum și pentru zonele A-10,B-10,B-4,B-7,B-9,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-8, precum și pentru zonele A-10,B-10,B-4,B-7,B-9,
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 , IN INTERVALUL ORAR 08:00-18:00 POATE OCUPA ORICE LOC NENOMINAL DE PE RAZA SECTORULUI 3 . </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -600,16 +610,6 @@ Directia Generala de Salubritate Sector 3 </description>
     <pubDate>Sun, 27 Dec 2026 20:19:59 GMT</pubDate>
     <category>Străzi</category>
     <description>Buna seara.Stiu ca de arterele cu STB se ocupa Primaria Generala DAR ...de ce sa nu remedieze o groapa periculoasa , din carosabil...si Prim.Sect3 ? Fix deasupra pasajului din Piata Muncii , directia de mers Decebal  - spre Bdul.Basarabia ....pe banda auto cea mai din stanga si aproape de semafor este o GROAPA FOARTE FOARTE ADANCA si FOARTE FOARTE VECHE. Rog remediere. Va multumesc !</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282785</link>
-    <guid isPermaLink="false">CAS-0282785</guid>
-    <pubDate>Sun, 27 Dec 2026 19:28:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto blocheaza strada
-
-Răspuns: ASPECTELE SESIZATE NU SE CONFIRMA</description>
   </item>
 </channel>
 </rss>

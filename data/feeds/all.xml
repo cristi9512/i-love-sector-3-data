@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283217</link>
+    <guid isPermaLink="false">CAS-0283217</guid>
+    <pubDate>Wed, 30 Dec 2026 14:26:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283216</link>
+    <guid isPermaLink="false">CAS-0283216</guid>
+    <pubDate>Wed, 30 Dec 2026 14:16:53 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283215</link>
     <guid isPermaLink="false">CAS-0283215</guid>
     <pubDate>Wed, 30 Dec 2026 14:15:22 GMT</pubDate>
@@ -22,12 +38,14 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283213</link>
     <guid isPermaLink="false">CAS-0283213</guid>
     <pubDate>Wed, 30 Dec 2026 14:02:06 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-8, precum și pentru zonele A-10,B-10,B-4,B-7,B-9,</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nenominala de parcare pentru  zona B-8, precum și pentru zonele A-10,B-10,B-4,B-7,B-9,
+
+Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 , IN INTERVALUL ORAR 08:00-18:00 POATE OCUPA ORICE LOC NENOMINAL DE PE RAZA SECTORULUI 3 . </description>
   </item>
   <item>
     <title>Trasare parcare · În lucru · Cioplea</title>
@@ -581,30 +599,6 @@ Vă mulțumesc!</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată intern · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283157</link>
-    <guid isPermaLink="false">CAS-0283157</guid>
-    <pubDate>Wed, 30 Dec 2026 07:14:57 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua.
-
-In gradina dintre blocuri in spate la F2 cu acces din parcarea laterala 
-trebue intervenit urgent pentru curatare. Au aparut sobolani care posibil sa intre la subsol. Sunt multe gunoaie iar noi cetatenii ne-am saturat sa strangem mereu. E un loc uitat de primarie , dar in schimb avem copacei plantati ,care au degerat deja. 
-Vreau un raspuns cat mai rapid. E a 3 sesizare de la asoc aleea fetesti
-
-Răspuns: conex</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283156</link>
-    <guid isPermaLink="false">CAS-0283156</guid>
-    <pubDate>Wed, 30 Dec 2026 07:13:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Ocupare parcare de reședință și nu are număr de telefon
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie identificat și sancționat proprietarul/conducătorul auto.</description>
   </item>
 </channel>
 </rss>
