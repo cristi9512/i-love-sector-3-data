@@ -19809,3 +19809,6 @@
 {"at":"2026-12-29T23:45:50.669Z","ticket":"CAS-0283140","field":"status","from":"O","to":"C"}
 {"at":"2026-12-29T23:45:50.669Z","ticket":"CAS-0283140","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-29T23:45:50.669Z","ticket":"CAS-0283140","field":"reply","from":"","to":"Nespecificat Registratura AUTO A FOST RIDICAT"}
+{"at":"2026-12-30T00:01:16.254Z","ticket":"CAS-0283038","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T00:01:16.254Z","ticket":"CAS-0283038","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T00:01:16.254Z","ticket":"CAS-0283038","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
