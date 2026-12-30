@@ -6,12 +6,38 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283193</link>
+    <guid isPermaLink="false">CAS-0283193</guid>
+    <pubDate>Wed, 30 Dec 2026 11:09:56 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283192</link>
+    <guid isPermaLink="false">CAS-0283192</guid>
+    <pubDate>Wed, 30 Dec 2026 11:04:42 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283191</link>
+    <guid isPermaLink="false">CAS-0283191</guid>
+    <pubDate>Wed, 30 Dec 2026 11:02:45 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul 8........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283190</link>
     <guid isPermaLink="false">CAS-0283190</guid>
     <pubDate>Wed, 30 Dec 2026 10:54:33 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie identificat și sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
@@ -597,38 +623,6 @@ Răspuns: Buna seara, locatia a fost verificata, persoana nu a fost gasita in zo
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată intern · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283133</link>
-    <guid isPermaLink="false">CAS-0283133</guid>
-    <pubDate>Tue, 29 Dec 2026 21:20:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN CORELATIE CU SESIZAREA INFOCET NR. 483322 LA CARE S-A RASPUNS PETENTULUI.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283132</link>
-    <guid isPermaLink="false">CAS-0283132</guid>
-    <pubDate>Tue, 29 Dec 2026 21:13:59 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Bună ziua. Vă rog ridicați dubele parcate ilegal pe trotuare. Este și interzis dar nu interesează pe cineva? Sunt locuri libere cu plată dar nu pentru dube. Rog aplicați legea și ridicați mașina. Mulțumesc. Cristian.
-
-Răspuns: A fost aplicata somatie pentru sanctionarea conducatorului auto</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Vitan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283131</link>
-    <guid isPermaLink="false">CAS-0283131</guid>
-    <pubDate>Tue, 29 Dec 2026 20:22:16 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Vă solicit revenirea la regimul anterior de circulație și staționare pe strada Drumeagului, respectiv circulația în ambele sensuri și posibilitatea parcării libere pe ambele părți ale străzii, cu respectarea legislației rutiere.
-
-Modificările recente îngreunează accesul la proprietăți, reduc posibilitățile de parcare ale locuitorilor și impun deplasări ocolitoare, contribuind astfel la creșterea consumului de combustibil și a poluării în zonă.
-
-Având în vedere caracterul rezidențial al zonei, vă rog să reanalizați necesitatea și oportunitatea acestor restricții și să înaintați Comisiei Tehnice de Circulație propunerea de desființare a sensului unic și de eliminare a indicatoarelor „Oprirea interzisă”.</description>
   </item>
 </channel>
 </rss>
