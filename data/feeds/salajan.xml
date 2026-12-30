@@ -6,12 +6,30 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Lucrari edilitare alei/trotuare · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283170</link>
+    <guid isPermaLink="false">CAS-0283170</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:22 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Va rugam sa reparati!</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283167</link>
+    <guid isPermaLink="false">CAS-0283167</guid>
+    <pubDate>Wed, 30 Dec 2026 07:55:25 GMT</pubDate>
+    <category>Lucrari edilitare alei/trotuare</category>
+    <description>Piata Salajan ati spart si ati lasat neterminat. Sunt pietre si pe trotuar si pe carosabil, un real pericol. Va rugam sa reparati!</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283156</link>
     <guid isPermaLink="false">CAS-0283156</guid>
     <pubDate>Wed, 30 Dec 2026 07:13:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Ocupare parcare de reședință și nu are număr de telefon</description>
+    <description>Ocupare parcare de reședință și nu are număr de telefon
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie identificat și sancționat proprietarul/conducătorul auto.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
@@ -604,26 +622,6 @@ Cum se poate folosi trotuarul ce apare in poza 3?
     <description>Buna ziua, referitor la locul de parcare nr 54 din bateria 1989, marcat ptr pers cu handicap, vreau sa va intreb care este totusi regimul acestuia, daca mai este de actualitate alocarea ptr handicap,  intrucat ori sta nefolosit, ori se parcheaza pe el diverse masini fara a sti daca acestea platesc taxa de parcare.
 
 Răspuns: Va rugam sa va adresati Serviciului Parcari pentru informatii</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282637</link>
-    <guid isPermaLink="false">CAS-0282637</guid>
-    <pubDate>Sat, 26 Dec 2026 08:24:57 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 30
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,ORELE 11.30.AUTO LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE.CONDUCATORUL AUTO A FOST CONTACTAT TELEFONIC,ACESTA ELIBERAND LOCUL DE PARCARE.VA MULTUMIM.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282631</link>
-    <guid isPermaLink="false">CAS-0282631</guid>
-    <pubDate>Sat, 26 Dec 2026 03:31:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA LA ORA 06 50 ,INSA AUTOTURISMUL LA CARE FACETI  REFERIRE   A FOST TRANSMIS CU NR DE INMATRICULARE GRESIT ,AUTOTURISMUL PARCAT PE LOC NENOMINAL ZONA B6 DETINE AUTORIZATIE PENTRU LOC NENOMINAL </description>
   </item>
 </channel>
 </rss>

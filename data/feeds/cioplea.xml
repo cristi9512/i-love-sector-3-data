@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283166</link>
+    <guid isPermaLink="false">CAS-0283166</guid>
+    <pubDate>Wed, 30 Dec 2026 07:51:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283145</link>
     <guid isPermaLink="false">CAS-0283145</guid>
@@ -616,14 +624,6 @@ Răspuns: Buna ziua,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale in consecinta.
 Pe aceasta cale, dorim sa va multumim pentru intelegere, sa va asiguram de intregul nostru suport si sa va uram un Craciun fericit!
 </description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282640</link>
-    <guid isPermaLink="false">CAS-0282640</guid>
-    <pubDate>Sat, 26 Dec 2026 09:29:14 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Autoturismul din imagine parchează neregulamentar în proximitatea locuinței, acum blochează accesul pt ridicarea containelor în mod intenționat și am mai reclamat acest aspect. Semnul de interdicție nu este respectat. Dealtfel parchează neregulamentar în proximitatea locuinței ori de cate ori , este un mod abuziv obișnuit.</description>
   </item>
 </channel>
 </rss>
