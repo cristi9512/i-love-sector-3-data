@@ -19866,3 +19866,6 @@
 {"at":"2026-12-30T01:16:07.282Z","ticket":"CAS-0283030","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T01:16:07.282Z","ticket":"CAS-0283030","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-30T01:16:07.282Z","ticket":"CAS-0283030","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
+{"at":"2026-12-30T01:45:48.418Z","ticket":"CAS-0283037","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T01:45:48.418Z","ticket":"CAS-0283037","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T01:45:48.418Z","ticket":"CAS-0283037","field":"reply","from":"","to":"Nespecificat Registratura a fost dispusa ridicarea "}
