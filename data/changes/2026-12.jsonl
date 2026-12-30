@@ -20267,3 +20267,7 @@
 {"at":"2026-12-30T13:01:15.247Z","ticket":"CAS-0283191","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T13:01:15.247Z","ticket":"CAS-0283191","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-30T13:01:15.247Z","ticket":"CAS-0283191","field":"reply","from":"","to":"Nespecificat Registratura Buna ziua. \nSesizarea dvs a fost preluata si verificata la ora 14:45. La ora verificarii autovehiculul reclamat are tarif orar aferent achitat. \nVa multumim. Sarbatori fericite!"}
+{"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0283207","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"reply","from":"","to":"Trimis raspuns Proprietarul a fost identificat, sanctionat contraventional si notificat sa-si salubrizeze proprietatea. "}
