@@ -19899,3 +19899,9 @@
 {"at":"2026-12-30T03:01:15.276Z","ticket":"CAS-0283049","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T03:01:15.276Z","ticket":"CAS-0283049","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-30T03:01:15.276Z","ticket":"CAS-0283049","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata instiintare"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283064","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283064","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283064","field":"reply","from":"","to":"Nespecificat Registratura Auto nu a fost depistat in locatie"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283063","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283063","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-30T03:15:52.469Z","ticket":"CAS-0283063","field":"reply","from":"","to":"Nespecificat Registratura Au fost aplicate instiintari. Zona ramane in atentie"}
