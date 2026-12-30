@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283210</link>
+    <guid isPermaLink="false">CAS-0283210</guid>
+    <pubDate>Wed, 30 Dec 2026 13:38:12 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Clopotei reciclabil plini in zona Lotrioara</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283209</link>
+    <guid isPermaLink="false">CAS-0283209</guid>
+    <pubDate>Wed, 30 Dec 2026 13:36:52 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>depozitare deseuri de la intrarea parului nr 5 langa fan box se arunca saci de moloz si usi sprijinite de stalpul de iluminat.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283208</link>
+    <guid isPermaLink="false">CAS-0283208</guid>
+    <pubDate>Wed, 30 Dec 2026 13:36:49 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>pana acum nu s-a făcut nici o schimbare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283207</link>
     <guid isPermaLink="false">CAS-0283207</guid>
@@ -123,12 +147,14 @@ Trebuie schimbat stâlpul deoarece o mișcă mașinile de mari dimensiuni iar no
 Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . </description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283194</link>
     <guid isPermaLink="false">CAS-0283194</guid>
     <pubDate>Wed, 30 Dec 2026 11:17:47 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 23.01.2027 18:00.</description>
+    <description>Autovehiculul cu numarul I........ a achitat tarif orar de parcare până la 23.01.2027 18:00.
+
+Răspuns: PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE A FOST ACHITAT ABONAMENT PANA PE DATA DE 23.01.2027 . ABONAMENTUL ACHITAT ESTE VALABIL DOAR IN INTERVALUL ORAR 08:00-18:00. </description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -267,12 +293,14 @@ Cu stimă,
 Mihai Apostolescu</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283181</link>
     <guid isPermaLink="false">CAS-0283181</guid>
     <pubDate>Wed, 30 Dec 2026 09:45:48 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masinile parcheaza pe trotuar si partial pe locul marcat de primarie. Pietonii sunt onligati sa circule pe carosabil</description>
+    <description>Masinile parcheaza pe trotuar si partial pe locul marcat de primarie. Pietonii sunt onligati sa circule pe carosabil
+
+Răspuns: a fost aplicata instiintare informativa </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
@@ -305,12 +333,14 @@ AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORELE 11:34, AUTOTURISMUL SES
 VA MULTUMIM!</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283177</link>
     <guid isPermaLink="false">CAS-0283177</guid>
     <pubDate>Wed, 30 Dec 2026 08:54:54 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>stationare neregulamentara</description>
+    <description>stationare neregulamentara
+
+Răspuns: zona sesizata este libera </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Gurilor</title>
@@ -567,54 +597,6 @@ Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circu
 Mentionez ca exista parcare organizata de către primărie la mai putin de 100m de locul unde funcționează ilegal un azil dar nu este folosita deoarece este oarcare cu plata.
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283150</link>
-    <guid isPermaLink="false">CAS-0283150</guid>
-    <pubDate>Wed, 30 Dec 2026 06:01:26 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Unde gasim containerele pentru deseuri textile? Pe site-ul primariei este o lista, dar containerele din baba novac, sau de la strandul Cara nu mai exista!? Ne plimbam cu sacii cu textile in masina! Unde se pot arunca ?!
-
-Răspuns: Trimis raspuns Bună ziua,
-
-Vă comunicăm mai jos adresele la care sunt amplasate recipiente de acest tip pe raza Sectorului 3:
-Aleea Râmnicu Sărat nr. 9;
-Strada Răcari nr. 8;
-Strada Lucian Blaga nr. 25;
-Bulevardul Octavian Goga nr. 12;
-Strada Th. D. Speranția nr. 102;
-Strada Drumul Murgului nr. 34;
-Strada Baba Novac nr. 14;
-Aleea Vasile Goldiș nr. 2A;
-Șoseaua Gării Cățelu nr. 170B;
-Strada Brățării nr. 133;
-Strada Prevederii nr. 9;
-Strada Lotrioara nr. 17.
-
-Cu deosebită consideratie,
-Direcţia Generală de Salubritate Sector 3
- </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283149</link>
-    <guid isPermaLink="false">CAS-0283149</guid>
-    <pubDate>Wed, 30 Dec 2026 05:28:23 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare, urmând să fie identificat și sancționat proprietarul/conducătorul auto.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283148</link>
-    <guid isPermaLink="false">CAS-0283148</guid>
-    <pubDate>Wed, 30 Dec 2026 05:07:39 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
 </channel>
 </rss>
