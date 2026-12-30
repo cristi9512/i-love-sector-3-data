@@ -20271,3 +20271,6 @@
 {"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"status","from":"O","to":"C"}
 {"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-30T13:15:48.613Z","ticket":"CAS-0282850","field":"reply","from":"","to":"Trimis raspuns Proprietarul a fost identificat, sanctionat contraventional si notificat sa-si salubrizeze proprietatea. "}
+{"at":"2026-12-30T13:31:06.614Z","ticket":"CAS-0283195","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T13:31:06.614Z","ticket":"CAS-0283195","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T13:31:06.614Z","ticket":"CAS-0283195","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT LA ADRESA INDICATA . "}
