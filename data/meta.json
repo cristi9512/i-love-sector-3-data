@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-30T18:15:51.585Z",
-  "lastChange": "2026-12-30T18:15:51.585Z",
+  "lastRun": "2026-12-30T18:31:05.521Z",
+  "lastChange": "2026-12-30T18:31:05.521Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2408,
-    "added": 5,
-    "updated": 12,
+    "fetched": 2244,
+    "added": 2,
+    "updated": 13,
     "removed": 0,
-    "changes": 36
+    "changes": 37
   },
   "totals": {
-    "incidents": 53825,
-    "open": 968,
+    "incidents": 53827,
+    "open": 958,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,14 +26,14 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-30T18:15:51.585Z",
+    "asOf": "2026-12-30T18:31:05.521Z",
     "days": 30,
-    "open": 968,
+    "open": 958,
     "total": 184,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 16,
+        "open": 14,
         "n": 7
       },
       "3": {
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 80,
+        "open": 79,
         "n": 4
       },
       "5": {
@@ -58,17 +58,17 @@
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 24,
+        "open": 23,
         "n": 2
       },
       "9": {
         "name": "Altele",
-        "open": 104,
+        "open": 101,
         "n": 4
       },
       "10": {
         "name": "Străzi",
-        "open": 202,
+        "open": 199,
         "n": 23
       },
       "11": {
