@@ -6,7 +6,37 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Dudeşti</title>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283183</link>
+    <guid isPermaLink="false">CAS-0283183</guid>
+    <pubDate>Wed, 30 Dec 2026 09:51:38 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283182</link>
+    <guid isPermaLink="false">CAS-0283182</guid>
+    <pubDate>Wed, 30 Dec 2026 09:46:46 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Sesizare privind întreținerea spațiilor verzi și siguranța locului de joacă – Str. Camil Ressu nr. 35, bl. N5
+
+Bună ziua,
+
+Vă semnalez două situații care necesită intervenția serviciilor de specialitate la adresa Bd. Camil Ressu nr. 35, bl. N5, Sector 3.
+
+ În spatele blocului, în zona scărilor 2, 3 și 4, se află doi arbori aproape uscați, unul dintre aceștia fiind chiar rupt în două. Solicit evaluarea stării acestora și, după caz, toaletarea sau îndepărtarea lor.
+În fața blocului, între scările 4 și 5, în spațiul verde care include și locul de joacă pentru copii, în urma lucrărilor de amenajare a aleilor și de instalare a sistemului de irigații, efectuate la începutul acestui an, au rămas zone complet neamenajate, șanțuri și chiar o bară metalică ruginită, de aproximativ 2–3 metri, care iese din pământ și reprezintă un real pericol de accidentare pentru copii.
+
+Vă solicit verificarea în teren și remedierea cu prioritate a situațiilor semnalate, având în vedere riscurile pentru siguranța locatarilor și, în special, a copiilor.
+
+Vă mulțumesc anticipat pentru sprijin și aștept un răspuns privind măsurile dispuse.
+
+Cu stimă,
+Mihai Apostolescu</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283181</link>
     <guid isPermaLink="false">CAS-0283181</guid>
     <pubDate>Wed, 30 Dec 2026 09:45:48 GMT</pubDate>
@@ -14,7 +44,7 @@
     <description>Masinile parcheaza pe trotuar si partial pe locul marcat de primarie. Pietonii sunt onligati sa circule pe carosabil</description>
   </item>
   <item>
-    <title>Parcari ocupate · Noua · Dristor</title>
+    <title>Parcari ocupate · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283180</link>
     <guid isPermaLink="false">CAS-0283180</guid>
     <pubDate>Wed, 30 Dec 2026 09:44:26 GMT</pubDate>
@@ -596,26 +626,6 @@ Locatia: Bd 1 Decembrie 1918, colt cu Str Becatei.</description>
     <category>Străzi</category>
     <description>Lipsa iluminat public bloc N5
 Bd.Camil Ressu nr.35!bloc N5</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283123</link>
-    <guid isPermaLink="false">CAS-0283123</guid>
-    <pubDate>Tue, 29 Dec 2026 19:57:21 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata neregulamentar pe trotuar. Va rugam frumos sa aplicati masurile legale. 
-Numar inmatriculare: B 106 FCD
-Locatia: Bd 1 Decembrie 1918, colt cu Str Becatei.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283122</link>
-    <guid isPermaLink="false">CAS-0283122</guid>
-    <pubDate>Tue, 29 Dec 2026 19:53:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare se afla in locatie la momentul verificarilor, s-a întocmit documentatia legala in vederea sanctionarii conducatorului auto. Avem rugamintea ca pe viitor, la urmatoarele sesizari, sa atasati cel putin o fotografie din care sa reiasa tipul locului de parcare. O seara buna va doresc!</description>
   </item>
 </channel>
 </rss>
