@@ -6,6 +6,18 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283272</link>
+    <guid isPermaLink="false">CAS-0283272</guid>
+    <pubDate>Wed, 30 Dec 2026 18:06:19 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Gunoiul este lasat frecvent lângă pubele și nu este sortat corespunzător.
+Locul arată ingrozitor. Resturile imprastiate produc miros neplacut, atrag insecte si rozatoare si ingreuneaza accesul locuitorilor. 
+Va rog sa dispuneti verificarea si sanctionarea persoanelor care nu arunca corespunzator gunoiul, precum si suplimentarea pubelelor sau cresterea frecventei de ridicare a gunoiului, daca este cazul. De asemenea, se pot monta si panouri cu regulile de sortare si amenzile aplicabile.
+
+Multumesc.</description>
+  </item>
+  <item>
     <title>Animale de companie · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283267</link>
     <guid isPermaLink="false">CAS-0283267</guid>
@@ -68,12 +80,14 @@ Multumesc.</description>
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283254</link>
     <guid isPermaLink="false">CAS-0283254</guid>
     <pubDate>Wed, 30 Dec 2026 17:19:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar langa trecerea de pietoni</description>
+    <description>Masina parcata pe trotuar langa trecerea de pietoni
+
+Răspuns: LA MOMENTUL VERIFICARILOR IN TEREN, AUTO NU A MAI FOST IDENTIFICAT IN LOCATIE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
@@ -588,16 +602,6 @@ Răspuns: LA MOMENTUL VERIFICARILOR IN LOCATIE,ASPECTELE SESIZATE NU SE MAI CONF
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE NU A MAI FOST GASIT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282743</link>
-    <guid isPermaLink="false">CAS-0282743</guid>
-    <pubDate>Sun, 27 Dec 2026 13:06:12 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
   </item>
 </channel>
 </rss>
