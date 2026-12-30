@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283262</link>
+    <guid isPermaLink="false">CAS-0283262</guid>
+    <pubDate>Wed, 30 Dec 2026 17:35:08 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283260</link>
+    <guid isPermaLink="false">CAS-0283260</guid>
+    <pubDate>Wed, 30 Dec 2026 17:33:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283239</link>
     <guid isPermaLink="false">CAS-0283239</guid>
@@ -587,24 +603,6 @@ Răspuns: Auto nu se mai afla in locatie</description>
 Rog identificarea și amendarea șoferilor!
 
 Răspuns: A fost aplicata o instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282864</link>
-    <guid isPermaLink="false">CAS-0282864</guid>
-    <pubDate>Mon, 28 Dec 2026 14:04:28 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Rog identificarea șoferului și amendare
-
-Răspuns: Auto nu se mai afla in locatie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282861</link>
-    <guid isPermaLink="false">CAS-0282861</guid>
-    <pubDate>Mon, 28 Dec 2026 13:40:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Stationare neregulamentara si blocarea caii de acces</description>
   </item>
 </channel>
 </rss>

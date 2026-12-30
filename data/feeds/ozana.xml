@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din zona Ozana</description>
   <language>ro</language>
   <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Noua · Ozana</title>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283263</link>
+    <guid isPermaLink="false">CAS-0283263</guid>
+    <pubDate>Wed, 30 Dec 2026 17:40:29 GMT</pubDate>
+    <category>Altele</category>
+    <description>Solicit instalarea iluminatului public pe trotuarul de langa blocul I25, Aleea Fetesti. La momentul de fata aceasta portiune nu este ilumiata coorespunzator, existand riscul de impiedicare si cadere dupa lasarea intunericului.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283261</link>
+    <guid isPermaLink="false">CAS-0283261</guid>
+    <pubDate>Wed, 30 Dec 2026 17:34:03 GMT</pubDate>
+    <category>Altele</category>
+    <description>Stalpul de iluminat din dreptul scarii 1 nu functioneaza corespunzator. Se stinge aleatoriu.</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283256</link>
     <guid isPermaLink="false">CAS-0283256</guid>
     <pubDate>Wed, 30 Dec 2026 17:29:21 GMT</pubDate>
@@ -24,12 +40,14 @@ Va rog sa actualizati postarea cu informatii corecte si sa comunicati unde se po
 Multumesc.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283255</link>
     <guid isPermaLink="false">CAS-0283255</guid>
     <pubDate>Wed, 30 Dec 2026 17:20:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
+
+Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Ozana</title>
@@ -580,25 +598,6 @@ Vă rog să verificați pe camerele de supraveghere din zonă dacă se pot depis
     <pubDate>Sun, 27 Dec 2026 11:58:33 GMT</pubDate>
     <category>Străzi</category>
     <description>Carosabil reasflatat odios. De ce sunt gropi și cine se ocupa de verificările de calitate ulterioare?</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282734</link>
-    <guid isPermaLink="false">CAS-0282734</guid>
-    <pubDate>Sun, 27 Dec 2026 11:56:45 GMT</pubDate>
-    <category>Străzi</category>
-    <description>După ce carosabilul a fost spart pentru a se instala ceva, lucrările de reasfaltare făcute sunt oribile. Carosabilul este plin de gropi, și aparent nu s a folosit asfalt, ci ciment. Arată oribil. De ce este calitatea acestor lucrări atât de joasa și cine se ocupa de verificările de calitate? Mulțumesc</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282733</link>
-    <guid isPermaLink="false">CAS-0282733</guid>
-    <pubDate>Sun, 27 Dec 2026 11:53:57 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturismul B613SOF este parcat pe jumatate din trotuar, blocand jumatate din rampa de acces a trotuarului.
-Va log sa luati masuri
-
-Răspuns: NU SE MAI CONFIRMA</description>
   </item>
 </channel>
 </rss>
