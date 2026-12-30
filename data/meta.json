@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-30T12:01:15.837Z",
-  "lastChange": "2026-12-30T12:01:15.837Z",
+  "lastRun": "2026-12-30T12:16:09.433Z",
+  "lastChange": "2026-12-30T12:16:09.433Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1530,
-    "added": 0,
-    "updated": 7,
+    "fetched": 2338,
+    "added": 2,
+    "updated": 47,
     "removed": 0,
-    "changes": 19
+    "changes": 140
   },
   "totals": {
-    "incidents": 53753,
-    "open": 1038,
+    "incidents": 53755,
+    "open": 993,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-30T12:01:15.837Z",
+    "asOf": "2026-12-30T12:16:09.433Z",
     "days": 30,
-    "open": 1038,
+    "open": 993,
     "total": 184,
     "byCategory": {
       "2": {
@@ -53,22 +53,22 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 46,
+        "open": 45,
         "n": 1
       },
       "7": {
         "name": "Verificări construcții/Lucrări neautorizate",
-        "open": 26,
+        "open": 25,
         "n": 2
       },
       "9": {
         "name": "Altele",
-        "open": 113,
+        "open": 112,
         "n": 4
       },
       "10": {
         "name": "Străzi",
-        "open": 206,
+        "open": 204,
         "n": 23
       },
       "11": {
@@ -78,7 +78,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 25,
+        "open": 24,
         "n": 0
       },
       "13": {
@@ -88,7 +88,7 @@
       },
       "14": {
         "name": "Toaletare/Tăiere arbori",
-        "open": 26,
+        "open": 23,
         "n": 1
       },
       "15": {
@@ -98,7 +98,7 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 29,
+        "open": 26,
         "n": 0
       },
       "17": {
@@ -118,12 +118,12 @@
       },
       "20": {
         "name": "Terenuri insalubre",
-        "open": 13,
+        "open": 12,
         "n": 0
       },
       "21": {
         "name": "Reabilitare blocuri",
-        "open": 6,
+        "open": 5,
         "n": 2
       },
       "22": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 195,
+        "open": 164,
         "n": 2
       },
       "32": {
