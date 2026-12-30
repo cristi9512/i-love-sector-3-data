@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283145</link>
+    <guid isPermaLink="false">CAS-0283145</guid>
+    <pubDate>Wed, 30 Dec 2026 00:02:41 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 19</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283124</link>
     <guid isPermaLink="false">CAS-0283124</guid>
@@ -603,18 +611,6 @@ Pe aceasta cale, dorim sa va multumim pentru intelegere, sa va asiguram de intre
     <pubDate>Sat, 26 Dec 2026 09:29:14 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Autoturismul din imagine parchează neregulamentar în proximitatea locuinței, acum blochează accesul pt ridicarea containelor în mod intenționat și am mai reclamat acest aspect. Semnul de interdicție nu este respectat. Dealtfel parchează neregulamentar în proximitatea locuinței ori de cate ori , este un mod abuziv obișnuit.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282618</link>
-    <guid isPermaLink="false">CAS-0282618</guid>
-    <pubDate>Fri, 25 Dec 2026 13:50:30 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 16:30 Verificare sesizare infocet nr 480011/25.12.2026 din str Fizicienilor nr 9 unde se recla
-ma ca auto cu nr nu detine autorizatie de parcare nenominala. In momentul verific
-arilor orele 16:54, speta se confirma iar in cauza s-a intocmit documentatia in vederea sancti onarii contraventionale conform Hcls3.346/2022.</description>
   </item>
 </channel>
 </rss>
