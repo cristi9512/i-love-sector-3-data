@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Lucrari edilitare alei/trotuare · Noua · Sălăjan</title>
+    <title>Străzi · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283172</link>
+    <guid isPermaLink="false">CAS-0283172</guid>
+    <pubDate>Wed, 30 Dec 2026 08:15:37 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Indicator rutier gata sa cada. Ori cineva rauvoitor vrea sa il strambe ori cineva l-a lovit cu masina. Baza este in pamant si trebuie mutata un metru spre partea cu asfalt.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283171</link>
+    <guid isPermaLink="false">CAS-0283171</guid>
+    <pubDate>Wed, 30 Dec 2026 08:15:35 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ a achitat tarif orar de parcare până la 29.01.2027 18:00.</description>
+  </item>
+  <item>
+    <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283170</link>
     <guid isPermaLink="false">CAS-0283170</guid>
     <pubDate>Wed, 30 Dec 2026 08:00:22 GMT</pubDate>
@@ -117,12 +133,14 @@ Vă mulțumesc!</description>
     <description>Foarte mult gunoi , o zona unde se intervine din ce in ce mai rar. Noi copacei au nevoie de verificare se usuca au degerat. Rog interventie azi maine pt ca deja este plin de pasari soareci si uneori persoane dubioase care au scris pe pereti si consuma diverse</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283158</link>
     <guid isPermaLink="false">CAS-0283158</guid>
     <pubDate>Wed, 30 Dec 2026 07:15:59 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost verificată, dar autoturismul la care faceți referire nu se mai află în locație.</description>
   </item>
   <item>
     <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
@@ -576,24 +594,6 @@ Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE ID
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare se afla in locatie la momentul verificarilor efectuate, s-a întocmit documentatia in vederea sanctionarii conducatorului auto. O seara buna va doresc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283112</link>
-    <guid isPermaLink="false">CAS-0283112</guid>
-    <pubDate>Tue, 29 Dec 2026 19:21:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire se afla in locatie la momentul verificarilor efectuate, s-a întocmit documentatia in vederea sanctionarii conducatorului auto. O seara buna va doresc!</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283111</link>
-    <guid isPermaLink="false">CAS-0283111</guid>
-    <pubDate>Tue, 29 Dec 2026 19:21:25 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Am depus o sesizare pe data de 14.11.2025, Sesizare #CAS-0190092. Aceasta a fost inchisa, dar in prezent, un an mai tarziu, indicatorul auto inca nu a fost amplasat la loc.</description>
   </item>
 </channel>
 </rss>
