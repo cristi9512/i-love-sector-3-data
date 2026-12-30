@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283176</link>
+    <guid isPermaLink="false">CAS-0283176</guid>
+    <pubDate>Wed, 30 Dec 2026 08:52:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Foarte multe mașini parcate neregulamentar care îngreunează traficul</description>
+  </item>
+  <item>
+    <title>Animale de companie · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283175</link>
+    <guid isPermaLink="false">CAS-0283175</guid>
+    <pubDate>Wed, 30 Dec 2026 08:52:57 GMT</pubDate>
+    <category>Animale de companie</category>
+    <description>Caini fără stăpân în zona în care locuiesc. Sunt mai mulți, se plimba împreună pe la șantiere.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283036</link>
     <guid isPermaLink="false">CAS-0283036</guid>
@@ -582,28 +598,6 @@ Răspuns: Lipsă fotografie necesară verificării și soluționării sesizării
     <description>Pe Str. Drumul Gura Calitei și Gura Badicului lipsesc stâlpii de iluminat stradal, ceea ce este un inconvenient pentru pietoni. 
 Sper ca această problemă să fie rezolvată cât mai repede.
 O zi frumoasă,</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279630</link>
-    <guid isPermaLink="false">CAS-0279630</guid>
-    <pubDate>Thu, 10 Dec 2026 07:31:53 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe contrasens pe Gura Calitei, aproape de Gura Crivatului. Se parcheaza acolo aproape zilnic, chiar si cate 2-3 camioane, ingreunand traficul
-
-Răspuns: Sesizarea nu se mai confirma.</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată Parţial · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0279628</link>
-    <guid isPermaLink="false">CAS-0279628</guid>
-    <pubDate>Thu, 10 Dec 2026 07:29:02 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Drumul Gura Calitei sunt mai multe gropi unde s-a lasat asfaltul și sunt adevarate capcane pentru masini. Va rugam să le asfaltati din nou.
-
-Răspuns: Trimis raspuns Vă informăm că documentul depus de dumneavoastră, înregistrat cu numărul 460768, a fost soluționat și se regăsește în atasament.
-
- Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

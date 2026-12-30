@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-30T08:45:47.672Z",
-  "lastChange": "2026-12-30T08:45:47.672Z",
+  "lastRun": "2026-12-30T09:01:15.719Z",
+  "lastChange": "2026-12-30T09:01:15.719Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2299,
-    "added": 0,
-    "updated": 2,
+    "fetched": 2351,
+    "added": 3,
+    "updated": 3,
     "removed": 0,
-    "changes": 6
+    "changes": 9
   },
   "totals": {
-    "incidents": 53726,
+    "incidents": 53729,
     "open": 1036,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-30T08:45:47.672Z",
+    "asOf": "2026-12-30T09:01:15.719Z",
     "days": 30,
     "open": 1036,
     "total": 183,
@@ -43,7 +43,7 @@
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 87,
+        "open": 86,
         "n": 4
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 50,
+        "open": 48,
         "n": 1
       },
       "7": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 3,
+        "open": 4,
         "n": 0
       },
       "16": {
@@ -143,7 +143,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 193,
+        "open": 195,
         "n": 2
       },
       "32": {
