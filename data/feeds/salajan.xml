@@ -6,7 +6,17 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283247</link>
+    <guid isPermaLink="false">CAS-0283247</guid>
+    <pubDate>Wed, 30 Dec 2026 16:39:36 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Doresc sa semnalez o parcare neregulamentara in dreptul semnului de oprirea interzisa care incurca circulatia.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283240</link>
     <guid isPermaLink="false">CAS-0283240</guid>
     <pubDate>Wed, 30 Dec 2026 15:25:56 GMT</pubDate>
@@ -22,7 +32,10 @@ Se pot lua masuri, va rog, pentru a scapa de aceste probleme? Chiar daca ati avu
 Din pacate, timpul nu mi-a permis sa merg ieri si la politie pentru ca a trebuit sa plec cu familia in diferite locuri, dar un plin pas care ar duce la rezolvarea acestei situatii este scoaterea bancilor sau relocarea lor.
 
 Multumesc anticipat,
-Cosmin Balaban</description>
+Cosmin Balaban
+
+Răspuns: LA MOMENTUL VERIFICARII,NU SUNT PERSOANE CARE SA FACA OBIECTUL SESIZARII
+PENTRU DISTRUGEREA AUTO,PETENTUL,A FOST INDRUMAT LA SECTIA DE POLITIE TERITORIAL COMPETENTA,PENTRU A DEPUNE PLANGERE</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
@@ -629,16 +642,6 @@ Răspuns: Auto a parasit locatia.</description>
     <description>Pe.colt, loc.interzis, incurca vizibilitatea
 
 Răspuns: Auto a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282709</link>
-    <guid isPermaLink="false">CAS-0282709</guid>
-    <pubDate>Sun, 27 Dec 2026 07:56:17 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trasaj pentru oprirea/stationarea interzisa. Fix la limita parcarii moto care este in panta, fiind nevoit sa imping 200 de kg la deal ca sa ies din parcare neavand marsarrier la motocicleta. nr auto B 921 SXP
-
-Răspuns: Au fost aplicate masurile legale.</description>
   </item>
 </channel>
 </rss>
