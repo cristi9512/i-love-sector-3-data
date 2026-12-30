@@ -7,6 +7,14 @@
   <language>ro</language>
   <item>
     <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283186</link>
+    <guid isPermaLink="false">CAS-0283186</guid>
+    <pubDate>Wed, 30 Dec 2026 10:17:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283185</link>
     <guid isPermaLink="false">CAS-0283185</guid>
     <pubDate>Wed, 30 Dec 2026 10:13:51 GMT</pubDate>
@@ -22,12 +30,14 @@
     <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dristor</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283183</link>
     <guid isPermaLink="false">CAS-0283183</guid>
     <pubDate>Wed, 30 Dec 2026 09:51:38 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: În urma verificării sesizării dvs, autoturismul reclamat nu este în locație, o zi bună.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
@@ -122,12 +132,14 @@ VA MULTUMIM!</description>
 Răspuns: au fost aplicate masurile legale.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283173</link>
     <guid isPermaLink="false">CAS-0283173</guid>
     <pubDate>Wed, 30 Dec 2026 08:20:26 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Pe viitor, atașați o fotografie din care să reiasă numărul auto precum și tipul de parcaj ocupat.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Balta Albă - Titan</title>
@@ -605,24 +617,6 @@ Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE DET
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: IN URMA VERIFICARILOR EFECTUATE, VEHICULUL LA CARE FACETI REFERIRE A FOST GASIT IN LOCATIE. A FOST INTOCMIT PROCES VERBAL DE CONSTATARE SI S-A AFISAT INSTIINTARE PE PARBRIZ, URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.</description>
-  </item>
-  <item>
-    <title>Trasare parcare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283126</link>
-    <guid isPermaLink="false">CAS-0283126</guid>
-    <pubDate>Tue, 29 Dec 2026 20:01:16 GMT</pubDate>
-    <category>Trasare parcare</category>
-    <description>Vă sesizez o neconcordanță între numerotarea locurilor de parcare din platforma GIS și marcajele existente în teren, în parcarea cod 1202, Intrarea Horbotei nr. 12, blocurile 1-2-3-4.
-
-Pe harta GIS, cele 9 perechi de locuri sunt numerotate de la 2a/2b la 10a/10b, în timp ce în teren numerotarea începe de la 4a/4b și se termină la 12a/12b.
-
-Această diferență generează neînțelegeri între titularii autorizațiilor de parcare, întrucât locurile marcate fizic cu 7a și 7b, pentru care deținem autorizații, corespund pozițiilor indicate în GIS drept 5a și 5b.
-
-Vă solicit să verificați situația în teren, să remediați neconcordanța dintre platforma GIS și marcajele fizice și să ne comunicați, cu celeritate, pe ce locuri avem dreptul să parcăm până la remedierea acestei situații.
-
-Menționez că nu solicităm relocarea sau modificarea autorizațiilor existente, ci exclusiv clarificarea și remedierea neconcordanței constatate.
-
-Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>

@@ -20006,3 +20006,9 @@
 {"at":"2026-12-30T09:45:50.106Z","ticket":"CAS-0282906","field":"reply","from":"","to":"Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean."}
 {"at":"2026-12-30T10:01:19.370Z","ticket":"CAS-0283180","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
 {"at":"2026-12-30T10:01:19.370Z","ticket":"CAS-0283181","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283173","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283173","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283173","field":"reply","from":"","to":"Nespecificat Registratura Pe viitor, atașați o fotografie din care să reiasă numărul auto precum și tipul de parcaj ocupat."}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283183","field":"status","from":"O","to":"C"}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283183","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-30T10:31:06.201Z","ticket":"CAS-0283183","field":"reply","from":"","to":"Nespecificat Registratura În urma verificării sesizării dvs, autoturismul reclamat nu este în locație, o zi bună."}
