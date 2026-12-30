@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Toaletare/Tăiere arbori · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283161</link>
+    <guid isPermaLink="false">CAS-0283161</guid>
+    <pubDate>Wed, 30 Dec 2026 07:29:49 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Către Primăria Sectorului 3,
+
+Vă solicit tăierea unui copac aflat în fața scării blocului, la adresa Str Alexandru Moruzzi Voievod 3, Bl A11, Sc 1
+
+Copacul este vizibil înclinat, iar pământul din jurul rădăcinilor se ridică în mod repetat, semne care indică riscul de prăbușire.
+
+Menționez că acesta se înclină direct spre locul meu de parcare nominal nr. 11, existând riscul să cadă peste autoturism și să provoace pagube materiale sau să pună în pericol persoane.
+
+Vă rog să dispuneți tăierea și îndepărtarea acestuia, pentru prevenirea unui posibil incident.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283144</link>
     <guid isPermaLink="false">CAS-0283144</guid>
@@ -618,16 +636,6 @@ Răspuns: SESIZAREA SE CONFIRMA. AU FOST LUATE MASURILE LEGALE IN LOCATIE </desc
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LIPSA MARCAJ  GALBEN LA SOL PENTRU A VERIFICA RECLAMAȚIA.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281863</link>
-    <guid isPermaLink="false">CAS-0281863</guid>
-    <pubDate>Sun, 20 Dec 2026 09:01:51 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul D........ Deține autorizație nenominala de parcare pentru  zona A-8, precum și pentru zonele A-10,A-6,A-7,A-9,
-
-Răspuns: NU SE MAI CONFIRMA </description>
   </item>
 </channel>
 </rss>
