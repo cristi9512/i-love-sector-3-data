@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din zona Brățării</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283350</link>
+    <guid isPermaLink="false">CAS-0283350</guid>
+    <pubDate>Thu, 31 Dec 2026 12:14:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism nemutat de pe loc de parcare C7 de mai mult de 7 zile - nerespectarea regulamentului parcarilor S3 conform caruia un autoturism nu poate ocupa un loc de parcare nenominal mai mult de 7 zile consecutive pentru a descuraja abandonul masinilor pe spatiul public.
+Am atasat capturi de ecran in care se poate vedea data fotografiei ( 12 Decembrie respectiv astazi)</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283258</link>
     <guid isPermaLink="false">CAS-0283258</guid>
@@ -423,12 +432,14 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
 Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280900</link>
     <guid isPermaLink="false">CAS-0280900</guid>
     <pubDate>Tue, 15 Dec 2026 18:04:30 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata in zona hasurata, interzisa staționarii, limitand vizibilitatea in zona trecereii de pietoni. zona parcul teilor, strada gura siriului, prima trecere dinspre Brățării</description>
+    <description>masina parcata in zona hasurata, interzisa staționarii, limitand vizibilitatea in zona trecereii de pietoni. zona parcul teilor, strada gura siriului, prima trecere dinspre Brățării
+
+Răspuns: Bună seara , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
@@ -518,12 +529,14 @@ Multumesc.
 Andrei Hritcu</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Brățării</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Brățării</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0280439</link>
     <guid isPermaLink="false">CAS-0280439</guid>
     <pubDate>Sun, 13 Dec 2026 19:20:01 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Din nou sunt peobleme cu masini care parcheaza neregulamentar. Nu se iau masuri.</description>
+    <description>Din nou sunt peobleme cu masini care parcheaza neregulamentar. Nu se iau masuri.
+
+Răspuns: Au fost luate măsuri legale.</description>
   </item>
   <item>
     <title>Străzi · Declinat competenţa · Brățării</title>
@@ -735,16 +748,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>Caine de rasar lup belgian liberi si agresiv
 
 Răspuns: LOCATIA A FOST VERIFICATA SI MONITORIZATA,NU AM DEPISTAT IN ZONA ACEST ANIMAL DE COMPANIE.ZONA VA RAMANE IN ATENTIA POLITIEI LOCALE SECTOR 3.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0278384</link>
-    <guid isPermaLink="false">CAS-0278384</guid>
-    <pubDate>Fri, 04 Dec 2026 07:35:50 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Bună ziua , în dreptul imobilului situat în str brățării 79 trotuarul s-a deformat formând gropi foarte mari astfel îngreunându-se accesul auto in incinta imobilului, vă rugăm să interveniți pt remedierea acestuia .
-
-Răspuns: Trimis raspuns trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

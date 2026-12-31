@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-31T12:01:17.708Z",
-  "lastChange": "2026-12-31T12:01:17.708Z",
+  "lastRun": "2026-12-31T12:15:48.162Z",
+  "lastChange": "2026-12-31T12:15:48.162Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 1502,
-    "added": 2,
-    "updated": 6,
+    "fetched": 2327,
+    "added": 1,
+    "updated": 128,
     "removed": 0,
-    "changes": 18
+    "changes": 384
   },
   "totals": {
-    "incidents": 53892,
-    "open": 948,
+    "incidents": 53893,
+    "open": 821,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,24 +26,24 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-31T12:01:17.708Z",
+    "asOf": "2026-12-31T12:15:48.162Z",
     "days": 30,
-    "open": 948,
+    "open": 821,
     "total": 185,
     "byCategory": {
       "2": {
         "name": "Parcari ocupate",
-        "open": 15,
+        "open": 13,
         "n": 7
       },
       "3": {
         "name": "Spații verzi",
-        "open": 9,
+        "open": 8,
         "n": 1
       },
       "4": {
         "name": "Lucrari edilitare alei/trotuare",
-        "open": 79,
+        "open": 77,
         "n": 4
       },
       "5": {
@@ -53,7 +53,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 39,
+        "open": 38,
         "n": 2
       },
       "7": {
@@ -63,12 +63,12 @@
       },
       "9": {
         "name": "Altele",
-        "open": 104,
+        "open": 98,
         "n": 4
       },
       "10": {
         "name": "Străzi",
-        "open": 198,
+        "open": 192,
         "n": 23
       },
       "11": {
@@ -98,12 +98,12 @@
       },
       "16": {
         "name": "Mașini abandonate",
-        "open": 26,
+        "open": 23,
         "n": 0
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 5,
+        "open": 4,
         "n": 0
       },
       "18": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 11,
+        "open": 10,
         "n": 4
       },
       "20": {
@@ -128,7 +128,7 @@
       },
       "22": {
         "name": "Spații Comerciale",
-        "open": 5,
+        "open": 4,
         "n": 0
       },
       "25": {
@@ -138,12 +138,12 @@
       },
       "26": {
         "name": "Mașini ridicate",
-        "open": 11,
+        "open": 9,
         "n": 1
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 164,
+        "open": 63,
         "n": 2
       },
       "32": {

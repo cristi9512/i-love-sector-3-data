@@ -6,6 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Brățării</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283350</link>
+    <guid isPermaLink="false">CAS-0283350</guid>
+    <pubDate>Thu, 31 Dec 2026 12:14:26 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Autoturism nemutat de pe loc de parcare C7 de mai mult de 7 zile - nerespectarea regulamentului parcarilor S3 conform caruia un autoturism nu poate ocupa un loc de parcare nenominal mai mult de 7 zile consecutive pentru a descuraja abandonul masinilor pe spatiul public.
+Am atasat capturi de ecran in care se poate vedea data fotografiei ( 12 Decembrie respectiv astazi)</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283349</link>
     <guid isPermaLink="false">CAS-0283349</guid>
@@ -575,16 +584,6 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.PE 
     <pubDate>Wed, 30 Dec 2026 19:09:08 GMT</pubDate>
     <category>Străzi</category>
     <description>Luna Tarnavei si Aleea Tornadei - nu este nicio lampa de iluminat public functionala pe toata strada de la intersectia cu str Drum Lunca Sateasca si pana la Aleea Ninsorii.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283281</link>
-    <guid isPermaLink="false">CAS-0283281</guid>
-    <pubDate>Wed, 30 Dec 2026 19:08:28 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
   </item>
 </channel>
 </rss>
