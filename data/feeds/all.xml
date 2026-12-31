@@ -6,6 +6,24 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Terenuri insalubre · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283382</link>
+    <guid isPermaLink="false">CAS-0283382</guid>
+    <pubDate>Thu, 31 Dec 2026 18:15:26 GMT</pubDate>
+    <category>Terenuri insalubre</category>
+    <description>Va rugam să ne ajutați cu desființarea sau mutarea pubelei de gunoi de lângă bloc, deoarece este focar de infecție. În fiecare zi vin boschetari și aurolaci ca să caute sticle în pubelă.
+În calitate de administrator al asociației de proprietari ai blocului U1, vă rog să ne ajutați cu această solicitare.
+Mulțumesc anticipat pentru sprijin.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283381</link>
+    <guid isPermaLink="false">CAS-0283381</guid>
+    <pubDate>Thu, 31 Dec 2026 18:10:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>In intersectia de la Dristor Kebap, masina stationata pe trecerea de pietoni</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283380</link>
     <guid isPermaLink="false">CAS-0283380</guid>
@@ -569,26 +587,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
 Răspuns: Buna ziua,
 Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol care semnalizeaza locul de parcare ca fiind nenominal, lipseste.
 Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
-  </item>
-  <item>
-    <title>Animale de companie · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283322</link>
-    <guid isPermaLink="false">CAS-0283322</guid>
-    <pubDate>Thu, 31 Dec 2026 07:35:02 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Caine fără stăpân pe stradă, cainele a atacat și mușcat o pisică a vecinilor.
-
-Răspuns: AM VERIFICAT SESIZAREA DUMNEAVOASTRA LA ORELE 10.00, NU AM IDENTIFICAT IN ZONA INDICATA CAINELE LA CARE FACETI REFERIRE.IN CAZUL IN CARE PATRUPEDUL VA MAI APARE IN ZONA VA RUGAM SA REVENITI CU O NOUA SESIZARE.
-VA MULTUMIM !</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283321</link>
-    <guid isPermaLink="false">CAS-0283321</guid>
-    <pubDate>Thu, 31 Dec 2026 07:16:54 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna ziua - in zona sunt lucrari de sapare pentru intruducerea canalizarii, deranjat este faptul ca pe aceasta strada dupa sapare, introducerea tevilor, etc acel sant a fost astupat doar cu pamant. Pe alte strazi s a putut pune piatra doar aici nu. Este o mizerie de nedescris si foarte mult noroi! Pentru ca masinile tot trec peste acel sant plin cu pamant, s au format denivelari iar noroiul este aruncat peste tot. Rog turnarea asfaltului sau umplerea cu piatra este o strada cu circulatie im ambele sensuri.
-Poza atasata este facuta la inceputul lucrarilor.</description>
   </item>
 </channel>
 </rss>
