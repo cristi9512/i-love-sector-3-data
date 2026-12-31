@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283372</link>
+    <guid isPermaLink="false">CAS-0283372</guid>
+    <pubDate>Thu, 31 Dec 2026 15:43:42 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara si La Multi Ani!
+
+Doresc sa semnalez cateva parcari ilegale in dreptul semnului de oprirea interzisa care incurca circulatia.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283371</link>
     <guid isPermaLink="false">CAS-0283371</guid>
@@ -587,17 +597,6 @@ Răspuns: AM SOLICITAT SPRIJINUL SOCIETATII DE SALUBRITATE SECTOR 3 PENTRU IGIEN
     <pubDate>Thu, 31 Dec 2026 06:28:47 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Blocare alee pietonala</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283312</link>
-    <guid isPermaLink="false">CAS-0283312</guid>
-    <pubDate>Thu, 31 Dec 2026 05:50:05 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 08:12 Verificare sesizare infocet nr 484608/31.12.2026 din str Prisaca Dornei nr 6-8 unde se reclama ca auto cu nr.B335FLX  nu detine auutorizatie de parcare nenominala. In momentul 
-verificarilor orele 08:20, auto in cauza nu se mai afla in locatia reclamata.</description>
   </item>
 </channel>
 </rss>
