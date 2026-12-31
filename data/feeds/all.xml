@@ -6,12 +6,41 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283315</link>
+    <guid isPermaLink="false">CAS-0283315</guid>
+    <pubDate>Thu, 31 Dec 2026 06:30:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna dimineata,
+
+Doresc sa semnalez o staionare neregulamentara.</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283314</link>
+    <guid isPermaLink="false">CAS-0283314</guid>
+    <pubDate>Thu, 31 Dec 2026 06:29:48 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Buna ziua, va rugam sa interveniti in zona pentru eliberarea oamenilor strazii impreua cu toate lucrurile lor din fata gurii de metrou 1 Decembrie 1918, deoarece zona ajuns o cocina si mirosul este insuportabil. Stationeaza pe gura de vizitare si acces catre tevile de la incalzire.</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Lipscani</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283313</link>
+    <guid isPermaLink="false">CAS-0283313</guid>
+    <pubDate>Thu, 31 Dec 2026 06:28:47 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blocare alee pietonala</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283312</link>
     <guid isPermaLink="false">CAS-0283312</guid>
     <pubDate>Thu, 31 Dec 2026 05:50:05 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 08:12 Verificare sesizare infocet nr 484608/31.12.2026 din str Prisaca Dornei nr 6-8 unde se reclama ca auto cu nr.B335FLX  nu detine auutorizatie de parcare nenominala. In momentul 
+verificarilor orele 08:20, auto in cauza nu se mai afla in locatia reclamata.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
@@ -573,36 +602,6 @@ AUTOTURISMUL RECLAMAT NU SE AFLĂ IN LOCAȚIA INDICATĂ</description>
 Doresc sa semnalez o parcare neregulamentara in dreptul semnului de oprirea interzisa care incurca circulatia.
 
 Răspuns: In urma verificarilor efectuate in locatie nu au fost depistate auto stationate neregulamentar. Zona ramane in atentie</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283246</link>
-    <guid isPermaLink="false">CAS-0283246</guid>
-    <pubDate>Wed, 30 Dec 2026 16:25:34 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>ocupa locul de parcare nenominal fara autorizație de parcare si fara tarif orar
-
-Răspuns: AUTOTURISMUL LA CARE FACEȚI REFERIRE NU A FOST GĂSIT ÎN LOCAȚIA INDICATĂ DE CĂTRE DUMNEAVOASTRĂ.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Brățării</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283245</link>
-    <guid isPermaLink="false">CAS-0283245</guid>
-    <pubDate>Wed, 30 Dec 2026 15:59:33 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283244</link>
-    <guid isPermaLink="false">CAS-0283244</guid>
-    <pubDate>Wed, 30 Dec 2026 15:53:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Pentru a putea da curs sesizării dumneavoastră în mod eficient, vă rugăm ca, pe viitor, să ne comunicați adresa exactă a locului de parcare la care faceți referire, în vederea efectuării verificărilor în timp util și cu respectarea atribuțiilor legale.</description>
   </item>
 </channel>
 </rss>
