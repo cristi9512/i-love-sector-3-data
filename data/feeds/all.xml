@@ -6,6 +6,28 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283366</link>
+    <guid isPermaLink="false">CAS-0283366</guid>
+    <pubDate>Thu, 31 Dec 2026 14:00:09 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283365</link>
+    <guid isPermaLink="false">CAS-0283365</guid>
+    <pubDate>Thu, 31 Dec 2026 13:52:19 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>buna ziua,
+
+va rog sa luati act de sesizarea atasata prin care solicitam ancorarea si toaletarea arborilor din gradina blocului nostru.
+
+nici pana acum nu s-a prezentat nimeni la locatie pentru lucrarile solicitate.
+
+multumesc</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283364</link>
     <guid isPermaLink="false">CAS-0283364</guid>
@@ -85,12 +107,14 @@ Multumim,</description>
     <description>Autovehiculul cu numarul T........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283355</link>
     <guid isPermaLink="false">CAS-0283355</guid>
     <pubDate>Thu, 31 Dec 2026 12:49:29 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Ozana</title>
@@ -316,12 +340,14 @@ Acum se poate face ceva?
 Multumesc,</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283330</link>
     <guid isPermaLink="false">CAS-0283330</guid>
     <pubDate>Thu, 31 Dec 2026 09:37:44 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
@@ -569,24 +595,6 @@ Răspuns: Declinat competenta redirectionare petitie DGPLMB Raspunsul a fost tri
 
 Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 01:28 . Ajunsi la fata locului am constatat ca autoturismul reclamat nu se mai afla in locatie. 
 Va multumim ! </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283306</link>
-    <guid isPermaLink="false">CAS-0283306</guid>
-    <pubDate>Wed, 30 Dec 2026 22:50:40 GMT</pubDate>
-    <category>Altele</category>
-    <description>Abia poti iesi din curte cu masina, pentru ca oamenii continua sa parcheze in dreptul portii. Nu se poate face nimic?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283305</link>
-    <guid isPermaLink="false">CAS-0283305</guid>
-    <pubDate>Wed, 30 Dec 2026 22:03:49 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
