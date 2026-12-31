@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283333</link>
+    <guid isPermaLink="false">CAS-0283333</guid>
+    <pubDate>Thu, 31 Dec 2026 09:48:33 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>accesul de la metrou la aqua park este blocat de masini</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283332</link>
+    <guid isPermaLink="false">CAS-0283332</guid>
+    <pubDate>Thu, 31 Dec 2026 09:47:31 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283331</link>
     <guid isPermaLink="false">CAS-0283331</guid>
@@ -592,24 +608,6 @@ Răspuns: SESIZARE TRANSMISA FARA FOTOGRAFIE  DIN CARE SA REZULTE  NUMAR DE INMA
     <category>Străzi</category>
     <description>Bună seara,
 Pe strada Patrioților nr 9,bloc PM7, scara A nu funcționează becul de la iluminatul public din dreptul scării mai sus menționate</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283264</link>
-    <guid isPermaLink="false">CAS-0283264</guid>
-    <pubDate>Wed, 30 Dec 2026 17:51:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul G........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații. Am fost la ora 19:35 si am aplicat masuri legale . Dumneavoastra a-ti revenit cu aceeasi sesizare , deja au fost aplicate masuri legale in locatie.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283263</link>
-    <guid isPermaLink="false">CAS-0283263</guid>
-    <pubDate>Wed, 30 Dec 2026 17:40:29 GMT</pubDate>
-    <category>Altele</category>
-    <description>Solicit instalarea iluminatului public pe trotuarul de langa blocul I25, Aleea Fetesti. La momentul de fata aceasta portiune nu este ilumiata coorespunzator, existand riscul de impiedicare si cadere dupa lasarea intunericului.</description>
   </item>
 </channel>
 </rss>
