@@ -6,6 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283379</link>
+    <guid isPermaLink="false">CAS-0283379</guid>
+    <pubDate>Thu, 31 Dec 2026 16:50:24 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>A intrat pe calea pietonala printre oameni sa parcheze masina in fata salon,miscati va mai repede si rezolvati problema,va rog!!
+Astept sa fie sanctionat destul de drastic!!</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283378</link>
+    <guid isPermaLink="false">CAS-0283378</guid>
+    <pubDate>Thu, 31 Dec 2026 16:50:01 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>În seara de 31.12.2026 începând cu orele 18 se dau continuu petarde si alte produse pirotehnice ilegale in zona Piața Salajan, Strada Patulului, Strada Minis, intersecția Salajan, care fac un zgomot groaznic (zgomotele puternice se aud si la etajul 10) si pun in pericol viata oamenilor si animalutelor din jur.</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283377</link>
     <guid isPermaLink="false">CAS-0283377</guid>
@@ -14,12 +31,15 @@
     <description>Nesimtite mare,luati masuri</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283376</link>
     <guid isPermaLink="false">CAS-0283376</guid>
     <pubDate>Thu, 31 Dec 2026 16:02:34 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Am scos cainele la plimbare in parcul titanel si am facut deja 2 atacuri de panica din cauza petardelor. Nu este normal asa ceva, va rog sa veniti si sa luati masuri, macar sa se sperie de dumneavoastra…</description>
+    <description>Am scos cainele la plimbare in parcul titanel si am facut deja 2 atacuri de panica din cauza petardelor. Nu este normal asa ceva, va rog sa veniti si sa luati masuri, macar sa se sperie de dumneavoastra…
+
+Răspuns: Buna seara. Sesizarea dva a fost preluata si verificata la ora 18:33. La sosirea echipajului OP un grup de copii au fugit din locul indicat, restabilindu-se astfel, linistea in zona. 
+Va multumim. Sarbatori fericite!</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Traian</title>
@@ -576,32 +596,6 @@ Vă mulțumim pentru sesizare. Vă informăm că aspectele semnalate au fost tra
 Vă asigurăm de preocuparea noastră pentru menținerea curățeniei pe domeniul public.
 
 Vă dorim un An Nou cu sănătate și bucurii! </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283319</link>
-    <guid isPermaLink="false">CAS-0283319</guid>
-    <pubDate>Thu, 31 Dec 2026 07:07:24 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Revin cu încă o sesizare la MS Laziz Th Pallady.
-Toată mizeria din bucătărie este spalata pe stradă după cum se vede din poze.
-Cosurile de gunoi mustesc le trotuar!!!
-Grăsimea este pe toată strada, pe mașini, trotuar.</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Favorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283318</link>
-    <guid isPermaLink="false">CAS-0283318</guid>
-    <pubDate>Thu, 31 Dec 2026 07:05:48 GMT</pubDate>
-    <category>Altele</category>
-    <description>Fiti cu noi, nu fiti gunoi
-
-Răspuns: Trimis raspuns Bună ziua,
-
-Vă informăm că aspectele semnalate au fost transmise echipelor operative, urmând ca deșeurile abandonate pe domeniul public să fie ridicate, iar zona să fie igienizată.
-
-Vă asigurăm că tratăm cu atenție sesizările primite și acționăm pentru menținerea curățeniei pe domeniul public.
-Cu consideratie, </description>
   </item>
 </channel>
 </rss>
