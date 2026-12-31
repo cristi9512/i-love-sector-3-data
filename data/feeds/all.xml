@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283325</link>
+    <guid isPermaLink="false">CAS-0283325</guid>
+    <pubDate>Thu, 31 Dec 2026 08:01:37 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Bună ziua,
+Va rog sa luați masuri.
+Multumesc</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283324</link>
     <guid isPermaLink="false">CAS-0283324</guid>
@@ -65,12 +75,19 @@ Cosurile de gunoi mustesc le trotuar!!!
 Grăsimea este pe toată strada, pe mașini, trotuar.</description>
   </item>
   <item>
-    <title>Altele · În lucru · Traian</title>
+    <title>Altele · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283318</link>
     <guid isPermaLink="false">CAS-0283318</guid>
     <pubDate>Thu, 31 Dec 2026 07:05:48 GMT</pubDate>
     <category>Altele</category>
-    <description>Fiti cu noi, nu fiti gunoi</description>
+    <description>Fiti cu noi, nu fiti gunoi
+
+Răspuns: Trimis raspuns Bună ziua,
+
+Vă informăm că aspectele semnalate au fost transmise echipelor operative, urmând ca deșeurile abandonate pe domeniul public să fie ridicate, iar zona să fie igienizată.
+
+Vă asigurăm că tratăm cu atenție sesizările primite și acționăm pentru menținerea curățeniei pe domeniul public.
+Cu consideratie, </description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Sălăjan</title>
@@ -581,24 +598,6 @@ Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost 
     <description>Autovehiculul cu numarul G........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283256</link>
-    <guid isPermaLink="false">CAS-0283256</guid>
-    <pubDate>Wed, 30 Dec 2026 17:29:21 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-Conform postarii de la linkul de mai jos de pe pagina primariei sector 3, ar trebui sa existe doua pubele pentru reciclarea deseurilor DEEE de mici dimensiuni in urmatoarele locatii:
-- bd. 1 Decembrie 1918 nr. 38, în dreptul blocului U4;
-- str. Vasile Goldiș nr. 2A, în dreptul blocului 1.
-
-https://www.primarie3.ro/index.php/presa/comunicat/lista-cu-zonele-unde-sunt-instalate-containere-pentru-textile-i-deee-uri-procesul-de-amplasare-continu/7552
-
-Doresc sa va informez ca nu exista nicio pubela pentru reciclat DEEE la locatiile mentionate. 
-Va rog sa actualizati postarea cu informatii corecte si sa comunicati unde se pot colecta deseurile electrice de mici dimensiuni.
-
-Multumesc.</description>
   </item>
 </channel>
 </rss>
