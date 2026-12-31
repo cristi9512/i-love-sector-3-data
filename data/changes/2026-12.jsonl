@@ -21190,3 +21190,9 @@
 {"at":"2026-12-31T13:15:53.018Z","ticket":"CAS-0274309","field":"status","from":"O","to":"C"}
 {"at":"2026-12-31T13:15:53.018Z","ticket":"CAS-0274309","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-31T13:15:53.018Z","ticket":"CAS-0274309","field":"reply","from":"","to":"Comunicare au fost remediate problemele de la semafor  "}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283346","field":"status","from":"O","to":"C"}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283346","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283346","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE SISTEMATIZAT . "}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283345","field":"status","from":"O","to":"C"}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283345","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2026-12-31T13:31:00.328Z","ticket":"CAS-0283345","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AUTOTURISMUL LA CARE FACETI REFERIRE NU OCUPA UN LOC DE PARCARE SISTEMATIZAT . "}
