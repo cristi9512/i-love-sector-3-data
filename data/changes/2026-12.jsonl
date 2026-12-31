@@ -20638,3 +20638,6 @@
 {"at":"2026-12-31T01:01:26.511Z","ticket":"CAS-0283218","field":"status","from":"O","to":"C"}
 {"at":"2026-12-31T01:01:26.511Z","ticket":"CAS-0283218","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-31T01:01:26.511Z","ticket":"CAS-0283218","field":"reply","from":"","to":"Nespecificat Registratura A FOST APLICATA INSTIINTARE"}
+{"at":"2026-12-31T01:15:47.415Z","ticket":"CAS-0283249","field":"status","from":"O","to":"C"}
+{"at":"2026-12-31T01:15:47.415Z","ticket":"CAS-0283249","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-31T01:15:47.415Z","ticket":"CAS-0283249","field":"reply","from":"","to":"Nespecificat Registratura A fost aplicata o instiintare"}
