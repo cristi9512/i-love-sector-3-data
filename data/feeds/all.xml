@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Terenuri insalubre · Noua · Baba Novac</title>
+    <title>Altele · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283383</link>
+    <guid isPermaLink="false">CAS-0283383</guid>
+    <pubDate>Thu, 31 Dec 2026 18:23:24 GMT</pubDate>
+    <category>Altele</category>
+    <description>accesul de la metrou la aqua park este mereu blocat de masini, in conditiile in care exista o parcare de zeci de locuri. stiu ca e greu sa ne civilizam, dar poate faceti ceva si blocati accesul masinilor pe trotuar.</description>
+  </item>
+  <item>
+    <title>Terenuri insalubre · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283382</link>
     <guid isPermaLink="false">CAS-0283382</guid>
     <pubDate>Thu, 31 Dec 2026 18:15:26 GMT</pubDate>
@@ -41,12 +49,15 @@ Mulțumesc anticipat pentru sprijin.</description>
 Astept sa fie sanctionat destul de drastic!!</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Sălăjan</title>
+    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283378</link>
     <guid isPermaLink="false">CAS-0283378</guid>
     <pubDate>Thu, 31 Dec 2026 16:50:01 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>În seara de 31.12.2026 începând cu orele 18 se dau continuu petarde si alte produse pirotehnice ilegale in zona Piața Salajan, Strada Patulului, Strada Minis, intersecția Salajan, care fac un zgomot groaznic (zgomotele puternice se aud si la etajul 10) si pun in pericol viata oamenilor si animalutelor din jur.</description>
+    <description>În seara de 31.12.2026 începând cu orele 18 se dau continuu petarde si alte produse pirotehnice ilegale in zona Piața Salajan, Strada Patulului, Strada Minis, intersecția Salajan, care fac un zgomot groaznic (zgomotele puternice se aud si la etajul 10) si pun in pericol viata oamenilor si animalutelor din jur.
+
+Răspuns: Buna seara. Sesizarea dvs a fost preluata si verificata la ora 19:32. La momentul verificarii sesizarea nu se confirma. Pentru a preveni aspectele sesizate zona a fost monitorizata si patrulata de echipajul nostru si ramane in atentia politiei locale pentru verificari ulterioare. 
+Va multumim. Sarbatori fericite!</description>
   </item>
   <item>
     <title>Mașini ridicate · În lucru · Baba Novac</title>
@@ -575,18 +586,6 @@ Răspuns: ASPECTELE SESIZATE SE CONFIRMA,A FOST APLICATA INSTIINTARE.</descripti
     <description>Vă sesizez o parcare neregulamentară B 24 AHV pe loc marcat la sol ca fiind Oprire interzisă str.Agatha Bârsescu bloc V16-V17.
 
 Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283323</link>
-    <guid isPermaLink="false">CAS-0283323</guid>
-    <pubDate>Thu, 31 Dec 2026 07:49:44 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-Am dat curs sesizarii dumneavoastra, asupra autoturismului reclamat nu au fost luate masurile legale intrucat marcajul de la sol care semnalizeaza locul de parcare ca fiind nenominal, lipseste.
-Am transmis catre Serviciul Parcari in vederea retrasarii locului de parcare.</description>
   </item>
 </channel>
 </rss>
