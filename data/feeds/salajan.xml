@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Mașini abandonate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283336</link>
+    <guid isPermaLink="false">CAS-0283336</guid>
+    <pubDate>Thu, 31 Dec 2026 10:21:45 GMT</pubDate>
+    <category>Mașini abandonate</category>
+    <description>Revenire la sesizarea CAS-0279383 (09.12.2026) inchisa cu un raspuns generic privind monitorizarea circulatiei desi autovehicului BMW E60 gri, fara placute de inmatriculare, din spatele blocului PM92 se afla in continuare in acelasi loc.
+
+Va rog sa dispuneti verificarea conform procedurii aplicabile vehiculelor abandonate (identificare serie sasiu / constatare teren) si sa comunicati concret stadiul demersului (proces-verbal sau somatie). Atasez fotografiile recente.</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283334</link>
     <guid isPermaLink="false">CAS-0283334</guid>
@@ -40,14 +50,16 @@ Solicit analiza tehnica si daca este oportun amplasarea unei oglinzi rutiere sau
     <description>Buna ziua, de cateva zile s-a amplasat si se amenajeaza o baraca in fata gurii de metrou si magazinului Mega Image. Nu am vazut afisat nici un document legal de constructie sau amplasare sau vreo autorizare prezenta. Va rog sa interveniti deoarece spatiul pe care s-a amenajat este spatiu public si blocheaza trotuarul. Nu inteleg de ce se amplaseaza aceste tipuri de baraci pe spatiu public, cand sunt destule spatii comerciale disponibile la parterele blocurilor sau peste strada este sunt spatii comerciale disponibile in piata 1 decembrie.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283315</link>
     <guid isPermaLink="false">CAS-0283315</guid>
     <pubDate>Thu, 31 Dec 2026 06:30:47 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Buna dimineata,
 
-Doresc sa semnalez o staionare neregulamentara.</description>
+Doresc sa semnalez o staionare neregulamentara.
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
@@ -625,15 +637,6 @@ Noi pe unde trecem?</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Lipsesc fotografiile necesare verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcării de reședință.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282858</link>
-    <guid isPermaLink="false">CAS-0282858</guid>
-    <pubDate>Mon, 28 Dec 2026 13:23:41 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe strada Minis, nr.6, in spatele blocului PM90, langa gard sunt parcate mereu autoturisme. Am locul de parcare dintre Dacia si Toyota alba. Zilnic stationeaza langa gard (unde nu sunt trasate locuri de parcare) numeroase autoturisme. Latimea drumului ramas nu are nici 2.5m. Fac foarte multe manevre pentru a putea sa ies sau sa intru in locul de parcare. Pot preciza ca sunt dati cand nu pot utiliza masina. De asemenea latimea drumului nu are minim 3,8m latime asa cum ar trebui pentru a putea facilita accesul autospecialelor in cazul unui eveniment nefericit (pompieri, ambulante, etc) - aici putem sa citim articolul 2.6 din P118/1-2025. Va rog sa dispuneti analiza zonei si luarea unor masuri concrete precum: montarea de stalpisori antiparcare sau montarea unui indicator de Oprire interzisa dublat de monitorizarea zonei de catre Politia Locala.
-Multumesc anticipat!</description>
   </item>
 </channel>
 </rss>
