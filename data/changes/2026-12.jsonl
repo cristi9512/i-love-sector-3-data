@@ -20644,3 +20644,6 @@
 {"at":"2026-12-31T01:31:04.626Z","ticket":"CAS-0283220","field":"status","from":"O","to":"C"}
 {"at":"2026-12-31T01:31:04.626Z","ticket":"CAS-0283220","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2026-12-31T01:31:04.626Z","ticket":"CAS-0283220","field":"reply","from":"","to":"Nespecificat Registratura In urma verificarilor efectuate in zona nu au fost depistate auto. Zona ramane in atentie"}
+{"at":"2026-12-31T02:31:00.739Z","ticket":"CAS-0283211","field":"status","from":"O","to":"C"}
+{"at":"2026-12-31T02:31:00.739Z","ticket":"CAS-0283211","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-31T02:31:00.739Z","ticket":"CAS-0283211","field":"reply","from":"","to":"Nespecificat Registratura Autoturismele reclamate nu se mai aflau in locatie"}
