@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283349</link>
+    <guid isPermaLink="false">CAS-0283349</guid>
+    <pubDate>Thu, 31 Dec 2026 11:58:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>A parcat pe trecerea de pietoni.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Nefavorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283246</link>
     <guid isPermaLink="false">CAS-0283246</guid>
@@ -223,12 +231,14 @@ Răspuns: LA MOMENTUL VERIFICARII ,AUTOTURISMUL RECLAMAT NU A MAI FOST DEPISTAT 
 Răspuns: Bună ziua, în urma verificări sesizării dvs. autoturismului reclamat i s-a aplicat înștiințare, urmând a fi luate prevederile legale în vigoare. O zi bună.</description>
   </item>
   <item>
-    <title>Spații verzi · În lucru · Timpuri Noi</title>
+    <title>Spații verzi · Rezolvată Parţial · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0282693</link>
     <guid isPermaLink="false">CAS-0282693</guid>
     <pubDate>Sat, 26 Dec 2026 19:09:25 GMT</pubDate>
     <category>Spații verzi</category>
-    <description>Am vazut ca se planteaza copaci in gradinile blocurilor si voiam sa va rog sa plantati un copac si in locul celui rupt anul asta (pe spatiul verde creat in fata blocului). De asemenea, am mai facut o solicitare in vara de curatare a spatiului care s a transformat intr o zona plina de balarii (inclusiv ambrozie ce NU a fost gestionata de primarie in pofida solicitarii). Sunt presedintele asoc de prop. Multumesc</description>
+    <description>Am vazut ca se planteaza copaci in gradinile blocurilor si voiam sa va rog sa plantati un copac si in locul celui rupt anul asta (pe spatiul verde creat in fata blocului). De asemenea, am mai facut o solicitare in vara de curatare a spatiului care s a transformat intr o zona plina de balarii (inclusiv ambrozie ce NU a fost gestionata de primarie in pofida solicitarii). Sunt presedintele asoc de prop. Multumesc
+
+Răspuns: Trimis raspuns raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Timpuri Noi</title>
@@ -635,19 +645,6 @@ Asa cum ne-ati comunicat si telefonic, autoturismul reclamat a parasit locatia, 
     <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 65
 
 Răspuns: BUNA SEARA,LA MOMENTUL VERIFICARII,AUTOTURISMUL NU A FOST IDENTIFICAT IN LOCATIE.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281917</link>
-    <guid isPermaLink="false">CAS-0281917</guid>
-    <pubDate>Sun, 20 Dec 2026 12:38:40 GMT</pubDate>
-    <category>Altele</category>
-    <description>bună ziua,
-avem o problemă legată de curățenie parcării. de fapt doar eu am o problemă că pe dvs nu vă interesează.
-- problema pe scurt, în caz că nu aveți chef să citiți, luni 14.12 a fost zi de curățenie pe str. Emil Gârleanu dar locul meu de parcare este in continuare necurățat și trebuie să veniți sa-l curățați.
-- problema pe larg, 
-luni 14.12 a fost zi de curățenie în zona str Emil Gârleanu -zona salubrizare 110- și la ora 7.30 , la fel cum am făcut în ultimii 2 ani, am plecat cu mașina să caut un alt loc de parcare în cartier, pentru ca parcarea să fie maturată mecanizat. La ora 08.00 când au venit mașinile de curățenie, pe locul meu 55 și pe locul de lângă au venit și au parcat 2 mașini, care au stat până la ora 10. Echipele de curățenie au venit, ca de obicei fără poliția locală așa ca a mutat mașina doar cine a avut chef sau bun simț pentru că oricum nimeni nu pățește nimic, nu se aplică amenzi, nu se anulează autorizații de parcare, nimic. 
-În concluzie, pentru că au fost alte mașini parcate în locul meu, nu s-a făcut curățenie mecanizată pe locul meu iar eu am revenit cu mașina pe un loc murdar, nemăturat. Eu aș vedea ca o rezolvare la această situație să trimiteți o mașină de curățenie mică, eventual sâmbătă sau să stabilim o zi când sunt acasă și să-mi curățați locul de parcare ori să fiu scutit de la mutarea mașinii de acum înainte. Cumva trebuie făcut, pentru că dacă dvs va rezervați dreptul de a nu vă îndeplini obligațiile, la fel vreau să fac și eu.</description>
   </item>
 </channel>
 </rss>

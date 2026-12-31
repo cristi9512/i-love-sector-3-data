@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283349</link>
+    <guid isPermaLink="false">CAS-0283349</guid>
+    <pubDate>Thu, 31 Dec 2026 11:58:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>A parcat pe trecerea de pietoni.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283348</link>
+    <guid isPermaLink="false">CAS-0283348</guid>
+    <pubDate>Thu, 31 Dec 2026 11:52:43 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283347</link>
     <guid isPermaLink="false">CAS-0283347</guid>
@@ -569,25 +585,6 @@ Răspuns: IN LOCATIE A FOST INTOCMITA DOCUMENTATIA PT.APLICAREA DE SANCTIUNE.PE 
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Sesizarea dumneavoastră se confirmă, autoturismul în cauză a fost identificat în locație, motiv pentru care am întocmit proces verbal de constatare și aplicat înștiințare, urmând a fi aplicate măsurile legale ce se impun în astfel de situații.</description>
-  </item>
-  <item>
-    <title>Spații verzi · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283280</link>
-    <guid isPermaLink="false">CAS-0283280</guid>
-    <pubDate>Wed, 30 Dec 2026 18:58:20 GMT</pubDate>
-    <category>Spații verzi</category>
-    <description>Buna ziua,
-Vreau sa sesizez faptul ca doar la noi la bloc V 57 scara 1, pe Strada Alexandru Moruzzi Voievod nr.10, nu s-au facut gauri pentru plantare de arbori. La scara 2 s-au facut si au fost deja plantati. Chiar si vis-a-vis si pe fata si pe spatele blocului. Tin sa precizez ca spatiul este foarte mare si in fata si in spatele blocului. La fel este si spatiul din fata ghenelor de gunoi de  pe Intrarea Simbolului din spate de la magazinul Profi. 
-Am mai facut sesizare si in trecut, cand au fost facute bordurile si au scos arborii plantati de noi care deja incepeau sa creasca.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283279</link>
-    <guid isPermaLink="false">CAS-0283279</guid>
-    <pubDate>Wed, 30 Dec 2026 18:57:35 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Str. Drumul Murgului este complet lipsita de lumina, nu functioneaza niciun bec / corp de iluminat, intre str. Istriei si bd. Camil Ressu.
-Va rugam sa remediati situatia.</description>
   </item>
 </channel>
 </rss>
