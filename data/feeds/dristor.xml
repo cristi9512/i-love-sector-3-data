@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283329</link>
+    <guid isPermaLink="false">CAS-0283329</guid>
+    <pubDate>Thu, 31 Dec 2026 09:21:16 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283328</link>
+    <guid isPermaLink="false">CAS-0283328</guid>
+    <pubDate>Thu, 31 Dec 2026 09:16:41 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Va rog sa luati in considerare refacerea carosabilului de pe prima banda din dreptul imbobilelor din Bd. Camil Ressu, nr. 20, respectiv 22. 
+Asfaltul denivelat a favorizat aparitia gropilor. 
+Cand ploua, apa nu mai ajunge in canal, ramane in gropi, iar masinile care circula pe prima banda arunca apa si pietrele din groapa pana pe trouar. 
+Am atasat si poze pentru a intelege exact situatia.
+Multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283327</link>
     <guid isPermaLink="false">CAS-0283327</guid>
@@ -599,26 +619,6 @@ Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA NU  SE  CONFIRMA , AUTO CE FACEA OBIE
     <description>O persoana fara adăpost sau sub influenta unor substanțe doarme sub leagan, tobogan.
 
 Răspuns: SESIZAREA DUMNEAVOSTRA A FOST VERIFICATA . PERSOANA A FOST PREDATA UNUI  ECHIPAJ AL SECTIEI 12 POLITIE . </description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282440</link>
-    <guid isPermaLink="false">CAS-0282440</guid>
-    <pubDate>Wed, 23 Dec 2026 13:42:43 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>In acest parc sunt persoane dubioase care conauma alcool  pe banci, fumează... noi am iesit cu copii...
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARILOR, PERSOANELE LA CARE FACETI REFERIRE PRIVIND CONSUMUL DE BAUTURI ALCOOLICE , NU SE MAI AFLAU IN LOCATIE . ZONA RAMANE IN ATENTIA POLITISTILOR LOCALI DIN CADRUL D.G.P.L. S3 PENTRU VERIFICARI ULTERIOARE . </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Declinat competenţa · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282435</link>
-    <guid isPermaLink="false">CAS-0282435</guid>
-    <pubDate>Wed, 23 Dec 2026 13:27:01 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU A FOST IDENTIFICAT IN ZONA INDICATA . </description>
   </item>
 </channel>
 </rss>
