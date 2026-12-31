@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Dudeşti</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283367</link>
+    <guid isPermaLink="false">CAS-0283367</guid>
+    <pubDate>Thu, 31 Dec 2026 14:04:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate neregulamentar pe trotuar in spatele blocului, impiedica iesirea din locurile de parcare nominale. SUNT BLOCAT IN PARCARE de aceste masini care parcheaza langa gard neregulamentar</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283366</link>
     <guid isPermaLink="false">CAS-0283366</guid>
     <pubDate>Thu, 31 Dec 2026 14:00:09 GMT</pubDate>
@@ -36,12 +44,14 @@ multumesc</description>
     <description>Autovehiculul cu numarul L........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283363</link>
     <guid isPermaLink="false">CAS-0283363</guid>
     <pubDate>Thu, 31 Dec 2026 13:23:00 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul O........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 15.55 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Vitan</title>
@@ -80,13 +90,15 @@ Având în vedere caracterul rezidențial al zonei, vă rog să reanalizați nec
     <description>gura siriului 35a, autoturisme stationate zilnic la nici 2m de trecerea de pietoni. rog luati masuri</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283358</link>
     <guid isPermaLink="false">CAS-0283358</guid>
     <pubDate>Thu, 31 Dec 2026 12:54:23 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>blochează vizibilitatea la ieșirea din parcare. 
-Nu plătește parcare</description>
+Nu plătește parcare
+
+Răspuns: Au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Mașini ridicate · În lucru · Cioplea</title>
@@ -584,17 +596,6 @@ Răspuns: Declinat competenta redirectionare petitie DGPLMB Raspunsul a fost tri
     <pubDate>Thu, 31 Dec 2026 00:51:39 GMT</pubDate>
     <category>Altele</category>
     <description>Parcat pe B10 fara a achita taxa. Este de cel putin 3 zile.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283307</link>
-    <guid isPermaLink="false">CAS-0283307</guid>
-    <pubDate>Wed, 30 Dec 2026 23:14:04 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>O persoana cu Tesla, parcat in fata magazinului &quot;La doi pasi&quot; din interiorul complexului Palladium Residence, are functia boombox la masina activa, in acest moment, la 1 noaptea, care face zgomote si lumini care deranjeaza, inclusiv cu geamul inchis.
-
-Răspuns: Am preluat si verificat sesizarea dumneavoastra la ora 01:28 . Ajunsi la fata locului am constatat ca autoturismul reclamat nu se mai afla in locatie. 
-Va multumim ! </description>
   </item>
 </channel>
 </rss>
