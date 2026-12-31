@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Malaxa - Faur</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283351</link>
+    <guid isPermaLink="false">CAS-0283351</guid>
+    <pubDate>Thu, 31 Dec 2026 12:16:08 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Indicatoarele rutiere sunt pozitionate pe contra sens (cedeaza trecere + obligatoriu la dreapta) Acestea trebuie mutate in dreapta pe strada de langa metrou - toate masinile care circula pe Aleea Textilistilor merg pe acolo. Este necesar sa se monteze si indicator &quot;Acces interzis&quot; dinspre bulevard deoarece se creeaza confuzie.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283347</link>
     <guid isPermaLink="false">CAS-0283347</guid>
@@ -618,14 +626,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA SE CONFIRMA, AM IDENTIFICAT CONDUCATORUL AUTO,
     <description>masini oprite pe colt in fata caii de acces pe trotuar
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281835</link>
-    <guid isPermaLink="false">CAS-0281835</guid>
-    <pubDate>Sat, 19 Dec 2026 22:29:22 GMT</pubDate>
-    <category>Altele</category>
-    <description>Parcare loc nominal</description>
   </item>
 </channel>
 </rss>

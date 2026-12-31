@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283353</link>
+    <guid isPermaLink="false">CAS-0283353</guid>
+    <pubDate>Thu, 31 Dec 2026 12:27:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>mașină parcată pe trotuar</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283352</link>
+    <guid isPermaLink="false">CAS-0283352</guid>
+    <pubDate>Thu, 31 Dec 2026 12:16:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat pe trotuar deși sunt locuri libere. Îngreunează atât tranzitul pietonilor cat și accesul la locurile de parcare de vis-a-vis</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283346</link>
     <guid isPermaLink="false">CAS-0283346</guid>
@@ -587,30 +603,6 @@ Răspuns: VERIFICARE,CONSTATARE ,AUTO A PARASIT LOCATIA,AU FOST EFECTUATE PLANSE
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCLS3 346/2022</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282929</link>
-    <guid isPermaLink="false">CAS-0282929</guid>
-    <pubDate>Mon, 28 Dec 2026 20:02:05 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Stimate domnule primaria la sector 3 Bucuresti,
-
-In urma raspunsulului atasat primit din partea Primariei sectorului 3 Bucuresti, va informez ca gunoiul recilcabil nu a fost ridicat de vineri, desi mi se comunica ca a fost ridicat.
-Atasaez in acest sens si poze cu tomberoanele neridicate de pe strada 7 Drumuri.
-Va rog sa investigati de ce s-a comunicat acest raspuns cat in fapt situatia este alta!</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282927</link>
-    <guid isPermaLink="false">CAS-0282927</guid>
-    <pubDate>Mon, 28 Dec 2026 19:43:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare subterana decebal, etaj -1 loc 283 (imediat dupa dispecerat pe partea dreapta spre piata muncii)
-A parcat pe 2 locuri nesimtitul asta. Va rog sa ii ridicati masina si amenda maxima!
-Tot el a mai parcat in halul asta in vara
-
-Răspuns: AJUNSI LA FATA LOCULUI SESIZAREA   SE  CONFIRMA , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE.S-A INTOCMIT DOCUMENTATIA CONF.HCGMB124/2008</description>
   </item>
 </channel>
 </rss>
