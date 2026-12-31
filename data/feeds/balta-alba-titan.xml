@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283387</link>
+    <guid isPermaLink="false">CAS-0283387</guid>
+    <pubDate>Thu, 31 Dec 2026 23:38:25 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283386</link>
     <guid isPermaLink="false">CAS-0283386</guid>
@@ -626,16 +634,6 @@ Vă mulțumesc!</description>
     <category>Terenuri insalubre</category>
     <description>Acest teren este insalubru de ani de zile
 Se poate efectua o verificare și sesizare a proprietarului sau dacă este în subordinea primăriei amenajarea unui spațiu verde pentru copii</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282853</link>
-    <guid isPermaLink="false">CAS-0282853</guid>
-    <pubDate>Mon, 28 Dec 2026 12:58:29 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AUTO IN CAUZA NU SE AFLA IN LOCATIE .DIN  POZA INCARCATA IN SESIZARE TREBUIE SA REIASA TIPUL PARCAJULUI </description>
   </item>
 </channel>
 </rss>
