@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283334</link>
+    <guid isPermaLink="false">CAS-0283334</guid>
+    <pubDate>Thu, 31 Dec 2026 10:08:14 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Intersectia strazii Minis cu strada Patulului are o vizibilitate limitata pentru autovehiculele ce vin de pe Minis si trebuie sa dea prioritate.
+
+Solicit analiza tehnica si daca este oportun amplasarea unei oglinzi rutiere sau revizuirea marcajelor rutiere din zona</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283332</link>
     <guid isPermaLink="false">CAS-0283332</guid>
@@ -624,16 +634,6 @@ Răspuns: Lipsesc fotografiile necesare verificării și soluționării sesizăr
     <category>Străzi</category>
     <description>Pe strada Minis, nr.6, in spatele blocului PM90, langa gard sunt parcate mereu autoturisme. Am locul de parcare dintre Dacia si Toyota alba. Zilnic stationeaza langa gard (unde nu sunt trasate locuri de parcare) numeroase autoturisme. Latimea drumului ramas nu are nici 2.5m. Fac foarte multe manevre pentru a putea sa ies sau sa intru in locul de parcare. Pot preciza ca sunt dati cand nu pot utiliza masina. De asemenea latimea drumului nu are minim 3,8m latime asa cum ar trebui pentru a putea facilita accesul autospecialelor in cazul unui eveniment nefericit (pompieri, ambulante, etc) - aici putem sa citim articolul 2.6 din P118/1-2025. Va rog sa dispuneti analiza zonei si luarea unor masuri concrete precum: montarea de stalpisori antiparcare sau montarea unui indicator de Oprire interzisa dublat de monitorizarea zonei de catre Politia Locala.
 Multumesc anticipat!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282818</link>
-    <guid isPermaLink="false">CAS-0282818</guid>
-    <pubDate>Mon, 28 Dec 2026 08:52:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA, INSA AUTO LA CARE FACETI REFERIRE ARE IN BORD UN CERTIFICAT  PENTRU PERSOANE CU DIZABILITATI SI ARE VOIE SA PARCHEZE PE UN LOC NENOMINAL.</description>
   </item>
 </channel>
 </rss>
