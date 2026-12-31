@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-31T07:31:09.213Z",
-  "lastChange": "2026-12-31T07:31:09.213Z",
+  "lastRun": "2026-12-31T07:45:47.018Z",
+  "lastChange": "2026-12-31T07:45:47.018Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2624,
+    "fetched": 2130,
     "added": 1,
-    "updated": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 53864,
-    "open": 946,
+    "incidents": 53865,
+    "open": 947,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-31T07:31:09.213Z",
+    "asOf": "2026-12-31T07:45:47.018Z",
     "days": 30,
-    "open": 946,
+    "open": 947,
     "total": 185,
     "byCategory": {
       "2": {
@@ -93,7 +93,7 @@
       },
       "15": {
         "name": "Animale de companie",
-        "open": 5,
+        "open": 6,
         "n": 0
       },
       "16": {
