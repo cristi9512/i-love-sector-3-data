@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-31T07:15:49.524Z",
-  "lastChange": "2026-12-31T07:15:49.524Z",
+  "lastRun": "2026-12-31T07:31:09.213Z",
+  "lastChange": "2026-12-31T07:31:09.213Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2573,
-    "added": 3,
-    "updated": 0,
+    "fetched": 2624,
+    "added": 1,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 3
   },
   "totals": {
-    "incidents": 53863,
+    "incidents": 53864,
     "open": 946,
     "months": [
       "2026-05",
@@ -26,7 +26,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-31T07:15:49.524Z",
+    "asOf": "2026-12-31T07:31:09.213Z",
     "days": 30,
     "open": 946,
     "total": 185,
@@ -68,7 +68,7 @@
       },
       "10": {
         "name": "Străzi",
-        "open": 195,
+        "open": 196,
         "n": 23
       },
       "11": {
@@ -103,7 +103,7 @@
       },
       "17": {
         "name": "Comerț stradal neautorizat",
-        "open": 6,
+        "open": 5,
         "n": 0
       },
       "18": {
