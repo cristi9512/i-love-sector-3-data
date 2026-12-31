@@ -1,18 +1,18 @@
 {
-  "lastRun": "2026-12-31T16:01:13.807Z",
-  "lastChange": "2026-12-31T16:01:13.807Z",
+  "lastRun": "2026-12-31T16:16:09.756Z",
+  "lastChange": "2026-12-31T16:16:09.756Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2391,
-    "added": 3,
-    "updated": 1,
+    "fetched": 2293,
+    "added": 1,
+    "updated": 0,
     "removed": 0,
-    "changes": 3
+    "changes": 0
   },
   "totals": {
-    "incidents": 53918,
-    "open": 813,
+    "incidents": 53919,
+    "open": 814,
     "months": [
       "2026-05",
       "2026-06",
@@ -26,9 +26,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2026-12-31T16:01:13.807Z",
+    "asOf": "2026-12-31T16:16:09.756Z",
     "days": 30,
-    "open": 813,
+    "open": 814,
     "total": 184,
     "byCategory": {
       "2": {
@@ -113,7 +113,7 @@
       },
       "19": {
         "name": "Ordine și liniște publică",
-        "open": 11,
+        "open": 12,
         "n": 4
       },
       "20": {
