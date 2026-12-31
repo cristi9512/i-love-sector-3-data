@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283320</link>
+    <guid isPermaLink="false">CAS-0283320</guid>
+    <pubDate>Thu, 31 Dec 2026 07:11:41 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Bună dimineața.Aseara a apărut din păcate, după mult timp, gunoi la colțul străzii. Niște oameni foarte prost crescuti. va rog să trimiteți un echipaj să ridice gunoiul. să intrăm în noul an cu curățenie. mulțumesc</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283318</link>
+    <guid isPermaLink="false">CAS-0283318</guid>
+    <pubDate>Thu, 31 Dec 2026 07:05:48 GMT</pubDate>
+    <category>Altele</category>
+    <description>Fiti cu noi, nu fiti gunoi</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283012</link>
     <guid isPermaLink="false">CAS-0283012</guid>
@@ -624,24 +640,6 @@ Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , D
     <description>La iesirea din breteaua de parcare din Bd. Unirii 70 este de un an o groapa neastupata prin care trebuie sa trecem cu masina. Va rugam sa o asfaltati cat mai rapid ca sa nu ne rupem suspensiile
 
 Răspuns: Trimis raspuns Trimite email Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Altele · Rezolvată Nefavorabil · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281583</link>
-    <guid isPermaLink="false">CAS-0281583</guid>
-    <pubDate>Fri, 18 Dec 2026 16:40:21 GMT</pubDate>
-    <category>Altele</category>
-    <description>Nu sunt multumit de raspuns
-
-Răspuns: Trimis raspuns petentul nu a specificat la ce sesizare se refera nemultumirea. </description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281551</link>
-    <guid isPermaLink="false">CAS-0281551</guid>
-    <pubDate>Fri, 18 Dec 2026 13:56:32 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Nu am primit raspunsul</description>
   </item>
 </channel>
 </rss>
