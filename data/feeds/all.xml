@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283371</link>
+    <guid isPermaLink="false">CAS-0283371</guid>
+    <pubDate>Thu, 31 Dec 2026 14:55:55 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Parcare pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283370</link>
     <guid isPermaLink="false">CAS-0283370</guid>
@@ -590,17 +598,6 @@ Răspuns: AM SOLICITAT SPRIJINUL SOCIETATII DE SALUBRITATE SECTOR 3 PENTRU IGIEN
 
 Răspuns: 08:12 Verificare sesizare infocet nr 484608/31.12.2026 din str Prisaca Dornei nr 6-8 unde se reclama ca auto cu nr.B335FLX  nu detine auutorizatie de parcare nenominala. In momentul 
 verificarilor orele 08:20, auto in cauza nu se mai afla in locatia reclamata.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283311</link>
-    <guid isPermaLink="false">CAS-0283311</guid>
-    <pubDate>Thu, 31 Dec 2026 05:21:45 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul M........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: 08:01 Verificare sesizare infocet nr 484595/31.12.2026 din Bd 1 Decembrie 1918nr 56 unde se reclama ca auto nr BMNM2310 nu detine autorizatie de parcare nenominala, in urma verif icarilor efectuate , auto detine abonament pentru 30 de zile, incepand cu data 14.12.2026-14.01.2026, conform Hcl.s3.346/2022.
-Va multumesc!</description>
   </item>
 </channel>
 </rss>
