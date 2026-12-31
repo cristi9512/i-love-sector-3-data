@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Traian</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283375</link>
+    <guid isPermaLink="false">CAS-0283375</guid>
+    <pubDate>Thu, 31 Dec 2026 15:57:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar, incurca accesul pe strada din spatele blocului si ingreuneaza vizibilitatea la iesirea in strada, pericol de accident</description>
+  </item>
+  <item>
     <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Traian</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283320</link>
     <guid isPermaLink="false">CAS-0283320</guid>
@@ -652,16 +660,6 @@ Va rugam să ne comunicați despre ce sesizări sunt închise așa cum specifica
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: LA FATA LOCULUI  , AUTO CE FACEA OBIECTUL SESIZARI ESTE IN LOCATIE , DAR NU SE POT LUA MASURI DEOARECE LOCUL DE PARCARE NU ESTE SISTEMATIZAT CORESPUNZATOR.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · Declinat competenţa · Traian</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0281599</link>
-    <guid isPermaLink="false">CAS-0281599</guid>
-    <pubDate>Fri, 18 Dec 2026 17:35:40 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>La iesirea din breteaua de parcare din Bd. Unirii 70 este de un an o groapa neastupata prin care trebuie sa trecem cu masina. Va rugam sa o asfaltati cat mai rapid ca sa nu ne rupem suspensiile
-
-Răspuns: Trimis raspuns Trimite email Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

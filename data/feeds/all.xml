@@ -6,6 +6,34 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283375</link>
+    <guid isPermaLink="false">CAS-0283375</guid>
+    <pubDate>Thu, 31 Dec 2026 15:57:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto parcat neregulamentar, incurca accesul pe strada din spatele blocului si ingreuneaza vizibilitatea la iesirea in strada, pericol de accident</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283374</link>
+    <guid isPermaLink="false">CAS-0283374</guid>
+    <pubDate>Thu, 31 Dec 2026 15:51:44 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Doresc sa semnalez cateva parcari neregulamentare pe trotuar de pe strada Marului, sector 3</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283373</link>
+    <guid isPermaLink="false">CAS-0283373</guid>
+    <pubDate>Thu, 31 Dec 2026 15:47:35 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Doresc sa semnalez o parcare neregulamentara pe trotuar</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283372</link>
     <guid isPermaLink="false">CAS-0283372</guid>
@@ -56,12 +84,16 @@ Doresc sa semnalez cateva parcari ilegale in dreptul semnului de oprirea interzi
     <description>masini parcate neregulamentar pe trotuar in spatele blocului, impiedica iesirea din locurile de parcare nominale. SUNT BLOCAT IN PARCARE de aceste masini care parcheaza langa gard neregulamentar</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283366</link>
     <guid isPermaLink="false">CAS-0283366</guid>
     <pubDate>Thu, 31 Dec 2026 14:00:09 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ SEARA!
+LA MOMENTUL VERIFICĂRII,ORA 17:51,AUTOTURISMUL RECLAMAT 
+NU SE AFLA ÎN LOCAȚIA INDICATĂ.</description>
   </item>
   <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
@@ -567,36 +599,6 @@ Cu consideratie, </description>
     <pubDate>Thu, 31 Dec 2026 06:34:36 GMT</pubDate>
     <category>Comerț stradal neautorizat</category>
     <description>Buna ziua, de cateva zile s-a amplasat si se amenajeaza o baraca in fata gurii de metrou si magazinului Mega Image. Nu am vazut afisat nici un document legal de constructie sau amplasare sau vreo autorizare prezenta. Va rog sa interveniti deoarece spatiul pe care s-a amenajat este spatiu public si blocheaza trotuarul. Nu inteleg de ce se amplaseaza aceste tipuri de baraci pe spatiu public, cand sunt destule spatii comerciale disponibile la parterele blocurilor sau peste strada este sunt spatii comerciale disponibile in piata 1 decembrie.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283315</link>
-    <guid isPermaLink="false">CAS-0283315</guid>
-    <pubDate>Thu, 31 Dec 2026 06:30:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna dimineata,
-
-Doresc sa semnalez o staionare neregulamentara.
-
-Răspuns: Au fost aplicate masurile legale.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283314</link>
-    <guid isPermaLink="false">CAS-0283314</guid>
-    <pubDate>Thu, 31 Dec 2026 06:29:48 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Buna ziua, va rugam sa interveniti in zona pentru eliberarea oamenilor strazii impreua cu toate lucrurile lor din fata gurii de metrou 1 Decembrie 1918, deoarece zona ajuns o cocina si mirosul este insuportabil. Stationeaza pe gura de vizitare si acces catre tevile de la incalzire.
-
-Răspuns: AM SOLICITAT SPRIJINUL SOCIETATII DE SALUBRITATE SECTOR 3 PENTRU IGIENIZARE ZONA.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283313</link>
-    <guid isPermaLink="false">CAS-0283313</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:47 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Blocare alee pietonala</description>
   </item>
 </channel>
 </rss>
