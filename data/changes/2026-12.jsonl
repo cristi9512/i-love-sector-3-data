@@ -21236,3 +21236,6 @@
 {"at":"2026-12-31T16:01:13.807Z","ticket":"CAS-0283366","field":"status","from":"O","to":"C"}
 {"at":"2026-12-31T16:01:13.807Z","ticket":"CAS-0283366","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2026-12-31T16:01:13.807Z","ticket":"CAS-0283366","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ SEARA!\nLA MOMENTUL VERIFICĂRII,ORA 17:51,AUTOTURISMUL RECLAMAT \nNU SE AFLA ÎN LOCAȚIA INDICATĂ."}
+{"at":"2026-12-31T16:31:20.203Z","ticket":"CAS-0283369","field":"status","from":"O","to":"C"}
+{"at":"2026-12-31T16:31:20.203Z","ticket":"CAS-0283369","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2026-12-31T16:31:20.203Z","ticket":"CAS-0283369","field":"reply","from":"","to":"Nespecificat Registratura Buna seara. Am preluat si verificat sesizarea dvs la ora 16:57. La sosirea echipajului, persoanele reclamate au fugit de la fata locului. Pentru a ne asigura ca nu mai revin in locul indicat am monitorizat zona pentru inca 10 minute. Persoanele nu au mai revenit pe durata monitorizarii. \nVa multumim. Sarbatori fericite!"}
