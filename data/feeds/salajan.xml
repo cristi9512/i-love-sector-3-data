@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283343</link>
+    <guid isPermaLink="false">CAS-0283343</guid>
+    <pubDate>Thu, 31 Dec 2026 10:43:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>parcare necorespunzatoare, blocare cale access</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283336</link>
     <guid isPermaLink="false">CAS-0283336</guid>
@@ -627,16 +635,6 @@ Răspuns: Am preluat și verificat sesizarea dumneavoastră la ora 20:12, însă
     <category>Stationare neregulamentara</category>
     <description>Dublu sens
 Noi pe unde trecem?</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282865</link>
-    <guid isPermaLink="false">CAS-0282865</guid>
-    <pubDate>Mon, 28 Dec 2026 14:04:52 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Lipsesc fotografiile necesare verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcării de reședință.</description>
   </item>
 </channel>
 </rss>
