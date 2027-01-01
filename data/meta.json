@@ -1,17 +1,17 @@
 {
-  "lastRun": "2027-01-01T21:01:05.089Z",
-  "lastChange": "2027-01-01T21:01:05.089Z",
+  "lastRun": "2027-01-01T21:15:44.826Z",
+  "lastChange": "2027-01-01T21:15:44.826Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2378,
+    "fetched": 2413,
     "added": 1,
     "updated": 1,
     "removed": 0,
     "changes": 3
   },
   "totals": {
-    "incidents": 53997,
+    "incidents": 53998,
     "open": 824,
     "months": [
       "2026-05",
@@ -27,7 +27,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2027-01-01T21:01:05.089Z",
+    "asOf": "2027-01-01T21:15:44.826Z",
     "days": 30,
     "open": 824,
     "total": 188,
@@ -79,7 +79,7 @@
       },
       "12": {
         "name": "Trasare parcare",
-        "open": 26,
+        "open": 27,
         "n": 0
       },
       "13": {
@@ -144,7 +144,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 69,
+        "open": 68,
         "n": 2
       },
       "32": {

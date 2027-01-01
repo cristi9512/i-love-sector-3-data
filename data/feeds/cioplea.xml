@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Trasare parcare · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283455</link>
+    <guid isPermaLink="false">CAS-0283455</guid>
+    <pubDate>Fri, 01 Jan 2027 21:02:53 GMT</pubDate>
+    <category>Trasare parcare</category>
+    <description>Buna seara,
+La intrarea din strada Fizicienilor nr 20 pe strada Schitului un cetatean a marcat cu o tabla numarul de inmatriculare conform pozelor. 
+Se poate ca acest marcaj neconform sa fie eliminat?
+Multumesc,</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283447</link>
     <guid isPermaLink="false">CAS-0283447</guid>
@@ -626,21 +637,6 @@ LA MOMENTUL VERIFICARII,AUTOTURISMUL NU SE AFLA IN LOCATIE.</description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: A FOST VERIFICAT PARCAJUL SESIZAT IAR AUTO IN CAUZA NU FOST GASIT IN LOCATIE . IN SESIZARE TREBUIE INCARCATA CEL PUTIN O FOTOGRAFIE DIN CARE SA REIASA TIPUL PARCAJULUI CAT SI NUMARUL SI MARCA AUTOVEHICULULUI </description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282998</link>
-    <guid isPermaLink="false">CAS-0282998</guid>
-    <pubDate>Tue, 29 Dec 2026 11:15:01 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Buna ziua,
-Avem masini parcate ilegal pe banda pe laterala blocului, pe banda de circulatie, de la adresa strada Fizicienilor nr 20 bloc 20A. 
-B128HZV,
-B104PRE,
-B678MXC,
-B02GRO
-Le poate ridica cineva?
-Multumesc</description>
   </item>
 </channel>
 </rss>
