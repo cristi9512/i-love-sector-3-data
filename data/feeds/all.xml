@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283453</link>
+    <guid isPermaLink="false">CAS-0283453</guid>
+    <pubDate>Fri, 01 Jan 2027 19:44:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul S........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Altele · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283452</link>
     <guid isPermaLink="false">CAS-0283452</guid>
@@ -572,16 +580,6 @@ La momentul efectuarii verificarilor aspectele sesizate se confirma, asupra auto
 
 Răspuns: Buna ziua,
 La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283393</link>
-    <guid isPermaLink="false">CAS-0283393</guid>
-    <pubDate>Fri, 01 Jan 2027 05:08:01 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>auto stationat neregulamentar in dreptul caii de acces in bloc SB1
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
