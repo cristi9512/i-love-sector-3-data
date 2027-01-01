@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283396</link>
+    <guid isPermaLink="false">CAS-0283396</guid>
+    <pubDate>Fri, 01 Jan 2027 07:07:53 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Groapa in mijlocu drumului</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283395</link>
     <guid isPermaLink="false">CAS-0283395</guid>
@@ -573,16 +581,6 @@ Răspuns: Au fost luate masuri,aplicată înstiintare.</description>
     <description>Pe Drumul Gura Calitei, in fata la Astorium Life sunt mereu masini parcate pe strada. Nu este suficient loc pentru doua masini sa mearga pe sens opus. Rog solutionare.
 
 Răspuns: IN ZONA NU SE AFLA INDICATOARE RUTIERE OPRIREA INTERZISA,LATIMEA DRUMULUI ESTE MAI MARE DE 6 M.</description>
-  </item>
-  <item>
-    <title>Mașini abandonate · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283336</link>
-    <guid isPermaLink="false">CAS-0283336</guid>
-    <pubDate>Thu, 31 Dec 2026 10:21:45 GMT</pubDate>
-    <category>Mașini abandonate</category>
-    <description>Revenire la sesizarea CAS-0279383 (09.12.2026) inchisa cu un raspuns generic privind monitorizarea circulatiei desi autovehicului BMW E60 gri, fara placute de inmatriculare, din spatele blocului PM92 se afla in continuare in acelasi loc.
-
-Va rog sa dispuneti verificarea conform procedurii aplicabile vehiculelor abandonate (identificare serie sasiu / constatare teren) si sa comunicati concret stadiul demersului (proces-verbal sau somatie). Atasez fotografiile recente.</description>
   </item>
 </channel>
 </rss>
