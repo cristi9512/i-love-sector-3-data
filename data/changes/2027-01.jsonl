@@ -142,3 +142,4 @@
 {"at":"2027-01-01T19:01:08.184Z","ticket":"CAS-0283448","field":"status","from":"O","to":"C"}
 {"at":"2027-01-01T19:01:08.184Z","ticket":"CAS-0283448","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-01T19:01:08.184Z","ticket":"CAS-0283448","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea dumneavoastră a fost preluată și verificată la ora 20.35. Nefiind deținătoarea legală a autorizației locului de parcare, măsurile administrative nu au putut fi luate fiind necesară prezența acestuia din urmă."}
+{"at":"2027-01-01T20:01:07.625Z","ticket":"CAS-0283453","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
