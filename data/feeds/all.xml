@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283458</link>
+    <guid isPermaLink="false">CAS-0283458</guid>
+    <pubDate>Fri, 01 Jan 2027 21:22:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe tot trotuarul</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283457</link>
+    <guid isPermaLink="false">CAS-0283457</guid>
+    <pubDate>Fri, 01 Jan 2027 21:21:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe ambelentrotuare</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283456</link>
+    <guid isPermaLink="false">CAS-0283456</guid>
+    <pubDate>Fri, 01 Jan 2027 21:16:06 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 23</description>
+  </item>
+  <item>
     <title>Trasare parcare · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283455</link>
     <guid isPermaLink="false">CAS-0283455</guid>
@@ -556,33 +580,6 @@ Va multumim pentru intelegere si va asiguram de intregul nostru suport!</descrip
 2. cateva santiere/balastiere care murdaresc drumul cu noroi (a se vedea in special amenajarea de la nr. 52 unde cand ploua se face o balta cu namol)
 
 rog verificati si luati masurile ce se impun</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Pallady</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283398</link>
-    <guid isPermaLink="false">CAS-0283398</guid>
-    <pubDate>Fri, 01 Jan 2027 07:56:09 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Pe drumul gura saratii la nr 52 se afla o zona foarte joasa cu cimentul spart si macinat. In zona se afla si foarte multe utilaje grele care distrug si mai rau portiunea de drum. in urma ploilor sau a  zapezilor topite aici se formeaza balti uriase pline de noroi. cand mai si ingheata se transforma in patinoar, se fac sleauri iar masinile derapeaza. va rugam sa reparati portiunea aceea pana la o renovare completa a drumului</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283397</link>
-    <guid isPermaLink="false">CAS-0283397</guid>
-    <pubDate>Fri, 01 Jan 2027 07:37:56 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283396</link>
-    <guid isPermaLink="false">CAS-0283396</guid>
-    <pubDate>Fri, 01 Jan 2027 07:07:53 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Groapa in mijlocu drumului</description>
   </item>
 </channel>
 </rss>

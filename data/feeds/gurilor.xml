@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Gurilor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283458</link>
+    <guid isPermaLink="false">CAS-0283458</guid>
+    <pubDate>Fri, 01 Jan 2027 21:22:09 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masina parcata pe tot trotuarul</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283457</link>
+    <guid isPermaLink="false">CAS-0283457</guid>
+    <pubDate>Fri, 01 Jan 2027 21:21:05 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>masini parcate pe ambelentrotuare</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Gurilor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283438</link>
     <guid isPermaLink="false">CAS-0283438</guid>
@@ -612,25 +628,6 @@ Precizăm că responsabilitatea asigurării condițiilor corespunzătoare de igi
     <pubDate>Tue, 15 Dec 2026 17:08:26 GMT</pubDate>
     <category>Străzi</category>
     <description>Iluminatul stradal nu functioneaza.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · Rezolvată Favorabil · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280817</link>
-    <guid isPermaLink="false">CAS-0280817</guid>
-    <pubDate>Tue, 15 Dec 2026 13:21:24 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Buna ziua! Multumesc pentru lucrarile de construire a trotuarului pe Drumul Gura Putnei. Totusi, de ce este intrerupta lucrarea si nu se realizeaza trotuar si in dreptul adreselor Drumul Gura Putnei nr. 149F si 149H? Trotuarul are nevoie de continuitate pentru a maximiza utilitatea pentru pietoni, pentru a se putea planta copaci, pentru a degreva strada de masini parcate neregulamentar etc. O zi buna!
-
-Răspuns: Informare e-mail </description>
-  </item>
-  <item>
-    <title>Spații Comerciale · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0280706</link>
-    <guid isPermaLink="false">CAS-0280706</guid>
-    <pubDate>Mon, 14 Dec 2026 20:44:17 GMT</pubDate>
-    <category>Spații Comerciale</category>
-    <description>Bună seara! 
-Sunt proprietar în blocul L1 din Estoria, strada Victor Brauner 30. La parterul blocului există un magazin Sinsay a cărei aprovizionare se face foarte târziu. După ora 22, și târziu spre dimineață. În plus pentru aprovizionare nu se folosește zona de descărcare laterală, ci ușile de acces în magazin de la stradă. Roțile metalice are lizei cu care se cară cutiile pe pardoseala din beton fac foarte mult zgomot care se propagă inclusiv la etajul 4. În baza cadrul legislativ și administrativ în vigoare, am rugămintea să îmi spuneți care este programul de aprovizionare aprobat pentru acest magazin de haine, pe unde se face aprovizionarea ținând cont ca este un condominiu, nu un centru comercial, iar toți avem dreptul la liniște pe timpul nopții. Vă anexez și câteva poze ca dovadă a orelor la care se face aprovizionare. Inclusiv acum, 14.12.2026 după ora 22:00. Mulțumesc!</description>
   </item>
 </channel>
 </rss>
