@@ -6,12 +6,22 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283410</link>
+    <guid isPermaLink="false">CAS-0283410</guid>
+    <pubDate>Fri, 01 Jan 2027 10:56:28 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aceeasi masina in aceeasi scara. La multu ani</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283409</link>
     <guid isPermaLink="false">CAS-0283409</guid>
     <pubDate>Fri, 01 Jan 2027 10:23:51 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 28</description>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 28
+
+Răspuns: AM DISCUTAT CU DETINATORUL LOCULUI DE PARCARE NOMINAL, IAR ACESTA A POZITIONAT AUTOTURISMUL IN MOD CORECT , DOAR PE LOCUL NOMINAL.</description>
   </item>
   <item>
     <title>Parcuri · În lucru · Balta Albă - Titan</title>
@@ -612,16 +622,6 @@ Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre
     <description>Autovehiculul cu numarul B........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: VA RUGAM REVE-TI CU O NOUA SESIZARE IN CARE TREBUIE INCARCATA CEL PUTIN O FOTOGRAFIE DIN CARE SA REIASA TIPUL MARCAJULUI CAT SI NUMARL DE INMATRICULARE AL AUTOVEHICULULUI </description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282900</link>
-    <guid isPermaLink="false">CAS-0282900</guid>
-    <pubDate>Mon, 28 Dec 2026 16:43:41 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Parcajul a fost verificat la ora 19:05, vehiculul la care faceți referire fiind identificat la fața locului. Întrucât acesta era staționat pe un loc de parcare nenominal, fără a deține o autorizație de parcare și fără a fi achitat tariful orar sau deținut un abonament lunar ori anual, s-a dispus măsura tehnico-administrativă a ridicării vehiculului.</description>
   </item>
 </channel>
 </rss>
