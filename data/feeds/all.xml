@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283395</link>
+    <guid isPermaLink="false">CAS-0283395</guid>
+    <pubDate>Fri, 01 Jan 2027 06:25:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283394</link>
     <guid isPermaLink="false">CAS-0283394</guid>
@@ -575,15 +583,6 @@ Răspuns: IN ZONA NU SE AFLA INDICATOARE RUTIERE OPRIREA INTERZISA,LATIMEA DRUMU
     <description>Revenire la sesizarea CAS-0279383 (09.12.2026) inchisa cu un raspuns generic privind monitorizarea circulatiei desi autovehicului BMW E60 gri, fara placute de inmatriculare, din spatele blocului PM92 se afla in continuare in acelasi loc.
 
 Va rog sa dispuneti verificarea conform procedurii aplicabile vehiculelor abandonate (identificare serie sasiu / constatare teren) si sa comunicati concret stadiul demersului (proces-verbal sau somatie). Atasez fotografiile recente.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283335</link>
-    <guid isPermaLink="false">CAS-0283335</guid>
-    <pubDate>Thu, 31 Dec 2026 10:16:55 GMT</pubDate>
-    <category>Altele</category>
-    <description>Pe locurile 1 și 2 au fost lucrări de la Distrigaz prin care s-a săpat o groapă de 2 m iar după finalizarea lucrărilor în fața parcărilor de strânge apa și noroiul ceea ce înainte nu se intampla. 
-Sunt singurele locuri cu apă.</description>
   </item>
 </channel>
 </rss>
