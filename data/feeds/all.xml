@@ -6,6 +6,16 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Traian</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283454</link>
+    <guid isPermaLink="false">CAS-0283454</guid>
+    <pubDate>Fri, 01 Jan 2027 20:51:22 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>La multi ani!
+Suntem nevoiti sa facem o sesizare, autoturismul parcheaza, sistematic, pe trotuarul tocmai refacut.
+Va multumesc!</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283453</link>
     <guid isPermaLink="false">CAS-0283453</guid>
@@ -350,12 +360,14 @@ Răspuns: AU FOST LUATE MASURILE LEGALE IN VIGOARE</description>
 Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 14.45 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283416</link>
     <guid isPermaLink="false">CAS-0283416</guid>
     <pubDate>Fri, 01 Jan 2027 11:52:07 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina fara nr inmatriculare stationata pe loc nenominal</description>
+    <description>masina fara nr inmatriculare stationata pe loc nenominal
+
+Răspuns: Buna seara,agentii au verificat sesizara dumneavoastra,auto reclamat fiind gasit in locatia indicata,au fost intocmite documentele in baza HCLS 3 346/22</description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
@@ -569,17 +581,6 @@ La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se 
 
 Răspuns: Buna dimineata, 
 La momentul efectuarii verificarilor aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale.</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283394</link>
-    <guid isPermaLink="false">CAS-0283394</guid>
-    <pubDate>Fri, 01 Jan 2027 05:27:20 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna ziua,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale.</description>
   </item>
 </channel>
 </rss>
