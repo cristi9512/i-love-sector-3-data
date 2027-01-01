@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283443</link>
+    <guid isPermaLink="false">CAS-0283443</guid>
+    <pubDate>Fri, 01 Jan 2027 15:45:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Postavarul 1, Bloc E2, aleea spre Bloc C5 - mai multe auto parcate pe spatiul verde (gradina blocului). Printe ele PH 29 NIL, celelalte au aparut dupa ce am fotografiat-o pe prima. rog interveniti in cazul acestor autoturisme.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283431</link>
     <guid isPermaLink="false">CAS-0283431</guid>
@@ -24,20 +32,24 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>asta este &quot;disconfortul&quot; care ramane dupa lucrarile ps3 si ajunge in plamanii nostri. de ce nu se face curatenie dupa terminarea lucrarilor? cei de la calitatea aerului inspecteaza aceste santiere? daca da, de ce nu se iau masuri? vi se pare ca este prea curat aerul in orasul asta?</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283425</link>
     <guid isPermaLink="false">CAS-0283425</guid>
     <pubDate>Fri, 01 Jan 2027 13:44:50 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masini parcate pe carosabil...obtureaza vizibilitatea si buna circulatie</description>
+    <description>masini parcate pe carosabil...obtureaza vizibilitatea si buna circulatie
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283424</link>
     <guid isPermaLink="false">CAS-0283424</guid>
     <pubDate>Fri, 01 Jan 2027 13:43:10 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe carosabil...obtureaza traficul si vizibilitatea</description>
+    <description>masina parcata pe carosabil...obtureaza traficul si vizibilitatea
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
@@ -622,17 +634,6 @@ Solicit interventia de urgenta pentru stabilizarea terenului si refacerea integr
 Va aduc la cunostinta o parcare neregulamentara care incurca vizibilitatea in momentul virarii
 
 Răspuns: Verificare,constatare,au fost luate masuri,aplicată  înştiinţare.</description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · Rezolvată Parţial · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282962</link>
-    <guid isPermaLink="false">CAS-0282962</guid>
-    <pubDate>Tue, 29 Dec 2026 06:20:24 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Dupa lucrarea de creare si reabilitare trotuar pe str Lotrioara, in zona de trotuar din fata terenului de sport Liceu Dante (aleea Fuiorului), au fost scoase pavelele mai vechi si nu au fost replasate peste tot.
-Pe langa partra de aspect, acum exista pericolul ca cineva care merge pe zona de langa terenul de sport sa se accidenteze.
-
-Răspuns: Trimis raspuns Trimis raspuns Raspunsul a fost trimis prin email catre cetatean.</description>
   </item>
 </channel>
 </rss>

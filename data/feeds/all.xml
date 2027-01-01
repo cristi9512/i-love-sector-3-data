@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Stationare neregulamentara · Noua · Malaxa - Faur</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283443</link>
+    <guid isPermaLink="false">CAS-0283443</guid>
+    <pubDate>Fri, 01 Jan 2027 15:45:15 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Aleea Postavarul 1, Bloc E2, aleea spre Bloc C5 - mai multe auto parcate pe spatiul verde (gradina blocului). Printe ele PH 29 NIL, celelalte au aparut dupa ce am fotografiat-o pe prima. rog interveniti in cazul acestor autoturisme.</description>
+  </item>
+  <item>
+    <title>Altele · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283442</link>
+    <guid isPermaLink="false">CAS-0283442</guid>
+    <pubDate>Fri, 01 Jan 2027 15:40:12 GMT</pubDate>
+    <category>Altele</category>
+    <description>Aleea Tandarei intersectie cu Strada Danubiu practic lipsa iluminat stradal. se poate face ceva in sensul acesta?</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283441</link>
     <guid isPermaLink="false">CAS-0283441</guid>
     <pubDate>Fri, 01 Jan 2027 15:30:50 GMT</pubDate>
@@ -148,20 +164,24 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
 Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283425</link>
     <guid isPermaLink="false">CAS-0283425</guid>
     <pubDate>Fri, 01 Jan 2027 13:44:50 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masini parcate pe carosabil...obtureaza vizibilitatea si buna circulatie</description>
+    <description>masini parcate pe carosabil...obtureaza vizibilitatea si buna circulatie
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283424</link>
     <guid isPermaLink="false">CAS-0283424</guid>
     <pubDate>Fri, 01 Jan 2027 13:43:10 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>masina parcata pe carosabil...obtureaza traficul si vizibilitatea</description>
+    <description>masina parcata pe carosabil...obtureaza traficul si vizibilitatea
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Taxe şi impozite · În lucru · Baba Novac</title>
@@ -550,24 +570,6 @@ Răspuns: IN URMA  VERIFICARILOR EFECTUATE LA FATA LOCULUI, NU AM CONSTATAT ASPE
     <description>Fiti cu noi, nu fiti gunoi.
 
 Aprobati-mi montarea unui panoi</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283383</link>
-    <guid isPermaLink="false">CAS-0283383</guid>
-    <pubDate>Thu, 31 Dec 2026 18:23:24 GMT</pubDate>
-    <category>Altele</category>
-    <description>accesul de la metrou la aqua park este mereu blocat de masini, in conditiile in care exista o parcare de zeci de locuri. stiu ca e greu sa ne civilizam, dar poate faceti ceva si blocati accesul masinilor pe trotuar.</description>
-  </item>
-  <item>
-    <title>Terenuri insalubre · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283382</link>
-    <guid isPermaLink="false">CAS-0283382</guid>
-    <pubDate>Thu, 31 Dec 2026 18:15:26 GMT</pubDate>
-    <category>Terenuri insalubre</category>
-    <description>Va rugam să ne ajutați cu desființarea sau mutarea pubelei de gunoi de lângă bloc, deoarece este focar de infecție. În fiecare zi vin boschetari și aurolaci ca să caute sticle în pubelă.
-În calitate de administrator al asociației de proprietari ai blocului U1, vă rog să ne ajutați cu această solicitare.
-Mulțumesc anticipat pentru sprijin.</description>
   </item>
 </channel>
 </rss>
