@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283448</link>
+    <guid isPermaLink="false">CAS-0283448</guid>
+    <pubDate>Fri, 01 Jan 2027 17:03:21 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 7</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283447</link>
     <guid isPermaLink="false">CAS-0283447</guid>
@@ -255,12 +263,14 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283419</link>
     <guid isPermaLink="false">CAS-0283419</guid>
     <pubDate>Fri, 01 Jan 2027 12:03:59 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>...</description>
+    <description>...
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
@@ -561,16 +571,6 @@ Răspuns: Urmare a sesizării dumneavoastră privind tulburarea liniștii locata
 
 Răspuns: Urmare a sesizării dumneavoastră privind tulburarea liniștii locatarilor din imobil, vă comunicăm că, în urma deplasării la fața locului și a verificărilor efectuate în prezența dumneavoastră, aspectele reclamate nu s-au confirmat.
 În cazul în care veți mai formula sesizări ale căror aspecte nu se confirmă, veți fi sancționată contravențional, conform prevederilor Legii nr. 61/1991.</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283388</link>
-    <guid isPermaLink="false">CAS-0283388</guid>
-    <pubDate>Fri, 01 Jan 2027 00:26:58 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Daca voi patrulati cu girofarele pornite, normal ca nu da nimeni cu petarde in fata voastra. Foarte simplu sa semnalati nefavorabil/nesolutionat ceva ce nici n-ati incercat sa solutionati.
-
-Răspuns: IN URMA DISCUTIEI TELEFONICE PURTATE CU DUMNEAVOASTRA , REVERIFICAREA S-A EFECTUAT PRIN PATRULARE PEDESTRA PE ALEILE PARCULUI DIN IMEDIATA VECINATATE A IMOBILELOR SITUATE PE STRADA MENTIONATA ,DAR NU AU FOST CONSTATATE ASPECTE DE TULBURARE ,DUPA CUM AM RASPUNS SI LA PRIMA SESIZARE ,BUBUITURI SPORADICE AUZINDU-SE DIN ANUMITE ZONE UNDE SUNT BLOCURI. PATRULAREA A FOST EFECTUATA DE LA INTRAREA DIN STRADA PRISCA DORNEI PANA LA IESIREA /INTRAREA DIN BULEVARDUL NICOLAE GRIGORESCU. CU STIMA! </description>
   </item>
 </channel>
 </rss>
