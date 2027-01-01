@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283420</link>
+    <guid isPermaLink="false">CAS-0283420</guid>
+    <pubDate>Fri, 01 Jan 2027 12:06:49 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283411</link>
     <guid isPermaLink="false">CAS-0283411</guid>
@@ -642,19 +650,6 @@ Răspuns: Trimis raspuns Buan ziua,
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: Bună ziua , în urma verificării sesizării dvs, am constat că autoturismul reclamat este în locație, urmând a fi luate masurile legale în vigoare.O zi bună.</description>
-  </item>
-  <item>
-    <title>Animale de companie · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282970</link>
-    <guid isPermaLink="false">CAS-0282970</guid>
-    <pubDate>Tue, 29 Dec 2026 07:54:32 GMT</pubDate>
-    <category>Animale de companie</category>
-    <description>Către: Primăria Sectorului 3 București – Direcția Generală de Poliție Locală
-Vă sesizez cu privire la creșterea porumbeilor pe balconul apartamentului nr. 97, situat în București, Sector 3, Calea Vitan nr. 223, Bl. 3, Sc. 2.
-Această practică într-un spațiu comun de locuit (condominiu) generează un disconfort major și riscuri serioase pentru sănătatea publică și igiena blocului: acumulare de dejecții, pene și resturi alimentare, mirosuri neplăcute, atragerea insectelor și a dăunătorilor, precum și murdărirea fațadei și a balcoanelor învecinate.
-Având în vedere normele privind igiena și conviețuirea socială, vă rog să dispuneți efectuarea unei verificări la fața locului și luarea măsurilor legale ce se impun pentru remedierea situației.
-De asemenea, solicit păstrarea confidențialității datelor mele de identificare (anonimat) față de persoana reclamată.
-Vă mulțumesc!</description>
   </item>
 </channel>
 </rss>
