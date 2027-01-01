@@ -87,3 +87,7 @@
 {"at":"2027-01-01T15:16:04.106Z","ticket":"CAS-0283427","field":"status","from":"O","to":"C"}
 {"at":"2027-01-01T15:16:04.106Z","ticket":"CAS-0283427","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2027-01-01T15:16:04.106Z","ticket":"CAS-0283427","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2027-01-01T15:31:22.200Z","ticket":"CAS-0283432","field":"status","from":"O","to":"C"}
+{"at":"2027-01-01T15:31:22.200Z","ticket":"CAS-0283432","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-01T15:31:22.200Z","ticket":"CAS-0283432","field":"reply","from":"","to":"Nespecificat Registratura AM APLICAT MASURILE LEGALE "}
+{"at":"2027-01-01T15:31:22.200Z","ticket":"CAS-0283439","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
