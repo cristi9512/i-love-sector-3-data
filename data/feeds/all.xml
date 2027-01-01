@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · Noua · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283439</link>
+    <guid isPermaLink="false">CAS-0283439</guid>
+    <pubDate>Fri, 01 Jan 2027 15:15:33 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Tobogan albastru spart. Periculos pentru copii.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283438</link>
+    <guid isPermaLink="false">CAS-0283438</guid>
+    <pubDate>Fri, 01 Jan 2027 15:01:41 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Nu functioneaza ultimul cop de iluminat nou instalat din parcul de copii de pe strada Victor Brauner. Vedeti poza atasata.</description>
+  </item>
+  <item>
     <title>Mașini abandonate · În lucru · Lipscani</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283437</link>
     <guid isPermaLink="false">CAS-0283437</guid>
@@ -72,12 +88,14 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>asta este &quot;disconfortul&quot; care ramane dupa lucrarile ps3 si ajunge in plamanii nostri. de ce nu se face curatenie dupa terminarea lucrarilor? cei de la calitatea aerului inspecteaza aceste santiere? daca da, de ce nu se iau masuri? vi se pare ca este prea curat aerul in orasul asta?</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283429</link>
     <guid isPermaLink="false">CAS-0283429</guid>
     <pubDate>Fri, 01 Jan 2027 14:38:24 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Vehicule stationate neregulamentar pe Luna Muresului. Foto 01.01.2027, ora 16:35</description>
+    <description>Vehicule stationate neregulamentar pe Luna Muresului. Foto 01.01.2027, ora 16:35
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
@@ -88,14 +106,16 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>autohevicul parcat neregulamentar, locurile b7 sunt libere</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283427</link>
     <guid isPermaLink="false">CAS-0283427</guid>
     <pubDate>Fri, 01 Jan 2027 14:02:42 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Str aleea lunca muresului, nr 5-7.
 Masini stationat pe trotuare ceea ce face imposibila trecerea cu un carut cu copil.
-Rog sa se ia masuri</description>
+Rog sa se ia masuri
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
@@ -544,26 +564,6 @@ Mulțumesc anticipat pentru sprijin.</description>
     <pubDate>Thu, 31 Dec 2026 17:45:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>parcheaza pe scuar si nu avem loc sa parcam de el trapezului nr 3 intre locurile 39  40</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283379</link>
-    <guid isPermaLink="false">CAS-0283379</guid>
-    <pubDate>Thu, 31 Dec 2026 16:50:24 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>A intrat pe calea pietonala printre oameni sa parcheze masina in fata salon,miscati va mai repede si rezolvati problema,va rog!!
-Astept sa fie sanctionat destul de drastic!!</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283378</link>
-    <guid isPermaLink="false">CAS-0283378</guid>
-    <pubDate>Thu, 31 Dec 2026 16:50:01 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>În seara de 31.12.2026 începând cu orele 18 se dau continuu petarde si alte produse pirotehnice ilegale in zona Piața Salajan, Strada Patulului, Strada Minis, intersecția Salajan, care fac un zgomot groaznic (zgomotele puternice se aud si la etajul 10) si pun in pericol viata oamenilor si animalutelor din jur.
-
-Răspuns: Buna seara. Sesizarea dvs a fost preluata si verificata la ora 19:32. La momentul verificarii sesizarea nu se confirma. Pentru a preveni aspectele sesizate zona a fost monitorizata si patrulata de echipajul nostru si ramane in atentia politiei locale pentru verificari ulterioare. 
-Va multumim. Sarbatori fericite!</description>
   </item>
 </channel>
 </rss>
