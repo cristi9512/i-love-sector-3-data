@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Mediu/Calitatea Aerului · Noua · Pallady</title>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Gurilor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283400</link>
+    <guid isPermaLink="false">CAS-0283400</guid>
+    <pubDate>Fri, 01 Jan 2027 08:03:18 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>drumul gura saratii precum si toate drumurile paralele  (gura solcii, gura vladesei) sunt pline de gunoaie aruncate la marginea drumului. va rugam salubrizati zona si sanctionati pe cei vinovati</description>
+  </item>
+  <item>
+    <title>Mediu/Calitatea Aerului · În lucru · Pallady</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283399</link>
     <guid isPermaLink="false">CAS-0283399</guid>
     <pubDate>Fri, 01 Jan 2027 08:00:49 GMT</pubDate>
@@ -578,14 +586,6 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
     <description>staționare pe trotuar
 
 Răspuns: Au fost luate masuri,aplicată înstiintare.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cartierul Evreiesc</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283340</link>
-    <guid isPermaLink="false">CAS-0283340</guid>
-    <pubDate>Thu, 31 Dec 2026 10:33:33 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Autoturism parcat pe calea de rulare blocand ieșirea din parcare</description>
   </item>
 </channel>
 </rss>

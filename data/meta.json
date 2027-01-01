@@ -1,18 +1,18 @@
 {
-  "lastRun": "2027-01-01T08:01:06.834Z",
-  "lastChange": "2027-01-01T08:01:06.834Z",
+  "lastRun": "2027-01-01T08:14:23.814Z",
+  "lastChange": "2027-01-01T08:14:23.814Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2336,
-    "added": 2,
-    "updated": 0,
+    "fetched": 2337,
+    "added": 1,
+    "updated": 1,
     "removed": 0,
-    "changes": 0
+    "changes": 1
   },
   "totals": {
-    "incidents": 53942,
-    "open": 802,
+    "incidents": 53943,
+    "open": 803,
     "months": [
       "2026-05",
       "2026-06",
@@ -27,9 +27,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2027-01-01T08:01:06.834Z",
+    "asOf": "2027-01-01T08:14:23.814Z",
     "days": 30,
-    "open": 802,
+    "open": 803,
     "total": 184,
     "byCategory": {
       "2": {
@@ -54,7 +54,7 @@
       },
       "6": {
         "name": "Deșeuri/Colectare selective/Salubritate",
-        "open": 37,
+        "open": 38,
         "n": 1
       },
       "7": {
