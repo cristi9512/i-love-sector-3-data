@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Taxe şi impozite · Noua · Sălăjan</title>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283450</link>
+    <guid isPermaLink="false">CAS-0283450</guid>
+    <pubDate>Fri, 01 Jan 2027 17:33:20 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Taxe şi impozite · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283449</link>
     <guid isPermaLink="false">CAS-0283449</guid>
     <pubDate>Fri, 01 Jan 2027 17:29:27 GMT</pubDate>
@@ -30,12 +38,15 @@
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283446</link>
     <guid isPermaLink="false">CAS-0283446</guid>
     <pubDate>Fri, 01 Jan 2027 16:51:25 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: La multi ani! Sesizarea dvs. a fost preluata si verificata la ora 19:24. Autovehiculul reclamat ocupa locul de parcare indicat, iar la autovehicul s-a prezentat conducatorul auto care a fost legitimat si a eliberat locul de parcare. 
+Va multumim. </description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -309,12 +320,14 @@ Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 14.45
     <description>masina fara nr inmatriculare stationata pe loc nenominal</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Ozana</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283415</link>
     <guid isPermaLink="false">CAS-0283415</guid>
     <pubDate>Fri, 01 Jan 2027 11:45:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Parcare pe trotuar.</description>
+    <description>Parcare pe trotuar.
+
+Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
   <item>
     <title>Terenuri insalubre · În lucru · Brățării</title>
@@ -557,17 +570,6 @@ Va multumesc!</description>
     <description>Buna seara , va deranjez in legatura cu o problema care persista de ceva timp , de 8-10 luni de zile la apartamentul 37 din blocul M1 Scara 2 Etaj 4 de pe Intrarea Horbotei Nr. 1 s-au mutat niste chiriasi care perturba linistea locatarilor in aproape fiecare seara , in dimineata de 01.01.2027 la ora 4:10 minute inca continua muzica.... si tare.... chiar la maxim... . Nu cred ca e normal asa , am fost de buna voie la respectivi si vad ca nu inteleg de buna voie. Va rog respectuos sa luati masuri cat mai repede , nu se poate trai in astfel de haos , lumea mai merge si la munca , multumesc ! ;)
 
 Răspuns: Buna dimineata,la momentul verificarilor nu au fost constatate elemente de natura a tulbura linistea publica,avind in vedere ca dumneavoastra  ati reclamat tulburarea linistii pe o perioada mai indelungata ``8-10 luni `` ,aveti posibilitatea de a va adresa sectiei 23 Politie in atentia politistiului de proximitate care poate aplana problema</description>
-  </item>
-  <item>
-    <title>Ordine și liniște publică · Rezolvată Nefavorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283390</link>
-    <guid isPermaLink="false">CAS-0283390</guid>
-    <pubDate>Fri, 01 Jan 2027 00:46:19 GMT</pubDate>
-    <category>Ordine și liniște publică</category>
-    <description>Se ascultă manele la maxim pe YouTube la apartamentul 1 din strada Gura Ialomiței 22A scA apartament 1.
-
-Răspuns: Urmare a sesizării dumneavoastră privind tulburarea liniștii locatarilor din imobil, vă comunicăm că, în urma deplasării la fața locului și a verificărilor efectuate în prezența dumneavoastră, aspectele reclamate nu s-au confirmat.
-În cazul în care veți mai formula sesizări ale căror aspecte nu se confirmă, veți fi sancționat contravențional, conform prevederilor Legii nr. 61/1991.</description>
   </item>
 </channel>
 </rss>
