@@ -6,7 +6,28 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Mașini ridicate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283403</link>
+    <guid isPermaLink="false">CAS-0283403</guid>
+    <pubDate>Fri, 01 Jan 2027 08:49:08 GMT</pubDate>
+    <category>Mașini ridicate</category>
+    <description>Buna ziua si La Multi Ani!
+O noua zi, aceleasi masini pentru care am mai facut cel putin doua sesizari sunt tot pe banda de circulatie 
+Ne puteti ajuta, va rugam, cu eliberarea benzii?
+IF25FMV
+B505YRG
+Multumesc,</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283402</link>
+    <guid isPermaLink="false">CAS-0283402</guid>
+    <pubDate>Fri, 01 Jan 2027 08:45:50 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283401</link>
     <guid isPermaLink="false">CAS-0283401</guid>
     <pubDate>Fri, 01 Jan 2027 08:44:47 GMT</pubDate>
@@ -564,26 +585,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . LA MOMENTUL VERIFICARII AU
 Răspuns: Buna ziua,
 Am dat curs sesizarii dumneavoastra, la data si ora efectuarii verificarilor in locatia indicata, autovehiculul cu elementele de identificare oferite nu a fost depistat la adresa indicata.
 Va recomandam, ca pe viitor, sa folositi toate optiunile disponibile oferite de aplicatia de sesizari a DGPLS3 (fotografii concludente cu autovehiculul in cauza/locul de parcare ocupat), astfel incat identificarea acestuia de catre echipajul din teren si dispunerea masurilor legale in consecinta sa poata fi efectuate intr-un mod cat mai eficient si obiectiv.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283343</link>
-    <guid isPermaLink="false">CAS-0283343</guid>
-    <pubDate>Thu, 31 Dec 2026 10:43:15 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>parcare necorespunzatoare, blocare cale access
-
-Răspuns: auto a parasit locatia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Ozana</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283342</link>
-    <guid isPermaLink="false">CAS-0283342</guid>
-    <pubDate>Thu, 31 Dec 2026 10:38:23 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>staționare pe trotuar
-
-Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se vor realiza în termenul legal , în limita capacității tehnice a serviciului circulație.</description>
   </item>
 </channel>
 </rss>
