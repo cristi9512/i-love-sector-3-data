@@ -1,18 +1,18 @@
 {
-  "lastRun": "2027-01-01T14:15:42.520Z",
-  "lastChange": "2027-01-01T14:15:42.520Z",
+  "lastRun": "2027-01-01T14:45:44.630Z",
+  "lastChange": "2027-01-01T14:45:44.630Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2258,
-    "added": 1,
-    "updated": 2,
+    "fetched": 2299,
+    "added": 4,
+    "updated": 1,
     "removed": 0,
-    "changes": 6
+    "changes": 3
   },
   "totals": {
-    "incidents": 53970,
-    "open": 819,
+    "incidents": 53974,
+    "open": 822,
     "months": [
       "2026-05",
       "2026-06",
@@ -27,9 +27,9 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2027-01-01T14:15:42.520Z",
+    "asOf": "2027-01-01T14:45:44.630Z",
     "days": 30,
-    "open": 819,
+    "open": 822,
     "total": 185,
     "byCategory": {
       "2": {
@@ -109,7 +109,7 @@
       },
       "18": {
         "name": "Mediu/Calitatea Aerului",
-        "open": 17,
+        "open": 18,
         "n": 3
       },
       "19": {
@@ -144,7 +144,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 76,
+        "open": 78,
         "n": 2
       },
       "32": {
