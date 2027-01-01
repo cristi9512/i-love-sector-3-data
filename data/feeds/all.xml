@@ -6,6 +6,26 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Mediu/Calitatea Aerului · Noua · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283399</link>
+    <guid isPermaLink="false">CAS-0283399</guid>
+    <pubDate>Fri, 01 Jan 2027 08:00:49 GMT</pubDate>
+    <category>Mediu/Calitatea Aerului</category>
+    <description>pe drumul gura saratii enumar 2 probleme:
+1. gunoaie aruncate pe marginea drumului
+2. cateva santiere/balastiere care murdaresc drumul cu noroi (a se vedea in special amenajarea de la nr. 52 unde cand ploua se face o balta cu namol)
+
+rog verificati si luati masurile ce se impun</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Pallady</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283398</link>
+    <guid isPermaLink="false">CAS-0283398</guid>
+    <pubDate>Fri, 01 Jan 2027 07:56:09 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Pe drumul gura saratii la nr 52 se afla o zona foarte joasa cu cimentul spart si macinat. In zona se afla si foarte multe utilaje grele care distrug si mai rau portiunea de drum. in urma ploilor sau a  zapezilor topite aici se formeaza balti uriase pline de noroi. cand mai si ingheata se transforma in patinoar, se fac sleauri iar masinile derapeaza. va rugam sa reparati portiunea aceea pana la o renovare completa a drumului</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283397</link>
     <guid isPermaLink="false">CAS-0283397</guid>
@@ -566,22 +586,6 @@ Răspuns: Au fost luate masuri,aplicată înstiintare.</description>
     <pubDate>Thu, 31 Dec 2026 10:33:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autoturism parcat pe calea de rulare blocand ieșirea din parcare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283339</link>
-    <guid isPermaLink="false">CAS-0283339</guid>
-    <pubDate>Thu, 31 Dec 2026 10:30:21 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Gurilor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283338</link>
-    <guid isPermaLink="false">CAS-0283338</guid>
-    <pubDate>Thu, 31 Dec 2026 10:26:46 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Exista multe portiuni ale Drum Gura Calitei sparte pentru legaturi de alimentare cu apa/canalizare, care nu au fost astupate corespunzator. Rog comunicati masuri.</description>
   </item>
 </channel>
 </rss>
