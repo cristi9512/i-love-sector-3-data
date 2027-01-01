@@ -6,6 +6,30 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283413</link>
+    <guid isPermaLink="false">CAS-0283413</guid>
+    <pubDate>Fri, 01 Jan 2027 11:24:59 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Deține autorizație nominala de parcare pentru  locul 7</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283412</link>
+    <guid isPermaLink="false">CAS-0283412</guid>
+    <pubDate>Fri, 01 Jan 2027 11:22:59 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>........</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283411</link>
+    <guid isPermaLink="false">CAS-0283411</guid>
+    <pubDate>Fri, 01 Jan 2027 11:21:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>...</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283410</link>
     <guid isPermaLink="false">CAS-0283410</guid>
@@ -563,30 +587,6 @@ Răspuns: Au fost aplicate masurile legale.</description>
     <pubDate>Thu, 31 Dec 2026 12:36:09 GMT</pubDate>
     <category>Străzi</category>
     <description>La mulți ani …. Rog verificare imagini de pe camera primariei montate la cc 5 ml distanta. Masini parcate la gunoi, cand in intersectie, cand pe x in fata scarii 1 a blocului i25 si jumate pe trotuar.. revin si astazi, a 521 oara din oara, la sesizarea nr 0099380, conform attach se parcheaza fie pe semnul x din fata scarii 1 a blocului i25, fie in dreptul tomberoanelor de gunoi pe zona hasurata cat si peste drum de gunoi in intersectie,in dreptul scarii 3, bloc i25, Aleea Fetesti - astfel gunoiul NU se poate ridica de masinile de salubritate. Datorita numarului mare de reclamatii, fara efect, propun blocarea rotilor cu dispozitive tip caracatita pentru identificarea soferilor si aplicarea de sanctiuni, la fel ca in zona Unirii, acelasi sector!.................................</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283353</link>
-    <guid isPermaLink="false">CAS-0283353</guid>
-    <pubDate>Thu, 31 Dec 2026 12:27:02 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>mașină parcată pe trotuar</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283352</link>
-    <guid isPermaLink="false">CAS-0283352</guid>
-    <pubDate>Thu, 31 Dec 2026 12:16:10 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Auto parcat pe trotuar deși sunt locuri libere. Îngreunează atât tranzitul pietonilor cat și accesul la locurile de parcare de vis-a-vis</description>
-  </item>
-  <item>
-    <title>Străzi · În lucru · Malaxa - Faur</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283351</link>
-    <guid isPermaLink="false">CAS-0283351</guid>
-    <pubDate>Thu, 31 Dec 2026 12:16:08 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Indicatoarele rutiere sunt pozitionate pe contra sens (cedeaza trecere + obligatoriu la dreapta) Acestea trebuie mutate in dreapta pe strada de langa metrou - toate masinile care circula pe Aleea Textilistilor merg pe acolo. Este necesar sa se monteze si indicator &quot;Acces interzis&quot; dinspre bulevard deoarece se creeaza confuzie.</description>
   </item>
 </channel>
 </rss>

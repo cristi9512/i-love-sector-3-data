@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283411</link>
+    <guid isPermaLink="false">CAS-0283411</guid>
+    <pubDate>Fri, 01 Jan 2027 11:21:39 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>...</description>
+  </item>
+  <item>
     <title>Mașini ridicate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283403</link>
     <guid isPermaLink="false">CAS-0283403</guid>
@@ -647,16 +655,6 @@ Această practică într-un spațiu comun de locuit (condominiu) generează un d
 Având în vedere normele privind igiena și conviețuirea socială, vă rog să dispuneți efectuarea unei verificări la fața locului și luarea măsurilor legale ce se impun pentru remedierea situației.
 De asemenea, solicit păstrarea confidențialității datelor mele de identificare (anonimat) față de persoana reclamată.
 Vă mulțumesc!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282954</link>
-    <guid isPermaLink="false">CAS-0282954</guid>
-    <pubDate>Tue, 29 Dec 2026 04:29:19 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: Bună dimineața , în urma verificării sesizării dvs, autoturismul reclamat a fost identificat, se vor lua măsurile legale în vigoare.În viitor vă rugăm efectuați fotografiile în detaliu, precum și adresa corectă. Autoturismul a fost identificat la o altă adresă, o zi bună.</description>
   </item>
 </channel>
 </rss>
