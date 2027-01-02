@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Străzi · Noua · Dristor</title>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283507</link>
+    <guid isPermaLink="false">CAS-0283507</guid>
+    <pubDate>Sat, 02 Jan 2027 12:21:20 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>mașini parcate pe trotuar.</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283506</link>
     <guid isPermaLink="false">CAS-0283506</guid>
     <pubDate>Sat, 02 Jan 2027 12:14:13 GMT</pubDate>
@@ -583,14 +591,6 @@ Va multumim. </description>
 
 Răspuns: La multi ani! Sesizarea dvs a fost preluata si verificata la ora 19:52. Autovehiculul la care faceti referire ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun, conform HCLS3 nr 346/2022. 
 Va multumim. </description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283444</link>
-    <guid isPermaLink="false">CAS-0283444</guid>
-    <pubDate>Fri, 01 Jan 2027 15:52:26 GMT</pubDate>
-    <category>Altele</category>
-    <description>Iluminat stradal pe str Vlahita nefunctional de peste o saptamana, astazi fiind 01.01.2026. Nu se poate merge pe strada,este bezna.</description>
   </item>
 </channel>
 </rss>
