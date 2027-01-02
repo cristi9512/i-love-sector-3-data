@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283548</link>
+    <guid isPermaLink="false">CAS-0283548</guid>
+    <pubDate>Sat, 02 Jan 2027 17:11:10 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>tarancutei nr 10</description>
+  </item>
+  <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283533</link>
     <guid isPermaLink="false">CAS-0283533</guid>
@@ -587,16 +595,6 @@ Răspuns: Comunicare Solicitarea dumneavostra a fost solutionata cu succes. Rasp
 În dreptul porții mele de acces auto din strada Învingătorilor 35 este staționată mașina Audi A4 cu nr de înmatriculare VN 11 CVZ, blocandu-mi total posibilitatea de a intra în curte. Conducătorul acestui vehicul nu a lăsat niciun număr de telefon ca să poată fi contactat. Va rog să mă ajutați cu această problema  deoarece am neapărată nevoie să intru și să ies cu mașina în/din curte. Mulțumesc pentru ajutor. Iulia Voica
 
 Răspuns: AUTO A FOST RIDICAT</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283122</link>
-    <guid isPermaLink="false">CAS-0283122</guid>
-    <pubDate>Tue, 29 Dec 2026 19:53:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara, am verificat aspectele sesizate de catre dvs, auto la care faceti referire in sesizare se afla in locatie la momentul verificarilor, s-a întocmit documentatia legala in vederea sanctionarii conducatorului auto. Avem rugamintea ca pe viitor, la urmatoarele sesizari, sa atasati cel putin o fotografie din care sa reiasa tipul locului de parcare. O seara buna va doresc!</description>
   </item>
 </channel>
 </rss>
