@@ -290,3 +290,10 @@
 {"at":"2027-01-02T15:31:01.124Z","ticket":"CAS-0283528","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T15:31:01.124Z","ticket":"CAS-0283528","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-02T15:31:01.124Z","ticket":"CAS-0283528","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 , INTRUCAT NU OCUPA UN LOC DE PARCARE NENOMINAL . "}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283535","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283533","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283533","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283533","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CARE FACETI REFERIRE AM INCHEIAT PROCES VERBAL DE CONSTATARE SI INSTIINTARE IN BAZA HCLS3 346/2022 , URMAND A FI LUATE MASURILE LEGALE CE SE IMPUN ."}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283532","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283532","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T15:45:42.319Z","ticket":"CAS-0283532","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA NU ESTE INTEMEIATA . ATI VERIFICAT IN MOD ERONAT NUMARUL DE INMATRICULARE AL VEHICULULUI . "}
