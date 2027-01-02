@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283510</link>
+    <guid isPermaLink="false">CAS-0283510</guid>
+    <pubDate>Sat, 02 Jan 2027 13:07:23 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Toaletare/Tăiere arbori · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283497</link>
     <guid isPermaLink="false">CAS-0283497</guid>
@@ -14,12 +22,14 @@
     <description>Buna ziua,va rugam nu ne uitați cu acest brad de toaleta.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283496</link>
     <guid isPermaLink="false">CAS-0283496</guid>
     <pubDate>Sat, 02 Jan 2027 10:40:22 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara pe loc moto</description>
+    <description>Parcare neregulamentara pe loc moto
+
+Răspuns: BUNA ZIUA!AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
@@ -623,16 +633,6 @@ Aleea Fizicienilor 6-11</description>
     <description>nu am loc cu masina când virez. este parcat ilegal
 
 Răspuns: A fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283035</link>
-    <guid isPermaLink="false">CAS-0283035</guid>
-    <pubDate>Tue, 29 Dec 2026 15:11:55 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: AM PRELUAT SI VERIFICAT SESIZAREA DUMNEAVOASTRA,AUTOTURISMUL LA CARE FACETI REFERIRE A FOST IDENTIFICAT IN LOCATIE,MOTIV PENTRU CARE AM INTOCMIT PROCES VERBAL DE CONSTATARE SI APLICAT INSTIINTARE IN PARBRIZ,URMAND A FI APLICATE MASURILE LEGALE CE SE IMPUN IN ASTFEL DE SITUATII.VA MULTUMIM!</description>
   </item>
 </channel>
 </rss>
