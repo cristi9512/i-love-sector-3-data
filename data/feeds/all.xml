@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283556</link>
+    <guid isPermaLink="false">CAS-0283556</guid>
+    <pubDate>Sat, 02 Jan 2027 19:05:24 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Buna seara,
+
+Aceasta masina este parcata de 2 zile pe trotuar.
+
+Posibil sa fie abandonata.
+
+Strada Liviu Rebreanu nr 30f
+
+Multumesc!</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283555</link>
     <guid isPermaLink="false">CAS-0283555</guid>
@@ -75,12 +91,15 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . PENTRU AUTOTURISMUL LA CAR
     <description>Gunoaie</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Dudeşti</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283549</link>
     <guid isPermaLink="false">CAS-0283549</guid>
     <pubDate>Sat, 02 Jan 2027 17:11:45 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: Buna seara,
+La momentul efectuarii verificarilor, aspectele sesizate nu se confirma, autoturismul cu elementele de identificare oferite a parasit locatia indicata.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
@@ -657,16 +676,6 @@ ESTE NECESARĂ MARCAREA LOCULUI DE PARCARE.
     <pubDate>Sat, 02 Jan 2027 10:42:00 GMT</pubDate>
     <category>Toaletare/Tăiere arbori</category>
     <description>Buna ziua,va rugam nu ne uitați cu acest brad de toaleta.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283496</link>
-    <guid isPermaLink="false">CAS-0283496</guid>
-    <pubDate>Sat, 02 Jan 2027 10:40:22 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare neregulamentara pe loc moto
-
-Răspuns: BUNA ZIUA!AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICATE MASURILE LEGALE.</description>
   </item>
 </channel>
 </rss>
