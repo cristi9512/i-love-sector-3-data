@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Timpuri Noi</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283541</link>
+    <guid isPermaLink="false">CAS-0283541</guid>
+    <pubDate>Sat, 02 Jan 2027 16:29:52 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283505</link>
     <guid isPermaLink="false">CAS-0283505</guid>
@@ -621,23 +629,6 @@ Răspuns: Bună ziua , vă mulţumim pentru sesizare.Verificările în teren se 
     <pubDate>Mon, 21 Dec 2026 07:44:15 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Pericol de vatamare, groapa nesemnalizata</description>
-  </item>
-  <item>
-    <title>Deșeuri/Colectare selective/Salubritate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282005</link>
-    <guid isPermaLink="false">CAS-0282005</guid>
-    <pubDate>Mon, 21 Dec 2026 06:08:59 GMT</pubDate>
-    <category>Deșeuri/Colectare selective/Salubritate</category>
-    <description>Buna ziua,
-Lipsa spatiu depozitare gunoi,
-Multumesc
-
-Răspuns: Trimis raspuns Buna ziua,
-Urmare a sesizării dumneavoastră, vă comunicăm că aspectele semnalate au fost transmise spre verificare în teren. 
-În urma verificărilor efectuate la amplasamentul indicat, nu au fost constatate situații care să confirme lipsa spațiului destinat colectării deșeurilor.
-
-Cu consideratie,
-Directia Generala de Salubritate Sector 3. </description>
   </item>
 </channel>
 </rss>
