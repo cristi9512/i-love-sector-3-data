@@ -197,3 +197,7 @@
 {"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
+{"at":"2027-01-02T09:30:56.833Z","ticket":"CAS-0283479","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2027-01-02T09:30:56.833Z","ticket":"CAS-0283474","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T09:30:56.833Z","ticket":"CAS-0283474","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T09:30:56.833Z","ticket":"CAS-0283474","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ ZIUA!\nAU FOST LUATE MĂSURILE LEGALE CU AUTOTURISMUL SESIZAT.\nCA RECOMANDARE ,VĂ RUGĂM CA  PE VIITOR SĂ TRANSMITEȚI ADRESA EXACTĂ PENTRU UN SERVICIU CĂT MAI  OPERATIV-PRODUCTIV."}

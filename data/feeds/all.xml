@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Cioplea</title>
+    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283480</link>
+    <guid isPermaLink="false">CAS-0283480</guid>
+    <pubDate>Sat, 02 Jan 2027 09:19:50 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>Începe școala și sunt crengi rupte, desprinse care nu au fost ridicate. Vă rugăm veniți să toaletați măcar copacii din curtea Școlii 81 și din jurul ei!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283479</link>
     <guid isPermaLink="false">CAS-0283479</guid>
     <pubDate>Sat, 02 Jan 2027 09:15:10 GMT</pubDate>
@@ -22,12 +30,16 @@
     <description>Iluminatul public nu functioneaza</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283474</link>
     <guid isPermaLink="false">CAS-0283474</guid>
     <pubDate>Sat, 02 Jan 2027 08:49:34 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNĂ ZIUA!
+AU FOST LUATE MĂSURILE LEGALE CU AUTOTURISMUL SESIZAT.
+CA RECOMANDARE ,VĂ RUGĂM CA  PE VIITOR SĂ TRANSMITEȚI ADRESA EXACTĂ PENTRU UN SERVICIU CĂT MAI  OPERATIV-PRODUCTIV.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Malaxa - Faur</title>
@@ -576,16 +588,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
 
 Răspuns: AU FOST LUATE MASURILE LEGALE IN VIGOARE</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283417</link>
-    <guid isPermaLink="false">CAS-0283417</guid>
-    <pubDate>Fri, 01 Jan 2027 11:56:16 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dumneavoastră a fost preluată și verificată la ora 14.45 autovehiculul la care faceți referire fiind depistat în locație. A fost întocmit proces verbal de constatare și aplicată înștiințare pe parbriz urmând ca utilizatorul autovehiculului să fie identificat și sancționat conform HCLS3 346/2022.</description>
   </item>
 </channel>
 </rss>
