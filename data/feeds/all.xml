@@ -6,6 +6,64 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283540</link>
+    <guid isPermaLink="false">CAS-0283540</guid>
+    <pubDate>Sat, 02 Jan 2027 16:13:46 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>acces scară spre bloc blocat</description>
+  </item>
+  <item>
+    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283539</link>
+    <guid isPermaLink="false">CAS-0283539</guid>
+    <pubDate>Sat, 02 Jan 2027 16:07:22 GMT</pubDate>
+    <category>Ordine și liniște publică</category>
+    <description>Bec lipsa in parcare la blocuri de T1 de pe Lucretiu Patrascanu nr. 4</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283538</link>
+    <guid isPermaLink="false">CAS-0283538</guid>
+    <pubDate>Sat, 02 Jan 2027 16:07:07 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Taxe şi impozite · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283537</link>
+    <guid isPermaLink="false">CAS-0283537</guid>
+    <pubDate>Sat, 02 Jan 2027 16:06:16 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Solicitare verificare tarif parcare nenominală – contract nr. 153507
+
+Bună ziua,
+
+Dețin un loc de parcare nenominal în Sectorul 3, zona B8, la adresa Șoseaua Mihai Bravu nr. 309 pe numele Scarlat Filip
+
+Date identificare:
+
+Număr contract: 153507
+Număr matricol: 7634439
+
+În luna mai 2026 am achitat suma de 550 lei pentru parcarea respectivă.
+
+În prezent, pentru anul 2027, în platforma de plată figurează suma totală de 796 lei, împărțită astfel:
+
+Martie: 395 lei
+Septembrie: 401 lei
+
+Vă rog să îmi comunicați:
+
+Care este categoria tarifară în care este încadrată parcarea mea (A, B, C sau D)?
+Care este motivul pentru care suma de plată este de 796 lei?
+Dacă suma este corect calculată pentru parcarea nenominală din zona B8.
+
+Menționez că doresc să verific corectitudinea încadrării și a tarifului înainte de efectuarea plății.
+
+Vă mulțumesc și aștept răspunsul dumneavoastră în scris la adresa de mail filipscarlat@gmail.com</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283536</link>
     <guid isPermaLink="false">CAS-0283536</guid>
@@ -22,14 +80,16 @@
     <description>Ocupare loc de parcare nominal. Nu a lăsat nr de telefon în geam nu pot contacta proprietarul mașinii.</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283534</link>
     <guid isPermaLink="false">CAS-0283534</guid>
     <pubDate>Sat, 02 Jan 2027 15:26:20 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Eu pe unde trec cu tricicleta copilului ? 
 Nesimțirea la cote maxime ! 
-Poliția locală își face treaba ca de fiecare dată !</description>
+Poliția locală își face treaba ca de fiecare dată !
+
+Răspuns: Aspectele sesizate se confirma, la fata locului a fost aplicata o somație, conform RAOUG 195/2002, in vederea sanctionarii contravenționale.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -96,7 +156,7 @@ Vă rog să comunicați numărul de înregistrare aferent acestei reveniri, stad
 Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACETI REFERIRE NU FACE OBIECTUL HCLS3 346/2022 , INTRUCAT NU OCUPA UN LOC DE PARCARE NENOMINAL . </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283527</link>
     <guid isPermaLink="false">CAS-0283527</guid>
     <pubDate>Sat, 02 Jan 2027 14:26:12 GMT</pubDate>
@@ -105,7 +165,9 @@ Răspuns: SESIZAREA DUMNEAVOASTRA A FOST VERIFICATA . AUTOTURISMUL LA CARE FACET
 
 Așteptăm o rezolvare!
 
-La mulți ani !</description>
+La mulți ani !
+
+Răspuns: Aspectele sesizate se confirma, au fost aplicate masurile legale, conform RAOUG 195/2002.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
@@ -576,44 +638,6 @@ La mulți ani și la cât mai multe sesizări rezolvate pe bune, nu doar &quot;a
 
 Răspuns: BUNĂ ZIUA!
 CONFORM CODULUI PIN TRANSMIS , AUTOTURISMUL RECLAMAT NU A FOST IDENTIFICAT IN LOCATIA INDICATĂ .</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283480</link>
-    <guid isPermaLink="false">CAS-0283480</guid>
-    <pubDate>Sat, 02 Jan 2027 09:19:50 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>Începe școala și sunt crengi rupte, desprinse care nu au fost ridicate. Vă rugăm veniți să toaletați măcar copacii din curtea Școlii 81 și din jurul ei!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283479</link>
-    <guid isPermaLink="false">CAS-0283479</guid>
-    <pubDate>Sat, 02 Jan 2027 09:15:10 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: CELE SESIZATE SE CONFIRMA. AM INTOCMIT P.V.C. IN BAZA HCL S3 346/2022.</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283475</link>
-    <guid isPermaLink="false">CAS-0283475</guid>
-    <pubDate>Sat, 02 Jan 2027 09:02:29 GMT</pubDate>
-    <category>Altele</category>
-    <description>Iluminatul public nu functioneaza</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Timpuri Noi</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283474</link>
-    <guid isPermaLink="false">CAS-0283474</guid>
-    <pubDate>Sat, 02 Jan 2027 08:49:34 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: BUNĂ ZIUA!
-AU FOST LUATE MĂSURILE LEGALE CU AUTOTURISMUL SESIZAT.
-CA RECOMANDARE ,VĂ RUGĂM CA  PE VIITOR SĂ TRANSMITEȚI ADRESA EXACTĂ PENTRU UN SERVICIU CĂT MAI  OPERATIV-PRODUCTIV.</description>
   </item>
 </channel>
 </rss>
