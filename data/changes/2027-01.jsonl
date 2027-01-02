@@ -207,3 +207,9 @@
 {"at":"2027-01-02T10:01:06.777Z","ticket":"CAS-0283485","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T10:01:06.777Z","ticket":"CAS-0283485","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-02T10:01:06.777Z","ticket":"CAS-0283485","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA DUMNEAVOASTRA  A FOST VERIFICATA LA ORELE 12 00 ,INSA AUTOTURISMUL LA CARE FACETI REFERIRE ,  ,DETINE AUTORIZATIE  PENTRU LOC NENOMINAL ,ZONA B 16 "}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283486","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283486","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283486","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea nu se confirma, auto reclamat a fost gasit parcat pe un loc de parcare."}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283484","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283484","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T10:30:56.628Z","ticket":"CAS-0283484","field":"reply","from":"","to":"Nespecificat Registratura Locatia indicata de dvs a fost verificata insa persoana fara adapost nu a fost depistata. Zona a fost monitorizata aproximativ 20 minute. Am solicitat un echipaj DGSS3 pentru a salubriza locatia."}

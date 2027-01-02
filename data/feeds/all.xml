@@ -6,6 +6,17 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
+    <title>Spații verzi · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283490</link>
+    <guid isPermaLink="false">CAS-0283490</guid>
+    <pubDate>Sat, 02 Jan 2027 10:27:21 GMT</pubDate>
+    <category>Spații verzi</category>
+    <description>In jurul blocului la finalul anului au fost puse borduri/ pavele  si a fost scos gardutul din jurul gradinii, inclusiv gardul viu (in proportie de 85%).
+Asa cum a ramas arata dezolant, plus ca oamenii scurteaza traseul pe spatiul verde.
+Care este pasul urmator? Se planteaza un alt gard viu?
+Se monteaza un alt gard metalic?</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283489</link>
     <guid isPermaLink="false">CAS-0283489</guid>
@@ -30,12 +41,14 @@
     <description>Semafor pietonal lipsa</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Vitan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Vitan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283486</link>
     <guid isPermaLink="false">CAS-0283486</guid>
     <pubDate>Sat, 02 Jan 2027 09:54:01 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>a încercat să dea peste cărucior cât stăteam în fața statiei de metrou</description>
+    <description>a încercat să dea peste cărucior cât stăteam în fața statiei de metrou
+
+Răspuns: Sesizarea nu se confirma, auto reclamat a fost gasit parcat pe un loc de parcare.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Malaxa - Faur</title>
@@ -48,12 +61,14 @@
 Răspuns: SESIZAREA DUMNEAVOASTRA  A FOST VERIFICATA LA ORELE 12 00 ,INSA AUTOTURISMUL LA CARE FACETI REFERIRE ,  ,DETINE AUTORIZATIE  PENTRU LOC NENOMINAL ,ZONA B 16 </description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Dudeşti</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Dudeşti</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283484</link>
     <guid isPermaLink="false">CAS-0283484</guid>
     <pubDate>Sat, 02 Jan 2027 09:38:48 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>un om al străzii locuiește aici. va rog sa evacuați zona și să îl plasați Intr un loc sigur</description>
+    <description>un om al străzii locuiește aici. va rog sa evacuați zona și să îl plasați Intr un loc sigur
+
+Răspuns: Locatia indicata de dvs a fost verificata insa persoana fara adapost nu a fost depistata. Zona a fost monitorizata aproximativ 20 minute. Am solicitat un echipaj DGSS3 pentru a salubriza locatia.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Trapezului</title>
@@ -567,18 +582,6 @@ Răspuns: AM APLICAT MASURILE LEGALE </description>
     <description>autohevicul parcat neregulamentar, locurile b7 sunt libere
 
 Răspuns: Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283427</link>
-    <guid isPermaLink="false">CAS-0283427</guid>
-    <pubDate>Fri, 01 Jan 2027 14:02:42 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Str aleea lunca muresului, nr 5-7.
-Masini stationat pe trotuare ceea ce face imposibila trecerea cu un carut cu copil.
-Rog sa se ia masuri
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
