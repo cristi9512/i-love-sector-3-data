@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Parcuri · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283530</link>
+    <guid isPermaLink="false">CAS-0283530</guid>
+    <pubDate>Sat, 02 Jan 2027 14:40:45 GMT</pubDate>
+    <category>Parcuri</category>
+    <description>Parc vandalizat, din nou.
+
+un copacel plantat recent deja a fost tras si strambat.
+
+Inatalati camere, aceste incidente se tot repeta...
+
+ultima poza e de iarna trecuta unde nu doar aceasta tufa a fost zdrobita cu caramizi</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283527</link>
     <guid isPermaLink="false">CAS-0283527</guid>
@@ -18,12 +32,14 @@ Așteptăm o rezolvare!
 La mulți ani !</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Cioplea</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283518</link>
     <guid isPermaLink="false">CAS-0283518</guid>
     <pubDate>Sat, 02 Jan 2027 13:28:58 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: BUNA ZIUA ! LA MOMENTUL VERIFICARII,AUTOTURISMUL NU SE AFLA IN LOCATIE,LA ADRESA INDICATA .</description>
   </item>
   <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
@@ -626,16 +642,6 @@ Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RU
     <pubDate>Tue, 29 Dec 2026 17:26:33 GMT</pubDate>
     <category>Stationare neregulamentara</category>
     <description>Autoturismul cu nr de inmatriculare B 43 CCN si auturismul IF 60 TGC blocheza intrarea celorlalte autoturisme in siguranta,nu se poate lua virajul deoarece treci printre ele la milimetru din cauza parcarii acestora in intersecție pe Strada Dealul Poienii (in spatele Bdul Ramnicu Sarat nr 9) de peste 3 zile Rog de urgenta deblocarea benzii de circulatie Multumesc anticipat Atasat poze cu auto si implicit alta data respectiv 27.12.2026  de atunci in aceleasi locuri Rog luarea masurilor ce se impun si ridicarea acestor autoturisme</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283074</link>
-    <guid isPermaLink="false">CAS-0283074</guid>
-    <pubDate>Tue, 29 Dec 2026 17:20:32 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
-
-Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
   </item>
 </channel>
 </rss>
