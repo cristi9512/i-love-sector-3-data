@@ -6,7 +6,19 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283527</link>
+    <guid isPermaLink="false">CAS-0283527</guid>
+    <pubDate>Sat, 02 Jan 2027 14:26:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blochează accesul pietonilor pe trotuar. Petrsoanele care merg cu copii în cărucior sunt obligați să meargă pe stradă. 
+
+Așteptăm o rezolvare!
+
+La mulți ani !</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283526</link>
     <guid isPermaLink="false">CAS-0283526</guid>
     <pubDate>Sat, 02 Jan 2027 14:14:49 GMT</pubDate>
@@ -22,12 +34,15 @@
     <description>Stationare neregulamentară la trecerea de pietoni. Drm gura siriului 38</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <title>Parcari ocupate · Rezolvată Nefavorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283524</link>
     <guid isPermaLink="false">CAS-0283524</guid>
     <pubDate>Sat, 02 Jan 2027 14:01:30 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 16:10 Verificare sesizare infocet nr 361/02.01.2027 din str Zemes nr 1 unde se reclama ca auto cu nr nu detine autorizatie de parcare nenominala. In momentul verificarilor orele 16:15, auto in cauza nu a mai fost identificat in locatia reclamata.
+Va multumesc!</description>
   </item>
   <item>
     <title>Lucrari edilitare alei/trotuare · În lucru · Ozana</title>
@@ -601,17 +616,6 @@ Doresc să vă semnalez faptul că, pe Bulevardul Theodor Pallady, sunt montate 
 Poate părea un detaliu minor, însă vorbim, totuși, despre cel mai important simbol național, care merită tratat cu atenția și respectul cuvenite.
 
 Vă mulțumesc și vă doresc un an nou cu sănătate și realizări!</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283464</link>
-    <guid isPermaLink="false">CAS-0283464</guid>
-    <pubDate>Sat, 02 Jan 2027 06:45:22 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul V........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Sesizarea dvs a fost preluata si verificata la ora 09.01. Autovehiculul la care faceti referire ocupa locul de parcare indicat, motiv pentru care au fost luate masurile legale care se impun, conform HCLS3 nr 346/2022. 
-Va multumim. </description>
   </item>
 </channel>
 </rss>

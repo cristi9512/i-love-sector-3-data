@@ -6,6 +6,18 @@
   <description>Cele mai noi sesizări din zona Cioplea</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · În lucru · Cioplea</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283527</link>
+    <guid isPermaLink="false">CAS-0283527</guid>
+    <pubDate>Sat, 02 Jan 2027 14:26:12 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Blochează accesul pietonilor pe trotuar. Petrsoanele care merg cu copii în cărucior sunt obligați să meargă pe stradă. 
+
+Așteptăm o rezolvare!
+
+La mulți ani !</description>
+  </item>
+  <item>
     <title>Parcari ocupate · În lucru · Cioplea</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283518</link>
     <guid isPermaLink="false">CAS-0283518</guid>
@@ -624,14 +636,6 @@ Răspuns: BUNA SEARA,PENTRU A PUTEA DA CURS SESIZARII DVS. IN MOD EFICIENT,VA RU
     <description>Autovehiculul cu numarul P........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !
 
 Răspuns: SESIZAREA A FOST VERIFICATA S-AU INTOCMIT DOCUMENTELE PREMERGATOARE IDENTIFICARII CONDUCATORULUI AUTO</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Cioplea</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283070</link>
-    <guid isPermaLink="false">CAS-0283070</guid>
-    <pubDate>Tue, 29 Dec 2026 17:00:31 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Masina parcata pe trotuar</description>
   </item>
 </channel>
 </rss>
