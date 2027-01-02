@@ -328,3 +328,6 @@
 {"at":"2027-01-02T17:45:46.016Z","ticket":"CAS-0283547","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T17:45:46.016Z","ticket":"CAS-0283547","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-02T17:45:46.016Z","ticket":"CAS-0283547","field":"reply","from":"","to":"Nespecificat Registratura AM VERIFICAT SESIZAREA LA ORELE 19.41, AUTO NU SE MAI AFLA IN LOCATIE."}
+{"at":"2027-01-02T18:01:06.245Z","ticket":"CAS-0283513","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T18:01:06.245Z","ticket":"CAS-0283513","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T18:01:06.245Z","ticket":"CAS-0283513","field":"reply","from":"","to":"Nespecificat Registratura SESIZAREA A FOST VERIFICATA LA ORELE 19.47, AUTOTURISMUL LA CARE FACETI REFERIRE NU SE MAI AFLA IN LOCATIA INDICATA."}

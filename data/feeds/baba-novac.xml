@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Baba Novac</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283551</link>
+    <guid isPermaLink="false">CAS-0283551</guid>
+    <pubDate>Sat, 02 Jan 2027 17:57:15 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul D........ parcare neplătită. Acest număr de înmatriculare are abonament plătit, dar se află în afara intervalului 08 00-18 00 !</description>
+  </item>
+  <item>
+    <title>Deșeuri/Colectare selective/Salubritate · În lucru · Baba Novac</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283550</link>
+    <guid isPermaLink="false">CAS-0283550</guid>
+    <pubDate>Sat, 02 Jan 2027 17:46:00 GMT</pubDate>
+    <category>Deșeuri/Colectare selective/Salubritate</category>
+    <description>Gunoaie</description>
+  </item>
+  <item>
     <title>Stationare neregulamentara · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283548</link>
     <guid isPermaLink="false">CAS-0283548</guid>
@@ -570,31 +586,6 @@ VA MULTUMIM!</description>
     <description>O mașină tip Mercedes staționată neregulamentar blochează banda tactilă dedicată nevăzătorilor și parțial trecerea spre trotuar...
 
 Răspuns: auto nu se mai afla in locatie</description>
-  </item>
-  <item>
-    <title>Străzi · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283143</link>
-    <guid isPermaLink="false">CAS-0283143</guid>
-    <pubDate>Tue, 29 Dec 2026 22:35:24 GMT</pubDate>
-    <category>Străzi</category>
-    <description>Buna seara, 
-
-Am încercat să contactez prin telefon Poliția Locală a sectorului 3 la numărul 0219543 pentru a face o sesizare referitor la o mașină ce îmi blochează accesul auto în curte, dar robotul nu este în stare să identifice strada Învingătorilor, strada pe care locuiesc și pentru care vreau să fac sesizarea. Vă rog să rezolvați această problemă astfel încât  să pot face sesizări telefonice către poliția locală si  pentru un ajutor prompt din partea acestui serviciu.
-Sper într-o rezolvare rapidă a acestei situatii. Mulțumesc , Iulia Voica
-
-Răspuns: Comunicare Solicitarea dumneavostra a fost solutionata cu succes. Raspunsul a fost trimis prin email catre cetatean.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Baba Novac</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283140</link>
-    <guid isPermaLink="false">CAS-0283140</guid>
-    <pubDate>Tue, 29 Dec 2026 22:13:58 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-În dreptul porții mele de acces auto din strada Învingătorilor 35 este staționată mașina Audi A4 cu nr de înmatriculare VN 11 CVZ, blocandu-mi total posibilitatea de a intra în curte. Conducătorul acestui vehicul nu a lăsat niciun număr de telefon ca să poată fi contactat. Va rog să mă ajutați cu această problema  deoarece am neapărată nevoie să intru și să ies cu mașina în/din curte. Mulțumesc pentru ajutor. Iulia Voica
-
-Răspuns: AUTO A FOST RIDICAT</description>
   </item>
 </channel>
 </rss>
