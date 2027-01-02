@@ -239,3 +239,9 @@
 {"at":"2027-01-02T12:45:55.454Z","ticket":"CAS-0283495","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T12:45:55.454Z","ticket":"CAS-0283495","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2027-01-02T12:45:55.454Z","ticket":"CAS-0283495","field":"reply","from":"","to":"Nespecificat Registratura Aspectele sesizate se confirma, au fost aplicate masurile legale."}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283494","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283494","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283494","field":"reply","from":"","to":"Nespecificat Registratura La momentul verificarii efectuate la fata locului, auto indicat nu se mai afla in locatie"}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283493","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283493","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T13:01:07.268Z","ticket":"CAS-0283493","field":"reply","from":"","to":"Nespecificat Registratura Aspectele sesizate se confirma, au fost aplicate masurile legale."}
