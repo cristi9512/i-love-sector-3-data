@@ -6,7 +6,31 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Baba Novac</title>
+    <title>Stationare neregulamentara · Noua · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283466</link>
+    <guid isPermaLink="false">CAS-0283466</guid>
+    <pubDate>Sat, 02 Jan 2027 06:59:43 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocheaza intrarea in bloc</description>
+  </item>
+  <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283465</link>
+    <guid isPermaLink="false">CAS-0283465</guid>
+    <pubDate>Sat, 02 Jan 2027 06:51:05 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua și La mulți ani!
+
+Doresc să vă semnalez faptul că, pe Bulevardul Theodor Pallady, sunt montate zeci de decorațiuni luminoase care înfățișează drapelul României cu ordinea culorilor inversată, respectiv roșu-galben-albastru, în loc de albastru-galben-roșu.
+
+Înțeleg că pentru acest sezon este probabil prea târziu pentru remedierea situației, însă vă rog să discutați cu cei responsabili de montarea iluminatului festiv, astfel încât, pentru sezonul următor, să fie identificată o soluție tehnică prin care aceste decorațiuni să fie montate corespunzător.
+
+Poate părea un detaliu minor, însă vorbim, totuși, despre cel mai important simbol național, care merită tratat cu atenția și respectul cuvenite.
+
+Vă mulțumesc și vă doresc un an nou cu sănătate și realizări!</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Baba Novac</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283464</link>
     <guid isPermaLink="false">CAS-0283464</guid>
     <pubDate>Sat, 02 Jan 2027 06:45:22 GMT</pubDate>
@@ -558,27 +582,6 @@ Răspuns: AM DISCUTAT CU DETINATORUL LOCULUI DE PARCARE NOMINAL, IAR ACESTA A PO
     <pubDate>Fri, 01 Jan 2027 09:47:04 GMT</pubDate>
     <category>Parcuri</category>
     <description>Leaganul pentru copii este rupt si necesita reparatie. Locatia este in parcul din fata farmaciei Catena. Vis-a-vis de Policlinica Titan</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283406</link>
-    <guid isPermaLink="false">CAS-0283406</guid>
-    <pubDate>Fri, 01 Jan 2027 09:33:54 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Nu inteleg cum de nu puneti stalpisori acolo.
-Acceasi masina care a mai fost parcata, a primit si notificare de la primarie pt parcarea ilegala si tot acolo parcheaza fara nicio problema. 
-Noi platim bani pe parcare, ca este nominala sau nenominala si altii parcheaza pe interzis si nu sunt sanctionati.
-Inainte ridicati si astfel de masini parcate, iar acuma multi parcheaza pe locuri interzise sau locuri de moto, fara a platii.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
-  </item>
-  <item>
-    <title>Lucrari edilitare alei/trotuare · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283405</link>
-    <guid isPermaLink="false">CAS-0283405</guid>
-    <pubDate>Fri, 01 Jan 2027 09:16:29 GMT</pubDate>
-    <category>Lucrari edilitare alei/trotuare</category>
-    <description>Indicatorul nu a mai fost pus la loc dupa finalizarea trotuarului. Aleea Rotunda 1</description>
   </item>
 </channel>
 </rss>
