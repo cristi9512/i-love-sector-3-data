@@ -6,7 +6,15 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Toaletare/Tăiere arbori · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283499</link>
+    <guid isPermaLink="false">CAS-0283499</guid>
+    <pubDate>Sat, 02 Jan 2027 10:56:57 GMT</pubDate>
+    <category>Toaletare/Tăiere arbori</category>
+    <description>buna ziua , în locul amenajat cățeilor pe aleea Budacu cu str Războieni este un copac care este crăpat în 2 și acesta se poate rupe și va cădea pe mașinile din parcare . rog toaletarea acestui copac sau chiar tăierea lui. mulțumesc</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283498</link>
     <guid isPermaLink="false">CAS-0283498</guid>
     <pubDate>Sat, 02 Jan 2027 10:45:25 GMT</pubDate>
@@ -270,12 +278,14 @@ Au fost luate măsurile legale.</description>
 Răspuns: LALA ORA 09.46 AM PRELUAT SI VERIFICAT SESIZAREA INFOCET NR.230/2027.. AJUNSI IN LOCATIA INDICATA DE DVS AM CONSTATAT CA AUTO RECLAMAT SE AFLA PARCAT PE UN LOC NOMINAL .  </description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283466</link>
     <guid isPermaLink="false">CAS-0283466</guid>
     <pubDate>Sat, 02 Jan 2027 06:59:43 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>blocheaza intrarea in bloc</description>
+    <description>blocheaza intrarea in bloc
+
+Răspuns: Sesizarea se confirma, au fost luate masuri legale.</description>
   </item>
   <item>
     <title>Străzi · În lucru · Trapezului</title>
@@ -564,16 +574,6 @@ Pe strada Agatha Barsescu 19, bloc V25, scara 2, gunoiul se ridica doar din 3 to
     <pubDate>Fri, 01 Jan 2027 14:53:11 GMT</pubDate>
     <category>Mașini abandonate</category>
     <description>Masina abandonata.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Lipscani</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283436</link>
-    <guid isPermaLink="false">CAS-0283436</guid>
-    <pubDate>Fri, 01 Jan 2027 14:52:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Zilnic masini parcate ilegal pe trotuar.
-
-Răspuns: AM APLICAT MASURILE LEGALE </description>
   </item>
 </channel>
 </rss>
