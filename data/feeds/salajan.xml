@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Sălăjan</description>
   <language>ro</language>
   <item>
+    <title>Parcari ocupate · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283524</link>
+    <guid isPermaLink="false">CAS-0283524</guid>
+    <pubDate>Sat, 02 Jan 2027 14:01:30 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Sălăjan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283514</link>
     <guid isPermaLink="false">CAS-0283514</guid>
@@ -618,18 +626,6 @@ Răspuns: A fost aplicata instiintare</description>
 Doresc sa semnalez o parcare neregulamentara pe trotuar
 
 Răspuns: a fost aplicata instiintare</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Sălăjan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283064</link>
-    <guid isPermaLink="false">CAS-0283064</guid>
-    <pubDate>Tue, 29 Dec 2026 16:44:38 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Buna seara,
-
-Doresc sa semnalez o parcare neregulamentara oe trotuar.
-
-Răspuns: Auto nu a fost depistat in locatie</description>
   </item>
 </channel>
 </rss>
