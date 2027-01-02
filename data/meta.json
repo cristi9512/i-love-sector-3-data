@@ -1,17 +1,17 @@
 {
-  "lastRun": "2027-01-02T12:30:56.859Z",
-  "lastChange": "2027-01-02T12:30:56.859Z",
+  "lastRun": "2027-01-02T12:45:55.454Z",
+  "lastChange": "2027-01-02T12:45:55.454Z",
   "lastRunStats": {
     "windows": 6,
     "failedWindows": 0,
-    "fetched": 2069,
+    "fetched": 1769,
     "added": 1,
-    "updated": 2,
+    "updated": 1,
     "removed": 0,
-    "changes": 4
+    "changes": 3
   },
   "totals": {
-    "incidents": 54047,
+    "incidents": 54048,
     "open": 846,
     "months": [
       "2026-05",
@@ -27,7 +27,7 @@
   },
   "coverageFrom": "2026-05-05",
   "overdue": {
-    "asOf": "2027-01-02T12:30:56.859Z",
+    "asOf": "2027-01-02T12:45:55.454Z",
     "days": 30,
     "open": 846,
     "total": 189,
@@ -49,7 +49,7 @@
       },
       "5": {
         "name": "Taxe şi impozite",
-        "open": 151,
+        "open": 152,
         "n": 124
       },
       "6": {
@@ -144,7 +144,7 @@
       },
       "27": {
         "name": "Stationare neregulamentara",
-        "open": 75,
+        "open": 74,
         "n": 2
       },
       "32": {

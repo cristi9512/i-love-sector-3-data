@@ -6,6 +6,14 @@
   <description>Cele mai noi sesizări din zona Balta Albă - Titan</description>
   <language>ro</language>
   <item>
+    <title>Taxe şi impozite · În lucru · Balta Albă - Titan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283508</link>
+    <guid isPermaLink="false">CAS-0283508</guid>
+    <pubDate>Sat, 02 Jan 2027 12:32:17 GMT</pubDate>
+    <category>Taxe şi impozite</category>
+    <description>Bună ziua, am trecut autoturismele pe sectorul 2 în octombrie și îmi vin de plată impozit pe sectorul 3. Mulțumesc</description>
+  </item>
+  <item>
     <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283507</link>
     <guid isPermaLink="false">CAS-0283507</guid>
@@ -30,12 +38,14 @@
     <description>buna ziua , în locul amenajat cățeilor pe aleea Budacu cu str Războieni este un copac care este crăpat în 2 și acesta se poate rupe și va cădea pe mașinile din parcare . rog toaletarea acestui copac sau chiar tăierea lui. mulțumesc</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
+    <title>Stationare neregulamentara · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283495</link>
     <guid isPermaLink="false">CAS-0283495</guid>
     <pubDate>Sat, 02 Jan 2027 10:39:52 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>Staționare neregulamentara</description>
+    <description>Staționare neregulamentara
+
+Răspuns: Aspectele sesizate se confirma, au fost aplicate masurile legale.</description>
   </item>
   <item>
     <title>Stationare neregulamentara · În lucru · Balta Albă - Titan</title>
@@ -577,15 +587,6 @@ Răspuns: A fost aplicata instiintare</description>
     <pubDate>Tue, 29 Dec 2026 13:46:14 GMT</pubDate>
     <category>Parcuri</category>
     <description>Toaletă vandalizată....în IOR lângă Mall</description>
-  </item>
-  <item>
-    <title>Altele · În lucru · Balta Albă - Titan</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283006</link>
-    <guid isPermaLink="false">CAS-0283006</guid>
-    <pubDate>Tue, 29 Dec 2026 12:27:22 GMT</pubDate>
-    <category>Altele</category>
-    <description>Buna ziua!
-Sunt președintele blocului Z 13vdin Aleea Barajul Bistriței nr.6  si anul acesta in vara in urma unor lucrări, s- a luat gardul de la bloc , intre scara 4 si 5 si nu s- a mai montat înapoi iar acum in curtea blocului întra toți boschetarii si drogații si deranjează proprietarii din bloc, va rog sa remediați aceasta problema, am mai facut sesizare dar nu a venit nimeni, va mulțumesc.</description>
   </item>
 </channel>
 </rss>
