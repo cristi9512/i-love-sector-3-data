@@ -191,3 +191,9 @@
 {"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"reply","from":"","to":"Nespecificat Registratura bună ziua!\nam verificat autoturismul reclamat de dumneavoastră,\neste necesar să solicitati marcarea locului de parcare."}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283468","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283468","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283468","field":"reply","from":"","to":"Nespecificat Registratura bună ziua,\nautoturismul reclamat de dumneavoastră a fost identificat dar nu la adresa indicată.\nAu fost luate măsurile legale."}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T08:45:42.418Z","ticket":"CAS-0283463","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
