@@ -6,7 +6,23 @@
   <description>Cele mai noi sesizări din Sectorul 3</description>
   <language>ro</language>
   <item>
-    <title>Parcari ocupate · Noua · Timpuri Noi</title>
+    <title>Stationare neregulamentara · În lucru · Sălăjan</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283543</link>
+    <guid isPermaLink="false">CAS-0283543</guid>
+    <pubDate>Sat, 02 Jan 2027 16:39:29 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Staționare care împiedică folosirea ieșirii de garaj în mod abuziv.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Ozana</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283542</link>
+    <guid isPermaLink="false">CAS-0283542</guid>
+    <pubDate>Sat, 02 Jan 2027 16:38:44 GMT</pubDate>
+    <category>Parcari ocupate</category>
+    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+  </item>
+  <item>
+    <title>Parcari ocupate · În lucru · Timpuri Noi</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283541</link>
     <guid isPermaLink="false">CAS-0283541</guid>
     <pubDate>Sat, 02 Jan 2027 16:29:52 GMT</pubDate>
@@ -22,20 +38,25 @@
     <description>acces scară spre bloc blocat</description>
   </item>
   <item>
-    <title>Ordine și liniște publică · În lucru · Balta Albă - Titan</title>
+    <title>Ordine și liniște publică · Rezolvată Favorabil · Balta Albă - Titan</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283539</link>
     <guid isPermaLink="false">CAS-0283539</guid>
     <pubDate>Sat, 02 Jan 2027 16:07:22 GMT</pubDate>
     <category>Ordine și liniște publică</category>
-    <description>Bec lipsa in parcare la blocuri de T1 de pe Lucretiu Patrascanu nr. 4</description>
+    <description>Bec lipsa in parcare la blocuri de T1 de pe Lucretiu Patrascanu nr. 4
+
+Răspuns: v-am inregistrat incidentul, ID incident: 389543</description>
   </item>
   <item>
-    <title>Parcari ocupate · În lucru · Ozana</title>
+    <title>Parcari ocupate · Rezolvată Favorabil · Ozana</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283538</link>
     <guid isPermaLink="false">CAS-0283538</guid>
     <pubDate>Sat, 02 Jan 2027 16:07:07 GMT</pubDate>
     <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.</description>
+    <description>Autovehiculul cu numarul I........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
+
+Răspuns: 18:16Verificare sesizare infocet nr 398/02.01.2027 din Fetesti nr 5 unde se reclama ca auto cu nr  nu detine autorizatie de parcare nenominala. In momentul verificarilor orele 18:18, speta se confir ma iar in cauza s-a intocmit documentatia in vederea sanctionarii contraventionale conform Hcls3.346
+/2022.</description>
   </item>
   <item>
     <title>Taxe şi impozite · În lucru · Dristor</title>
@@ -269,12 +290,14 @@ Răspuns: BUNA ZIUA ! AUTOTURISMUL A FOST IDENTIFICAT IN LOCATIE,AU FOST APLICAT
     <description>Auto parcate neregulamentar</description>
   </item>
   <item>
-    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <title>Stationare neregulamentara · Rezolvată Nefavorabil · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283519</link>
     <guid isPermaLink="false">CAS-0283519</guid>
     <pubDate>Sat, 02 Jan 2027 13:29:13 GMT</pubDate>
     <category>Stationare neregulamentara</category>
-    <description>blocheaza trotuarul si e parcat ilegal</description>
+    <description>blocheaza trotuarul si e parcat ilegal
+
+Răspuns: La momentul verificarii efectuate la fata locului am constatat ca auto indicat nu se mai afla in locatie.</description>
   </item>
   <item>
     <title>Parcari ocupate · Rezolvată Nefavorabil · Cioplea</title>
@@ -618,23 +641,6 @@ Răspuns: SESIZAREA DUMNEAVOASTRA  A FOST VERIFICATA LA ORELE 12 00 ,INSA AUTOTU
     <description>un om al străzii locuiește aici. va rog sa evacuați zona și să îl plasați Intr un loc sigur
 
 Răspuns: Locatia indicata de dvs a fost verificata insa persoana fara adapost nu a fost depistata. Zona a fost monitorizata aproximativ 20 minute. Am solicitat un echipaj DGSS3 pentru a salubriza locatia.</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283483</link>
-    <guid isPermaLink="false">CAS-0283483</guid>
-    <pubDate>Sat, 02 Jan 2027 09:38:27 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>trotuar blocat integral de șoferii care nu-și folosesc parcarea din curte și cărora le e comod să încurce pietonii. 
-La mulți ani și la cât mai multe sesizări rezolvate pe bune, nu doar &quot;am mers acolo, nu mai era nimeni parcat neregulamentar&quot;</description>
-  </item>
-  <item>
-    <title>Parcuri · În lucru · Dudeşti</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283482</link>
-    <guid isPermaLink="false">CAS-0283482</guid>
-    <pubDate>Sat, 02 Jan 2027 09:33:20 GMT</pubDate>
-    <category>Parcuri</category>
-    <description>Masa din parc distrusă.</description>
   </item>
 </channel>
 </rss>
