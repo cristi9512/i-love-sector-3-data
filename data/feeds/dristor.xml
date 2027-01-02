@@ -6,6 +6,22 @@
   <description>Cele mai noi sesizări din zona Dristor</description>
   <language>ro</language>
   <item>
+    <title>Stationare neregulamentara · Noua · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283519</link>
+    <guid isPermaLink="false">CAS-0283519</guid>
+    <pubDate>Sat, 02 Jan 2027 13:29:13 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>blocheaza trotuarul si e parcat ilegal</description>
+  </item>
+  <item>
+    <title>Stationare neregulamentara · În lucru · Dristor</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283512</link>
+    <guid isPermaLink="false">CAS-0283512</guid>
+    <pubDate>Sat, 02 Jan 2027 13:20:02 GMT</pubDate>
+    <category>Stationare neregulamentara</category>
+    <description>Auto blocheaza trotuarul</description>
+  </item>
+  <item>
     <title>Străzi · În lucru · Dristor</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283506</link>
     <guid isPermaLink="false">CAS-0283506</guid>
@@ -596,27 +612,6 @@ Răspuns: va rugam sa ne comunicati adresa </description>
     <pubDate>Mon, 28 Dec 2026 10:11:23 GMT</pubDate>
     <category>Lucrari edilitare alei/trotuare</category>
     <description>Nici o luna nu are de cand e pus pavajul asta! A lucrat Dorel aici de s-a lasat in halul asta???</description>
-  </item>
-  <item>
-    <title>Stationare neregulamentara · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282813</link>
-    <guid isPermaLink="false">CAS-0282813</guid>
-    <pubDate>Mon, 28 Dec 2026 08:06:24 GMT</pubDate>
-    <category>Stationare neregulamentara</category>
-    <description>Parcare pe trottuar
-
-Răspuns: a fost demarata procedura de identificare si sanctionare a cond.auto .</description>
-  </item>
-  <item>
-    <title>Parcari ocupate · Rezolvată Favorabil · Dristor</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282791</link>
-    <guid isPermaLink="false">CAS-0282791</guid>
-    <pubDate>Sun, 27 Dec 2026 20:22:03 GMT</pubDate>
-    <category>Parcari ocupate</category>
-    <description>Autovehiculul cu numarul B........ Nu deține autorizație de parcare pe raza Sectorului 3. Nu a achitat tarif orar de parcare.
-
-Răspuns: Buna seara,
-La momentul efectuarii verificarilor in locatia indicata, aspectele sesizate se confirma, asupra autoturismului reclamat au fost dispuse masurile legale in consecinta.</description>
   </item>
 </channel>
 </rss>
