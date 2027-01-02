@@ -217,3 +217,12 @@
 {"at":"2027-01-02T11:01:13.155Z","ticket":"CAS-0283466","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2027-01-02T11:01:13.155Z","ticket":"CAS-0283466","field":"reply","from":"","to":"Nespecificat Registratura Sesizarea se confirma, au fost luate masuri legale."}
 {"at":"2027-01-02T11:01:13.155Z","ticket":"CAS-0283498","field":"statusLabel","from":"Noua","to":"Deschisă. În lucru"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283489","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283489","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283489","field":"reply","from":"","to":"Nespecificat Registratura bună ziua ,\npentru a prelua și verifica reclamația dumneavoastră\neste necesar să trimiteți cel puțin o fotografie cu autoturismul in cauză."}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283481","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283481","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Declinat competenţa"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283481","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ ZIUA!\nCONFORM CODULUI PIN TRANSMIS , AUTOTURISMUL RECLAMAT NU A FOST IDENTIFICAT IN LOCATIA INDICATĂ ."}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283498","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283498","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T11:16:05.736Z","ticket":"CAS-0283498","field":"reply","from":"","to":"Nespecificat Registratura BUNĂ ZIUA !\nAM VERIFICAT RECLAMAȚIA DUMNEAVOASTRĂ CU AUTOTURISMUL IN CAUZĂ.\nESTE NECESARĂ MARCAREA LOCULUI DE PARCARE.\n"}
