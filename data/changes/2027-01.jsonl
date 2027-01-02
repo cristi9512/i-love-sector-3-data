@@ -188,3 +188,6 @@
 {"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
 {"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"reply","from":"","to":"Nespecificat Registratura Am luat legatura telefonic cu petenta care ne-a comunicat faptul ca sesizarea a fost trimisa in mod eronat."}
+{"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
+{"at":"2027-01-02T08:30:57.038Z","ticket":"CAS-0283470","field":"reply","from":"","to":"Nespecificat Registratura bună ziua!\nam verificat autoturismul reclamat de dumneavoastră,\neste necesar să solicitati marcarea locului de parcare."}
