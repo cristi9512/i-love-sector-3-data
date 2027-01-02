@@ -185,3 +185,6 @@
 {"at":"2027-01-02T08:01:04.986Z","ticket":"CAS-0283467","field":"status","from":"O","to":"C"}
 {"at":"2027-01-02T08:01:04.986Z","ticket":"CAS-0283467","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-02T08:01:04.986Z","ticket":"CAS-0283467","field":"reply","from":"","to":"Nespecificat Registratura LALA ORA 09.46 AM PRELUAT SI VERIFICAT SESIZAREA INFOCET NR.230/2027.. AJUNSI IN LOCATIA INDICATA DE DVS AM CONSTATAT CA AUTO RECLAMAT SE AFLA PARCAT PE UN LOC NOMINAL .  "}
+{"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T08:15:59.357Z","ticket":"CAS-0283472","field":"reply","from":"","to":"Nespecificat Registratura Am luat legatura telefonic cu petenta care ne-a comunicat faptul ca sesizarea a fost trimisa in mod eronat."}
