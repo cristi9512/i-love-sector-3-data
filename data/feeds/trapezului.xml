@@ -6,6 +6,20 @@
   <description>Cele mai noi sesizări din zona Trapezului</description>
   <language>ro</language>
   <item>
+    <title>Străzi · În lucru · Trapezului</title>
+    <link>https://sesizari-sector3.vercel.app/#id=CAS-0283546</link>
+    <guid isPermaLink="false">CAS-0283546</guid>
+    <pubDate>Sat, 02 Jan 2027 16:56:48 GMT</pubDate>
+    <category>Străzi</category>
+    <description>Bună ziua,
+
+Vă aduc la cunoștință faptul că pe Aleea Tornadei iluminatul public nu mai funcționează de 3 zile, întreaga alee fiind cufundată în întuneric pe timpul nopții.
+
+Vă rog să dispuneți verificarea și remedierea problemei în cel mai scurt timp posibil, având în vedere disconfortul creat și riscurile pentru siguranța pietonilor și a locuitorilor din zonă.
+
+Vă mulțumesc!</description>
+  </item>
+  <item>
     <title>Parcuri · În lucru · Trapezului</title>
     <link>https://sesizari-sector3.vercel.app/#id=CAS-0283504</link>
     <guid isPermaLink="false">CAS-0283504</guid>
@@ -587,14 +601,6 @@ Răspuns: Sesizarea dumneavoastră a fost verificată, autoturismul la care face
     <category>Mediu/Calitatea Aerului</category>
     <description>Buna ziua,
 Ma ocup de administrarea Asociatiei de Proprietari bloc G25 din strada Gura Vadului, nr4. Avem o speta la bloc cu ap.8, etaj 3, de la scara 1, dl. Dobrica Costin , care a fost actionat in instanta si este obligat sa isi igienizeze apartamentul. Problema e ca nu s-a apucat de igineizare , ci a inceput sa sparga pereti, mi-au transmis locatarii ca se aude cum da cu barosul in pereti. Ne puteti ajuta cu o verificare a apartamentului, va rog?Multumesc</description>
-  </item>
-  <item>
-    <title>Toaletare/Tăiere arbori · În lucru · Trapezului</title>
-    <link>https://sesizari-sector3.vercel.app/#id=CAS-0282272</link>
-    <guid isPermaLink="false">CAS-0282272</guid>
-    <pubDate>Tue, 22 Dec 2026 14:58:29 GMT</pubDate>
-    <category>Toaletare/Tăiere arbori</category>
-    <description>În parcarea din bulevardul Theodor Pallady 24 de lângă liceul Nenitescu arborii plantați pe scuar îmbracă stâlpul de iluminat cu crengile. Vă rog să toaletati acești arbori ca stâlpul de iluminat să poată lumina parcarea pe care o plătim.</description>
   </item>
 </channel>
 </rss>
