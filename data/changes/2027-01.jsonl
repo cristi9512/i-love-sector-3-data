@@ -161,3 +161,6 @@
 {"at":"2027-01-01T23:30:56.484Z","ticket":"CAS-0283459","field":"status","from":"O","to":"C"}
 {"at":"2027-01-01T23:30:56.484Z","ticket":"CAS-0283459","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Nefavorabil"}
 {"at":"2027-01-01T23:30:56.484Z","ticket":"CAS-0283459","field":"reply","from":"","to":"Nespecificat Registratura Lipsește fotografia necesară verificării și soluționării sesizării. Vă rugăm să reveniți cu sesizarea, atașând cel puțin o fotografie a vehiculului reclamat, din care să reiasă atât numărul de înmatriculare, cât și tipul parcajului de reședință."}
+{"at":"2027-01-02T01:15:42.494Z","ticket":"CAS-0283454","field":"status","from":"O","to":"C"}
+{"at":"2027-01-02T01:15:42.494Z","ticket":"CAS-0283454","field":"statusLabel","from":"Deschisă. În lucru","to":"Închisă. Rezolvată Favorabil"}
+{"at":"2027-01-02T01:15:42.494Z","ticket":"CAS-0283454","field":"reply","from":"","to":"Nespecificat Registratura Politisti Locali au luat la cunostinta din cadrul Serviciului de Circulatie pe Drumurile Publice despre aspectele prezentate in cauza, facand demersuri necesare pentru identificarea conducatorilor auto care incalca prevederile legale."}
